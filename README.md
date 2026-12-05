@@ -1,0 +1,54 @@
+# ens-rationis
+
+*Thomist philosophy as Prolog, in Latin and English.*
+
+An *ens rationis* is a "being of reason": something that exists only in the mind,
+which is what logic studies. A Prolog knowledge base is exactly that.
+
+## Plan
+
+1. **Map the sources.** For each section of Hugon (and Glenn, Grenier), list the
+   Aquinas and Aristotle passages it relies on.
+2. **Encode logic.** Terms, propositions, the square of opposition, syllogistic.
+3. **Encode metaphysics,** with the 24 Thomistic Theses as the spine.
+4. **Then the Summa,** built on that foundation.
+
+## Bilingual design
+
+The reasoning is written once over language-neutral IDs. Language lives in a
+separate layer:
+
+```prolog
+% core (language-neutral)
+thesis(t1).
+holds(t1, divides(being, [act, potency])).
+
+% labels and texts, one fact per language
+label(act, la, 'actus').
+label(act, en, 'act').
+text(t1, la, "Potentia et actus ita dividunt ens ...").
+text(t1, en, "Potency and act so divide being ...").
+
+% provenance for every text
+source(t1, la, hugon(metaphysica, page(_))).
+translator(t1, en, published(_)).   % or translator(t1, en, claude)
+```
+
+Texts with no published translation are translated here and always marked
+`translator(_, _, claude)`, so they are never mistaken for a published text.
+
+## Layout
+
+| Path | Contents |
+|---|---|
+| `sources/sources.md` | The editions used, with links |
+| `texts/la/`, `texts/en/` | Cleaned, numbered text units (thesis, article, paragraph) |
+| `prolog/` | The knowledge base |
+
+## Pipeline
+
+1. Download the OCR text of every copy of each source.
+2. Compare copies of the same page; flag the spots no copy settles for human review.
+3. Split into numbered units in plain text files.
+4. Align each Latin unit with its English counterpart.
+5. Encode the units in Prolog.

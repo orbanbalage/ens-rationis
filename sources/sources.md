@@ -1,0 +1,34 @@
+# Sources
+
+Several copies are listed for some works because OCR quality varies between scans.
+
+## Hugon, *Cursus Philosophiae Thomisticae* (Latin)
+
+- Logica: https://archive.org/details/HugonILogica
+- Philosophia naturalis, Cosmologia: https://archive.org/details/HugonIIPhilosophiaNaturalisCosmologa
+- Philosophia naturalis, Biologia et Psychologia: https://archive.org/details/HugonIIIPhilosophiaNaturalisBiologiaEtPsychologia
+- Metaphysica: https://archive.org/details/HugonIVVIMetaphysica
+- Metaphysica / Logica (second scan): https://archive.org/details/4.-metaphysica-hugon
+- isidore.co Calibre library: book_id 3157, 3150, 3148, 5637 (https://isidore.co/calibre)
+
+## The 24 Thomistic Theses
+
+- Hugon's commentary (Spanish edition): https://archive.org/details/24-tesis-tomistas-eduardo-hugon
+- English: isidore.co Calibre book_id 10605
+
+## Aquinas (Latin and English)
+
+- https://isidore.co/aquinas/
+
+## Glenn (English)
+
+- isidore.co Calibre book_id 9238, 9234, 9229, 7657
+
+## Grenier, *Thomistic Philosophy* (English tr. Hanley)
+
+- isidore.co Calibre book_id 7222
+- https://archive.org/details/thomistic-philosophy-vols.-1-grenier-henri-hanley-j.-p.-7222
+
+## Further books
+
+- isidore.co Calibre book_id 5156, 5830
