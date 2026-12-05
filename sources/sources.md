@@ -39,8 +39,9 @@ Several copies are listed for some works because OCR quality varies between scan
   Glenn's *Dialectics* and *Cosmology* also came from archive.org
   (`dialectics0000unse`, `GlennCosmology`); *Criteriology* and *Ontology* are
   lending-only there.
-- isidore.co Calibre: not yet downloaded. Downloads redirect to
-  `lib.undercaffeinated.xyz`, which the cloud environment must allow. Book 10605
-  has no file in the library.
+- isidore.co Calibre: book_id 3157, 3150, 3148, 5637, 5156, 5830, 9238, 9234,
+  9229, 7657, 7222 downloaded and extracted to text, see `ocr/README.md`.
+  Downloads redirect to `lib.undercaffeinated.xyz`, which the "ens-rationis"
+  environment now allows. Book 10605 has no file in the library.
 - isidore.co/aquinas: Logic works saved in `aquinas/`.
 - 24 Theses in English: Lumbreras, from isidore.co, saved in `24-theses/` (replaces Calibre book 10605).
