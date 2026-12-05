@@ -32,3 +32,14 @@ Several copies are listed for some works because OCR quality varies between scan
 ## Further books
 
 - isidore.co Calibre book_id 5156, 5830
+
+## Download status (2026-12-05)
+
+- archive.org: every item above is downloaded as OCR text, see `ocr/README.md`.
+  Glenn's *Dialectics* and *Cosmology* also came from archive.org
+  (`dialectics0000unse`, `GlennCosmology`); *Criteriology* and *Ontology* are
+  lending-only there.
+- isidore.co Calibre: not yet downloaded. Downloads redirect to
+  `lib.undercaffeinated.xyz`, which the cloud environment must allow. Book 10605
+  has no file in the library.
+- isidore.co/aquinas: Logic works saved in `aquinas/`.
