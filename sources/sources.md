@@ -43,3 +43,4 @@ Several copies are listed for some works because OCR quality varies between scan
   `lib.undercaffeinated.xyz`, which the cloud environment must allow. Book 10605
   has no file in the library.
 - isidore.co/aquinas: Logic works saved in `aquinas/`.
+- 24 Theses in English: Lumbreras, from isidore.co, saved in `24-theses/` (replaces Calibre book 10605).
