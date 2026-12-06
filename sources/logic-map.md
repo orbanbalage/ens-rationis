@@ -22,8 +22,8 @@ rests on, and the matching chapter of Glenn's *Dialectics*.
   *Summa totius logicae Aristotelis* (now held spurious), *Opusc.* 70 is the
   commentary on Boethius' *De Trinitate*. *Opusc.* 39 and 40 are to verify.
 - Glenn = Paul J. Glenn, *Dialectics: A Class Manual in Formal Logic* (7th ed.,
-  1938), Book.Chapter.Article. Glenn's *Criteriology* (Major Logic) is not yet
-  downloaded, so the Logica Major rows have no Glenn column yet.
+  1938), Book.Chapter.Article. Glenn's *Criteriology* (Major Logic) is downloaded,
+  but the Logica Major rows have no Glenn column yet.
 
 ## Overview of Hugon's Logica
 
@@ -190,11 +190,34 @@ I.24 78b13, I.25 78b34, I.26 79a17, I.44 88b30; II.1 89b21, II.2 90a36,
 II.9 94a20, II.13 96a22, II.14 96b15, II.15 97a6, II.16 97b7, II.19 99a1,
 II.20 99b18.
 
+## Where to read the texts
+
+Line numbers in the raw OCR files under `ocr/` where each work begins. The OCR
+does not carry Bekker numbers, so find a passage by chapter from here.
+
+| Work | Latin (Bekker vol. III, `aristotle/opera-latine-…`) | English (Owen, `aristotle/organon-owen-…`) |
+|---|---|---|
+| Porphyry, *Isagoge* | Boethius' translation in his second commentary, `boethius/pl64-…` line 5155 (first commentary, the dialogues on Victorinus' version, line 649) | vol. 1, line 32 |
+| *Categories* | line 147 | vol. 1, line 258 |
+| *De Interpretatione* | line 931 | vol. 1, line 2686 |
+| *Prior Analytics* | line 1837 | vol. 1, line 4564 |
+| *Posterior Analytics* | line 7215 | vol. 1, line 14400 |
+| *Topics* | line 10163 | vol. 2, line 62 |
+| *Sophistical Refutations* | line 16856 | vol. 2, line 10791 |
+| *Physics* | line 18864 | — |
+| *De Anima* | line 42797 (book II) | — |
+| *Metaphysics* | line 91282 | — |
+| *Nicomachean Ethics* | line 101676 | — |
+
+Boethius' commentaries on the *Categories* (line 11784) and *De Interpretatione*
+(line 22081) are in the same PL 64 file.
+
 ## Gaps
 
-- Aristotle's *Organon* and Porphyry's *Isagoge* are cited by Bekker number
-  only; no edition is downloaded yet.
-- Glenn's *Criteriology* (Major Logic) is not downloaded (isidore.co book 9234
-  is blocked; the archive.org copies are lending-only).
+- Greek text of the *Organon* and *Isagoge*: no usable OCR on archive.org
+  (Bekker numbers are cited from the standard edition).
+- Glenn's *Criteriology* is now downloaded
+  (`ocr/glenn/criteriology.calibre-9234.txt`), but the Logica Major rows do not
+  have a Glenn column yet.
 - The *(OCR: verify)* citations should be checked against the second scan
   (`sources/ocr/hugon/1-logica.ia-4-metaphysica-hugon.txt`) or the page images.

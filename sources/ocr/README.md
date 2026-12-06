@@ -35,6 +35,19 @@ Book 5637 has no text layer, so it was OCR'd here with Tesseract (`-l lat`, 300 
 | `poinsot/outlines-of-formal-logic.calibre-5156.txt` | 5156 | John of St. Thomas, *Outlines of Formal Logic* (tr. Wade), from EPUB |
 | `peter-of-spain/summulae-logicales-dinneen.calibre-5830.txt` | 5830 | Peter of Spain, *Language in Dispute: The Summulae Logicales* (tr. Dinneen) |
 
+Aristotle, Porphyry and Boethius (archive.org `_djvu.txt`, downloaded 2026-12-06):
+
+| File | archive.org item | Contents |
+|---|---|---|
+| `aristotle/opera-latine-bekker-vol3.ia-aristotelisopera03arisrich.txt` | aristotelisopera03arisrich | Berlin Academy *Aristotelis opera* (Bekker, 1831) vol. III: Renaissance Latin translations of all the works (Organon by Pacius) |
+| `aristotle/organon-owen-1.ia-theorganon01arisuoft.txt` | theorganon01arisuoft | Owen, *The Organon* vol. 1 (1889): Porphyry's *Isagoge*, *Categories*, *De Interpretatione*, *Prior* and *Posterior Analytics* |
+| `aristotle/organon-owen-2.ia-organonorlogica02aris.txt` | organonorlogica02aris | Owen, *The Organon* vol. 2 (1908): *Topics*, *Sophistical Elenchi* |
+| `boethius/pl64-opera-2.ia-patrologiaecursu0064mign.txt` | patrologiaecursu0064mign | Migne PL 64 (Boethius II): his Latin *Isagoge* inside the commentaries on Porphyry, commentaries on the *Categories* and *De Interpretatione*, *De Trinitate* |
+
+The Greek of Bekker's vol. I is not committed: every archive.org scan of it has
+unusable Greek OCR. Bekker numbers are not printed in these texts, so
+`../logic-map.md` gives a line locator for each work.
+
 Every Hugon volume now has three independent scans, for the copy comparison in step 2
 of the pipeline.
 
