@@ -192,30 +192,32 @@ II.20 99b18.
 
 ## Where to read the texts
 
-Line numbers in the raw OCR files under `ocr/` where each work begins. The OCR
-does not carry Bekker numbers, so find a passage by chapter from here.
+Where each work begins in the files under `ocr/`. None of them prints Bekker
+page numbers, so find a passage by chapter from here.
 
-| Work | Latin (Bekker vol. III, `aristotle/opera-latine-…`) | English (Owen, `aristotle/organon-owen-…`) |
-|---|---|---|
-| Porphyry, *Isagoge* | Boethius' translation in his second commentary, `boethius/pl64-…` line 5155 (first commentary, the dialogues on Victorinus' version, line 649) | vol. 1, line 32 |
-| *Categories* | line 147 | vol. 1, line 258 |
-| *De Interpretatione* | line 931 | vol. 1, line 2686 |
-| *Prior Analytics* | line 1837 | vol. 1, line 4564 |
-| *Posterior Analytics* | line 7215 | vol. 1, line 14400 |
-| *Topics* | line 10163 | vol. 2, line 62 |
-| *Sophistical Refutations* | line 16856 | vol. 2, line 10791 |
-| *Physics* | line 18864 | — |
-| *De Anima* | line 42797 (book II) | — |
-| *Metaphysics* | line 91282 | — |
-| *Nicomachean Ethics* | line 101676 | — |
+| Work | Greek + English (Source Library, Bekker vol. I/II, `[Page N]`) | Latin (Bekker vol. III: Source Library `[Page N]`; archive.org line) | English (Owen, `aristotle/organon-owen-…`) |
+|---|---|---|---|
+| Porphyry, *Isagoge* | — | Boethius' translation in his second commentary, `boethius/pl64-…` line 5155 (first commentary, on Victorinus' version, line 649) | vol. 1, line 32 |
+| *Categories* | I, p. 17 | p. 7; line 147 | vol. 1, line 258 |
+| *De Interpretatione* | I, p. 32 | p. 14; line 931 | vol. 1, line 2686 |
+| *Prior Analytics* | I, p. 40 | p. 19; line 1837 | vol. 1, line 4564 |
+| *Posterior Analytics* | I, p. 89 | p. 44; line 7215 | vol. 1, line 14400 |
+| *Topics* | I, p. 118 | p. 61; line 10163 | vol. 2, line 62 |
+| *Sophistical Refutations* | I, p. 180 | p. 96; line 16856 | vol. 2, line 10791 |
+| *Physics* | I, p. 204 | p. 108; line 18864 | — |
+| *De Anima* | I, p. 418 | p. 215; line 42797 (book II) | — |
+| *Metaphysics* | II, p. 196 | p. 487; line 91282 | — |
+| *Nicomachean Ethics* | II, p. 310 | p. 543; line 101676 | — |
+
+Source Library page numbers are scan pages, not Bekker pages; vol. I is the
+`-69afe65f` copy. Bekker's line numbers are in the "In the margin" notes.
 
 Boethius' commentaries on the *Categories* (line 11784) and *De Interpretatione*
 (line 22081) are in the same PL 64 file.
 
 ## Gaps
 
-- Greek text of the *Organon* and *Isagoge*: no usable OCR on archive.org
-  (Bekker numbers are cited from the standard edition).
+- Greek text of Porphyry's *Isagoge* is not downloaded.
 - Glenn's *Criteriology* is now downloaded
   (`ocr/glenn/criteriology.calibre-9234.txt`), but the Logica Major rows do not
   have a Glenn column yet.
