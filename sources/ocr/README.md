@@ -52,7 +52,7 @@ Every Hugon volume now has three independent scans, for the copy comparison in s
 of the pipeline.
 
 `../aquinas/` holds the bilingual Latin/English HTML pages from
-https://isidore.co/aquinas/ for the Logic works.
+https://isidore.co/aquinas/: the Summa and every work the logic map cites (see its README).
 
 Not committed here (kept in the project's shared files): Hugon's *24 Tesis
 Tomistas* (Spanish), and the archive.org scans of Glenn's *Cosmology* and
