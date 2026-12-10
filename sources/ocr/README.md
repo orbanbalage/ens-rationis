@@ -44,8 +44,15 @@ Aristotle, Porphyry and Boethius (archive.org `_djvu.txt`, downloaded 2026-12-06
 | `aristotle/organon-owen-2.ia-organonorlogica02aris.txt` | organonorlogica02aris | Owen, *The Organon* vol. 2 (1908): *Topics*, *Sophistical Elenchi* |
 | `boethius/pl64-opera-2.ia-patrologiaecursu0064mign.txt` | patrologiaecursu0064mign | Migne PL 64 (Boethius II): his Latin *Isagoge* inside the commentaries on Porphyry, commentaries on the *Categories* and *De Interpretatione*, *De Trinitate* |
 
-The Greek of Bekker's vol. I is not committed: every archive.org scan of it has
-unusable Greek OCR. Bekker numbers are not printed in these texts, so
+`aristotle/bekker-vol1-greek-english.sourcelibrary.txt`: Bekker vol. I (1831;
+Organon, Physics, De Caelo, De Gen. et Corr., Meteorologica, De Anima, Parva
+Naturalia, zoology) from Source Library (https://sourcelibrary.org/book/69afe65fda5fa12b664a75a2),
+licence CC BY-NC-SA 4.0. Each scan page (`[Page N]`) has an English translation
+by Source Library, then the clean Greek transcription and Bekker's apparatus;
+Bekker's line numbers appear as "In the margin" notes. Kept byte-for-byte as
+downloaded, including Source Library's invisible provenance mark (zero-width
+characters), so strip U+200B/U+200C/U+200D/U+FEFF before searching. The page
+images are in the Munich Digital Library (BSB), bsb11726158 to bsb11726162. Bekker numbers are not printed in these texts, so
 `../logic-map.md` gives a line locator for each work.
 
 Every Hugon volume now has three independent scans, for the copy comparison in step 2
