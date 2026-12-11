@@ -22,7 +22,8 @@ rests on, and the matching chapter of Glenn's *Dialectics*.
   tables at the end, taken from the isidore.co editions.
 - Hugon numbers the *opuscula* in the old Parma/Vivès way: *Opusc.* 48 is the
   *Summa totius logicae Aristotelis* (now held spurious), *Opusc.* 70 is the
-  commentary on Boethius' *De Trinitate*. *Opusc.* 39 and 40 are to verify.
+  commentary on Boethius' *De Trinitate*. *Opusc.* 39 is the *De fallaciis* and *Opusc.* 40 the *De propositionibus
+  modalibus* (both checked against the text; both now held spurious).
 - Glenn = Paul J. Glenn, *Dialectics: A Class Manual in Formal Logic* (7th ed.,
   1938), Book.Chapter.Article. For Logica Major the Glenn column gives *Criteriology* (Crit.,
   Book.Chapter.Article, 1933) and, where Glenn treats it there, *Dialectics* (Dial.).
@@ -88,7 +89,7 @@ speculative science; necessity of artificial logic.
 | Q2 a2 (p. 131) | Species of propositions by matter, form, quality, quantity; modes of predicating *per se*; extension and comprehension of the predicate | ST I q.76 a.3; *In I Periherm.* lect. 9 and lect. 10 | *In I Post. An.* lect. 10 (73a34–b26); Aristotle *De Int.* 7 17a38–17b16 | II.2.2 |
 | Q2 a3 (p. 138) | Categorical and hypothetical; conditional, disjunctive, conjunctive | | *In I Periherm.* lect. 8 (unity of the enunciation); Aristotle *De Int.* 5 17a8–24, *Pr. An.* I.44 50a16–b4 | II.2.2 |
 | Q2 a4 (p. 144) | Exponibles: exclusive, exceptive, comparative, reduplicative | John of St Thomas, *Log.* I c.24 | ST III q.16 a.10–11 (reduplicative "Christ as man") | II.2.2 |
-| Q2 a5 (p. 146) | Modals: *de re / de dicto*; necessity of consequence and of consequent; composite and divided sense | *Opusc.* 40, said to be the source of the whole article (= *De propositionibus modalibus*, *to verify*); Aquinas's commentary on Aristotle and the *Summa totius logicae*; John of St Thomas | *In II Periherm.* lect. 8–14; Aristotle *De Int.* 12–13 21a34–23a26; SCG I c.67; ST I q.14 a.13 ad 3 | II.2.2 |
+| Q2 a5 (p. 146) | Modals: *de re / de dicto*; necessity of consequence and of consequent; composite and divided sense | *Opusc.* 40 = *De propositionibus modalibus* (spurious), the source of the whole article (Hugon's rule likening *necessarium* to the universal affirmative sign is verbatim there); Aquinas's commentary on Aristotle and the *Summa totius logicae*; John of St Thomas | *In II Periherm.* lect. 8–14; Aristotle *De Int.* 12–13 21a34–23a26; SCG I c.67; ST I q.14 a.13 ad 3 | II.2.2 |
 | Q3 a1 (p. 153) | Opposition: contradictory, contrary, subcontrary, subaltern; the square; opposition of modals | The square "from Aristotle, perfected by Porphyry, Boethius, St Thomas and the Scholastics" | *In I Periherm.* lect. 9–13; *In II Periherm.* lect. 10–12; Aristotle *De Int.* 6–7 17a26–18a12, 13 22a14–23a26, *Pr. An.* II.15 63b22 | II.2.3 |
 | Q3 a2 (p. 158) | Conversion: simple, *per accidens*, by contraposition | | Aristotle *Pr. An.* I.2–3 25a1–25b25 | II.2.3 |
 | Q3 a3 (p. 161) | Equipollence; equipollence of modals | | *In II Periherm.* lect. 1–4; Aristotle *De Int.* 10 19b19–20b12, 13 22a14–38 | II.2.3 |
@@ -117,7 +118,7 @@ speculative science; necessity of artificial logic.
 | Qun. a1 (p. 217) | Nature of the universal; threefold state of a nature; metaphysical and logical universal; predication | Hugon, *Log. Min.* tr. I q.1 a.4 | *De Ente* c.3 (absolute nature, its two states); ST I q.85 a.2 ad 2; *In II De An.* lect. 12; Aristotle *De Int.* 7 17a39, *Post. An.* I.11 77a5–9, *Metaph.* VII.13 | Crit. I.3.2; III.4.1 |
 | Qun. a2 (p. 225) | Nominalism and conceptualism refuted | Aristotle *Metaph.* IV ("text. 22", the Protagoras passage, *Metaph.* IV.5 1009a6ff.); Hugon, *Metaph. Psych.* tr. I q.2 a.2 | *In IV Metaph.* lect. 9–10 | Crit. III.4.1 |
 | Qun. a3 (p. 231) | False realism: Platonic; Scotist formal distinction | Scotus, *Metaph.* VII q.18 and *II Sent.* d.3 q.1; Frassen; John of St Thomas | ST I q.84 a.1, q.85 a.1 ad 1; *In I Metaph.* lect. 10, 14; Aristotle *Metaph.* I.9, VII.13–16 | Crit. III.4.1 |
-| Qun. a4 (c. p. 238) | Moderate realism: the universal formally in the mind, fundamentally in things | "Aristotle, St Thomas and the Scholastics in general"; *In I Sent.* d.19 q.5 a.1, quoted ("Eorum quae significantur nominibus invenitur triplex diversitas"; the scans print "I Dist. 13 [43], q. 13 [15], a. 1"; locus identified from the quotation, not yet checked against a text); John of St Thomas, *Log.* II q.3 a.2 | *De Ente* c.3; ST I q.85 a.1 ad 1–2, a.2 ad 2; *In II Post. An.* lect. 20 | Crit. I.3.2; III.4.1 |
+| Qun. a4 (c. p. 238) | Moderate realism: the universal formally in the mind, fundamentally in things | "Aristotle, St Thomas and the Scholastics in general"; *In I Sent.* d.19 q.5 a.1, quoted ("Eorum quae significantur nominibus invenitur triplex diversitas"; the scans print "I Dist. 13 [43], q. 13 [15], a. 1"; the quotation is in the corpus of d.19 q.5 a.1, checked on Corpus Thomisticum); John of St Thomas, *Log.* II q.3 a.2 | *De Ente* c.3; ST I q.85 a.1 ad 1–2, a.2 ad 2; *In II Post. An.* lect. 20 | Crit. I.3.2; III.4.1 |
 | Qun. a5 (c. p. 246) | Use of the treatise on universals (idealism, pantheism, theology) | Cajetan | — | — |
 
 ### Tractatus II: Truth, its existence and its criteria
@@ -132,9 +133,9 @@ speculative science; necessity of artificial logic.
 | Q3 a1 (p. 298) | Notion and division of criterion | | — | Crit. II.3 |
 | Q3 a2 (p. 301) | Criterion of the external senses; proper, common and incidental sensibles | *In II De An.* lect. 14 and lect. 16 | ST I q.17 a.2, q.78 a.3; Aristotle *De An.* II.6 418a7–25, III.3 428b18–25 | Crit. I.2.2; III.3.1 |
 | Q3 a3 (p. 315) | Internal senses and intellect; reason infallible *per se* in inference | *De Ver.* q.15 a.1; *In I Post. An.* lect. 19 | ST I q.85 a.6; *In III De An.* lect. 11 | Crit. I.2.3; III.3.2; III.4.2–3 |
-| Q3 a4 (c. p. 321) | Evidence as the objective criterion | John of St Thomas, *Log.* q.26 a.4; *In II Sent.* d.13 q.1 a.2 ad 2, quoted on light *in spiritualibus* (all scans print "II Dist. 13, q. 1, ad 2" without the article; a.2 is the article on light in spiritual things, cf. ST I q.67 a.1); *III Sent.* d.24 q.1 a.1 | ST II-II q.1 a.4–5 | Crit. II.3.1 |
+| Q3 a4 (c. p. 321) | Evidence as the objective criterion | John of St Thomas, *Log.* q.26 a.4; *In II Sent.* d.13 q.1 a.2 co., quoted on light *in spiritualibus* (all scans print "II Dist. 13, q. 1, ad 2"; the quoted sentence is in the corpus of a.2, checked on Corpus Thomisticum); *III Sent.* d.24 q.1 a.1 | ST II-II q.1 a.4–5 | Crit. II.3.1 |
 | Q3 a5 (c. p. 329) | First principles; the principle of contradiction the absolutely first | Aristotle *Post. An.* I and *Metaph.* IV; Aquinas's lectures on both; *In IV Metaph.* lect. 5 | *In IV Metaph.* lect. 6 (nn. 596–605); ST I-II q.94 a.2; *De Ver.* q.1 a.1, q.11 a.1; Aristotle *Metaph.* IV.3 1005b19–34 | Crit. III.4.2 |
-| Q3 a6 (p. 340) | Divine authority as extrinsic criterion; faith | *De Ver.* q.11 (*De Magistro*); *De Ver.* q.24 a.2 as printed in all three scans, but that article is on free choice in brutes; probably *De Ver.* q.14 a.1–2 (will commanding assent; what faith is) | ST II-II q.1 a.1–5, q.4 a.8 | Crit. III.5.1–2 |
+| Q3 a6 (p. 340) | Divine authority as extrinsic criterion; faith | *De Ver.* q.11 (*De Magistro*); *De Ver.* q.14 a.2 co., quoted on faith *communiter accepta* ("credere id quod vehementer opinamur vel testimonio alicuius hominis"; all three scans print "q. XXIV", a misprint for XIV) | ST II-II q.1 a.1–5, q.4 a.8 | Crit. III.5.1–2 |
 | Q3 a7 (p. 350) | Human authority: common sense, testimony | | ST II-II q.70; Aristotle *Eth. Nic.* I.8 1098b27–29, X.2 1172b36–1173a1 | Crit. III.5.3 |
 | Q3 a8 (p. 357) | What cannot be the supreme criterion | | — | Crit. II.3.2 |
 | Q3 a9 (p. 368) | The supreme criterion is objective evidence | *III Sent.* d.23 q.2 a.2 qc.3; *In I Post. An.* lect. 19; John of St Thomas, *Cursus theol.* | ST II-II q.1 a.4; *De Ver.* q.14 a.1 | Crit. II.3.1 |
@@ -156,7 +157,7 @@ speculative science; necessity of artificial logic.
 | Q3 a5 (c. p. 456) | Modern divisions of the sciences (Bacon, Ampère, positivists) | Bacon, Ampère | — | — |
 | Q4 a1 (c. p. 460) | Method: analysis and synthesis | ST I-II q.14 a.5; Bacon, *Novum organum* | *In Boeth. De Trin.* q.6 a.1; Aristotle *Eth. Nic.* III.3 1112b20–24 | — |
 | Q4 a2 (p. 468) | Method in the sciences, from effects to causes | | *In I Phys.* lect. 1 | — |
-| Q4 a3 (c. p. 475) | Method of teaching and study | *Opusc.* 39 c.1 *(to verify)* | ST I q.117 a.1; *De Ver.* q.11 a.1 | — |
+| Q4 a3 (c. p. 475) | Method of disputation (scholastic disputation): definition, four species (doctrinal, dialectical, tentative, sophistic) | *Opusc.* XXXIX c.1 = *De fallaciis* c.1–2 (spurious; definition of disputation and its four species, checked against the text) | Aristotle *Soph. El.* 2 165a38–b11; *Topics* VIII; ST I q.117 a.1 | — |
 
 ## Aquinas lecture tables
 
@@ -220,7 +221,5 @@ Boethius' commentaries on the *Categories* (line 11784) and *De Interpretatione*
 
 ## Gaps
 
-- One Sentences locus (*In I Sent.* d.19 q.5 a.1, Logica Major tr. I a.4) is
-  identified from Hugon's quotation but not checked against a text: isidore.co
-  has only parts of the *Sentences*.
-- *Opusc.* 39 and 40 (Hugon's old numbering) are still to verify.
+None left in the map itself. Corpus Thomisticum (Latin) pages used for the
+last checks are in `aquinas/corpusthomisticum/`.

@@ -19,3 +19,13 @@ fetched 2026-12-10.
 | *De Potentia* | `QDdePotentia*.htm` |
 | *De Ente et Essentia* | `DeEnteEssentia.htm` |
 | *De Principiis Naturae* | `DePrincNaturae.htm` |
+
+Latin-only pages from Corpus Thomisticum (https://www.corpusthomisticum.org),
+fetched 2026-12-11, in `corpusthomisticum/`:
+
+| File | Work |
+|---|---|
+| `snp1019.html` | *Scriptum super Sententiis* I d.19 |
+| `snp2012.html` | *Scriptum super Sententiis* II dd.12–13 |
+| `dp3.html` | *De fallaciis* (spurious; Hugon's *Opusc.* 39) |
+| `dpp.html` | *De propositionibus modalibus* (spurious; Hugon's *Opusc.* 40) |
