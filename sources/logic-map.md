@@ -11,8 +11,10 @@ rests on, and the matching chapter of Glenn's *Dialectics*.
   index page is unreadable, the page is estimated from the running heads and
   marked *c.*
 - **Cited** means Hugon himself cites the passage, in a footnote or in the
-  text. These are taken from the OCR, so a few numbers are uncertain and marked
-  *(OCR: verify)*.
+  text. Every uncertain reading was checked against all three scans of the
+  *Logica* (two from archive.org, one from isidore.co); where Hugon's printed
+  reference is itself wrong, the row gives the correct locus and says what he
+  prints.
 - **Parallel** means the passage was added here as the standard locus for the
   doctrine; Hugon does not cite it at that spot.
 - Aristotle is given in Bekker numbers. Aquinas's commentaries are given by
@@ -22,8 +24,8 @@ rests on, and the matching chapter of Glenn's *Dialectics*.
   *Summa totius logicae Aristotelis* (now held spurious), *Opusc.* 70 is the
   commentary on Boethius' *De Trinitate*. *Opusc.* 39 and 40 are to verify.
 - Glenn = Paul J. Glenn, *Dialectics: A Class Manual in Formal Logic* (7th ed.,
-  1938), Book.Chapter.Article. Glenn's *Criteriology* (Major Logic) is downloaded,
-  but the Logica Major rows have no Glenn column yet.
+  1938), Book.Chapter.Article. For Logica Major the Glenn column gives *Criteriology* (Crit.,
+  Book.Chapter.Article, 1933) and, where Glenn treats it there, *Dialectics* (Dial.).
 
 ## Overview of Hugon's Logica
 
@@ -46,8 +48,9 @@ speculative science; necessity of artificial logic.
 
 - Cited: Aquinas, *In I Post. An.* lect. 1 (logic as the art directing the acts
   of reason; three acts of the mind); *In I Post. An.* lect. 20 (logic as a
-  common science); *In Post. An.* lect. 10 (Hugon: "Post. Anal. lect. 10",
-  *OCR: verify book*).
+  common science); *In I Post. An.* lect. 1 (Hugon prints "Post. Anal. lect. 10" in all three
+  scans, but the words he quotes, "circa ipsum actum rationis sicut circa
+  propriam materiam", are in the proemium of *In I Post. An.* lect. 1).
 - Parallel: Aquinas, *In IV Metaph.* lect. 4 (logic and *ens rationis*,
   nn. 574–577); *In I Ethic.* lect. 1 (the order reason makes in its own act);
   *De Ente* c. 1 (being of reason); Aristotle, *Metaph.* IV.3 1005b2–5,
@@ -62,7 +65,7 @@ speculative science; necessity of artificial logic.
 |---|---|---|---|---|
 | Q1 a1 (p. 30) | Cognition, species, phantasm, idea, concept, *verbum*, simple apprehension | | ST I q.85 a.2; *De Pot.* q.8 a.1; *In I Periherm.* lect. 2; Aristotle *De Int.* 1 16a3–9, *De An.* III.6 430a26 | I.1.1 |
 | Q1 a2 (p. 36) | Division of concepts; first and second intentions; singular, universal, collective | | *De Pot.* q.7 a.9 (second intentions); *In IV Metaph.* lect. 4 | I.1.2 |
-| Q1 a3 (p. 45) | Univocal, analogous, equivocal, denominative terms; analogy of attribution and proportionality | Cajetan, *De nominum analogia* and *In I q.13*; *I Sent.* d.19 q.5 a.2 ad 1 (analogy "secundum intentionem / secundum esse"); ST I q.13; a passage given as "I P. q.14 a.3 ad 3" *(OCR: verify)* | ST I q.13 a.5, a.10; *De Ver.* q.2 a.11; Aristotle *Cat.* 1 1a1–15, *Metaph.* IV.2 1003a33–b10 | I.1.3 |
+| Q1 a3 (p. 45) | Univocal, analogous, equivocal, denominative terms; analogy of attribution and proportionality | Cajetan, *De nominum analogia* and *In I q.13*; *I Sent.* d.19 q.5 a.2 ad 1 (analogy "secundum intentionem / secundum esse"); ST I q.13; ST I q.4 a.3 ad 3 (God *ens per essentiam*, creatures by participation; all three scans print "I P. q.14 a.3 ad 3", a misprint) | ST I q.13 a.5, a.10; *De Ver.* q.2 a.11; Aristotle *Cat.* 1 1a1–15, *Metaph.* IV.2 1003a33–b10 | I.1.3 |
 | Q1 a4 (p. 52) | Transcendentals; the universal; the five predicables; no genus with a single species | John of St Thomas, *Log.*; "juxta D. Thomam" (no locus given) | *De Ver.* q.1 a.1; *De Ente* c.3; Porphyry, *Isagoge*; Aristotle *Topics* I.4–8 101b11–103b19 | I.1.3 |
 | Q1 a5 (p. 60) | Genus, difference, species, property, accident in particular; genus taken from matter | | *De Ente* c.2 (genus from matter, difference from form); *Isagoge* | I.1.3 |
 | Q1 a6 (p. 67) | Coordination of universals; the Porphyrian tree | Porphyry "as arranged by St Thomas and the Scholastics" | *De Ente* c.2; *Isagoge* | I.1.3 |
@@ -109,51 +112,51 @@ speculative science; necessity of artificial logic.
 
 ### Tractatus I: Universals
 
-| Hugon | Subject | Cited by Hugon | Parallel |
-|---|---|---|---|
-| Qun. a1 (p. 217) | Nature of the universal; threefold state of a nature; metaphysical and logical universal; predication | Hugon, *Log. Min.* tr. I q.1 a.4 | *De Ente* c.3 (absolute nature, its two states); ST I q.85 a.2 ad 2; *In II De An.* lect. 12; Aristotle *De Int.* 7 17a39, *Post. An.* I.11 77a5–9, *Metaph.* VII.13 |
-| Qun. a2 (p. 225) | Nominalism and conceptualism refuted | Aristotle *Metaph.* IV ("text. 22", the Protagoras passage, *Metaph.* IV.5 1009a6ff.); Hugon, *Metaph. Psych.* tr. I q.2 a.2 | *In IV Metaph.* lect. 9–10 |
-| Qun. a3 (p. 231) | False realism: Platonic; Scotist formal distinction | Scotus, *Metaph.* VII q.18 and *II Sent.* d.3 q.1; Frassen; John of St Thomas | ST I q.84 a.1, q.85 a.1 ad 1; *In I Metaph.* lect. 10, 14; Aristotle *Metaph.* I.9, VII.13–16 |
-| Qun. a4 (c. p. 238) | Moderate realism: the universal formally in the mind, fundamentally in things | "Aristotle, St Thomas and the Scholastics in general"; a Sentences passage given as "I Dist. 13 q.13 a.1" *(OCR: verify)*; John of St Thomas, *Log.* II q.3 a.2 | *De Ente* c.3; ST I q.85 a.1 ad 1–2, a.2 ad 2; *In II Post. An.* lect. 20 |
-| Qun. a5 (c. p. 246) | Use of the treatise on universals (idealism, pantheism, theology) | Cajetan | — |
+| Hugon | Subject | Cited by Hugon | Parallel | Glenn |
+|---|---|---|---|---|
+| Qun. a1 (p. 217) | Nature of the universal; threefold state of a nature; metaphysical and logical universal; predication | Hugon, *Log. Min.* tr. I q.1 a.4 | *De Ente* c.3 (absolute nature, its two states); ST I q.85 a.2 ad 2; *In II De An.* lect. 12; Aristotle *De Int.* 7 17a39, *Post. An.* I.11 77a5–9, *Metaph.* VII.13 | Crit. I.3.2; III.4.1 |
+| Qun. a2 (p. 225) | Nominalism and conceptualism refuted | Aristotle *Metaph.* IV ("text. 22", the Protagoras passage, *Metaph.* IV.5 1009a6ff.); Hugon, *Metaph. Psych.* tr. I q.2 a.2 | *In IV Metaph.* lect. 9–10 | Crit. III.4.1 |
+| Qun. a3 (p. 231) | False realism: Platonic; Scotist formal distinction | Scotus, *Metaph.* VII q.18 and *II Sent.* d.3 q.1; Frassen; John of St Thomas | ST I q.84 a.1, q.85 a.1 ad 1; *In I Metaph.* lect. 10, 14; Aristotle *Metaph.* I.9, VII.13–16 | Crit. III.4.1 |
+| Qun. a4 (c. p. 238) | Moderate realism: the universal formally in the mind, fundamentally in things | "Aristotle, St Thomas and the Scholastics in general"; *In I Sent.* d.19 q.5 a.1, quoted ("Eorum quae significantur nominibus invenitur triplex diversitas"; the scans print "I Dist. 13 [43], q. 13 [15], a. 1"; locus identified from the quotation, not yet checked against a text); John of St Thomas, *Log.* II q.3 a.2 | *De Ente* c.3; ST I q.85 a.1 ad 1–2, a.2 ad 2; *In II Post. An.* lect. 20 | Crit. I.3.2; III.4.1 |
+| Qun. a5 (c. p. 246) | Use of the treatise on universals (idealism, pantheism, theology) | Cajetan | — | — |
 
 ### Tractatus II: Truth, its existence and its criteria
 
-| Hugon | Subject | Cited by Hugon | Parallel |
-|---|---|---|---|
-| Q1 a1 (c. p. 250) | States of mind toward truth: ignorance, error, doubt, opinion, certitude and its kinds | ST I q.16–17; *De Ver.*; ST I-II q.41 a.4; ST II-II q.3 a.? ad 1 *(OCR: verify)*; *De Malo* q.3 a.7; *In I De An.* lect. 4; ST II-II q.18 a.4 | ST II-II q.1 a.4, q.2 a.1 (assent, opinion, faith); *In III Sent.* d.23 q.2 a.2 |
-| Q1 a2 (c. p. 265) | Which acts attain truth: truth in simple apprehension, in sense, formally in judgment; definition of logical truth | ST I q.17 a.3; *I Sent.* d.19; *I Sent.* d.33 q.1 a.1 ad 1; SCG I c.59; ST I q.16 a.2; Báñez *in I q.16 a.2* | *De Ver.* q.1 a.3, a.9; *In VI Metaph.* lect. 4; *In IX Metaph.* lect. 11; Aristotle *De An.* III.6 430a26–b6, *Metaph.* VI.4 1027b17–1028a6, IX.10 1051b1–17 |
-| Q2 a1 (p. 274) | Absolute universal scepticism refuted | *In III Metaph.* lect. 1; Plato, *Gorgias*, *Sophist* | *In IV Metaph.* lect. 6–17; Aristotle *Metaph.* IV.4–8 1005b35–1012b31 |
-| Q2 a2 (c. p. 285) | Cartesian (hypothetical) doubt refuted | | *In IV Metaph.* lect. 6 (PNC cannot be demonstrated, only defended *ad hominem*) |
-| Q2 a3 (p. 290–293) | Methodic doubt: the three primary truths; when doubt is licit | *In III Metaph.* lect. 3 *(OCR: verify; probably lect. 1)* | *In III Metaph.* lect. 1 (universal doubt as method); Aristotle *Metaph.* III.1 995a24–b4 |
-| Q3 a1 (p. 298) | Notion and division of criterion | | — |
-| Q3 a2 (p. 301) | Criterion of the external senses; proper, common and incidental sensibles | *In II De An.* lect. 14 and lect. 16 | ST I q.17 a.2, q.78 a.3; Aristotle *De An.* II.6 418a7–25, III.3 428b18–25 |
-| Q3 a3 (p. 315) | Internal senses and intellect; reason infallible *per se* in inference | *De Ver.* q.15 a.1; *In I Post. An.* lect. 19 | ST I q.85 a.6; *In III De An.* lect. 11 |
-| Q3 a4 (c. p. 321) | Evidence as the objective criterion | John of St Thomas, *Log.* q.26 a.4; *II Sent.* d.13 q.1 ad 2 *(OCR: verify)*; *III Sent.* d.24 q.1 a.1 | ST II-II q.1 a.4–5 |
-| Q3 a5 (c. p. 329) | First principles; the principle of contradiction the absolutely first | Aristotle *Post. An.* I and *Metaph.* IV; Aquinas's lectures on both; *In IV Metaph.* lect. 5 | *In IV Metaph.* lect. 6 (nn. 596–605); ST I-II q.94 a.2; *De Ver.* q.1 a.1, q.11 a.1; Aristotle *Metaph.* IV.3 1005b19–34 |
-| Q3 a6 (p. 340) | Divine authority as extrinsic criterion; faith | *De Ver.* q.11 (*De Magistro*); *De Ver.* q.24 a.2 *(OCR: verify)* | ST II-II q.1 a.1–5, q.4 a.8 |
-| Q3 a7 (p. 350) | Human authority: common sense, testimony | | ST II-II q.70; Aristotle *Eth. Nic.* I.8 1098b27–29, X.2 1172b36–1173a1 |
-| Q3 a8 (p. 357) | What cannot be the supreme criterion | | — |
-| Q3 a9 (p. 368) | The supreme criterion is objective evidence | *III Sent.* d.23 q.2 a.2 qc.3; *In I Post. An.* lect. 19; John of St Thomas, *Cursus theol.* | ST II-II q.1 a.4; *De Ver.* q.14 a.1 |
+| Hugon | Subject | Cited by Hugon | Parallel | Glenn |
+|---|---|---|---|---|
+| Q1 a1 (c. p. 250) | States of mind toward truth: ignorance, error, doubt, opinion, certitude and its kinds | ST I q.16–17; *De Ver.*; ST I-II q.41 a.4; ST II-II q.8 a.6 ad 1 (on *hebetudo*; the isidore.co scan reads q.8 a.6, the archive.org scan "q.3 a.0", and the text confirms q.8); *De Malo* q.3 a.7; *In I De An.* lect. 4; ST II-II q.18 a.4 | ST II-II q.1 a.4, q.2 a.1 (assent, opinion, faith); *In III Sent.* d.23 q.2 a.2 | Crit. II.2.1–2; III.1.1–2 |
+| Q1 a2 (c. p. 265) | Which acts attain truth: truth in simple apprehension, in sense, formally in judgment; definition of logical truth | ST I q.17 a.3; *I Sent.* d.19; *I Sent.* d.33 q.1 a.1 ad 1; SCG I c.59; ST I q.16 a.2; Báñez *in I q.16 a.2* | *De Ver.* q.1 a.3, a.9; *In VI Metaph.* lect. 4; *In IX Metaph.* lect. 11; Aristotle *De An.* III.6 430a26–b6, *Metaph.* VI.4 1027b17–1028a6, IX.10 1051b1–17 | Crit. II.1.1–2 |
+| Q2 a1 (p. 274) | Absolute universal scepticism refuted | *In III Metaph.* lect. 1; Plato, *Gorgias*, *Sophist* | *In IV Metaph.* lect. 6–17; Aristotle *Metaph.* IV.4–8 1005b35–1012b31 | Crit. III.2.2 |
+| Q2 a2 (c. p. 285) | Cartesian (hypothetical) doubt refuted | | *In IV Metaph.* lect. 6 (PNC cannot be demonstrated, only defended *ad hominem*) | Crit. II.2.1 (Descartes); III.2.1 |
+| Q2 a3 (p. 290–293) | Methodic doubt: the three primary truths; when doubt is licit | *In III Metaph.* lect. 1 (both other scans read "lect. I") | *In III Metaph.* lect. 1 (universal doubt as method); Aristotle *Metaph.* III.1 995a24–b4 | Crit. II.2.1; III.2.1 |
+| Q3 a1 (p. 298) | Notion and division of criterion | | — | Crit. II.3 |
+| Q3 a2 (p. 301) | Criterion of the external senses; proper, common and incidental sensibles | *In II De An.* lect. 14 and lect. 16 | ST I q.17 a.2, q.78 a.3; Aristotle *De An.* II.6 418a7–25, III.3 428b18–25 | Crit. I.2.2; III.3.1 |
+| Q3 a3 (p. 315) | Internal senses and intellect; reason infallible *per se* in inference | *De Ver.* q.15 a.1; *In I Post. An.* lect. 19 | ST I q.85 a.6; *In III De An.* lect. 11 | Crit. I.2.3; III.3.2; III.4.2–3 |
+| Q3 a4 (c. p. 321) | Evidence as the objective criterion | John of St Thomas, *Log.* q.26 a.4; *In II Sent.* d.13 q.1 a.2 ad 2, quoted on light *in spiritualibus* (all scans print "II Dist. 13, q. 1, ad 2" without the article; a.2 is the article on light in spiritual things, cf. ST I q.67 a.1); *III Sent.* d.24 q.1 a.1 | ST II-II q.1 a.4–5 | Crit. II.3.1 |
+| Q3 a5 (c. p. 329) | First principles; the principle of contradiction the absolutely first | Aristotle *Post. An.* I and *Metaph.* IV; Aquinas's lectures on both; *In IV Metaph.* lect. 5 | *In IV Metaph.* lect. 6 (nn. 596–605); ST I-II q.94 a.2; *De Ver.* q.1 a.1, q.11 a.1; Aristotle *Metaph.* IV.3 1005b19–34 | Crit. III.4.2 |
+| Q3 a6 (p. 340) | Divine authority as extrinsic criterion; faith | *De Ver.* q.11 (*De Magistro*); *De Ver.* q.24 a.2 as printed in all three scans, but that article is on free choice in brutes; probably *De Ver.* q.14 a.1–2 (will commanding assent; what faith is) | ST II-II q.1 a.1–5, q.4 a.8 | Crit. III.5.1–2 |
+| Q3 a7 (p. 350) | Human authority: common sense, testimony | | ST II-II q.70; Aristotle *Eth. Nic.* I.8 1098b27–29, X.2 1172b36–1173a1 | Crit. III.5.3 |
+| Q3 a8 (p. 357) | What cannot be the supreme criterion | | — | Crit. II.3.2 |
+| Q3 a9 (p. 368) | The supreme criterion is objective evidence | *III Sent.* d.23 q.2 a.2 qc.3; *In I Post. An.* lect. 19; John of St Thomas, *Cursus theol.* | ST II-II q.1 a.4; *De Ver.* q.14 a.1 | Crit. II.3.1 |
 
 ### Tractatus III: Demonstration, induction, science, method
 
-| Hugon | Subject | Cited by Hugon | Parallel |
-|---|---|---|---|
-| Q1 a1 (p. 379) | Demonstration: *de omni*, *per se*, universal premisses; *propter quid* and *quia*; circular demonstration | Aristotle *Post. An.*; Aquinas's commentary; John of St Thomas, *Log.* II q.25; Alamannus; *Post. An.* I "text. 9" (= I.4 73a21ff.); *Opusc.* 48 | *In I Post. An.* lect. 4 (71b8–72a8), 8 (circular), 9–11 (73a21–74a3), 23–25 (78a22–79a16); Aristotle *Post. An.* I.2 71b9–72a8, I.4 73a21–74a3, I.13 78a22–79a16 |
-| Q1 a2 (p. 388) | Precognitions: *an sit*, *quid sit*; subject, attribute, principles; the middle | *In I Post. An.* lect. 2 | *In I Post. An.* lect. 1–3; Aristotle *Post. An.* I.1 71a1–17 |
-| Q1 a3 (p. 392) | How premisses cause the conclusion (efficient causality); necessity of assent | *In II Post. An.* lect. 9 *(OCR: verify)*; John of St Thomas, *Log.* I q.8 a.4 | *De Ver.* q.11 a.1; *In I Post. An.* lect. 3; Aristotle *Post. An.* I.2 71b19–72a5 |
-| Q1 a4 (p. 397) | Probable argument; topics; analogy; hypothesis | Aristotle *Topics*; Cicero, *Topica* | *In I Post. An.* lect. 1 (dialectic, rhetoric, poetics as parts of logic); Aristotle *Topics* I.1 100a18–101a4, I.10–12 104a3–105a19 |
-| Q1 a5 (c. p. 407) | Sophistic syllogism; the thirteen fallacies | | Aristotle *Soph. El.* 4–5 165b23–168a16; *De fallaciis* (attributed to Aquinas; not on isidore.co/aquinas) |
-| Q2 au. (p. 416) | Induction: its force; its principle; reduction to syllogism; modern methods | Aristotle *Post. An.* II "c. xv" (= II.19 99b15–100b17); *In II Post. An.* lect. 20; John of St Thomas, *Log.*; Scotus, *I Sent.* d.3 q.4 | Aristotle *Topics* I.12 105a13–19, *Pr. An.* II.23 68b8–37; *In I Metaph.* lect. 1 |
-| Q3 a1 (p. 430) | Science: definition; science, art, prudence, understanding, wisdom; science as habit | Aristotle *Post. An.* I "c. ii" (= I.2 71b9–12); *Opusc.* 70 q.2 a.2 ad 1 (= *In Boeth. De Trin.* q.2 a.2 ad 1) | *In I Post. An.* lect. 4; ST I-II q.57 a.2–5; Aristotle *Eth. Nic.* VI.3–7 1139b14–1141b8 |
-| Q3 a2 (p. 438) | Object of science; specification by the formal object *quo* and *sub quo* | Cajetan, *in I q.1 a.3* | ST I q.1 a.3, a.7; ST II-II q.1 a.1; *In Boeth. De Trin.* q.5 a.1 |
-| Q3 a3 (p. 444) | Division of sciences by degrees of abstraction; speculative and practical; subalternation | *In Boeth. De Trin.* q.5 a.1; ST I q.1; Cajetan and Báñez *ad loc.*; John of St Thomas, *Log.* II q.27 a.1 | ST I q.1 a.2 (subalternation); *In I Post. An.* lect. 25; *In VI Metaph.* lect. 1; Aristotle *Metaph.* VI.1 1025b18–1026a32, *Post. An.* I.13 78b34–79a16 |
-| Q3 a4 (p. 452) | Rank and certitude of the sciences; sacred theology | *In I De An.* lect. 1; ST I q.1 a.5 | Aristotle *De An.* I.1 402a1–4, *Metaph.* I.2 982a4–983a23 |
-| Q3 a5 (c. p. 456) | Modern divisions of the sciences (Bacon, Ampère, positivists) | Bacon, Ampère | — |
-| Q4 a1 (c. p. 460) | Method: analysis and synthesis | ST I-II q.14 a.5; Bacon, *Novum organum* | *In Boeth. De Trin.* q.6 a.1; Aristotle *Eth. Nic.* III.3 1112b20–24 |
-| Q4 a2 (p. 468) | Method in the sciences, from effects to causes | | *In I Phys.* lect. 1 |
-| Q4 a3 (c. p. 475) | Method of teaching and study | *Opusc.* 39 c.1 *(to verify)* | ST I q.117 a.1; *De Ver.* q.11 a.1 |
+| Hugon | Subject | Cited by Hugon | Parallel | Glenn |
+|---|---|---|---|---|
+| Q1 a1 (p. 379) | Demonstration: *de omni*, *per se*, universal premisses; *propter quid* and *quia*; circular demonstration | Aristotle *Post. An.*; Aquinas's commentary; John of St Thomas, *Log.* II q.25; Alamannus; *Post. An.* I "text. 9" (= I.4 73a21ff.); *Opusc.* 48 | *In I Post. An.* lect. 4 (71b8–72a8), 8 (circular), 9–11 (73a21–74a3), 23–25 (78a22–79a16); Aristotle *Post. An.* I.2 71b9–72a8, I.4 73a21–74a3, I.13 78a22–79a16 | Crit. III.4.3; Dial. III.1 |
+| Q1 a2 (p. 388) | Precognitions: *an sit*, *quid sit*; subject, attribute, principles; the middle | *In I Post. An.* lect. 2 | *In I Post. An.* lect. 1–3; Aristotle *Post. An.* I.1 71a1–17 | Crit. III.4.3 |
+| Q1 a3 (p. 392) | How premisses cause the conclusion (efficient causality); necessity of assent | *In II Post. An.* lect. 9 (confirmed in all three scans); John of St Thomas, *Log.* I q.8 a.4 | *De Ver.* q.11 a.1; *In I Post. An.* lect. 3; Aristotle *Post. An.* I.2 71b19–72a5 | Crit. III.4.3 |
+| Q1 a4 (p. 397) | Probable argument; topics; analogy; hypothesis | Aristotle *Topics*; Cicero, *Topica* | *In I Post. An.* lect. 1 (dialectic, rhetoric, poetics as parts of logic); Aristotle *Topics* I.1 100a18–101a4, I.10–12 104a3–105a19 | — |
+| Q1 a5 (c. p. 407) | Sophistic syllogism; the thirteen fallacies | | Aristotle *Soph. El.* 4–5 165b23–168a16; *De fallaciis* (attributed to Aquinas; not on isidore.co/aquinas) | Dial. III.3 |
+| Q2 au. (p. 416) | Induction: its force; its principle; reduction to syllogism; modern methods | Aristotle *Post. An.* II "c. xv" (= II.19 99b15–100b17); *In II Post. An.* lect. 20; John of St Thomas, *Log.*; Scotus, *I Sent.* d.3 q.4 | Aristotle *Topics* I.12 105a13–19, *Pr. An.* II.23 68b8–37; *In I Metaph.* lect. 1 | Dial. III.1; Crit. I.3.2 |
+| Q3 a1 (p. 430) | Science: definition; science, art, prudence, understanding, wisdom; science as habit | Aristotle *Post. An.* I "c. ii" (= I.2 71b9–12); *Opusc.* 70 q.2 a.2 ad 1 (= *In Boeth. De Trin.* q.2 a.2 ad 1) | *In I Post. An.* lect. 4; ST I-II q.57 a.2–5; Aristotle *Eth. Nic.* VI.3–7 1139b14–1141b8 | Dial. intro. (logic as science) |
+| Q3 a2 (p. 438) | Object of science; specification by the formal object *quo* and *sub quo* | Cajetan, *in I q.1 a.3* | ST I q.1 a.3, a.7; ST II-II q.1 a.1; *In Boeth. De Trin.* q.5 a.1 | — |
+| Q3 a3 (p. 444) | Division of sciences by degrees of abstraction; speculative and practical; subalternation | *In Boeth. De Trin.* q.5 a.1; ST I q.1; Cajetan and Báñez *ad loc.*; John of St Thomas, *Log.* II q.27 a.1 | ST I q.1 a.2 (subalternation); *In I Post. An.* lect. 25; *In VI Metaph.* lect. 1; Aristotle *Metaph.* VI.1 1025b18–1026a32, *Post. An.* I.13 78b34–79a16 | — |
+| Q3 a4 (p. 452) | Rank and certitude of the sciences; sacred theology | *In I De An.* lect. 1; ST I q.1 a.5 | Aristotle *De An.* I.1 402a1–4, *Metaph.* I.2 982a4–983a23 | — |
+| Q3 a5 (c. p. 456) | Modern divisions of the sciences (Bacon, Ampère, positivists) | Bacon, Ampère | — | — |
+| Q4 a1 (c. p. 460) | Method: analysis and synthesis | ST I-II q.14 a.5; Bacon, *Novum organum* | *In Boeth. De Trin.* q.6 a.1; Aristotle *Eth. Nic.* III.3 1112b20–24 | — |
+| Q4 a2 (p. 468) | Method in the sciences, from effects to causes | | *In I Phys.* lect. 1 | — |
+| Q4 a3 (c. p. 475) | Method of teaching and study | *Opusc.* 39 c.1 *(to verify)* | ST I q.117 a.1; *De Ver.* q.11 a.1 | — |
 
 ## Aquinas lecture tables
 
@@ -218,8 +221,7 @@ Boethius' commentaries on the *Categories* (line 11784) and *De Interpretatione*
 ## Gaps
 
 - Greek text of Porphyry's *Isagoge* is not downloaded.
-- Glenn's *Criteriology* is now downloaded
-  (`ocr/glenn/criteriology.calibre-9234.txt`), but the Logica Major rows do not
-  have a Glenn column yet.
-- The *(OCR: verify)* citations should be checked against the second scan
-  (`sources/ocr/hugon/1-logica.ia-4-metaphysica-hugon.txt`) or the page images.
+- One Sentences locus (*In I Sent.* d.19 q.5 a.1, Logica Major tr. I a.4) is
+  identified from Hugon's quotation but not checked against a text: isidore.co
+  has only parts of the *Sentences*.
+- *Opusc.* 39 and 40 (Hugon's old numbering) are still to verify.
