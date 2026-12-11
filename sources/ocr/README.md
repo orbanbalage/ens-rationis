@@ -43,6 +43,19 @@ Aristotle, Porphyry and Boethius (archive.org `_djvu.txt`, downloaded 2026-12-06
 | `aristotle/organon-owen-1.ia-theorganon01arisuoft.txt` | theorganon01arisuoft | Owen, *The Organon* vol. 1 (1889): Porphyry's *Isagoge*, *Categories*, *De Interpretatione*, *Prior* and *Posterior Analytics* |
 | `aristotle/organon-owen-2.ia-organonorlogica02aris.txt` | organonorlogica02aris | Owen, *The Organon* vol. 2 (1908): *Topics*, *Sophistical Elenchi* |
 | `boethius/pl64-opera-2.ia-patrologiaecursu0064mign.txt` | patrologiaecursu0064mign | Migne PL 64 (Boethius II): his Latin *Isagoge* inside the commentaries on Porphyry, commentaries on the *Categories* and *De Interpretatione*, *De Trinitate* |
+| `porphyry/cag-4-1-busse.ia-p1porphyriiisago04porp.txt` | p1porphyriiisago04porp | Busse, *Commentaria in Aristotelem Graeca* IV.1 (Berlin 1887): Porphyry's *Isagoge* (Greek, from line 4099), Boethius' Latin translation, and Porphyry's commentary on the *Categories* |
+
+Porphyry's *Isagoge* from the Munich Digital Library scan of the same Busse
+volume (bsb11537062), OCR'd here with Tesseract (`grc+lat`, 300 dpi), with
+`[PDF page N]` markers:
+
+| File | Contents |
+|---|---|
+| `porphyry/isagoge-greek-busse.bsb11537062.txt` | Greek text, Busse pp. 1–22 (PDF pp. 62–83) |
+| `porphyry/isagoge-latin-boethius-busse.bsb11537062.txt` | Boethius' Latin translation as printed by Busse, pp. 25–51 (PDF pp. 84–113) |
+
+The Greek OCR in both copies is noisy (κ often read as χ, accents lost, stray
+lines from the apparatus); compare the two, or check the page images.
 
 Bekker's Berlin Academy edition (1831-1870) from Source Library
 (https://sourcelibrary.org/book/<id>), licence CC BY-NC-SA 4.0:

@@ -200,7 +200,7 @@ page numbers, so find a passage by chapter from here.
 
 | Work | Greek + English (Source Library, Bekker vol. I/II, `[Page N]`) | Latin (Bekker vol. III: Source Library `[Page N]`; archive.org line) | English (Owen, `aristotle/organon-owen-…`) |
 |---|---|---|---|
-| Porphyry, *Isagoge* | — | Boethius' translation in his second commentary, `boethius/pl64-…` line 5155 (first commentary, on Victorinus' version, line 649) | vol. 1, line 32 |
+| Porphyry, *Isagoge* | Busse (CAG IV.1): `porphyry/isagoge-greek-busse…` (raw OCR, no translation) | Boethius' translation as printed by Busse, `porphyry/isagoge-latin-boethius-busse…`; also in his second commentary, `boethius/pl64-…` line 5155 (first commentary, on Victorinus' version, line 649) | vol. 1, line 32 |
 | *Categories* | I, p. 17 | p. 7; line 147 | vol. 1, line 258 |
 | *De Interpretatione* | I, p. 32 | p. 14; line 931 | vol. 1, line 2686 |
 | *Prior Analytics* | I, p. 40 | p. 19; line 1837 | vol. 1, line 4564 |
@@ -220,7 +220,8 @@ Boethius' commentaries on the *Categories* (line 11784) and *De Interpretatione*
 
 ## Gaps
 
-- Greek text of Porphyry's *Isagoge* is not downloaded.
+- The Greek *Isagoge* OCR is noisy and needs cleaning against the page images
+  before use.
 - One Sentences locus (*In I Sent.* d.19 q.5 a.1, Logica Major tr. I a.4) is
   identified from Hugon's quotation but not checked against a text: isidore.co
   has only parts of the *Sentences*.
