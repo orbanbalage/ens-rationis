@@ -10,6 +10,7 @@ which is what logic studies. A Prolog knowledge base is exactly that.
 1. **Map the sources.** For each section of Hugon (and Glenn, Grenier), list the
    Aquinas and Aristotle passages it relies on.
 2. **Encode logic.** Terms, propositions, the square of opposition, syllogistic.
+   Done for the Logica Minor: [`prolog/`](prolog/README.md).
 3. **Encode metaphysics,** with the 24 Thomistic Theses as the spine.
 4. **Then the Summa,** built on that foundation.
 
@@ -43,7 +44,7 @@ Texts with no published translation are translated here and always marked
 |---|---|
 | `sources/sources.md` | The editions used, with links |
 | `texts/la/`, `texts/en/` | Cleaned, numbered text units (thesis, article, paragraph) |
-| `prolog/` | The knowledge base |
+| `prolog/` | The knowledge base; see [`prolog/README.md`](prolog/README.md) |
 
 ## Pipeline
 
