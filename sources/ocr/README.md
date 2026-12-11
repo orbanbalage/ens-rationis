@@ -55,7 +55,25 @@ volume (bsb11537062), OCR'd here with Tesseract (`grc+lat`, 300 dpi), with
 | `porphyry/isagoge-latin-boethius-busse.bsb11537062.txt` | Boethius' Latin translation as printed by Busse, pp. 25–51 (PDF pp. 84–113) |
 
 The Greek OCR in both copies is noisy (κ often read as χ, accents lost, stray
-lines from the apparatus); compare the two, or check the page images.
+lines from the apparatus). Use the Perseus texts below instead.
+
+Clean digital texts of the same Busse edition from Perseus / Open Greek and
+Latin (https://atlas.perseus.tufts.edu, TEI XML as downloaded plus a plain-text
+conversion with `[p. N]` Busse pages and `[N]` line numbers):
+
+| File | CTS URN | Contents |
+|---|---|---|
+| `porphyry/isagoge-greek.perseus-tlg2034.tlg006.opp-grc1.{xml,txt}` | urn:cts:greekLit:tlg2034.tlg006.opp-grc1 | *Isagoge*, Greek, Busse pp. 1–22 |
+| `porphyry/isagoge-latin-boethius.perseus-tlg2034.tlg006.opp-lat1.{xml,txt}` | urn:cts:greekLit:tlg2034.tlg006.opp-lat1 | Boethius' Latin translation, Busse pp. 23–51 |
+| `porphyry/in-categorias-greek.perseus-tlg2034.tlg007.opp-grc1.{xml,txt}` | urn:cts:greekLit:tlg2034.tlg007.opp-grc1:3 | Porphyry's question-and-answer commentary on the *Categories*, Busse pp. 53ff. |
+
+English from Tertullian.org's Early Church Fathers collection at ccel.org
+(Roger Pearse's transcriptions, saved as HTML):
+
+| File | Contents |
+|---|---|
+| `porphyry/isagoge-english-owen.ccel.htm` | *Isagoge*, Owen's translation (1853), the same as in `aristotle/organon-owen-1…` but a clean transcription |
+| `porphyry/sententiae-english-taylor.ccel.htm` | *Sententiae ad intelligibilia ducentes*, Thomas Taylor's translation (1823) |
 
 Bekker's Berlin Academy edition (1831-1870) from Source Library
 (https://sourcelibrary.org/book/<id>), licence CC BY-NC-SA 4.0:
