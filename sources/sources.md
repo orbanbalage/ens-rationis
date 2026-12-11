@@ -44,4 +44,8 @@ Several copies are listed for some works because OCR quality varies between scan
   Downloads redirect to `lib.undercaffeinated.xyz`, which the "ens-rationis"
   environment now allows. Book 10605 has no file in the library.
 - isidore.co/aquinas: Logic works saved in `aquinas/`.
+- Aristotle and Porphyry (2026-12-06): Latin (Bekker 1831 vol. III), English
+  (Owen), and Boethius' Latin *Isagoge* (PL 64) from archive.org, see
+  `ocr/README.md`. Bekker's Greek (vols. I, II), Latin (III), scholia (IV) and Bonitz's index (V)
+  came from Source Library on 2026-12-10. 
 - 24 Theses in English: Lumbreras, from isidore.co, saved in `24-theses/` (replaces Calibre book 10605).
