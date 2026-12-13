@@ -26,6 +26,27 @@
                                    (God, an angel), so propositions with
                                    it as subject are singular.
 
+    The Summa (summa/) adds:
+
+      question(Id, Part, N)        Id = st(Part, N), e.g. st(i, 2).
+      article(Id, Q, N, NObj)      Id = st(Part, Q, N); NObj objections.
+      conclusio(Article, Prop)     what St Thomas determines in the
+                                   respondeo (one fact per proposition).
+      ratio(Article, Piece, Premisses, Conclusion)
+                                   an argument of the article: Piece is
+                                   obj(N), sed_contra, respondeo,
+                                   respondeo(K) when he gives several
+                                   proofs, or ad(N).  Premisses are
+                                   Id-Form, Form a prop/3 or a
+                                   hypothetical if(P, Q); Id supra(Art)
+                                   marks a conclusio of an earlier
+                                   article, infra(Art) one shown later.
+      solutio(Article, N, How)     how the reply meets objection N:
+                                   nego(PremId) or
+                                   distinguo(PremId, Concedo, Nego).
+      citation(Id, Lang, Text)     how a premiss Id is cited in a
+                                   rendered proof.
+
     Every text has a source.  A text that is not the original wording has
     a translator; translator(Id, en, claude) marks a translation made for
     this project, so it is never mistaken for a published one.
@@ -35,6 +56,12 @@
 
 :- multifile
     singular_name/1,
+    question/3,
+    article/4,
+    conclusio/2,
+    ratio/4,
+    solutio/3,
+    citation/3,
     concept/2,
     about/2,
     label/3,
@@ -46,6 +73,12 @@
 
 :- dynamic
     singular_name/1,
+    question/3,
+    article/4,
+    conclusio/2,
+    ratio/4,
+    solutio/3,
+    citation/3,
     concept/2,
     about/2,
     label/3,
@@ -57,6 +90,12 @@
 
 :- discontiguous
     singular_name/1,
+    question/3,
+    article/4,
+    conclusio/2,
+    ratio/4,
+    solutio/3,
+    citation/3,
     concept/2,
     about/2,
     label/3,

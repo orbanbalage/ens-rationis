@@ -1,0 +1,195 @@
+/*  tests/summa.plt -- tests of the Summa (I qq.2-3 encoded, I qq.2-11
+    as texts).
+
+    Run from the repository root:
+
+        swipl -g run_tests -t halt prolog/tests/summa.plt
+
+    The main test runs check_article/2 on every encoded article: every
+    argument proved, every objection concluding against the answer and
+    struck in a premiss by its reply, every "supra" a conclusion of an
+    earlier article.  The others check the texts and that the Summa and
+    the metaphysics (step 3) agree.
+*/
+
+:- encoding(utf8).
+:- prolog_load_context(directory, Dir),
+   atom_concat(Dir, '/../load.pl', Load),
+   ensure_loaded(Load).
+:- use_module(library(plunit)).
+:- use_module(library(lists)).
+:- use_module(library(apply)).
+:- use_module(library(aggregate)).
+
+encoded(A) :- encoded_article(A).
+
+:- begin_tests(summa_texts).
+
+test(bilingual, Problems == []) :-
+    check_bilingual(Problems).
+
+test(ten_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 10).
+
+test(forty_four_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 44).
+
+%   Every article has its objections, a respondeo and a reply to each
+%   objection (or one reply to all), in both languages.
+test(article_pieces, [forall(article(A, _, _, NObj)), nondet]) :-
+    A = st(i, Q, N),
+    forall(between(1, NObj, K),
+           ( text(st(i, Q, N, obj(K)), la, _), text(st(i, Q, N, obj(K)), en, _) )),
+    text(st(i, Q, N, respondeo), la, _),
+    text(st(i, Q, N, respondeo), en, _),
+    (   text(st(i, Q, N, ad(all)), la, _)
+    ->  true
+    ;   forall(between(1, NObj, K), text(st(i, Q, N, ad(K)), la, _))
+    ).
+
+test(latin_titles_from_the_prologue, [nondet]) :-
+    label(st(i, 2, 1), la, 'Utrum Deum esse sit per se notum'),
+    label(st(i, 3, 7), la, 'Utrum sit quocumque modo compositus, vel totaliter simplex').
+
+test(english_is_the_dominican_fathers) :-
+    forall(( text(T, en, _), T = st(_, _, _, _) ),
+           translator(T, en, published(dominican_fathers_1920))).
+
+test(latin_is_leonine_text, [nondet]) :-
+    text(st(i, 2, 3, respondeo), la, T),
+    sub_string(T, 0, _, _, "Respondeo dicendum quod Deum esse quinque viis probari potest").
+
+%   I q.10 a.1 arg.5: isidore.co repeats the Latin of arg.6 beside the
+%   English of objection 5; the Latin here is Corpus Thomisticum's.
+test(latin_not_shifted, [nondet]) :-
+    text(st(i, 10, 1, obj(5)), la, L5),
+    text(st(i, 10, 1, obj(6)), la, L6),
+    L5 \== L6.
+
+:- end_tests(summa_texts).
+
+:- begin_tests(disputation).
+
+test(article_in_order, [forall(encoded(A)), Problems == []]) :-
+    check_article(A, Problems).
+
+test(eleven_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 11).
+
+test(every_argument_proved, [forall(ratio(A, Piece, _, _))]) :-
+    once(prove_ratio(A, Piece, _)).
+
+test(every_objection_answered, [forall(( encoded(A), article(A, _, _, N) ))]) :-
+    forall(between(1, N, K), solutio(A, K, _)).
+
+%   A broken reply is caught: if the reply to q.2 a.1 obj.1 struck the
+%   major ("what is known by nature is self-evident"), which nothing in
+%   the article contradicts, the check would fail.
+test(wrong_reply_is_caught, [setup(swap_reply), cleanup(restore_reply)]) :-
+    check_article(st(i, 2, 1), Ps),
+    memberchk(premiss_not_refuted(1, per_se_nota), Ps).
+
+swap_reply :-
+    retract(user:solutio(st(i, 2, 1), 1, Old)),
+    asserta(saved_reply(Old)),
+    assertz(user:solutio(st(i, 2, 1), 1, nego(per_se_nota))).
+restore_reply :-
+    retract(user:solutio(st(i, 2, 1), 1, _)),
+    retract(saved_reply(Old)),
+    assertz(user:solutio(st(i, 2, 1), 1, Old)).
+
+:- dynamic saved_reply/1.
+
+%   An objection that does not conclude against the answer is caught.
+test(wrong_objection_is_caught, [setup(swap_obj), cleanup(restore_obj)]) :-
+    check_article(st(i, 3, 1), Ps),
+    memberchk(objection_not_opposed(1), Ps).
+
+swap_obj :-
+    retract(user:ratio(st(i, 3, 1), obj(1), Ps, C)),
+    asserta(saved_obj(Ps, C)),
+    asserta(user:ratio(st(i, 3, 1), obj(1),
+                       [ x - prop(a, god, spirit) ], prop(a, god, spirit))).
+restore_obj :-
+    retract(user:ratio(st(i, 3, 1), obj(1), _, _)),
+    retract(saved_obj(Ps, C)),
+    asserta(user:ratio(st(i, 3, 1), obj(1), Ps, C)).
+
+:- dynamic saved_obj/2.
+
+test(simplicity_rests_on_the_five_ways, [nondet]) :-
+    foundations(st(i, 3, 7), Fs),
+    memberchk(st(i, 2, 3), Fs),
+    forall(between(1, 6, N), memberchk(st(i, 3, N), Fs)).
+
+test(supra_only_backwards) :-
+    forall(( ratio(A, _, Ps, _), member(supra(E)-_, Ps) ),
+           ( E = st(i, Q1, N1), A = st(i, Q2, N2),
+             ( Q1 < Q2 ; Q1 =:= Q2, N1 < N2 ) )).
+
+test(render_both_languages, [forall(( encoded(A), language(L) ))]) :-
+    show_article(A, L, Lines),
+    Lines = [_, _|_],
+    \+ ( member(S, Lines), sub_string(S, _, _, _, "[") ).
+
+test(first_way_rendered, [nondet]) :-
+    prove_ratio(st(i, 2, 3), respondeo(1), P),
+    render_proof(P, la, [L|_]),
+    L == "Deus est in rerum natura.  (modus ponens (prima figura))".
+
+:- end_tests(disputation).
+
+:- begin_tests(summa_and_metaphysics).
+
+%   The five ways of the respondeo reach the same first beings as the
+%   series of metaphysics/theodicy.pl, and the series end in God.
+test(five_ways, [forall(way(N, _, First)), nondet]) :-
+    ratio(st(i, 2, 3), respondeo(N), Ps, _),
+    argue:established(Ps, _, Props),
+    memberchk(prop(i, being, First), Props),
+    once(terminus(N, _, god)).
+
+test(not_self_evident_to_us, [nondet]) :-
+    conclusio(st(i, 2, 1), prop(e, deum_esse, per_se_notum_quoad_nos)),
+    \+ how_known(god_exists, immediate_intuition).
+
+test(demonstrable_a_posteriori, [nondet]) :-
+    conclusio(st(i, 2, 2), prop(a, deum_esse, demonstrable)),
+    how_known(god_exists, a_posteriori),
+    \+ how_known(god_exists, a_priori).
+
+test(not_a_body, [nondet]) :-
+    conclusio(st(i, 3, 1), prop(e, god, body)),
+    \+ phenomenon(god, extension).
+
+test(pure_act, [nondet]) :-
+    conclusio(st(i, 3, 1), prop(a, god, pure_act)),
+    pure_act(god).
+
+test(no_matter_and_form, [nondet]) :-
+    conclusio(st(i, 3, 2), prop(e, god, material_composite)),
+    \+ composition(god, essence, prime_matter, _).
+
+test(essence_is_esse, [nondet]) :-
+    conclusio(st(i, 3, 4), prop(a, god, subsistent_esse)),
+    ipsum_esse_subsistens(god),
+    \+ composition(god, existence, essence, esse).
+
+test(in_no_genus, [nondet]) :-
+    conclusio(st(i, 3, 5), prop(e, god, in_genus)),
+    divine_attribute(god, in_no_genus, _),
+    \+ genus(being, _).
+
+test(no_accidents, [nondet]) :-
+    conclusio(st(i, 3, 6), prop(e, accidens, in_god)),
+    \+ composition(god, accident, _, _).
+
+%   I q.3 a.7 and the metaphysics' god_simple (Thesis III) conclude the
+%   same proposition.
+test(altogether_simple, [nondet]) :-
+    conclusio(st(i, 3, 7), C),
+    argument(god_simple, _, _, _, C),
+    simplest(god),
+    compositions(god, []).
+
+:- end_tests(summa_and_metaphysics).
