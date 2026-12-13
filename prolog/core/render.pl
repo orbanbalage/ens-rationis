@@ -92,7 +92,8 @@ render_prop(en, F, S, P, Str) :-
         capitalise(Str0, Str)
     ).
 
-singular(S) :- atom(S), user:individual_of(S, _).
+singular(S) :- atom(S), user:individual_of(S, _), !.
+singular(S) :- atom(S), user:singular_name(S).
 
 la_sign(a, G, Sign, est)         :- la_form(omnis, G, Sign).
 la_sign(e, G, Sign, est)         :- la_form(nullus, G, Sign).

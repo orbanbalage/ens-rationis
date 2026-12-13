@@ -56,7 +56,8 @@ subject(prop(_, S, _), S).
 predicate(prop(_, _, P), P).
 terms_of(prop(_, S, P), [S, P]).
 
-singular_term(T) :- atom(T), user:individual_of(T, _).
+singular_term(T) :- atom(T), user:individual_of(T, _), !.
+singular_term(T) :- atom(T), user:singular_name(T).
 
 %!  distributed(+Prop, ?Term) is nondet.
 %   Supposition of the extremes (Hugon tr. I q.2 a.2; tr. II q.3 a.2 III):

@@ -21,6 +21,10 @@
       cites(Id, Ref)               a passage this doctrine rests on (the
                                    logic map's "cited" and "parallel"
                                    columns), with no quoted text.
+      singular_name(Id)            Id names one thing that is not an
+                                   individual of the Porphyrian tree
+                                   (God, an angel), so propositions with
+                                   it as subject are singular.
 
     Every text has a source.  A text that is not the original wording has
     a translator; translator(Id, en, claude) marks a translation made for
@@ -30,6 +34,7 @@
 :- encoding(utf8).
 
 :- multifile
+    singular_name/1,
     concept/2,
     about/2,
     label/3,
@@ -40,6 +45,7 @@
     cites/2.
 
 :- dynamic
+    singular_name/1,
     concept/2,
     about/2,
     label/3,
@@ -50,6 +56,7 @@
     cites/2.
 
 :- discontiguous
+    singular_name/1,
     concept/2,
     about/2,
     label/3,
