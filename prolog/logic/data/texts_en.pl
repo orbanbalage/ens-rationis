@@ -9,7 +9,9 @@
     Aristotle is quoted from O. F. Owen's translation of the Organon
     (Bohn, 1853; sources/ocr/aristotle/organon-owen-1...), Porphyry from
     Owen's translation of the Isagoge printed in the same volume
-    (sources/ocr/porphyry/isagoge-english-owen.ccel.htm).
+    (sources/ocr/porphyry/isagoge-english-owen.ccel.htm), Aquinas's In
+    Peri Hermeneias from J. T. Oesterle's translation (Marquette, 1962),
+    as printed on isidore.co.
 */
 
 :- encoding(utf8).
@@ -52,6 +54,16 @@ text(hugon_indefinite, en,
      "In necessary matter the subject supposes distributively, but in contingent matter it supposes particularly. ... \"A circle is round\" is equivalent to \"every circle is round\". ... \"A circle is of iron\" implies only \"some circle is of iron\".").
 source(hugon_indefinite, en, hugon(logica, loc(minor, tr(2), q(2), a(2)), page(133))).
 translator(hugon_indefinite, en, claude).
+
+text(aquinas_indefinite_by_matter, en,
+     "philosophers sometimes use indefinite negatives for universals in the case of things that are per se removed from universals; and they use indefinite affirmatives for universals in the case of things that are per se predicated of universals.").
+source(aquinas_indefinite_by_matter, en, aquinas(in_periherm, book(1), lect(11), n(9), edition(oesterle_1962))).
+translator(aquinas_indefinite_by_matter, en, published(oesterle_1962)).
+
+text(aquinas_matter, en,
+     "If the predicate is per se repugnant to the subject, as excluding the notion of it, it is said to be an enunciation in impossible or remote matter; for example, the enunciation \"Man is an ass.\"").
+source(aquinas_matter, en, aquinas(in_periherm, book(1), lect(13), edition(oesterle_1962))).
+translator(aquinas_matter, en, published(oesterle_1962)).
 
 text(hugon_contradiction_def, en,
      "Contradictory opposition is between two propositions with the same subject and predicate, of which one is universal and the other particular, one affirmative and the other negative; or between two singulars, of which one is affirmative and the other negative: Peter runs, Peter does not run.").

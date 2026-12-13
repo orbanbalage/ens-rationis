@@ -9,7 +9,9 @@
     Aristotle is quoted from the Latin of Bekker's Aristotelis Opera
     vol. III (Berlin 1831; sources/ocr/aristotle/bekker-vol3-latin...),
     Porphyry from Boethius' translation as printed by Busse (CAG IV.1;
-    sources/ocr/porphyry/isagoge-latin-boethius.perseus-...).
+    sources/ocr/porphyry/isagoge-latin-boethius.perseus-...), Aquinas's
+    In Peri Hermeneias from the isidore.co edition
+    (sources/aquinas/PeriHermeneias.htm).
 
     about(Passage, Concept) links each passage to what it grounds.
 */
@@ -58,6 +60,17 @@ text(hugon_indefinite, la,
      "In materia necessaria subjectum supponit distributive, in materia vero contingenti supponit particulariter. ... Circulus est rotundus, aequivalet: omnis circulus est rotundus. ... Circulus est ferreus, importat solum: aliquis circulus est ferreus.").
 source(hugon_indefinite, la, hugon(logica, loc(minor, tr(2), q(2), a(2)), page(133))).
 about(hugon_indefinite, quantity(indefinite)).
+
+text(aquinas_indefinite_by_matter, la,
+     "Utuntur autem quandoque philosophi indefinitis negativis pro universalibus in his, quae per se removentur ab universalibus; sicut et utuntur indefinitis affirmativis pro universalibus in his, quae per se de universalibus praedicantur.").
+source(aquinas_indefinite_by_matter, la, aquinas(in_periherm, book(1), lect(11), n(9))).
+about(aquinas_indefinite_by_matter, quantity(indefinite)).
+about(aquinas_indefinite_by_matter, matter(remote)).
+
+text(aquinas_matter, la,
+     "Si vero praedicatum per se repugnet subiecto quasi excludens rationem ipsius, dicetur enunciatio esse in materia impossibili sive remota; ut cum dicitur, homo est asinus.").
+source(aquinas_matter, la, aquinas(in_periherm, book(1), lect(13))).
+about(aquinas_matter, matter(remote)).
 
 text(hugon_contradiction_def, la,
      "Oppositio contradictoria est inter duas propositiones de eodem subjecto et praedicato quarum una est generalis, altera particularis, una affirmativa, altera negativa; vel inter duas singulares, quarum una est affirmativa, altera negativa: Petrus currit, Petrus non currit.").

@@ -71,10 +71,19 @@ distributed(prop(F, _, P), P) :- memberchk(F, [e, o]).
 %   Hugon tr. II q.2 a.2 VII (p. 133): in necessary matter the subject of
 %   an indefinite supposes distributively ("circulus est rotundus" =
 %   "omnis circulus est rotundus"), in contingent matter particularly
-%   ("circulus est ferreus" = "aliquis circulus est ferreus").  Remote
-%   matter is taken like necessary matter (the predicate is excluded per
-%   se, so wherever the nature is): this case is Claude's reading, Hugon
-%   names only the other two.
+%   ("circulus est ferreus" = "aliquis circulus est ferreus").
+%   Hugon names only these two.  Remote matter is taken universally, as
+%   St Thomas and Grenier say:
+%     Aquinas, In I Periherm. lect. 11 n. 9 (on De Int. 7 17b29): the
+%       philosophers "utuntur ... indefinitis negativis pro universalibus
+%       in his, quae per se removentur ab universalibus; sicut et utuntur
+%       indefinitis affirmativis pro universalibus in his, quae per se de
+%       universalibus praedicantur";
+%     Grenier, Thomistic Philosophy I, n. 45 (p. 31): "An indefinite
+%       proposition whose predicate necessarily belongs to or necessarily
+%       is incompatible with its subject is universal".
+%   Hugon's division of matter (p. 131) is itself Aquinas's, In I
+%   Periherm. lect. 13, almost word for word.
 
 resolve_indefinite(prop(indef(Q), S, P), prop(F, S, P)) :-
     !,

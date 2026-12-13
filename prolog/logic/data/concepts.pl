@@ -138,6 +138,11 @@ cites(equipollence,         aristotle(de_interpretatione, bekker('19b19-20b12'))
 cites(mode(necessary),      hugon(logica, loc(minor, tr(2), q(2), a(5)), page(146))).
 cites(mode(necessary),      aristotle(de_interpretatione, bekker('21a34-23a26'))).
 cites(matter(necessary),    hugon(logica, loc(minor, tr(2), q(2), a(2)), page(131))).
+cites(matter(necessary),    aquinas(in_periherm, book(1), lect(13))).
+cites(quantity(indefinite), hugon(logica, loc(minor, tr(2), q(2), a(2)), page(133))).
+cites(quantity(indefinite), aquinas(in_periherm, book(1), lect(11), n(9))).
+cites(quantity(indefinite), aristotle(de_interpretatione, bekker('17b29-37'))).
+cites(quantity(indefinite), grenier(thomistic_philosophy, vol(1), n(45), page(31))).
 cites(per_se(first_mode_primo), aristotle(posterior_analytics, bekker('73a34-b26'))).
 cites(per_se(first_mode_primo), aquinas(in_post_an, book(1), lect(10))).
 cites(syllogism,            hugon(logica, loc(minor, tr(3), q(1), a(2)), page(167))).

@@ -94,7 +94,9 @@ test(distribution, [nondet]) :-
 
 test(indefinite_by_matter) :-
     resolve_indefinite(prop(indef(affirmative), man, animal), prop(a, man, animal)),
-    resolve_indefinite(prop(indef(affirmative), man, white), prop(i, man, white)).
+    resolve_indefinite(prop(indef(affirmative), man, white), prop(i, man, white)),
+    % Aquinas, In I Periherm. lect. 11; Grenier n. 45: remote matter too.
+    resolve_indefinite(prop(indef(negative), man, stone), prop(e, man, stone)).
 
 test(truth_from_matter, [nondet]) :-
     truth(prop(a, man, animal), true),
