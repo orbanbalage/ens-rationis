@@ -12,6 +12,7 @@ which is what logic studies. A Prolog knowledge base is exactly that.
 2. **Encode logic.** Terms, propositions, the square of opposition, syllogistic.
    Done for the Logica Minor: [`prolog/`](prolog/README.md).
 3. **Encode metaphysics,** with the 24 Thomistic Theses as the spine.
+   Done for all 24 theses: [`prolog/`](prolog/README.md#the-metaphysics-the-24-theses).
 4. **Then the Summa,** built on that foundation.
 
 ## Bilingual design

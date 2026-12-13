@@ -30,3 +30,22 @@
 :- use_module(kb(logic/reduction)).
 :- use_module(kb(logic/hypothetical)).
 :- use_module(kb(logic/prover)).
+
+% Metaphysics: facts, in module user.
+:- ensure_loaded(kb(metaphysics/data/kinds)).
+:- ensure_loaded(kb(metaphysics/data/concepts)).
+:- ensure_loaded(kb(metaphysics/data/theses)).
+:- ensure_loaded(kb(metaphysics/data/principles)).
+:- ensure_loaded(kb(metaphysics/data/lexicon_la)).
+:- ensure_loaded(kb(metaphysics/data/lexicon_en)).
+:- ensure_loaded(kb(metaphysics/data/texts_la)).
+:- ensure_loaded(kb(metaphysics/data/texts_en)).
+
+% Metaphysics: reasoning.
+:- use_module(kb(metaphysics/act_potency)).
+:- use_module(kb(metaphysics/being)).
+:- use_module(kb(metaphysics/cosmology)).
+:- use_module(kb(metaphysics/psychology)).
+:- use_module(kb(metaphysics/theodicy)).
+:- use_module(kb(metaphysics/arguments)).
+:- use_module(kb(metaphysics/theses)).
