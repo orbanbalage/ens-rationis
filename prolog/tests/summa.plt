@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 44).
+test(all_fifty_seven_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 57).
 
 %   Each question from q.4 on rests on the one before it.
 test(eternity_rests_on_immutability, [nondet]) :-
@@ -100,6 +100,13 @@ test(eternity_rests_on_immutability, [nondet]) :-
     rests_on(st(i, 9, 1), st(i, 7, 1)),
     rests_on(st(i, 7, 1), st(i, 4, 1)),
     rests_on(st(i, 4, 1), st(i, 2, 3)).
+
+%   I q.12: the vision of God rests on what was shown before.
+test(vision_rests_on_what_went_before, [nondet]) :-
+    rests_on(st(i, 12, 8), st(i, 12, 7)),
+    rests_on(st(i, 12, 4), st(i, 12, 1)),
+    rests_on(st(i, 12, 1), st(i, 3, 1)),
+    rests_on(st(i, 12, 3), st(i, 3, 1)).
 
 test(every_argument_proved, [forall(ratio(A, Piece, _, _))]) :-
     once(prove_ratio(A, Piece, _)).
@@ -237,5 +244,21 @@ test(immutable, [nondet]) :-
 test(one, [nondet]) :-
     conclusio(st(i, 11, 3), prop(a, god, one)),
     divine_attribute(god, unique, _).
+
+%   I q.12 a.12: by natural reason God is known from His effects, not in
+%   His essence; the metaphysics says the same of "God exists".
+test(known_by_natural_reason_from_effects, [nondet]) :-
+    conclusio(st(i, 12, 12), prop(a, god, knowable_by_natural_reason)),
+    conclusio(st(i, 12, 12), prop(e, quidditas_dei, knowable_by_natural_reason)),
+    how_known(god_exists, a_posteriori),
+    \+ how_known(god_exists, immediate_intuition),
+    \+ how_known(god_exists, a_priori).
+
+%   I q.12 aa.4-5: no created intellect sees God by its natural powers;
+%   He is seen under the light of glory.
+test(light_of_glory, [nondet]) :-
+    conclusio(st(i, 12, 4), prop(e, created_intellect, seeing_gods_essence_by_natural_powers)),
+    conclusio(st(i, 12, 5), prop(a, god, seen_under_a_created_light)),
+    conclusio(st(i, 12, 7), prop(e, created_intellect, comprehending_god)).
 
 :- end_tests(summa_and_metaphysics).

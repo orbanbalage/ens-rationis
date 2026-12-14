@@ -29,4 +29,4 @@ fetched 2026-12-11, in `corpusthomisticum/`:
 | `snp2012.html` | *Scriptum super Sententiis* II dd.12–13 |
 | `dp3.html` | *De fallaciis* (spurious; Hugon's *Opusc.* 39) |
 | `dpp.html` | *De propositionibus modalibus* (spurious; Hugon's *Opusc.* 40) |
-| `sth1002.html`, `sth1003.html` | *Summa Theologiae* I q.2 and qq.3-14, the Leonine text; fetched 2026-12-13.  The Latin of the Summa in `prolog/summa/` is taken from these, piece by piece (`arg.`, `s. c.`, `co.`, `ad`) |
+| `sth1002.html`, `sth1003.html`, `sth1015.html` | *Summa Theologiae* I q.2, qq.3-14 and qq.15-27, the Leonine text; fetched 2026-12-13 (`sth1015`, 2026-12-14).  The Latin of the Summa in `prolog/summa/` is taken from these, piece by piece (`arg.`, `s. c.`, `co.`, `ad`) |
