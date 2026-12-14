@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(ten_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 10).
+test(twenty_five_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 25).
 
-test(forty_four_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 44).
+test(one_hundred_forty_nine_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 149).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -44,12 +44,23 @@ test(article_pieces, [forall(article(A, _, _, NObj)), nondet]) :-
     text(st(i, Q, N, respondeo), en, _),
     (   text(st(i, Q, N, ad(all)), la, _)
     ->  true
-    ;   forall(between(1, NObj, K), text(st(i, Q, N, ad(K)), la, _))
+    ;   forall(between(1, NObj, K), answered(st(i, Q, N), K))
     ).
+
+%   One reply may answer two objections: "Et similiter dicendum ad
+%   secundum et tertium" (I q.13 a.10 ad 2).
+answered(st(i, Q, N), K) :-
+    text(st(i, Q, N, ad(K)), la, _), !.
+answered(st(i, Q, N), K) :-
+    K > 1, J is K - 1,
+    text(st(i, Q, N, ad(J)), la, T),
+    sub_string(T, _, _, _, " et ").
+
 
 test(latin_titles_from_the_prologue, [nondet]) :-
     label(st(i, 2, 1), la, 'Utrum Deum esse sit per se notum'),
-    label(st(i, 3, 7), la, 'Utrum sit quocumque modo compositus, vel totaliter simplex').
+    label(st(i, 3, 7), la, 'Utrum sit quocumque modo compositus, vel totaliter simplex'),
+    label(st(i, 12, 13), la, 'Utrum, supra cognitionem naturalis rationis, sit in praesenti vita aliqua cognitio Dei per gratiam').
 
 test(english_is_the_dominican_fathers) :-
     forall(( text(T, en, _), T = st(_, _, _, _) ),
@@ -65,6 +76,13 @@ test(latin_not_shifted, [nondet]) :-
     text(st(i, 10, 1, obj(5)), la, L5),
     text(st(i, 10, 1, obj(6)), la, L6),
     L5 \== L6.
+
+%   I q.19 a.8: isidore.co puts "I answer that" one row before its Latin;
+%   the respondeo is one piece.
+test(respondeo_not_split, [nondet]) :-
+    text(st(i, 19, 8, respondeo), en, E),
+    sub_string(E, 0, _, _, "The divine will imposes necessity on some things"),
+    sub_string(E, _, _, _, "This does not seem to be a sufficient explanation").
 
 :- end_tests(summa_texts).
 
