@@ -110,7 +110,10 @@ def english_question(q, la):
         a = int(arts[i])
         body = arts[i + 1]
         starts = {norm(t): p for (qq, aa, p), t in la.items() if qq == q and aa == a}
-        out[(a, "title")] = clean(re.search(r"<h3[^>]*>(.*?)</h3>", body, flags=re.S).group(1))
+        title = clean(re.search(r"<h3[^>]*>(.*?)</h3>", body, flags=re.S).group(1))
+        # A translator's note in a title ("the virtuous*, ... [*"Bonum
+        # honestum" is ...]") belongs to the page, not to the title.
+        out[(a, "title")] = re.sub(r"\*", "", re.sub(r"\s*\[\*.*\]$", "", title))
         current = None
         for row in re.split(r"<tr[^>]*>", body)[1:]:
             cells = re.split(r"<td[^>]*>", row)[1:]

@@ -1,5 +1,5 @@
-/*  tests/summa.plt -- tests of the Summa (I qq.2-3 encoded, I qq.2-11
-    as texts).
+/*  tests/summa.plt -- tests of the Summa (I qq.2-11, as texts and as
+    proved disputations).
 
     Run from the repository root:
 
@@ -73,8 +73,15 @@ test(latin_not_shifted, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(eleven_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 11).
+test(all_forty_four_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 44).
+
+%   Each question from q.4 on rests on the one before it.
+test(eternity_rests_on_immutability, [nondet]) :-
+    rests_on(st(i, 10, 2), st(i, 9, 1)),
+    rests_on(st(i, 9, 1), st(i, 7, 1)),
+    rests_on(st(i, 7, 1), st(i, 4, 1)),
+    rests_on(st(i, 4, 1), st(i, 2, 3)).
 
 test(every_argument_proved, [forall(ratio(A, Piece, _, _))]) :-
     once(prove_ratio(A, Piece, _)).
@@ -191,5 +198,26 @@ test(altogether_simple, [nondet]) :-
     argument(god_simple, _, _, _, C),
     simplest(god),
     compositions(god, []).
+
+%   I q.7: God infinite simply, the angels relatively (Thesis II).
+test(infinite, [nondet]) :-
+    conclusio(st(i, 7, 1), prop(a, god, infinite)),
+    divine_attribute(god, infinite, _),
+    infinite(god, simpliciter).
+
+test(angels_infinite_secundum_quid, [nondet]) :-
+    conclusio(st(i, 7, 2), prop(e, creature, infinite)),
+    ratio(st(i, 7, 2), respondeo, Ps, _),
+    memberchk(_-prop(a, angel, infinite_secundum_quid), Ps),
+    infinite(angel, secundum_quid(essence)),
+    \+ infinite(angel, simpliciter).
+
+test(immutable, [nondet]) :-
+    conclusio(st(i, 9, 1), prop(e, god, mutable)),
+    divine_attribute(god, immutable, _).
+
+test(one, [nondet]) :-
+    conclusio(st(i, 11, 3), prop(a, god, one)),
+    divine_attribute(god, unique, _).
 
 :- end_tests(summa_and_metaphysics).
