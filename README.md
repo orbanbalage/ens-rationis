@@ -14,7 +14,8 @@ which is what logic studies. A Prolog knowledge base is exactly that.
 3. **Encode metaphysics,** with the 24 Thomistic Theses as the spine.
    Done for all 24 theses: [`prolog/`](prolog/README.md#the-metaphysics-the-24-theses).
 4. **Then the Summa,** built on that foundation.
-   Begun: I qq.2-11 (44 articles) as texts and as proved arguments:
+   Begun: I qq.2-26 (149 articles, *De Deo uno*) as texts, and I qq.2-12
+   (57 articles) as proved arguments:
    [`prolog/`](prolog/README.md#the-summa-theologiae).
 
 ## Bilingual design

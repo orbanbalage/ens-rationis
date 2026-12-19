@@ -23,12 +23,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CT = ROOT / "sources/aquinas/corpusthomisticum"
 ISI = ROOT / "sources/aquinas/summa/FP"
-CT_FILES = ["sth1002.html", "sth1003.html"]
+CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html"]
 
 ORDINALS = ["primo", "secundo", "tertio", "quarto", "quinto", "sexto",
             "septimo", "octavo", "nono", "decimo", "undecimo",
             "duodecimo", "decimotertio", "decimoquarto", "decimoquinto",
-            "decimosexto"]
+            "decimosexto", "tertiodecimo", "quartodecimo", "quintodecimo",
+            "sextodecimo"]
 
 
 def clean(s):
@@ -130,6 +131,10 @@ def english_question(q, la):
                     piece = f(m)
                     text = text[m.end():].strip()
                     break
+            if piece is not None and piece == current:
+                # The English label stood one row before its Latin
+                # (I q.19 a.8: an empty Latin cell beside "I answer that").
+                piece = None
             if piece is None:
                 if current is None:
                     raise SystemExit("unlabelled first row in q%d a%d" % (q, a))
@@ -192,6 +197,21 @@ LATIN_QTITLES = {
     9: "De Dei immutabilitate",
     10: "De Dei aeternitate",
     11: "De unitate Dei",
+    12: "Quomodo Deus a nobis cognoscatur",
+    13: "De nominibus Dei",
+    14: "De scientia Dei",
+    15: "De ideis",
+    16: "De veritate",
+    17: "De falsitate",
+    18: "De vita Dei",
+    19: "De voluntate Dei",
+    20: "De amore Dei",
+    21: "De iustitia et misericordia Dei",
+    22: "De providentia Dei",
+    23: "De praedestinatione",
+    24: "De libro vitae",
+    25: "De divina potentia",
+    26: "De divina beatitudine",
 }
 
 

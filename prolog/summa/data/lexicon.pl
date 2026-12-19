@@ -992,6 +992,318 @@ st_sense(sensus(secundum_quod_oppositum_recipit), 'secundum quod eius oppositum 
 st_sense(sensus(substantia_simplex),  'substantia simplex', 'a simple substance').
 st_sense(sensus(substantia_ex_multis_composita), 'substantia ex multis composita', 'a substance composed of many').
 
+%   ---------------------------------------------------------------- I q.12
+
+st_noun(created_intellect, 'intellectus creatus', m, 'created intellect', a).
+st_noun(intellect_seeing_gods_essence, 'intellectus Dei essentiam videns', m,
+     'intellect seeing the essence of God', an).
+st_noun(thing_seen_in_god, 'res in Deo visa', f, 'thing seen in God', a).
+st_noun(man_in_this_life, 'homo in hac vita mortali sensibus carnis utens', m,
+     'man in this mortal life using the senses of the flesh', a).
+st_noun(glorified_eye, 'oculus glorificatus', m, 'glorified eye', a).
+st_name(light_of_glory, 'lumen gloriae', 'the light of glory').
+st_name(cognitio_dei_per_gratiam, 'cognitio Dei per gratiam', 'the knowledge of God by grace').
+
+st_adjective(able_to_see_gods_essence,
+          la('Dei essentiam videre potens', 'Dei essentiam videre potens', 'Dei essentiam videre potens'),
+          'able to see the essence of God', 'thing able to see the essence of God').
+st_adjective(maximally_knowable_in_itself,
+          la('secundum se maxime cognoscibilis', 'secundum se maxime cognoscibilis',
+             'secundum se maxime cognoscibile'),
+          'supremely knowable in itself', 'thing supremely knowable in itself').
+st_adjective(unknown_in_itself,
+          la('secundum se ignotus', 'secundum se ignota', 'secundum se ignotum'),
+          'unknown in itself', 'thing unknown in itself').
+st_adjective(infinite_by_form,
+          la('ex parte formae infinitus', 'ex parte formae infinita', 'ex parte formae infinitum'),
+          'infinite on the part of the form', 'thing infinite on the part of the form').
+st_adjective(attaining_beatitude,
+          la('beatitudinem consequens', 'beatitudinem consequens', 'beatitudinem consequens'),
+          'attaining beatitude', 'thing that attains beatitude').
+st_adjective(seen_through_a_created_likeness,
+          la('per similitudinem creatam visus', 'per similitudinem creatam visa', 'per similitudinem creatam visum'),
+          'seen through a created likeness', 'thing seen through a created likeness').
+st_adjective(seen_in_a_mirror,
+          la('per speculum et in aenigmate visus', 'per speculum et in aenigmate visa',
+             'per speculum et in aenigmate visum'),
+          'seen through a glass and in a dark manner', 'thing seen through a glass and in a dark manner').
+st_adjective(actually_understood_by_created_intellect,
+          la('ab intellectu creato actu intellectus', 'ab intellectu creato actu intellecta',
+             'ab intellectu creato actu intellectum'),
+          'actually understood by a created intellect', 'thing actually understood by a created intellect').
+st_adjective(visible_by_sense,
+          la('sensu visibilis', 'sensu visibilis', 'sensu visibile'),
+          'visible by sense', 'thing visible by sense').
+st_adjective(seen_by_imaginary_vision,
+          la('visione imaginaria visus', 'visione imaginaria visa', 'visione imaginaria visum'),
+          'seen by imaginary vision', 'thing seen by imaginary vision').
+st_adjective(seeing_incorporeal_things,
+          la('incorporalia videns', 'incorporalia videns', 'incorporalia videns'),
+          'seeing incorporeal things', 'thing that sees incorporeal things').
+st_adjective(seeing_gods_essence_by_natural_powers,
+          la('per sua naturalia Dei essentiam videns', 'per sua naturalia Dei essentiam videns',
+             'per sua naturalia Dei essentiam videns'),
+          'seeing the essence of God by its natural powers', 'thing seeing the essence of God by its natural powers').
+st_adjective(knowing_by_nature_a_pure_mirror_of_god,
+          la('speculum purum Dei naturaliter intelligens', 'speculum purum Dei naturaliter intelligens',
+             'speculum purum Dei naturaliter intelligens'),
+          'naturally understanding a pure mirror of God', 'thing naturally understanding a pure mirror of God').
+st_adjective(having_a_defective_intellect,
+          la('intellectum deficientem habens', 'intellectum deficientem habens', 'intellectum deficientem habens'),
+          'having a defective intellect', 'thing having a defective intellect').
+st_adjective(raised_somewhat_above_matter,
+          la('a materia aliqualiter elevatus', 'a materia aliqualiter elevata', 'a materia aliqualiter elevatum'),
+          'raised somewhat above matter', 'thing raised somewhat above matter').
+st_adjective(elevable_by_grace,
+          la('per gratiam ultra suam naturam elevabilis', 'per gratiam ultra suam naturam elevabilis',
+             'per gratiam ultra suam naturam elevabile'),
+          'able to be raised above its nature by grace', 'thing able to be raised above its nature by grace').
+st_adjective(seen_under_a_created_light,
+          la('sub lumine creato visus', 'sub lumine creato visa', 'sub lumine creato visum'),
+          'seen under a created light', 'thing seen under a created light').
+st_adjective(seen_above_the_nature_of_the_created_intellect,
+          la('supra naturam intellectus creati visus', 'supra naturam intellectus creati visa',
+             'supra naturam intellectus creati visum'),
+          'seen above the nature of the created intellect', 'thing seen above the nature of the created intellect').
+st_adjective(seen_through_a_medium,
+          la('per medium visus', 'per medium visa', 'per medium visum'),
+          'seen through a medium', 'thing seen through a medium').
+st_adjective(seen_by_essence,
+          la('per suam essentiam visus', 'per suam essentiam visa', 'per suam essentiam visum'),
+          'seen in its essence', 'thing seen in its essence').
+st_adjective(making_deiform,
+          la('creaturam deiformem faciens', 'creaturam deiformem faciens', 'creaturam deiformem faciens'),
+          'making the creature deiform', 'thing making the creature deiform').
+st_adjective(natural_to_some_creature,
+          la('alicui creaturae naturalis', 'alicui creaturae naturalis', 'alicui creaturae naturale'),
+          'natural to some creature', 'thing natural to some creature').
+st_adjective(seeing_more_perfectly,
+          la('Deum alio perfectius videns', 'Deum alio perfectius videns', 'Deum alio perfectius videns'),
+          'seeing God more perfectly than another', 'thing seeing God more perfectly than another').
+st_adjective(having_more_light_of_glory,
+          la('plus de lumine gloriae participans', 'plus de lumine gloriae participans',
+             'plus de lumine gloriae participans'),
+          'participating more of the light of glory', 'thing participating more of the light of glory').
+st_adjective(seeing_god_as_he_is,
+          la('Deum sicuti est videns', 'Deum sicuti est videns', 'Deum sicuti est videns'),
+          'seeing God as He is', 'thing seeing God as He is').
+st_adjective(understanding_one_and_the_same_thing,
+          la('unam et eandem rem intelligens', 'unam et eandem rem intelligens', 'unam et eandem rem intelligens'),
+          'understanding one and the same thing', 'thing understanding one and the same thing').
+st_adjective(differing_by_object_or_faculty,
+          la('ex parte obiecti vel facultatis differens', 'ex parte obiecti vel facultatis differens',
+             'ex parte obiecti vel facultatis differens'),
+          'differing on the part of the object or of the faculty',
+          'thing differing on the part of the object or of the faculty').
+st_adjective(comprehending_god,
+          la('Deum comprehendens', 'Deum comprehendens', 'Deum comprehendens'),
+          'comprehending God', 'thing that comprehends God').
+st_adjective(seeing_god_whole,
+          la('Deum totum videns', 'Deum totum videns', 'Deum totum videns'),
+          'seeing God whole', 'thing that sees God whole').
+st_adjective(seeing_god_totally,
+          la('Deum totaliter videns', 'Deum totaliter videns', 'Deum totaliter videns'),
+          'seeing God wholly', 'thing that sees God wholly').
+st_adjective(knowing_infinitely,
+          la('infinite cognoscens', 'infinite cognoscens', 'infinite cognoscens'),
+          'knowing infinitely', 'thing that knows infinitely').
+st_adjective(seeing_all_in_god,
+          la('omnia quae Deus facit vel facere potest in eo videns',
+             'omnia quae Deus facit vel facere potest in eo videns',
+             'omnia quae Deus facit vel facere potest in eo videns'),
+          'seeing in God all that He does or can do', 'thing seeing in God all that He does or can do').
+st_adjective(seeing_god,
+          la('Deum videns', 'Deum videns', 'Deum videns'),
+          'seeing God', 'thing that sees God').
+st_adjective(having_natural_desire_at_rest,
+          la('naturale desiderium quietatum habens', 'naturale desiderium quietatum habens',
+             'naturale desiderium quietatum habens'),
+          'having its natural desire at rest', 'thing having its natural desire at rest').
+st_adjective(ignorant_of_future_contingents,
+          la('futura contingentia et cogitationes cordium nesciens',
+             'futura contingentia et cogitationes cordium nesciens',
+             'futura contingentia et cogitationes cordium nesciens'),
+          'ignorant of future contingents and the thoughts of hearts',
+          'thing ignorant of future contingents and the thoughts of hearts').
+st_adjective(seen_through_its_own_species,
+          la('per propriam speciem visus', 'per propriam speciem visa', 'per propriam speciem visum'),
+          'seen through a species of its own', 'thing seen through a species of its own').
+st_adjective(known_by_a_created_intellect,
+          la('ab intellectu creato cognitus', 'ab intellectu creato cognita', 'ab intellectu creato cognitum'),
+          'known by a created intellect', 'thing known by a created intellect').
+st_adjective(remembered_after_being_seen,
+          la('post visionem memoriter retentus', 'post visionem memoriter retenta', 'post visionem memoriter retentum'),
+          'remembered after it was seen', 'thing remembered after it was seen').
+st_adjective(seen_through_the_divine_essence,
+          la('per ipsam essentiam divinam visus', 'per ipsam essentiam divinam visa',
+             'per ipsam essentiam divinam visum'),
+          'seen through the divine essence itself', 'thing seen through the divine essence itself').
+st_adjective(seen_simultaneously,
+          la('simul visus', 'simul visa', 'simul visum'),
+          'seen all at once', 'thing seen all at once').
+st_adjective(seen_through_one_species,
+          la('per unam speciem visus', 'per unam speciem visa', 'per unam speciem visum'),
+          'seen through one species', 'thing seen through one species').
+st_adjective(understood_by_an_angel,
+          la('ab Angelo intellectus', 'ab Angelo intellecta', 'ab Angelo intellectum'),
+          'understood by an angel', 'thing understood by an angel').
+st_adjective(seen_successively,
+          la('successive visus', 'successive visa', 'successive visum'),
+          'seen successively', 'thing seen successively').
+st_adjective(seeing_gods_essence,
+          la('Dei essentiam videns', 'Dei essentiam videns', 'Dei essentiam videns'),
+          'seeing the essence of God', 'thing that sees the essence of God').
+st_adjective(seeing_god_face_to_face,
+          la('Deum facie ad faciem videns', 'Deum facie ad faciem videns', 'Deum facie ad faciem videns'),
+          'seeing God face to face', 'thing that sees God face to face').
+st_adjective(knowing_naturally_only_forms_in_matter,
+          la('naturaliter non nisi formas in materia cognoscens',
+             'naturaliter non nisi formas in materia cognoscens',
+             'naturaliter non nisi formas in materia cognoscens'),
+          'naturally knowing only what has its form in matter',
+          'thing naturally knowing only what has its form in matter').
+st_adjective(knowing_all_things_in_god,
+          la('omnia in Deo cognoscens', 'omnia in Deo cognoscens', 'omnia in Deo cognoscens'),
+          'knowing all things in God', 'thing that knows all things in God').
+st_adjective(in_our_soul_as_intelligible,
+          la('in anima nostra per essentiam sicut intelligibile in intellectu existens',
+             'in anima nostra per essentiam sicut intelligibile in intellectu existens',
+             'in anima nostra per essentiam sicut intelligibile in intellectu existens'),
+          'in our soul by its essence as the intelligible in the intellect',
+          'thing in our soul by its essence as the intelligible in the intellect').
+st_adjective(knowable_by_natural_reason,
+          la('per rationem naturalem cognoscibilis', 'per rationem naturalem cognoscibilis',
+             'per rationem naturalem cognoscibile'),
+          'knowable by natural reason', 'thing knowable by natural reason').
+st_adjective(known_from_sensible_effects,
+          la('ex effectibus sensibilibus cognitus', 'ex effectibus sensibilibus cognita',
+             'ex effectibus sensibilibus cognitum'),
+          'known from sensible effects', 'thing known from sensible effects').
+st_adjective(known_through_a_phantasm,
+          la('per phantasma cognitus', 'per phantasma cognita', 'per phantasma cognitum'),
+          'known through a phantasm', 'thing known through a phantasm').
+st_adjective(knowable_to_good_and_wicked,
+          la('bonis et malis cognoscibilis', 'bonis et malis cognoscibilis', 'bonis et malis cognoscibile'),
+          'knowable to the good and the wicked alike', 'thing knowable to the good and the wicked alike').
+st_adjective(helped_in_light_and_phantasms,
+          la('lumine confortato et phantasmatibus divinitus formatis iuvatus',
+             'lumine confortato et phantasmatibus divinitus formatis iuvata',
+             'lumine confortato et phantasmatibus divinitus formatis iuvatum'),
+          'helped by a strengthened light and divinely formed phantasms',
+          'thing helped by a strengthened light and divinely formed phantasms').
+st_adjective(more_perfect_than_natural_knowledge,
+          la('cognitione naturali perfectior', 'cognitione naturali perfectior', 'cognitione naturali perfectius'),
+          'more perfect than natural knowledge', 'thing more perfect than natural knowledge').
+st_adjective(ignorant_of_what_god_is,
+          la('de Deo quid est ignorans', 'de Deo quid est ignorans', 'de Deo quid est ignorans'),
+          'ignorant of what God is', 'thing ignorant of what God is').
+st_adjective(proceeding_through_phantasms,
+          la('per phantasmata procedens', 'per phantasmata procedens', 'per phantasmata procedens'),
+          'proceeding through phantasms', 'thing proceeding through phantasms').
+st_adjective(adhering_by_faith,
+          la('per fidem Deo adhaerens', 'per fidem Deo adhaerens', 'per fidem Deo adhaerens'),
+          'adhering to God by faith', 'thing adhering to God by faith').
+st_adjective(proportioned_to_god,
+          la('Deo proportionatus', 'Deo proportionata', 'Deo proportionatum'),
+          'proportioned to God', 'thing proportioned to God').
+
+st_sense(sensus(de_visione_comprehensionis), 'de visione comprehensionis', 'of the vision of comprehension').
+st_sense(sensus(de_visione_simplici),  'de visione simpliciter', 'of vision simply').
+st_sense(sensus(supra_omne_existens),  'supra omne existens, inquantum est suum esse',
+                                   'above all that exists, as being His own being').
+st_sense(sensus(nullo_modo_existens),  'quasi nullo modo existens', 'as if in no way existing').
+st_sense(sensus(proportio_quantitatis), 'proportio ut certa habitudo unius quantitatis ad alteram',
+                                   'proportion as a certain relation of one quantity to another').
+st_sense(sensus(quaelibet_habitudo),   'proportio ut quaelibet habitudo unius ad alterum',
+                                   'proportion as any relation of one thing to another').
+st_sense(sensus(similitudo_luminis_gloriae), 'similitudo per participationem luminis gloriae',
+                                   'likeness by participation of the light of glory').
+st_sense(sensus(similitudo_repraesentans_essentiam), 'similitudo per quam essentia Dei videatur',
+                                   'a likeness through which the essence of God is seen').
+st_sense(sensus(in_via),               'de cognitione Dei quae habetur in via',
+                                   'of the knowledge of God had in this life').
+st_sense(sensus(in_patria),            'de visione Dei in patria', 'of the vision of God in heaven').
+st_sense(sensus(forma_quae_non_est_suum_esse), 'de formis intelligibilibus quae non sunt suum esse',
+                                   'of intelligible forms which are not their own being').
+st_sense(sensus(essentia_quae_est_ipsum_esse), 'de divina essentia, quae est ipsum esse',
+                                   'of the divine essence, which is being itself').
+st_sense(sensus(oculo_mentis),         'oculo mentis', 'with the eye of the mind').
+st_sense(sensus(oculo_carnis),         'oculo carnis', 'with the eye of the flesh').
+st_sense(sensus(inquirendo_sub_conditione), 'inquirendo et sub conditione', 'by way of inquiry and conditionally').
+st_sense(sensus(determinando),         'determinando', 'by way of settled assertion').
+st_sense(sensus(in_figura_repraesentante), 'in figura Deum repraesentante', 'in a figure representing God').
+st_sense(sensus(in_ipsa_essentia_divina), 'in ipsa essentia divina', 'in the divine essence itself').
+st_sense(sensus(per_similitudinem_creatam), 'per similitudinem creatam', 'through a created likeness').
+st_sense(sensus(privative),            'defectus privative acceptus', 'defect taken privatively').
+st_sense(sensus(negative),             'defectus negative acceptus', 'defect taken negatively').
+st_sense(sensus(ex_parte_obiecti_intelligibilis), 'ut obiectum fiat intelligibile',
+                                   'that the object may become intelligible').
+st_sense(sensus(ut_intellectus_fiat_potens), 'ut intellectus fiat potens ad intelligendum',
+                                   'that the intellect may become able to understand').
+st_sense(sensus(medium_sub_quo),       'medium sub quo videtur', 'a medium under which one sees').
+st_sense(sensus(medium_in_quo),        'medium in quo videtur', 'a medium in which one sees').
+st_sense(sensus(ex_parte_rei_visae),   'ex parte rei visae', 'on the part of the thing seen').
+st_sense(sensus(modus_ex_parte_videntis), 'modus visionis ex parte videntis', 'the mode of vision on the part of the seer').
+st_sense(sensus(ad_modum_rei_intellectae), 'ad modum rei intellectae', 'as to the mode of the thing understood').
+st_sense(sensus(ad_modum_intelligendi), 'ad modum intelligendi', 'as to the mode of understanding').
+st_sense(sensus(facultas_naturalis),   'quantum ad facultatem naturalem', 'as to the natural faculty').
+st_sense(sensus(facultas_gloriosa),    'quantum ad facultatem gloriosam', 'as to the glorious faculty').
+st_sense(sensus(comprehensio_large),   'comprehensio largius sumpta, ut tentio', 'comprehension taken broadly, as attainment').
+st_sense(sensus(comprehensio_stricte), 'comprehensio stricte et proprie', 'comprehension strictly and properly').
+st_sense(sensus(nihil_eius_latens),    'ita ut nihil eius lateat', 'so that nothing of it is hidden').
+st_sense(sensus(tam_perfecte_quam_visibile), 'tam perfecte quam visibile est', 'as perfectly as it is visible').
+st_sense(sensus(modus_obiecti),        'totaliter ut modus obiecti', '"wholly" as the mode of the object').
+st_sense(sensus(modus_cognoscentis),   'totaliter ut modus cognoscentis', '"wholly" as the mode of the knower').
+st_sense(sensus(sufficientia_obiecti), 'quantum ad sufficientiam obiecti', 'as to the sufficiency of the object').
+st_sense(sensus(quantum_ad_videntem),  'quantum ad videntem', 'as to the one who sees').
+st_sense(sensus(si_deus_comprehenditur), 'si Deus sic videtur quod omnia in eo cognoscantur',
+                                   'if God is seen so that all things are known in Him').
+st_sense(sensus(si_deus_utcumque_videtur), 'si Deus quocumque modo videtur', 'if God is seen in any way whatever').
+st_sense(sensus(ad_perfectionem_intellectus), 'de his quae ad perfectionem intellectus pertinent',
+                                   'of what belongs to the perfection of the intellect').
+st_sense(sensus(de_singularibus),      'de singularibus et cogitatis et factis eorum',
+                                   'of singulars and their thoughts and deeds').
+st_sense(sensus(per_similitudines_in_deo_praeexistentes), 'per similitudines rerum in essentia divina praeexistentes',
+                                   'through the likenesses of things pre-existing in the divine essence').
+st_sense(sensus(per_speciem_propriam), 'per speciem propriam', 'through a species of its own').
+st_sense(sensus(species_postea_formatae), 'de speciebus postea formatis', 'of species formed afterwards').
+st_sense(sensus(species_in_visione),   'de speciebus per quas in raptu videbat', 'of species through which he saw in the rapture').
+st_sense(sensus(per_diversas_species), 'per diversas species', 'through diverse species').
+st_sense(sensus(per_unam_speciem),     'per unam speciem', 'through one species').
+st_sense(sensus(cognitio_naturalis_angeli), 'quantum ad cognitionem naturalem per species inditas',
+                                   'as to natural knowledge through infused species').
+st_sense(sensus(res_visae_in_deo),     'secundum quod vident res in Deo', 'as they see things in God').
+st_sense(sensus(supernaturaliter_non_utens_sensibus), 'supernaturaliter, non sensibus carnis utens',
+                                   'supernaturally, not using the senses of the flesh').
+st_sense(sensus(secundum_communem_ordinem), 'secundum communem ordinem', 'according to the common order').
+st_sense(sensus(per_participationem_luminis), 'per participationem divini luminis',
+                                   'by participation of the divine light').
+st_sense(sensus(videndo_essentiam),    'videndo ipsam Dei essentiam', 'by seeing the essence of God itself').
+st_sense(sensus(per_praesentiam_essentiam_potentiam), 'per praesentiam, essentiam et potentiam',
+                                   'by presence, essence and power').
+st_sense(sensus(ut_intelligibile_in_intellectu), 'sicut intelligibile in intellectu',
+                                   'as the intelligible in the intellect').
+st_sense(sensus(ut_sciatur_quid_est),  'ut sciatur de ea quid est', 'so as to know what it is').
+st_sense(sensus(ut_sciatur_an_est),    'ut sciatur an est', 'so as to know that it is').
+st_sense(sensus(phantasma_sui),        'phantasma ipsius Dei', 'a phantasm of God Himself').
+st_sense(sensus(phantasma_effectus),   'phantasma effectus eius', 'a phantasm of His effects').
+st_sense(sensus(cognitio_per_gratiam), 'cognitio per essentiam, quae est per gratiam',
+                                   'knowledge by essence, which is by grace').
+st_sense(sensus(cognitio_per_rationem_naturalem), 'cognitio per rationem naturalem', 'knowledge by natural reason').
+st_sense(sensus(quantum_ad_quid_est),  'quantum ad cognitionem quid est', 'as to knowing what He is').
+st_sense(sensus(quantum_ad_effectus_et_revelata), 'quantum ad effectus demonstratos et revelata',
+                                   'as to the effects shown and what is revealed').
+st_sense(sensus(lumine_aequali),       'lumine intelligibili aequali', 'with an equal intelligible light').
+st_sense(sensus(lumine_fortiore),      'lumine intelligibili fortiore', 'with a stronger intelligible light').
+st_sense(sensus(cognitio_ut_scientia), 'cognitio quae est in scientia per visionem',
+                                   'the knowledge of science, by vision').
+st_sense(sensus(cognitio_ut_determinatio), 'cognitio ut determinatio intellectus ad aliquod cognoscibile',
+                                   'knowledge as the determination of the intellect to something knowable').
+
+st_adjective(self_luminous,
+          la('per se lucidus', 'per se lucida', 'per se lucidum'),
+          'lucid of itself', 'thing lucid of itself').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).

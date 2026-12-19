@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(ten_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 10).
+test(twenty_five_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 25).
 
-test(forty_four_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 44).
+test(one_hundred_forty_nine_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 149).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -44,12 +44,23 @@ test(article_pieces, [forall(article(A, _, _, NObj)), nondet]) :-
     text(st(i, Q, N, respondeo), en, _),
     (   text(st(i, Q, N, ad(all)), la, _)
     ->  true
-    ;   forall(between(1, NObj, K), text(st(i, Q, N, ad(K)), la, _))
+    ;   forall(between(1, NObj, K), answered(st(i, Q, N), K))
     ).
+
+%   One reply may answer two objections: "Et similiter dicendum ad
+%   secundum et tertium" (I q.13 a.10 ad 2).
+answered(st(i, Q, N), K) :-
+    text(st(i, Q, N, ad(K)), la, _), !.
+answered(st(i, Q, N), K) :-
+    K > 1, J is K - 1,
+    text(st(i, Q, N, ad(J)), la, T),
+    sub_string(T, _, _, _, " et ").
+
 
 test(latin_titles_from_the_prologue, [nondet]) :-
     label(st(i, 2, 1), la, 'Utrum Deum esse sit per se notum'),
-    label(st(i, 3, 7), la, 'Utrum sit quocumque modo compositus, vel totaliter simplex').
+    label(st(i, 3, 7), la, 'Utrum sit quocumque modo compositus, vel totaliter simplex'),
+    label(st(i, 12, 13), la, 'Utrum, supra cognitionem naturalis rationis, sit in praesenti vita aliqua cognitio Dei per gratiam').
 
 test(english_is_the_dominican_fathers) :-
     forall(( text(T, en, _), T = st(_, _, _, _) ),
@@ -66,6 +77,13 @@ test(latin_not_shifted, [nondet]) :-
     text(st(i, 10, 1, obj(6)), la, L6),
     L5 \== L6.
 
+%   I q.19 a.8: isidore.co puts "I answer that" one row before its Latin;
+%   the respondeo is one piece.
+test(respondeo_not_split, [nondet]) :-
+    text(st(i, 19, 8, respondeo), en, E),
+    sub_string(E, 0, _, _, "The divine will imposes necessity on some things"),
+    sub_string(E, _, _, _, "This does not seem to be a sufficient explanation").
+
 :- end_tests(summa_texts).
 
 :- begin_tests(disputation).
@@ -73,8 +91,8 @@ test(latin_not_shifted, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 44).
+test(all_fifty_seven_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 57).
 
 %   Each question from q.4 on rests on the one before it.
 test(eternity_rests_on_immutability, [nondet]) :-
@@ -82,6 +100,13 @@ test(eternity_rests_on_immutability, [nondet]) :-
     rests_on(st(i, 9, 1), st(i, 7, 1)),
     rests_on(st(i, 7, 1), st(i, 4, 1)),
     rests_on(st(i, 4, 1), st(i, 2, 3)).
+
+%   I q.12: the vision of God rests on what was shown before.
+test(vision_rests_on_what_went_before, [nondet]) :-
+    rests_on(st(i, 12, 8), st(i, 12, 7)),
+    rests_on(st(i, 12, 4), st(i, 12, 1)),
+    rests_on(st(i, 12, 1), st(i, 3, 1)),
+    rests_on(st(i, 12, 3), st(i, 3, 1)).
 
 test(every_argument_proved, [forall(ratio(A, Piece, _, _))]) :-
     once(prove_ratio(A, Piece, _)).
@@ -219,5 +244,21 @@ test(immutable, [nondet]) :-
 test(one, [nondet]) :-
     conclusio(st(i, 11, 3), prop(a, god, one)),
     divine_attribute(god, unique, _).
+
+%   I q.12 a.12: by natural reason God is known from His effects, not in
+%   His essence; the metaphysics says the same of "God exists".
+test(known_by_natural_reason_from_effects, [nondet]) :-
+    conclusio(st(i, 12, 12), prop(a, god, knowable_by_natural_reason)),
+    conclusio(st(i, 12, 12), prop(e, quidditas_dei, knowable_by_natural_reason)),
+    how_known(god_exists, a_posteriori),
+    \+ how_known(god_exists, immediate_intuition),
+    \+ how_known(god_exists, a_priori).
+
+%   I q.12 aa.4-5: no created intellect sees God by its natural powers;
+%   He is seen under the light of glory.
+test(light_of_glory, [nondet]) :-
+    conclusio(st(i, 12, 4), prop(e, created_intellect, seeing_gods_essence_by_natural_powers)),
+    conclusio(st(i, 12, 5), prop(a, god, seen_under_a_created_light)),
+    conclusio(st(i, 12, 7), prop(e, created_intellect, comprehending_god)).
 
 :- end_tests(summa_and_metaphysics).
