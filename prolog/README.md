@@ -223,10 +223,11 @@ The Prima Pars from q.2 to q.26, the treatise *De Deo uno*: whether God is, how 
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-12** (57 articles: the existence of God, His
+- **Arguments, I qq.2-13** (69 articles: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
-  q.5 and q.11 aa.1-2, and how God is known by us, q.12): every
+  q.5 and q.11 aa.1-2, how God is known by us, q.12, and the names of
+  God, q.13): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -368,6 +369,13 @@ immutable and one.
   not a counterexample).  "Deus videtur sub lumine creato" (a.5) states
   the light of glory; the replies of aa.1-13 are mostly *distinguo*,
   since St Thomas grants each authority in one sense.
+- In q.13 the names "Deus", "Qui est" and "bonum" are singular terms
+  (`nomen_deus`, ...), like the dictum `deum_esse`.  The sed contra of
+  aa.5 and 10 concludes "aequivoce"; St Thomas answers that it proves
+  only "non univoce" (a.5 ad 4, a.10 ad 4), so that is what the sed
+  contra is encoded to prove.  `univocal`, `equivocal` and `analogous`
+  are the Logic's own division of terms.  a.7 agrees with Thesis VI:
+  God's relation to creatures is of reason, theirs to Him real.
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not
@@ -385,6 +393,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: the arguments of I qq.13-26 (their texts are in), and
+From the Summa: the arguments of I qq.14-26 (their texts are in), and
 everything after I q.26 (later questions need more Corpus Thomisticum
 files: `sth1028.html` begins the Trinity).

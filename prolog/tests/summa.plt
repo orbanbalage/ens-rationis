@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_fifty_seven_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 57).
+test(all_sixty_nine_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 69).
 
 %   Each question from q.4 on rests on the one before it.
 test(eternity_rests_on_immutability, [nondet]) :-
@@ -260,5 +260,20 @@ test(light_of_glory, [nondet]) :-
     conclusio(st(i, 12, 4), prop(e, created_intellect, seeing_gods_essence_by_natural_powers)),
     conclusio(st(i, 12, 5), prop(a, god, seen_under_a_created_light)),
     conclusio(st(i, 12, 7), prop(e, created_intellect, comprehending_god)).
+
+%   I q.13 a.5: names of God and creatures are neither univocal nor
+%   purely equivocal, but analogous; Thesis IV says the same of being.
+test(names_analogous_as_being_is, [nondet]) :-
+    conclusio(st(i, 13, 5), prop(e, name_said_of_god_and_creatures, univocal)),
+    conclusio(st(i, 13, 5), prop(e, name_said_of_god_and_creatures, equivocal)),
+    conclusio(st(i, 13, 5), prop(a, name_said_of_god_and_creatures, analogous)),
+    predication_of_being(god, angel, analogical).
+
+%   I q.13 a.7: God's relation to creatures is of reason only, theirs to
+%   Him real, as Thesis VI has it.
+test(relation_to_creatures_of_reason, [nondet]) :-
+    conclusio(st(i, 13, 7), prop(e, god, really_related_to_creatures)),
+    relation_kind(god_to_creature, of_reason),
+    relation_kind(creature_to_god, real).
 
 :- end_tests(summa_and_metaphysics).
