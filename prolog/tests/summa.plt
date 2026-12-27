@@ -132,6 +132,27 @@ restore_reply :-
 
 :- dynamic saved_reply/1.
 
+%   I q.13 aa.5, 10: the sed contra says "aequivoce" and proves only
+%   "non univoce"; the stated conclusion is kept apart and shown.
+test(stated_conclusion_kept_apart, [nondet]) :-
+    conclusio_dicta(st(i, 13, 5), sed_contra, prop(a, name_said_of_god_and_creatures, equivocal), ad(4)),
+    ratio(st(i, 13, 5), sed_contra, _, prop(e, name_said_of_god_and_creatures, univocal)),
+    conclusio_dicta(st(i, 13, 10), sed_contra, _, ad(4)),
+    show_article(st(i, 13, 5), en, Lines),
+    member(L, Lines), sub_string(L, _, _, _, "It concludes"), !.
+
+%   A stated conclusion that its premisses do prove, or that St Thomas
+%   does not deny, or with no reply to answer it, is caught.
+test(wrong_stated_conclusion_is_caught,
+     [setup(assertz(user:conclusio_dicta(st(i, 13, 5), sed_contra,
+                                         prop(e, name_said_of_god_and_creatures, univocal), ad(9)))),
+      cleanup(retract(user:conclusio_dicta(st(i, 13, 5), sed_contra,
+                                           prop(e, name_said_of_god_and_creatures, univocal), ad(9))))]) :-
+    check_article(st(i, 13, 5), Ps),
+    memberchk(dicta_follows(sed_contra), Ps),
+    memberchk(dicta_not_denied(sed_contra), Ps),
+    memberchk(dicta_no_reply(sed_contra, ad(9)), Ps).
+
 %   An objection that does not conclude against the answer is caught.
 test(wrong_objection_is_caught, [setup(swap_obj), cleanup(restore_obj)]) :-
     check_article(st(i, 3, 1), Ps),

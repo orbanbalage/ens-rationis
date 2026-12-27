@@ -16,7 +16,7 @@
 
 :- encoding(utf8).
 
-:- discontiguous conclusio/2, ratio/4, solutio/3, st_cite/3.
+:- discontiguous conclusio/2, ratio/4, solutio/3, conclusio_dicta/4, st_cite/3.
 
 %   ================================================================
 %   a.1  Utrum aliquod nomen Deo conveniat.
@@ -275,7 +275,9 @@ ratio(st(i, 13, 5), obj(3),
         homogeneum_univoce - if(prop(a, god, homogeneous_with_creatures), prop(i, name_said_of_god_and_creatures, univocal)) ],
       prop(i, name_said_of_god_and_creatures, univocal)).
 %   The sed contra concludes "equivocally"; ad 4: it proves only "not
-%   univocally", and that is what is encoded.
+%   univocally".  The ratio states what it proves, conclusio_dicta what
+%   it says.
+conclusio_dicta(st(i, 13, 5), sed_contra, prop(a, name_said_of_god_and_creatures, equivocal), ad(4)).
 ratio(st(i, 13, 5), sed_contra,
       [ non_eadem_ratione - prop(a, name_said_of_god_and_creatures, said_not_according_to_the_same_idea),
         univocorum_eadem_ratio - prop(e, said_not_according_to_the_same_idea, univocal) ],
@@ -630,6 +632,7 @@ st_cite(dii_per_participationem, 'hoc nomen Deus communicabile est per similitud
 
 conclusio(st(i, 13, 10), prop(a, nomen_deus, analogous)).
 conclusio(st(i, 13, 10), prop(e, nomen_deus, univocal)).
+conclusio(st(i, 13, 10), prop(e, nomen_deus, equivocal)).
 
 ratio(st(i, 13, 10), obj(1),
       [ aequivocatio_impedit - prop(a, used_in_a_true_contradiction, univocal),
@@ -645,7 +648,8 @@ ratio(st(i, 13, 10), obj(3),
       prop(a, nomen_deus, univocal)).
 %   The sed contra concludes "equivocally"; ad 4: "animal" of the real
 %   and the painted animal is not purely equivocal, but analogical.  So
-%   it is encoded as "not univocally".
+%   it proves only "not univocally".
+conclusio_dicta(st(i, 13, 10), sed_contra, prop(a, nomen_deus, equivocal), ad(4)).
 ratio(st(i, 13, 10), sed_contra,
       [ animal_pictum - prop(e, nomen_deus, univocal) ],
       prop(e, nomen_deus, univocal)).
@@ -662,6 +666,10 @@ ratio(st(i, 13, 10), respondeo(2),
       [ deus_verus_in_definitione - prop(a, nomen_deus, having_one_sense_in_the_definition_of_the_others),
         univocorum_omnino_eadem - prop(e, having_one_sense_in_the_definition_of_the_others, univocal) ],
       prop(e, nomen_deus, univocal)).
+ratio(st(i, 13, 10), respondeo(3),
+      [ deus_verus_in_definitione - prop(a, nomen_deus, having_one_sense_in_the_definition_of_the_others),
+        aequivocorum_omnino_diversa - prop(e, having_one_sense_in_the_definition_of_the_others, equivocal) ],
+      prop(e, nomen_deus, equivocal)).
 
 %   Ad 1: the multiplicity of a name is by its signification, not its
 %   predication; Catholic and pagan both use "Deus" to signify the true
@@ -689,6 +697,8 @@ st_cite(deus_verus_in_definitione, 'hoc nomen Deus, prout sumitur pro Deo vero, 
         'this name "God", taken for the true God, is included in its meaning as said of God by participation or in opinion').
 st_cite(ratio_analogicorum, 'in analogicis oportet quod nomen secundum unam significationem acceptum ponatur in definitione eiusdem nominis secundum alias significationes accepti',
         'in analogical terms the name taken in one signification must be placed in the definition of the same name taken in its other significations').
+st_cite(aequivocorum_omnino_diversa, 'aequivocorum est omnino ratio diversa; in analogicis vero non',
+        'in equivocals the idea is absolutely diverse; not so in analogicals').
 st_cite(univocorum_omnino_eadem, 'univocorum est omnino eadem ratio; in analogicis vero non', 'in univocals the idea is altogether the same; not so in analogicals').
 
 %   ================================================================

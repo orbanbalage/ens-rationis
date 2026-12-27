@@ -372,8 +372,12 @@ immutable and one.
 - In q.13 the names "Deus", "Qui est" and "bonum" are singular terms
   (`nomen_deus`, ...), like the dictum `deum_esse`.  The sed contra of
   aa.5 and 10 concludes "aequivoce"; St Thomas answers that it proves
-  only "non univoce" (a.5 ad 4, a.10 ad 4), so that is what the sed
-  contra is encoded to prove.  `univocal`, `equivocal` and `analogous`
+  only "non univoce" (a.5 ad 4, a.10 ad 4).  The ratio states what the
+  premisses prove; `conclusio_dicta/4` keeps the stated conclusion and
+  the reply that answers it.  The check requires that the stated
+  conclusion does not follow, that St Thomas holds its opposite, and
+  that the reply exists, and the rendering prints both ("Concludit:
+  ...; sed probat tantum quod supra (ad 4)").  `univocal`, `equivocal` and `analogous`
   are the Logic's own division of terms.  a.7 agrees with Thesis VI:
   God's relation to creatures is of reason, theirs to Him real.
 - Latin article titles are St Thomas's own list in each question's

@@ -44,6 +44,11 @@
       solutio(Article, N, How)     how the reply meets objection N:
                                    nego(PremId) or
                                    distinguo(PremId, Concedo, Nego).
+      conclusio_dicta(Article, Piece, Stated, ad(N))
+                                   the conclusion an argument states
+                                   when its premisses prove less, as
+                                   reply N says; the ratio's own
+                                   conclusion is what they prove.
       citation(Id, Lang, Text)     how a premiss Id is cited in a
                                    rendered proof.
 
@@ -61,6 +66,7 @@
     conclusio/2,
     ratio/4,
     solutio/3,
+    conclusio_dicta/4,
     citation/3,
     concept/2,
     about/2,
@@ -78,6 +84,7 @@
     conclusio/2,
     ratio/4,
     solutio/3,
+    conclusio_dicta/4,
     citation/3,
     concept/2,
     about/2,
@@ -95,6 +102,7 @@
     conclusio/2,
     ratio/4,
     solutio/3,
+    conclusio_dicta/4,
     citation/3,
     concept/2,
     about/2,
