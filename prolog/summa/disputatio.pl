@@ -24,7 +24,13 @@
          by what he holds.  A hypothetical premiss is denied by an
          argument of the reply;
       6. a premiss marked supra(Art) is a conclusio of an earlier
-         article, so the order of the Summa is an order of proof.
+         article, so the order of the Summa is an order of proof;
+      7. where an argument says more than its premisses prove, and St
+         Thomas's reply says so, conclusio_dicta(Art, Piece, Stated, Ad) gives
+         the conclusion as stated (I q.13 a.5 sed contra: "aequivoce"),
+         answered in reply Ad: it must not follow from the premisses, St
+         Thomas must hold its opposite, and the ratio states what does
+         follow ("non univoce").
 
     Since every objection is valid in form, 4 and 5 are what the method
     claims: the error is in a premiss, and the reply finds it.
@@ -152,6 +158,17 @@ problem(A, infra_not_later(Piece, Later)) :-
     user:ratio(A, Piece, Prems, _),
     member(infra(Later)-_, Prems),
     \+ earlier(A, Later).
+problem(A, dicta_follows(Piece)) :-
+    user:conclusio_dicta(A, Piece, Stated, _),
+    user:ratio(A, Piece, Prems, _),
+    argue(Prems, Stated, _).
+problem(A, dicta_not_denied(Piece)) :-
+    user:conclusio_dicta(A, Piece, Stated, _),
+    established_closure(A, Props),
+    \+ ( opposite(Stated, X), member(Y, Props), Y =@= X ).
+problem(A, dicta_no_reply(Piece, Ad)) :-
+    user:conclusio_dicta(A, Piece, _, Ad),
+    \+ ( A = st(P, Q, N), user:text(st(P, Q, N, Ad), la, _) ).
 problem(A, no_text(Piece)) :-
     user:ratio(A, Piece, _, _),
     \+ ( piece_text(A, Piece, T), user:text(T, la, _), user:text(T, en, _) ).
@@ -260,8 +277,20 @@ piece_lines(A, Piece, Lang, [H|Ls]) :-
     ),
     (   Piece = ad(N), user:solutio(A, N, How)
     ->  solutio_line(A, N, How, Lang, SL), append([SL], Ls1, Ls)
+    ;   user:conclusio_dicta(A, Piece, Stated, Ad)
+    ->  dicta_line(Stated, Ad, Lang, DL), append(Ls1, [DL], Ls)
     ;   Ls = Ls1
     ).
+
+dicta_line(Stated, ad(N), Lang, Line) :-
+    render(Stated, Lang, S0),
+    (   sub_string(S0, B, 1, 0, ".") -> sub_string(S0, 0, B, _, S1) ; S1 = S0 ),
+    dicta_words(Lang, N, Line, S1).
+
+dicta_words(la, N, Line, S) :-
+    format(string(Line), "  Concludit: \"~s\"; sed probat tantum quod supra (ad ~w).", [S, N]).
+dicta_words(en, N, Line, S) :-
+    format(string(Line), "  It concludes: \"~s\"; but it proves only the above (reply ~w).", [S, N]).
 
 solutio_line(A, N, nego(T), Lang, Line) :-
     premiss_string(A, N, T, Lang, S),

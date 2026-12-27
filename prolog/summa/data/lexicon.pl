@@ -1304,6 +1304,297 @@ st_adjective(self_luminous,
           la('per se lucidus', 'per se lucida', 'per se lucidum'),
           'lucid of itself', 'thing lucid of itself').
 
+%   ---------------------------------------------------------------- I q.13
+
+lex(univocal, la, adj(univocus, univoca, univocum)).
+lex(univocal, en, adj('said univocally')).
+lex(univocal, en, noun('univocal term', a)).
+lex(equivocal, la, adj(aequivocus, aequivoca, aequivocum)).
+lex(equivocal, en, adj('said purely equivocally')).
+lex(equivocal, en, noun('equivocal term', an)).
+lex(analogous, la, adj(analogus, analoga, analogum)).
+lex(analogous, en, adj('said analogically')).
+lex(analogous, en, noun('analogous term', an)).
+
+st_noun(name_said_of_god, 'nomen de Deo dictum', n, 'name said of God', a).
+st_noun(pure_perfection_name, 'nomen perfectionem absolute significans', n,
+     'name signifying a perfection absolutely', a).
+st_noun(absolute_affirmative_name, 'nomen absolute et affirmative de Deo dictum', n,
+     'name said of God absolutely and affirmatively', a).
+st_noun(name_said_of_god_and_creatures, 'nomen de Deo et creaturis dictum', n,
+     'name said of God and of creatures', a).
+st_noun(idea_of_a_divine_name, 'ratio nominis divini', f, 'idea signified by a divine name', an).
+st_noun(relative_name_to_creatures, 'nomen relationem ad creaturam importans', n,
+     'name implying relation to creatures', a).
+st_noun(affirmative_proposition_about_god, 'propositio affirmativa de Deo formata', f,
+     'affirmative proposition formed about God', an).
+st_name(nomen_deus, 'hoc nomen Deus', 'the name "God"').
+st_name(nomen_qui_est, 'hoc nomen Qui est', 'the name "He Who Is"').
+st_name(nomen_bonum, 'hoc nomen bonum', 'the name "good"').
+
+st_adjective(nameable_by_us,
+          la('a nobis nominabilis', 'a nobis nominabilis', 'a nobis nominabile'),
+          'nameable by us', 'thing nameable by us').
+st_adjective(signified_in_abstract_or_concrete,
+          la('in abstracto vel in concreto significatus', 'in abstracto vel in concreto significata',
+             'in abstracto vel in concreto significatum'),
+          'signified in the abstract or in the concrete', 'thing signified in the abstract or in the concrete').
+st_adjective(signified_with_quality_time_or_demonstration,
+          la('cum qualitate, tempore vel demonstratione significatus',
+             'cum qualitate, tempore vel demonstratione significata',
+             'cum qualitate, tempore vel demonstratione significatum'),
+          'signified with quality, time or demonstration', 'thing signified with quality, time or demonstration').
+st_adjective(signifying_the_divine_substance,
+          la('substantiam divinam significans', 'substantiam divinam significans', 'substantiam divinam significans'),
+          'signifying the divine substance', 'thing signifying the divine substance').
+st_adjective(signifying_god_as_creatures_represent_him,
+          la('Deum significans secundum quod creaturae eum repraesentant',
+             'Deum significans secundum quod creaturae eum repraesentant',
+             'Deum significans secundum quod creaturae eum repraesentant'),
+          'signifying God as creatures represent Him', 'thing signifying God as creatures represent Him').
+st_adjective(signifying_a_procession_of_god,
+          la('processum Dei significans', 'processum Dei significans', 'processum Dei significans'),
+          'signifying a procession of God', 'thing signifying a procession of God').
+st_adjective(said_properly_of_god,
+          la('de Deo proprie dictus', 'de Deo proprie dicta', 'de Deo proprie dictum'),
+          'said of God properly', 'thing said of God properly').
+st_adjective(taken_from_creatures,
+          la('a creaturis acceptus', 'a creaturis accepta', 'a creaturis acceptum'),
+          'taken from creatures', 'thing taken from creatures').
+st_adjective(said_metaphorically_of_god,
+          la('de Deo metaphorice dictus', 'de Deo metaphorice dicta', 'de Deo metaphorice dictum'),
+          'said of God metaphorically', 'thing said of God metaphorically').
+st_adjective(more_truly_denied_than_affirmed,
+          la('a Deo verius remotus quam de eo praedicatus', 'a Deo verius remota quam de eo praedicata',
+             'a Deo verius remotum quam de eo praedicatum'),
+          'more truly denied of God than affirmed', 'thing more truly denied of God than affirmed').
+st_adjective(implying_bodily_conditions,
+          la('conditiones corporales implicans', 'conditiones corporales implicans', 'conditiones corporales implicans'),
+          'implying bodily conditions', 'thing implying bodily conditions').
+st_adjective(synonymous,
+          la(synonymus, synonyma, synonymum), 'synonymous', 'synonymous name').
+st_adjective(signifying_one_thing_under_diverse_ideas,
+          la('unam rem secundum rationes diversas significans', 'unam rem secundum rationes diversas significans',
+             'unam rem secundum rationes diversas significans'),
+          'signifying one thing under diverse ideas', 'thing signifying one thing under diverse ideas').
+st_adjective(signifying_altogether_the_same,
+          la('omnino idem significans', 'omnino idem significans', 'omnino idem significans'),
+          'signifying altogether the same', 'thing signifying altogether the same').
+st_adjective(answered_by_something_in_the_thing,
+          la('cui aliquid in re respondet', 'cui aliquid in re respondet', 'cui aliquid in re respondet'),
+          'answered by something in the thing', 'thing answered by something in the thing').
+st_adjective(vain,
+          la('vanus', 'vana', 'vanum'), 'vain', 'vain thing').
+st_adjective(one_in_reality_and_many_in_idea,
+          la('unus re et plures ratione', 'una re et plures ratione', 'unum re et plura ratione'),
+          'one in reality and many in idea', 'thing one in reality and many in idea').
+st_adjective(said_not_according_to_the_same_idea,
+          la('non secundum eandem rationem dictus', 'non secundum eandem rationem dicta',
+             'non secundum eandem rationem dictum'),
+          'said not according to the same idea', 'thing said not according to the same idea').
+st_adjective(used_to_demonstrate_god_from_creatures,
+          la('ad aliquid de Deo ex creaturis demonstrandum adhibitus', 'ad aliquid de Deo ex creaturis demonstrandum adhibita',
+             'ad aliquid de Deo ex creaturis demonstrandum adhibitum'),
+          'used to demonstrate something of God from creatures',
+          'thing used to demonstrate something of God from creatures').
+st_adjective(said_by_order_to_god_as_cause,
+          la('secundum ordinem creaturae ad Deum ut ad principium et causam dictus',
+             'secundum ordinem creaturae ad Deum ut ad principium et causam dicta',
+             'secundum ordinem creaturae ad Deum ut ad principium et causam dictum'),
+          'said according to the relation of the creature to God as principle and cause',
+          'thing said according to the relation of the creature to God as principle and cause').
+st_adjective(univocal_agent,
+          la('agens univocum', 'agens univocum', 'agens univocum'), 'a univocal agent', 'univocal agent').
+st_adjective(universal_cause_of_the_whole_species,
+          la('causa universalis totius speciei', 'causa universalis totius speciei', 'causa universalis totius speciei'),
+          'the universal cause of the whole species', 'universal cause of the whole species').
+st_adjective(founded_on_a_likeness,
+          la('in aliqua similitudine fundatus', 'in aliqua similitudine fundata', 'in aliqua similitudine fundatum'),
+          'founded on some likeness', 'thing founded on some likeness').
+st_adjective(homogeneous_with_creatures,
+          la('creaturis homogeneus', 'creaturis homogenea', 'creaturis homogeneum'),
+          'homogeneous with creatures', 'thing homogeneous with creatures').
+st_adjective(said_first_of_god,
+          la('per prius de Deo dictus', 'per prius de Deo dicta', 'per prius de Deo dictum'),
+          'said primarily of God', 'thing said primarily of God').
+st_adjective(said_of_god_essentially,
+          la('de Deo essentialiter dictus', 'de Deo essentialiter dicta', 'de Deo essentialiter dictum'),
+          'said of God essentially', 'thing said of God essentially').
+st_adjective(imposed_first_on_creatures,
+          la('primo creaturis impositus', 'primo creaturis imposita', 'primo creaturis impositum'),
+          'first imposed on creatures', 'thing first imposed on creatures').
+st_adjective(said_of_god_as_cause,
+          la('de Deo sicut de causa dictus', 'de Deo sicut de causa dicta', 'de Deo sicut de causa dictum'),
+          'said of God as of the cause', 'thing said of God as of the cause').
+st_adjective(said_of_god_in_time,
+          la('de Deo ex tempore dictus', 'de Deo ex tempore dicta', 'de Deo ex tempore dictum'),
+          'said of God temporally', 'thing said of God temporally').
+st_adjective(said_of_god_from_eternity,
+          la('de Deo ab aeterno dictus', 'de Deo ab aeterno dicta', 'de Deo ab aeterno dictum'),
+          'said of God from eternity', 'thing said of God from eternity').
+st_adjective(following_the_change_of_the_creature,
+          la('mutationem creaturae consequens', 'mutationem creaturae consequens', 'mutationem creaturae consequens'),
+          'following upon the change of the creature', 'thing following upon the change of the creature').
+st_adjective(outside_the_order_of_creatures,
+          la('extra totum ordinem creaturae existens', 'extra totum ordinem creaturae existens',
+             'extra totum ordinem creaturae existens'),
+          'outside the whole order of creation', 'thing outside the whole order of creation').
+st_adjective(really_related_to_creatures,
+          la('realiter ad creaturas relatus', 'realiter ad creaturas relata', 'realiter ad creaturas relatum'),
+          'really related to creatures', 'thing really related to creatures').
+st_adjective(following_an_action_to_external_effects,
+          la('actionem ad exteriores effectus procedentem consequens',
+             'actionem ad exteriores effectus procedentem consequens',
+             'actionem ad exteriores effectus procedentem consequens'),
+          'following upon an action that proceeds to external effects',
+          'thing following upon an action that proceeds to external effects').
+st_adjective(really_lord,
+          la('realiter dominus', 'realiter domina', 'realiter dominum'), 'really Lord', 'thing that is really Lord').
+st_adjective(named_from_the_real_subjection_of_creatures,
+          la('a subiectione creaturae reali denominatus', 'a subiectione creaturae reali denominata',
+             'a subiectione creaturae reali denominatum'),
+          'named from the real subjection of the creature', 'thing named from the real subjection of the creature').
+st_adjective(simultaneous_by_nature,
+          la('simul natura cum suo correlativo', 'simul natura cum suo correlativo', 'simul natura cum suo correlativo'),
+          'simultaneous by nature with its correlative', 'thing simultaneous by nature with its correlative').
+st_adjective(including_its_correlative,
+          la('in sui intellectu correlativum claudens', 'in sui intellectu correlativum claudens',
+             'in sui intellectu correlativum claudens'),
+          'including its correlative in its meaning', 'thing including its correlative in its meaning').
+st_adjective(name_of_a_nature,
+          la('nomen naturae', 'nomen naturae', 'nomen naturae'), 'a name of nature', 'name of nature').
+st_adjective(imposed_from_providence_to_signify_the_nature,
+          la('a providentia impositus ad significandum naturam divinam',
+             'a providentia imposita ad significandum naturam divinam',
+             'a providentia impositum ad significandum naturam divinam'),
+          'imposed from providence to signify the divine nature',
+          'thing imposed from providence to signify the divine nature').
+st_adjective(signifying_an_operation,
+          la('operationem significans', 'operationem significans', 'operationem significans'),
+          'signifying an operation', 'thing signifying an operation').
+st_adjective(properly_communicable,
+          la('proprie communicabilis', 'proprie communicabilis', 'proprie communicabile'),
+          'properly communicable', 'thing properly communicable').
+st_adjective(communicable_by_likeness,
+          la('per similitudinem communicabilis', 'per similitudinem communicabilis', 'per similitudinem communicabile'),
+          'communicable by likeness', 'thing communicable by likeness').
+st_adjective(signifying_a_multipliable_nature,
+          la('naturam multiplicabilem significans', 'naturam multiplicabilem significans',
+             'naturam multiplicabilem significans'),
+          'signifying a nature that can be multiplied', 'thing signifying a nature that can be multiplied').
+st_adjective(signifying_a_communicable_nature,
+          la('naturam aliis communicabilem significans', 'naturam aliis communicabilem significans',
+             'naturam aliis communicabilem significans'),
+          'signifying a nature communicable to others', 'thing signifying a nature communicable to others').
+st_adjective(appellative_name,
+          la('nomen appellativum', 'nomen appellativum', 'nomen appellativum'), 'an appellative name', 'appellative name').
+st_adjective(imposed_from_an_operation,
+          la('ab operatione impositus', 'ab operatione imposita', 'ab operatione impositum'),
+          'imposed from an operation', 'thing imposed from an operation').
+st_adjective(having_one_sense_in_the_definition_of_the_others,
+          la('secundum unam significationem in definitione aliarum positus',
+             'secundum unam significationem in definitione aliarum posita',
+             'secundum unam significationem in definitione aliarum positum'),
+          'put in one signification in the definition of the others',
+          'thing put in one signification in the definition of the others').
+st_adjective(used_in_a_true_contradiction,
+          la('in contradictione affirmantis et negantis adhibitus', 'in contradictione affirmantis et negantis adhibita',
+             'in contradictione affirmantis et negantis adhibitum'),
+          'used in a contradiction of affirmer and denier', 'thing used in a contradiction of affirmer and denier').
+st_adjective(said_like_true_and_supposed_happiness,
+          la('sicut beatitudo vera et opinata dictus', 'sicut beatitudo vera et opinata dicta',
+             'sicut beatitudo vera et opinata dictum'),
+          'said as happiness is said of the true and the supposed',
+          'thing said as happiness is said of the true and the supposed').
+st_adjective(having_one_idea_for_catholic_and_pagan,
+          la('eandem rationem Catholico et Pagano habens', 'eandem rationem Catholico et Pagano habens',
+             'eandem rationem Catholico et Pagano habens'),
+          'having one idea for the Catholic and the pagan', 'thing having one idea for the Catholic and the pagan').
+st_adjective(most_proper_name_of_god,
+          la('maxime proprium nomen Dei', 'maxime proprium nomen Dei', 'maxime proprium nomen Dei'),
+          'the most proper name of God', 'most proper name of God').
+st_adjective(incommunicable_name,
+          la('nomen incommunicabile', 'nomen incommunicabile', 'nomen incommunicabile'),
+          'an incommunicable name', 'incommunicable name').
+st_adjective(implying_relation_to_creatures,
+          la('habitudinem ad creaturas importans', 'habitudinem ad creaturas importans', 'habitudinem ad creaturas importans'),
+          'implying relation to creatures', 'thing implying relation to creatures').
+st_adjective(signifying_esse_itself,
+          la('ipsum esse significans', 'ipsum esse significans', 'ipsum esse significans'),
+          'signifying being itself', 'thing signifying being itself').
+st_adjective(uniting_diverse_ideas_of_one_simple_thing,
+          la('diversas rationes unius rei simplicis componens', 'diversas rationes unius rei simplicis componens',
+             'diversas rationes unius rei simplicis componens'),
+          'joining diverse ideas of one simple thing', 'thing joining diverse ideas of one simple thing').
+st_adjective(able_to_be_a_subject,
+          la('subiectum esse potens', 'subiectum esse potens', 'subiectum esse potens'),
+          'able to be a subject', 'thing able to be a subject').
+st_adjective(simple_subsisting_form,
+          la('forma simplex', 'forma simplex', 'forma simplex'), 'a simple form', 'simple form').
+st_adjective(understanding_otherwise_than_the_thing_is,
+          la('rem aliter quam sit intelligens', 'rem aliter quam sit intelligens', 'rem aliter quam sit intelligens'),
+          'understanding a thing otherwise than it is', 'thing understanding a thing otherwise than it is').
+
+st_sense(sensus(nomen_exprimens_essentiam), 'nomen essentiam eius exprimens', 'a name expressing His essence').
+st_sense(sensus(nomen_ex_creaturis),   'nomen ex creaturis impositum', 'a name taken from creatures').
+st_sense(sensus(quantum_ad_modum_significandi), 'quantum ad modum significandi', 'as to the mode of signification').
+st_sense(sensus(quantum_ad_rem_significatam), 'quantum ad rem significatam', 'as to the thing signified').
+st_sense(sensus(ut_sunt_in_creaturis), 'ut sunt in creaturis', 'as they are in creatures').
+st_sense(sensus(ut_significant_in_deo), 'ut de Deo significant suppositum, aeternitatem, id quod intelligitur',
+                                   'as said of God they signify the supposit, eternity, what is understood').
+st_sense(sensus(significans_perfecte), 'perfecte significans quid est Deus', 'signifying perfectly what God is').
+st_sense(sensus(significans_imperfecte), 'imperfecte significans substantiam Dei', 'signifying the substance of God imperfectly').
+st_sense(sensus(a_quo_imponitur),      'id a quo imponitur nomen', 'that from which the name is imposed').
+st_sense(sensus(ad_quod_significandum_imponitur), 'id ad quod significandum nomen imponitur',
+                                   'that which the name is imposed to signify').
+st_sense(sensus(nomina_cum_modo_participandi), 'de nominibus quorum significato includitur modus participandi',
+                                   'of names whose meaning includes the mode of participation').
+st_sense(sensus(nomina_perfectionum_absolute), 'de nominibus perfectiones absolute significantibus',
+                                   'of names signifying perfections absolutely').
+st_sense(sensus(in_ipso_significato),  'in ipso significato nominis', 'in the very meaning of the name').
+st_sense(sensus(idem_secundum_rem),    'idem secundum rem', 'the same in reality').
+st_sense(sensus(idem_secundum_rationem), 'idem secundum rationem', 'the same in idea').
+st_sense(sensus(similitudo_perfecta),  'similitudo perfecta, secundum idem genus', 'a perfect likeness, in the same genus').
+st_sense(sensus(similitudo_imperfecta), 'similitudo imperfecta', 'an imperfect likeness').
+st_sense(sensus(quantum_ad_impositionem), 'quantum ad impositionem nominis', 'as to the imposition of the name').
+st_sense(sensus(de_nominibus_metaphoricis), 'de nominibus metaphorice dictis', 'of names said metaphorically').
+st_sense(sensus(de_aliis_nominibus),   'de aliis nominibus', 'of the other names').
+st_sense(sensus(solum_causaliter),     'si solum causaliter dicerentur', 'if they were said only causally').
+st_sense(sensus(essentialiter),        'cum essentialiter dicantur', 'since they are said essentially').
+st_sense(sensus(indirecte_praesupponendo), 'indirecte, inquantum substantiam praesupponunt',
+                                   'indirectly, as presupposing the substance').
+st_sense(sensus(directe),              'directe', 'directly').
+st_sense(sensus(secundum_rem_factus),  'factus secundum rem, per mutationem in ipso', 'made in reality, by a change in Himself').
+st_sense(sensus(secundum_rationem_tantum), 'secundum rationem tantum, nulla mutatione circa ipsum existente',
+                                   'in idea only, with no change in Him').
+st_sense(sensus(secundum_similitudinis_participationem), 'secundum similitudinis participationem',
+                                   'by participation of likeness').
+st_sense(sensus(proprie_communicata),  'proprie communicata', 'properly communicated').
+st_sense(sensus(secundum_modum_significandi_nostrum), 'secundum modum essendi quem habet in cognitione nostra',
+                                   'according to the mode of being it has in our knowledge').
+st_sense(sensus(secundum_rei_veritatem), 'secundum rei veritatem', 'in truth').
+st_sense(sensus(ad_significandum_perfectiones_absolute), 'de nominibus impositis ad significandum perfectiones absolute',
+                                   'of names imposed to signify the perfections absolutely').
+st_sense(sensus(ad_significandum_naturam_divinam), 'de nomine imposito ad significandum naturam divinam',
+                                   'of a name imposed to signify the divine nature').
+st_sense(sensus(eadem_significatione_in_contradictione), 'de nomine in eadem significatione ab utroque accepto',
+                                   'of a name taken by both in the same signification').
+st_sense(sensus(tribus_significationibus), 'de nomine secundum tres significationes accepto',
+                                   'of a name taken in its three significations').
+st_sense(sensus(secundum_diversitatem_praedicationis), 'secundum diversitatem praedicationis',
+                                   'according to diversity of predication').
+st_sense(sensus(secundum_diversam_significationem), 'secundum diversam significationem',
+                                   'according to diversity of signification').
+st_sense(sensus(quantum_ad_id_ad_quod_imponitur), 'quantum ad id ad quod significandum imponitur',
+                                   'as to what it is imposed to signify').
+st_sense(sensus(quantum_ad_id_a_quo_imponitur), 'quantum ad id a quo imponitur et modum significandi',
+                                   'as to that from which it is imposed, and its mode of signification').
+st_sense(sensus(inquantum_est_causa),  'inquantum Deus est causa', 'as God is cause').
+st_sense(sensus(secundum_quod_in_se_est), 'secundum quod in seipsa est', 'as it is in itself').
+st_sense(sensus(secundum_modum_apprehendendi), 'secundum modum apprehendendi nostrum', 'according to our mode of apprehending').
+st_sense(sensus(ex_parte_intellecti),  'aliter ex parte intellecti', '"otherwise" on the part of the thing understood').
+st_sense(sensus(ex_parte_intelligentis), 'aliter ex parte intelligentis', '"otherwise" on the part of the one who understands').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
