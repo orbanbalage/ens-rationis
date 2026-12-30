@@ -91,8 +91,15 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_twenty_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 120).
+test(all_one_hundred_twenty_four_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 124).
+
+%   q.21: distributive, not commutative, justice in God; mercy as to
+%   effect, not as to passion.
+test(justice_distributive_mercy_in_effect, [nondet]) :-
+    conclusio(st(i, 21, 1), prop(e, god, having_commutative_justice)),
+    conclusio(st(i, 21, 1), prop(a, god, having_distributive_justice)),
+    conclusio(st(i, 21, 3), prop(e, god, merciful_as_to_the_affection_of_passion)).
 
 %   q.20: love in God rests on will in God (q.19 a.1).
 test(love_rests_on_will, [nondet]) :-
