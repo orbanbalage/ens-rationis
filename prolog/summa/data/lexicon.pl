@@ -1595,6 +1595,152 @@ st_sense(sensus(secundum_modum_apprehendendi), 'secundum modum apprehendendi nos
 st_sense(sensus(ex_parte_intellecti),  'aliter ex parte intellecti', '"otherwise" on the part of the thing understood').
 st_sense(sensus(ex_parte_intelligentis), 'aliter ex parte intelligentis', '"otherwise" on the part of the one who understands').
 
+%   ---------------------------------------------------------------- I q.14
+
+st_noun(human_intellect, 'intellectus noster possibilis', m, 'our possible intellect', none).
+st_noun(created_essence, 'essentia creaturae', f, 'essence of a creature', an).
+st_noun(future_contingent, 'futurum contingens', n, 'future contingent thing', a).
+st_name(intelligere_dei, 'intelligere Dei', 'the understanding of God').
+st_name(scientia_dei, 'scientia Dei', 'the knowledge of God').
+st_adjective(having_knowledge_most_perfectly, la('perfectissime sciens', 'perfectissime sciens', 'perfectissime sciens'), 'having knowledge most perfectly', 'thing having knowledge most perfectly').
+st_adjective(having_a_habit, la('habitum habens', 'habitum habens', 'habitum habens'), 'having a habit', 'thing having a habit').
+st_adjective(having_caused_knowledge, la('cognitionem ab alio causatam habens', 'cognitionem ab alio causatam habens', 'cognitionem ab alio causatam habens'), 'having knowledge caused by another', 'thing having knowledge caused by another').
+st_adjective(having_universal_or_particular_knowledge, la('scientiam universalem vel particularem habens', 'scientiam universalem vel particularem habens', 'scientiam universalem vel particularem habens'), 'having universal or particular knowledge', 'thing having universal or particular knowledge').
+st_adjective(in_the_highest_degree_of_immateriality, la('in summo immaterialitatis existens', 'in summo immaterialitatis existens', 'in summo immaterialitatis existens'), 'in the highest degree of immateriality', 'thing in the highest degree of immateriality').
+st_adjective(understanding_himself, la('seipsum per seipsum intelligens', 'seipsum per seipsum intelligens', 'seipsum per seipsum intelligens'), 'understanding itself through itself', 'thing understanding itself through itself').
+st_adjective(returning_to_its_essence, la('ad essentiam suam rediens', 'ad essentiam suam rediens', 'ad essentiam suam rediens'), 'returning to its essence', 'thing returning to its essence').
+st_adjective(understanding_itself_through_another_species, la('se per speciem alterius intelligens', 'se per speciem alterius intelligens', 'se per speciem alterius intelligens'), 'understanding itself through the species of another', 'thing understanding itself through the species of another').
+st_adjective(comprehending_himself, la('seipsum comprehendens', 'seipsum comprehendens', 'seipsum comprehendens'), 'comprehending itself', 'thing comprehending itself').
+st_adjective(not_exceeding_his_own_intellect, la('intellectum suum non excedens', 'intellectum suum non excedens', 'intellectum suum non excedens'), 'not exceeding its own intellect', 'thing not exceeding its own intellect').
+st_adjective(knowing_things_other_than_himself, la('alia a se cognoscens', 'alia a se cognoscens', 'alia a se cognoscens'), 'knowing things other than itself', 'thing knowing things other than itself').
+st_adjective(knowing_his_power_perfectly, la('virtutem suam perfecte cognoscens', 'virtutem suam perfecte cognoscens', 'virtutem suam perfecte cognoscens'), 'knowing its power perfectly', 'thing knowing its power perfectly').
+st_adjective(seeing_what_is_outside_himself, la('id quod extra se est intuens', 'id quod extra se est intuens', 'id quod extra se est intuens'), 'seeing what is outside itself', 'thing seeing what is outside itself').
+st_adjective(knowing_things_with_proper_knowledge, la('res propria cognitione cognoscens', 'res propria cognitione cognoscens', 'res propria cognitione cognoscens'), 'knowing things with proper knowledge', 'thing knowing things with proper knowledge').
+st_adjective(knowing_how_his_essence_is_imitable, la('cognoscens quomodo essentia sua a singulis imitabilis est', 'cognoscens quomodo essentia sua a singulis imitabilis est', 'cognoscens quomodo essentia sua a singulis imitabilis est'), 'knowing how its essence is imitable by each thing', 'thing knowing how its essence is imitable by each thing').
+st_adjective(knowing_things_as_in_a_universal_cause, la('res sicut in causa universali cognoscens', 'res sicut in causa universali cognoscens', 'res sicut in causa universali cognoscens'), 'knowing things as in a universal cause', 'thing knowing things as in a universal cause').
+st_adjective(leading_to_knowledge_of_gods_essence, la('in cognitionem essentiae divinae ducens', 'in cognitionem essentiae divinae ducens', 'in cognitionem essentiae divinae ducens'), 'leading to the knowledge of the divine essence', 'thing leading to the knowledge of the divine essence').
+st_adjective(leading_to_knowledge_of_created_essences, la('in cognitionem essentiae creaturae ducens', 'in cognitionem essentiae creaturae ducens', 'in cognitionem essentiae creaturae ducens'), 'leading to the knowledge of the essence of the creature', 'thing leading to the knowledge of the essence of the creature').
+st_adjective(seeing_effects_in_the_cause, la('effectus in ipsa causa videns', 'effectus in ipsa causa videns', 'effectus in ipsa causa videns'), 'seeing the effects in the cause itself', 'thing seeing the effects in the cause itself').
+st_adjective(understanding_many_in_act, la('multa actu intelligens', 'multa actu intelligens', 'multa actu intelligens'), 'understanding many things in act', 'thing understanding many things in act').
+st_adjective(knowing_effects_through_the_cause, la('effectus per causam cognoscens', 'effectus per causam cognoscens', 'effectus per causam cognoscens'), 'knowing effects through their cause', 'thing knowing effects through their cause').
+st_adjective(knowing_things_that_are_not, la('ea quae non sunt sciens', 'ea quae non sunt sciens', 'ea quae non sunt sciens'), 'knowing the things that are not', 'thing knowing the things that are not').
+st_adjective(knowing_all_that_is_in_any_way, la('omnia quae sunt quocumque modo sciens', 'omnia quae sunt quocumque modo sciens', 'omnia quae sunt quocumque modo sciens'), 'knowing all that is in any way whatever', 'thing knowing all that is in any way whatever').
+st_adjective(knowing_what_is_not_true, la('id quod non est verum sciens', 'id quod non est verum sciens', 'id quod non est verum sciens'), 'knowing what is not true', 'thing knowing what is not true').
+st_adjective(knowing_evil, la('mala cognoscens', 'mala cognoscens', 'mala cognoscens'), 'knowing evil things', 'thing knowing evil things').
+st_adjective(knowing_goods_perfectly, la('bona perfecte cognoscens', 'bona perfecte cognoscens', 'bona perfecte cognoscens'), 'knowing good things perfectly', 'thing knowing good things perfectly').
+st_adjective(knowing_privation, la('privationem cognoscens', 'privationem cognoscens', 'privationem cognoscens'), 'knowing privation', 'thing knowing privation').
+st_adjective(knowing_imperfectly, la('imperfecte cognoscens', 'imperfecte cognoscens', 'imperfecte cognoscens'), 'knowing imperfectly', 'thing knowing imperfectly').
+st_adjective(knowing_singulars, la('singularia cognoscens', 'singularia cognoscens', 'singularia cognoscens'), 'knowing singulars', 'thing knowing singulars').
+st_adjective(receiving_species_not_abstracted_from_matter, la('species a materialibus conditionibus non abstractas recipiens', 'species a materialibus conditionibus non abstractas recipiens', 'species a materialibus conditionibus non abstractas recipiens'), 'receiving species not abstracted from material conditions', 'thing receiving species not abstracted from material conditions').
+st_adjective(knowing_infinite_things, la('infinita sciens', 'infinita sciens', 'infinita sciens'), 'knowing infinite things', 'thing knowing infinite things').
+st_adjective(finiting_the_infinite, la('infinitum finiens', 'infinitum finiens', 'infinitum finiens'), 'bounding the infinite', 'thing bounding the infinite').
+st_adjective(traversing_the_infinite, la('infinitum pertransiens', 'infinitum pertransiens', 'infinitum pertransiens'), 'passing through the infinite', 'thing passing through the infinite').
+st_adjective(measuring_the_infinite, la('infinitum mensurans', 'infinitum mensurans', 'infinitum mensurans'), 'measuring the infinite', 'thing measuring the infinite').
+st_adjective(knowing_enuntiables, la('enuntiabilia cognoscens', 'enuntiabilia cognoscens', 'enuntiabilia cognoscens'), 'knowing enunciable things', 'thing knowing enunciable things').
+st_adjective(knowing_all_in_the_power_of_creatures, la('quidquid est in potentia sua vel creaturae sciens', 'quidquid est in potentia sua vel creaturae sciens', 'quidquid est in potentia sua vel creaturae sciens'), 'knowing whatever is in its own power or the creature''s', 'thing knowing whatever is in its own power or the creature''s').
+st_adjective(knowing_by_composition, la('componendo et dividendo cognoscens', 'componendo et dividendo cognoscens', 'componendo et dividendo cognoscens'), 'knowing by composition and division', 'thing knowing by composition and division').
+st_adjective(ceasing_to_know_what_it_knew, la('aliquid quod scivit nesciens', 'aliquid quod scivit nesciens', 'aliquid quod scivit nesciens'), 'not knowing something it knew', 'thing not knowing something it knew').
+st_adjective(having_speculative_knowledge, la('scientiam speculativam habens', 'scientiam speculativam habens', 'scientiam speculativam habens'), 'having speculative knowledge', 'thing having speculative knowledge').
+st_adjective(having_practical_knowledge, la('scientiam practicam habens', 'scientiam practicam habens', 'scientiam practicam habens'), 'having practical knowledge', 'thing having practical knowledge').
+st_adjective(knowing_what_is_not_operable_by_him, la('id quod a se operabile non est cognoscens', 'id quod a se operabile non est cognoscens', 'id quod a se operabile non est cognoscens'), 'knowing what is not operable by it', 'thing knowing what is not operable by it').
+st_adjective(knowing_operables_as_operable, la('operabilia inquantum operabilia sunt sciens', 'operabilia inquantum operabilia sunt sciens', 'operabilia inquantum operabilia sunt sciens'), 'knowing things that can be made as they can be made', 'thing knowing things that can be made as they can be made').
+st_adjective(causing_the_things_known, la('res scitas causans', 'res scitas causans', 'res scitas causans'), 'causing the things known', 'thing causing the things known').
+st_adjective(taking_knowledge_by_abstraction, la('scientiam per abstractionem a rebus accipiens', 'scientiam per abstractionem a rebus accipiens', 'scientiam per abstractionem a rebus accipiens'), 'taking knowledge by abstraction from things', 'thing taking knowledge by abstraction from things').
+st_adjective(like_the_knowledge_of_an_artist, la('sicut scientia artificis se habens', 'sicut scientia artificis se habens', 'sicut scientia artificis se habens'), 'related as the knowledge of the artist', 'thing related as the knowledge of the artist').
+st_adjective(causing_what_is_not, la('non entia causans', 'non entia causans', 'non entia causans'), 'causing what is not', 'thing causing what is not').
+st_adjective(cause_or_effect_of_evil, la('causa vel effectus mali existens', 'causa vel effectus mali existens', 'causa vel effectus mali existens'), 'cause or effect of evil', 'thing that is cause or effect of evil').
+st_adjective(having_an_essence_like_or_opposed_to_evil, la('essentiam malo similem vel oppositam habens', 'essentiam malo similem vel oppositam habens', 'essentiam malo similem vel oppositam habens'), 'having an essence like or opposed to evil', 'thing having an essence like or opposed to evil').
+st_adjective(having_a_likeness_of_matter, la('similitudinem materiae habens', 'similitudinem materiae habens', 'similitudinem materiae habens'), 'having a likeness of matter', 'thing having a likeness of matter').
+st_adjective(having_a_likeness_of_enuntiables, la('similitudinem enuntiabilium habens', 'similitudinem enuntiabilium habens', 'similitudinem enuntiabilium habens'), 'having a likeness of enunciables', 'thing having a likeness of enunciables').
+st_adjective(having_likeness_to_what_is_not, la('similitudinem ad ea quae non sunt habens', 'similitudinem ad ea quae non sunt habens', 'similitudinem ad ea quae non sunt habens'), 'having a likeness to what is not', 'thing having a likeness to what is not').
+st_adjective(able_to_make_more_than_he_makes, la('plura facere potens quam facit', 'plura facere potens quam facit', 'plura facere potens quam facit'), 'able to make more than it makes', 'thing able to make more than it makes').
+st_adjective(moved_and_perfected_by_its_object, la('ab obiecto motus et perfectus', 'ab obiecto mota et perfecta', 'ab obiecto motum et perfectum'), 'moved and perfected by its object', 'thing moved and perfected by its object').
+st_adjective(finite_to_itself, la('sibi finitus', 'sibi finita', 'sibi finitum'), 'finite to itself', 'thing finite to itself').
+st_adjective(perfected_by_another, la('ab alio perfectus', 'ab alio perfecta', 'ab alio perfectum'), 'perfected by another', 'thing perfected by another').
+st_adjective(specified_by_another, la('per aliud specificatus', 'per aliud specificata', 'per aliud specificatum'), 'specified by another', 'thing specified by another').
+st_adjective(proper_idea_of_many_diverse_things, la('propria ratio multorum et diversorum', 'propria ratio multorum et diversorum', 'propria ratio multorum et diversorum'), 'the proper idea of many diverse things', 'proper idea of many diverse things').
+st_adjective(discursive_by_succession, la('secundum successionem discursivus', 'secundum successionem discursiva', 'secundum successionem discursivum'), 'discursive by succession', 'thing discursive by succession').
+st_adjective(discursive_by_causality, la('secundum causalitatem discursivus', 'secundum causalitatem discursiva', 'secundum causalitatem discursivum'), 'discursive by causality', 'thing discursive by causality').
+st_adjective(cause_of_things, la('causa rerum', 'causa rerum', 'causa rerum'), 'the cause of things', 'cause of things').
+st_adjective(measured_by_things, la('a rebus mensuratus', 'a rebus mensurata', 'a rebus mensuratum'), 'measured by things', 'thing measured by things').
+st_adjective(from_eternity, la('ab aeterno existens', 'ab aeterno existens', 'ab aeterno existens'), 'existing from eternity', 'thing existing from eternity').
+st_adjective(intellect_always_in_act, la('intellectus semper in actu', 'intellectus semper in actu', 'intellectus semper in actu'), 'an intellect always in act', 'intellect always in act').
+st_adjective(known_by_god, la('a Deo scitus', 'a Deo scita', 'a Deo scitum'), 'known by God', 'thing known by God').
+st_adjective(absolutely_necessary, la('absolute necessarius', 'absolute necessaria', 'absolute necessarium'), 'absolutely necessary', 'thing absolutely necessary').
+st_adjective(present_to_eternity, la('aeternitati praesens', 'aeternitati praesens', 'aeternitati praesens'), 'present to eternity', 'thing present to eternity').
+st_adjective(subsistent_understanding, la('intelligere subsistens', 'intelligere subsistens', 'intelligere subsistens'), 'a subsistent act of understanding', 'subsistent act of understanding').
+st_adjective(something_great_to_understand, la('aliquid magnum ad intelligendum', 'aliquid magnum ad intelligendum', 'aliquid magnum ad intelligendum'), 'something great to understand', 'thing great to understand').
+st_adjective(proceeding_from_the_agent, la('ab operante procedens', 'ab operante procedens', 'ab operante procedens'), 'proceeding from the agent', 'thing proceeding from the agent').
+st_adjective(proceeding_to_infinity, la('in infinitum procedens', 'in infinitum procedens', 'in infinitum procedens'), 'going on to infinity', 'thing going on to infinity').
+st_adjective(in_potency_to_another_act, la('in potentia ad alium actum', 'in potentia ad alium actum', 'in potentia ad alium actum'), 'in potency to another act', 'thing in potency to another act').
+st_sense(sensus(scientia_creata), 'de scientia creata', 'of created knowledge').
+st_sense(sensus(scientia_divina), 'de scientia divina', 'of the divine knowledge').
+st_sense(sensus(per_motum), 'per motum', 'by movement').
+st_sense(sensus(subsistendo_in_seipso), 'subsistendo in seipso', 'by subsisting in itself').
+st_sense(sensus(actus_perfecti), 'ut actus perfecti in ipso agente', 'as the act of the perfect, in the agent itself').
+st_sense(sensus(motus_imperfecti), 'ut motus, qui est actus imperfecti', 'as movement, the act of the imperfect').
+st_sense(sensus(comprehensio_ut_inclusio), 'comprehendere proprie, ut habens et includens', 'to comprehend properly, as holding and including').
+st_sense(sensus(comprehensio_per_negationem), 'comprehendi per negationem expositum: nihil sui latet', 'comprehended in the negative sense: nothing of it is hidden').
+st_sense(sensus(intuendo_extra_se), 'quasi extra se intuendo', 'as looking outside itself').
+st_sense(sensus(quod_est_extra_se), 'quod extra se est', 'what is outside itself').
+st_sense(sensus(secundum_speciem), 'secundum speciem', 'according to its species').
+st_sense(sensus(secundum_substantiam), 'secundum substantiam', 'according to its substance').
+st_sense(sensus(si_alia_essent_principale_intellectum), 'si alia essent principale intellectum', 'if the other things were the principal object understood').
+st_sense(sensus(alia_in_principali_intellecta), 'alia in principali intellecto intellecta', 'the other things understood in the principal object').
+st_sense(sensus(per_modum_adaequationis), 'per modum adaequationis', 'by way of equality').
+st_sense(sensus(ut_excedens_et_imitabile), 'ut excedens et diversimode imitabile', 'as exceeding and diversely imitable').
+st_sense(sensus(per_causam_prius_cognitam), 'per causam prius cognitam', 'through a cause known first').
+st_sense(sensus(in_causa), 'in ipsa causa', 'in the cause itself').
+st_sense(sensus(in_nobis), 'in nobis', 'in us').
+st_sense(sensus(scientia_sine_voluntate), 'de scientia sine voluntate', 'of knowledge without the will').
+st_sense(sensus(scientia_voluntate_adiuncta), 'de scientia voluntate adiuncta', 'of knowledge with the will joined').
+st_sense(sensus(quae_nullo_modo_sunt), 'de his quae nullo modo sunt', 'of what in no way is').
+st_sense(sensus(quae_sunt_in_potentia), 'de his quae sunt in potentia', 'of what is in potency').
+st_sense(sensus(per_privationem_in_ipso), 'per privationem in ipso existentem', 'by a privation existing in it').
+st_sense(sensus(per_habitum_oppositum), 'per habitum oppositum', 'by the opposite habit').
+st_sense(sensus(de_scito_per_se), 'de eo quod per se scitur', 'of what is known in itself').
+st_sense(sensus(de_scito_per_aliud), 'de eo quod per aliud scitur', 'of what is known through another').
+st_sense(sensus(ipsi_essentiae), 'ipsi essentiae divinae', 'to the divine essence itself').
+st_sense(sensus(effectibus_dei), 'effectibus Dei', 'to the effects of God').
+st_sense(sensus(si_per_se_cognoscibile), 'si sit per se cognoscibile', 'if it is knowable in itself').
+st_sense(sensus(malum_non_per_se_cognoscibile), 'de malo, quod non est per se cognoscibile', 'of evil, which is not knowable in itself').
+st_sense(sensus(immaterialis_per_abstractionem), 'immaterialis per abstractionem', 'immaterial by abstraction').
+st_sense(sensus(immaterialis_per_seipsum), 'immaterialis per seipsum', 'immaterial of itself').
+st_sense(sensus(secundum_potentialitatem), 'secundum suam potentialitatem', 'according to its potentiality').
+st_sense(sensus(inquantum_esse_habet), 'inquantum vel sic esse habet', 'inasmuch as it has being even so').
+st_sense(sensus(enumerando_partem_post_partem), 'enumerando partem post partem', 'by numbering part after part').
+st_sense(sensus(simul_omnia), 'omnia simul', 'all at once').
+st_sense(sensus(mensura_quantitativa), 'mensura quantitativa', 'quantitative measure').
+st_sense(sensus(mensura_essentiae_et_veritatis), 'mensura essentiae et veritatis rei', 'measure of the essence and truth of a thing').
+st_sense(sensus(quantum_ad_causam_primam), 'quantum ad causam primam', 'as to the first cause').
+st_sense(sensus(quantum_ad_causas_proximas), 'quantum ad causas proximas', 'as to the proximate causes').
+st_sense(sensus(ut_subest_divinae_scientiae), 'ut subest divinae scientiae', 'as it is subject to the divine knowledge').
+st_sense(sensus(in_seipso_consideratum), 'in seipso consideratum', 'considered in itself').
+st_sense(sensus(in_sensu_composito), 'in sensu composito, de dicto', 'in the composite sense, of the saying').
+st_sense(sensus(in_sensu_diviso), 'in sensu diviso, de re', 'in the divided sense, of the thing').
+st_sense(sensus(per_modum_enuntiabilium), 'per modum enuntiabilium', 'in the manner of enunciables').
+st_sense(sensus(per_simplicem_intelligentiam), 'per simplicem intelligentiam', 'by simple intelligence').
+st_sense(sensus(similitudo_compositionis), 'similitudo compositionis', 'a likeness of composition').
+st_sense(sensus(similitudo_eius_quod_significatur), 'similitudo eius quod per enuntiabilia significatur', 'a likeness of what enunciables signify').
+st_sense(sensus(ad_creaturas_ut_in_seipsis), 'ad creaturas secundum quod in seipsis sunt', 'to creatures as they are in themselves').
+st_sense(sensus(ad_creaturas_ut_in_deo), 'ad creaturas secundum quod sunt in Deo', 'to creatures as they are in God').
+st_sense(sensus(eorum_quae_speculative_scit), 'eorum quae speculative scit', 'of what it knows speculatively').
+st_sense(sensus(aliorum_scitorum), 'aliorum', 'of other things').
+st_sense(sensus(scientia_humana), 'per accidens, inquantum est humana', 'accidentally, as it is human').
+st_sense(sensus(scientia_per_se), 'per se, inquantum est speculativa', 'of itself, as it is speculative').
+
+st_adjective(the_substance_of_god, la('ipsa substantia Dei', 'ipsa substantia Dei', 'ipsa substantia Dei'), 'the very substance of God', 'thing that is the very substance of God').
+st_sense(sensus(actio_transiens), 'de actione in exteriorem materiam transeunte', 'of action passing into outward matter').
+st_sense(sensus(actio_manens), 'de actione manente in agente', 'of action remaining in the agent').
+st_sense(sensus(intelligere_non_subsistens), 'de intelligere non subsistente', 'of an act of understanding that is not subsistent').
+st_sense(sensus(intelligere_subsistens), 'de intelligere subsistente', 'of a subsistent act of understanding').
+st_sense(sensus(sic_ut_modus), 'si "sic" dicat modum cognitionis', 'if "so" names the mode of knowledge').
+st_sense(sensus(sic_ut_medium), 'si "sic" dicat medium cognitionis', 'if "so" names the medium of knowledge').
+st_sense(sensus(sicut_sunt_in_scientia), 'effectus sequitur sicut est in scientia', 'the effect follows as it is in the knowledge').
+st_sense(sensus(ut_ab_aeterno_fiant), 'ut effectus ab aeterno sit', 'that the effect be from eternity').
+st_sense(sensus(scientia_visionis), 'de scientia visionis', 'of the knowledge of vision').
+st_sense(sensus(scientia_simplicis_intelligentiae), 'de scientia simplicis intelligentiae', 'of the knowledge of simple intelligence').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).

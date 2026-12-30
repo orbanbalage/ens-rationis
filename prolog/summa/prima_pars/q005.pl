@@ -26,7 +26,7 @@ ratio(st(i, 5, 1), obj(2),
         nihil_informatur - prop(a, informing_being, really_distinct_from_being) ],
       prop(a, good, really_distinct_from_being)).
 ratio(st(i, 5, 1), obj(3),
-      [ magis_et_minus - prop(a, good, admitting_more_and_less),
+      [ bonum_magis_et_minus - prop(a, good, admitting_more_and_less),
         esse_non_suscipit - prop(e, being, admitting_more_and_less) ],
       prop(e, good, being)).
 ratio(st(i, 5, 1), sed_contra,
@@ -50,14 +50,14 @@ ratio(st(i, 5, 1), respondeo,
 %   So the premisses grant a difference of notion only.
 solutio(st(i, 5, 1), 1, distinguo(boethius_aliud_esse, sensus(secundum_rationem), sensus(secundum_rem))).
 solutio(st(i, 5, 1), 2, distinguo(per_informationem, sensus(bonum_simpliciter), sensus(bonum_inquantum_ens))).
-solutio(st(i, 5, 1), 3, distinguo(magis_et_minus, sensus(bonum_simpliciter), sensus(bonum_inquantum_ens))).
+solutio(st(i, 5, 1), 3, distinguo(bonum_magis_et_minus, sensus(bonum_simpliciter), sensus(bonum_inquantum_ens))).
 
 st_cite(boethius_aliud_esse, 'Boethius, De Hebdom.: aliud esse quod sunt bona, et aliud esse quod sunt',
         'Boethius, De Hebdom.: it is one thing for things to be good, another for them to be').
 st_cite(per_informationem, 'bonum dicitur per informationem entis (Liber de causis)',
         'good is said by the informing of being (De Causis)').
 st_cite(nihil_informatur, 'nihil informatur seipso', 'nothing is informed by itself').
-st_cite(magis_et_minus, 'bonum suscipit magis et minus', 'good admits of more and less').
+st_cite(bonum_magis_et_minus, 'bonum suscipit magis et minus', 'good admits of more and less').
 st_cite(esse_non_suscipit, 'esse non suscipit magis et minus', 'being does not admit of more and less').
 st_cite(inquantum_sumus, 'Augustinus, De Doctr. Christ.: inquantum sumus, boni sumus',
         'Augustine, De Doctr. Christ.: inasmuch as we exist we are good').

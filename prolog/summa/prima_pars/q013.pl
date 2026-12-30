@@ -270,7 +270,7 @@ ratio(st(i, 13, 5), obj(2),
         univoca_si_similitudo - prop(a, founded_on_a_likeness, univocal) ],
       prop(i, name_said_of_god_and_creatures, univocal)).
 ratio(st(i, 13, 5), obj(3),
-      [ mensura_homogenea - prop(a, measure_of_all_esse, homogeneous_with_creatures),
+      [ mensura_homogenea_mensurato - prop(a, measure_of_all_esse, homogeneous_with_creatures),
         deus_prima_mensura - prop(a, god, measure_of_all_esse),
         homogeneum_univoce - if(prop(a, god, homogeneous_with_creatures), prop(i, name_said_of_god_and_creatures, univocal)) ],
       prop(i, name_said_of_god_and_creatures, univocal)).
@@ -314,7 +314,7 @@ solutio(st(i, 13, 5), 1, nego(primum_agens_univocum)).
 %   not represent the same thing even generically.
 solutio(st(i, 13, 5), 2, distinguo(univoca_si_similitudo, sensus(similitudo_perfecta), sensus(similitudo_imperfecta))).
 %   Ad 3: God is not a measure proportioned to things measured.
-solutio(st(i, 13, 5), 3, distinguo(mensura_homogenea, sensus(mensura_proportionata), sensus(mensura_non_proportionata))).
+solutio(st(i, 13, 5), 3, distinguo(mensura_homogenea_mensurato, sensus(mensura_proportionata), sensus(mensura_non_proportionata))).
 
 st_cite(primum_agens_univocum, 'primum agens, ad quod omnia agentia reducuntur, est agens univocum, sicut omne aequivocum reducitur ad univocum',
         'the first agent, to which all other agents are reduced, is a univocal agent, as every equivocal term is reduced to the univocal').
@@ -324,7 +324,7 @@ st_cite(ad_imaginem_et_similitudinem, 'creaturae ad Deum est aliqua similitudo, 
         'there is some likeness of creatures to God, according to Gen. 1:26: let us make man to our image and likeness').
 st_cite(univoca_si_similitudo, 'secundum aequivoca non attenditur aliqua similitudo; ergo quod in similitudine fundatur, univoce dicitur',
         'there is no likeness among equivocal things; so what is founded on a likeness is said univocally').
-st_cite(mensura_homogenea, 'mensura est homogenea mensurato (X Metaphys.)', 'measure is homogeneous with the thing measured (Metaph. x)').
+st_cite(mensura_homogenea_mensurato, 'mensura est homogenea mensurato (X Metaphys.)', 'measure is homogeneous with the thing measured (Metaph. x)').
 st_cite(deus_prima_mensura, 'Deus est prima mensura omnium entium', 'God is the first measure of all beings').
 st_cite(homogeneum_univoce, 'si Deus est homogeneus creaturis, aliquid univoce de Deo et creaturis dici potest',
         'if God is homogeneous with creatures, a name may be applied univocally to God and creatures').
