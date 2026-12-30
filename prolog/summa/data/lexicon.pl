@@ -3157,6 +3157,33 @@ st_sense(sensus(simpliciter_cum_inquantum_est_a_patre_immediate_procedat), 'simp
 st_sense(sensus(si_considerentur_supposita_spirationis), 'si considerentur supposita spirationis', 'if the supposita of the spiration are considered').
 st_sense(sensus(si_attendatur_virtus_spirativa), 'si attendatur virtus spirativa', 'if the spirative power is considered').
 
+%   ---------------------------------------------------------------- I q.37
+
+st_name(nomen_amoris, 'hoc nomen amor', 'the name "Love"').
+st_name(locutio_pater_et_filius_diligunt_se_spiritu_sancto, 'haec locutio, pater et filius diligunt se spiritu sancto', 'the proposition "the Father and the Son love each other by the Holy Ghost"').
+st_name(locutio_pater_sapiens_sapientia_genita, 'haec locutio, pater est sapiens sapientia genita', 'the proposition "the Father is wise by the Wisdom begotten"').
+st_name(locutio_pater_spirat_spiritu_sancto, 'haec locutio, pater et filius spirant spiritu sancto', 'the proposition "the Father and the Son spirate by the Holy Ghost"').
+st_name(verbum_diligere, 'hoc verbum diligere', 'the word "to love"').
+st_noun(the_proper_name_of_the_holy_ghost, 'proprium nomen spiritus sancti', n, 'proper name of the Holy Ghost', the).
+st_adjective(predicated_of_each_person_and_of_all_together_in_the_singular, la('de singulis personis et de omnibus in communi singulariter praedicatum', 'de singulis personis et de omnibus in communi singulariter praedicatum', 'de singulis personis et de omnibus in communi singulariter praedicatum'), 'a name predicated in the singular of each person and of all together', 'name predicated in the singular of each person and of all together').
+st_adjective(signifying_a_subsisting_person, la('personam subsistentem significans', 'personam subsistentem significans', 'personam subsistentem significans'), 'a name signifying a subsisting person', 'name signifying a subsisting person').
+st_adjective(signifying_one_proceeding_from_the_father_and_the_son, la('aliquem a patre et filio procedentem significans', 'aliquem a patre et filio procedentem significans', 'aliquem a patre et filio procedentem significans'), 'a name signifying one proceeding from the Father and the Son', 'name signifying one proceeding from the Father and the Son').
+st_adjective(loving, la('amans', 'amans', 'amans'), 'loving', 'one that loves').
+st_adjective(having_a_love_proceeding_from_him, la('amorem ab eo procedentem habens', 'amorem ab eo procedentem habens', 'amorem ab eo procedentem habens'), 'such that a love proceeds from Him', 'one from whom a love proceeds').
+st_adjective(used_to_express_the_relation_of_the_one_proceeding_by_way_of_love_to_its_principle, la('ad exprimendam habitudinem eius quod per modum amoris procedit ad suum principium usurpatum', 'ad exprimendam habitudinem eius quod per modum amoris procedit ad suum principium usurpatum', 'ad exprimendam habitudinem eius quod per modum amoris procedit ad suum principium usurpatum'), 'a name used to express the relation to its principle of what proceeds by way of love', 'name used to express the relation to its principle of what proceeds by way of love').
+st_adjective(naming_the_lovers_from_the_love_proceeding_with_to_love_taken_notionally, la('diligentes ab amore procedente denominans, diligere notionaliter sumpto', 'diligentes ab amore procedente denominans, diligere notionaliter sumpto', 'diligentes ab amore procedente denominans, diligere notionaliter sumpto'), 'a proposition naming the lovers from the Love proceeding, "to love" being taken notionally', 'proposition naming the lovers from the Love proceeding').
+st_adjective(loving_himself_by_the_holy_ghost, la('se spiritu sancto diligens', 'se spiritu sancto diligens', 'se spiritu sancto diligens'), 'such as to love Himself by the Holy Ghost', 'one that loves Himself by the Holy Ghost').
+st_adjective(taken_notionally_as_well_as_essentially_unlike_to_be_wise, la('non solum essentialiter sed etiam notionaliter sumptum, non sicut esse sapientem', 'non solum essentialiter sed etiam notionaliter sumptum, non sicut esse sapientem', 'non solum essentialiter sed etiam notionaliter sumptum, non sicut esse sapientem'), 'taken not only essentially but also notionally, unlike "to be wise"', 'word taken not only essentially but also notionally').
+st_adjective(including_a_determinate_effect_from_which_its_principle_is_named, la('determinatum effectum includens, a quo principium eius denominari potest', 'determinatum effectum includens, a quo principium eius denominari potest', 'determinatum effectum includens, a quo principium eius denominari potest'), 'a word whose idea includes a determined effect, from which its principle may be denominated', 'word whose idea includes a determined effect').
+st_sense(sensus(secundum_quod_amor_essentialiter_sumitur), 'secundum quod amor essentialiter sumitur', 'as love is taken essentially').
+st_sense(sensus(secundum_quod_amor_personaliter_sumitur), 'secundum quod amor personaliter sumitur', 'as love is taken personally').
+st_sense(sensus(de_amore_in_nobis_qui_manet_in_amante_ut_accidens), 'de amore in nobis, qui manet in amante, non tamen subsistens', 'of love in us, which abides in the lover, but does not subsist').
+st_sense(sensus(de_amore_in_deo_qui_est_subsistens), 'de amore in Deo, in quo nullum est accidens, qui est subsistens', 'of love in God, in whom there is no accident, which subsists').
+st_sense(sensus(de_nexu_qui_esset_medius_secundum_originem), 'de nexu qui esset medius secundum originem', 'of a bond that would be the middle as to origin').
+st_sense(sensus(de_amore_mutuo_qui_est_nexus_ab_utroque_procedens), 'de amore mutuo, qui est nexus duorum ab utroque procedens', 'of the mutual love, which is the bond of the two, proceeding from both').
+st_sense(sensus(de_amante_ut_a_quo_procedit_amor), 'de amante ut a quo procedit amor', 'of a lover as that from which love proceeds').
+st_sense(sensus(de_amante_essentialiter_ut_amor_procedens), 'de amante essentialiter, ut amor procedens', 'of one who loves essentially, as the Love proceeding').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
