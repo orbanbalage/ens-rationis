@@ -223,11 +223,11 @@ The Prima Pars from q.2 to q.26, the treatise *De Deo uno*: whether God is, how 
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-14** (85 articles: the existence of God, His
+- **Arguments, I qq.2-15** (88 articles: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
   q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
-  God, q.13, and God's knowledge, q.14): every
+  God, q.13, God's knowledge, q.14, and the divine ideas, q.15): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -395,6 +395,14 @@ immutable and one.
   He makes).  A cited text is found by its id, so the ids must be
   unique; a test now checks this, which caught three ids reused for
   different texts in qq.5, 7 and 13 (renamed).
+- In q.15 a.3 the thesis is St Thomas's own qualification: ideas (as
+  ratio) of all that God knows by its proper ratio, exemplars of all He
+  makes at some time.  The objections' instances (evil, what is never
+  made, prime matter, genera and singulars) are each granted in one
+  sense and denied in the other, and the sed contra, whose minor holds
+  only of what is known by its proper ratio (ad 1), is encoded so.
+  a.2 ad 4: the relations multiplying the ideas are relations of
+  reason, not real, as Thesis VI has God's relations to creatures.
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not
@@ -412,6 +420,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: the arguments of I qq.15-26 (their texts are in), and
+From the Summa: the arguments of I qq.16-26 (their texts are in), and
 everything after I q.26 (later questions need more Corpus Thomisticum
 files: `sth1028.html` begins the Trinity).
