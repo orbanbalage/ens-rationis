@@ -721,13 +721,17 @@ st_cite(haec_infinita, 'haec autem constat esse infinita', 'and these are infini
 conclusio(st(i, 14, 13), prop(a, future_contingent, known_by_god)).
 
 ratio(st(i, 14, 13), obj(1),
-      [ effectus_necessarius - if(prop(a, future_contingent, known_by_god), prop(a, future_contingent, absolutely_necessary)),
+      [ effectus_necessarius - prop(a, effect_of_a_necessary_cause, absolutely_necessary),
+        scientia_causa_scitorum_13 - prop(a, known_by_god, effect_of_a_necessary_cause),
         subintellecta - prop(e, future_contingent, absolutely_necessary) ],
-      prop(o, future_contingent, known_by_god)).
+      prop(e, future_contingent, known_by_god)).
+%   Obj. 2 argues through the conditional "si Deus scivit hoc futurum
+%   esse, hoc erit" to its conclusion "quidquid scitur a Deo, est
+%   necessarium"; that conclusion is the premiss stated here.
 ratio(st(i, 14, 13), obj(2),
-      [ si_deus_scivit - if(prop(a, future_contingent, known_by_god), prop(a, future_contingent, absolutely_necessary)),
+      [ si_deus_scivit - prop(a, known_by_god, absolutely_necessary),
         subintellecta - prop(e, future_contingent, absolutely_necessary) ],
-      prop(o, future_contingent, known_by_god)).
+      prop(e, future_contingent, known_by_god)).
 ratio(st(i, 14, 13), obj(3),
       [ scitum_necesse_esse - prop(a, known_by_god, absolutely_necessary),
         contingens_non_necesse - prop(e, future_contingent, absolutely_necessary) ],
@@ -742,29 +746,22 @@ ratio(st(i, 14, 13), respondeo,
       [ praesentia_aeternitati - prop(a, future_contingent, present_to_eternity),
         praesens_infallibiliter - prop(a, present_to_eternity, known_by_god) ],
       prop(a, future_contingent, known_by_god)).
-ratio(st(i, 14, 13), ad(1),
-      [ praesentia_aeternitati - prop(a, future_contingent, present_to_eternity),
-        praesens_infallibiliter - prop(a, present_to_eternity, known_by_god) ],
-      prop(a, future_contingent, known_by_god)).
-ratio(st(i, 14, 13), ad(2),
-      [ praesentia_aeternitati - prop(a, future_contingent, present_to_eternity),
-        praesens_infallibiliter - prop(a, present_to_eternity, known_by_god) ],
-      prop(a, future_contingent, known_by_god)).
-
 %   Ad 1: the first cause is necessary, but the effect is contingent by
 %   reason of its proximate contingent cause.
 solutio(st(i, 14, 13), 1, distinguo(effectus_necessarius, sensus(quantum_ad_causam_primam), sensus(quantum_ad_causas_proximas))).
-%   Ad 2: the consequent is necessary as it is subject to the divine
+%   Ad 2: the antecedent is granted absolutely necessary; the consequent
+%   is necessary as it is subject to the divine
 %   knowledge, not as considered in itself.
 solutio(st(i, 14, 13), 2, distinguo(si_deus_scivit, sensus(ut_subest_divinae_scientiae), sensus(in_seipso_consideratum))).
 %   Ad 3: "what is known by God must be" is true in the composite sense,
 %   of the saying; false in the divided sense, of the thing.
 solutio(st(i, 14, 13), 3, distinguo(scitum_necesse_esse, sensus(in_sensu_composito), sensus(in_sensu_diviso))).
 
-st_cite(effectus_necessarius, 'a causa necessaria procedit effectus necessarius; scientia autem Dei est causa scitorum ab eo; cum ergo ipsa sit necessaria, sequitur scita eius esse necessaria',
-        'from a necessary cause proceeds a necessary effect; the knowledge of God is the cause of things known by Him; since that knowledge is necessary, what He knows must also be necessary').
-st_cite(si_deus_scivit, 'omnis conditionalis cuius antecedens est necessarium absolute, consequens est necessarium absolute; haec autem est vera: si Deus scivit hoc futurum, hoc erit; antecedens est necessarium absolute, cum sit aeternum',
-        'every conditional proposition of which the antecedent is absolutely necessary must have an absolutely necessary consequent; this is true: if God knew that this thing will be, it will be; and the antecedent is absolutely necessary, as it is eternal').
+st_cite(effectus_necessarius, 'a causa necessaria procedit effectus necessarius', 'from a necessary cause proceeds a necessary effect').
+st_cite(scientia_causa_scitorum_13, 'scientia Dei est causa scitorum; cum ergo ipsa sit necessaria, sequitur scita eius esse necessaria',
+        'the knowledge of God is the cause of things known by Him; since that knowledge is necessary, what He knows must also be necessary').
+st_cite(si_deus_scivit, 'omnis conditionalis cuius antecedens est necessarium absolute, consequens est necessarium absolute; haec autem est vera: si Deus scivit hoc futurum, hoc erit; antecedens est necessarium absolute, cum sit aeternum; igitur quidquid scitur a Deo, est necessarium',
+        'every conditional proposition of which the antecedent is absolutely necessary must have an absolutely necessary consequent; this is true: if God knew that this thing will be, it will be; and the antecedent is absolutely necessary, as it is eternal; so whatever is known by God is necessary').
 st_cite(scitum_necesse_esse, 'omne scitum a Deo necesse est esse; quia etiam omne scitum a nobis necesse est esse, cum tamen scientia Dei certior sit quam scientia nostra',
         'everything known by God must necessarily be; because even what we ourselves know must necessarily be; and the knowledge of God is much more certain than ours').
 st_cite(contingens_non_necesse, 'nullum contingens futurum necesse est esse', 'no future contingent thing must necessarily be').

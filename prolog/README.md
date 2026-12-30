@@ -384,9 +384,12 @@ immutable and one.
   singular terms, as St Thomas makes them the subject.  a.1 rests on
   God's immateriality (q.3 a.1), a.2 and a.4 on His being pure act, a.6
   on a.3 (He knows His essence as imitable by each thing), and a.15 on
-  His immutability (q.9 a.1).  In a.13 the first two objections prove
-  only that some future contingent is not known by God, since a modus
-  tollens over a common term denies the universal.  a.7 and a.16 have
+  His immutability (q.9 a.1).  In a.13 the first two objections are
+  read, as their Latin concludes ("quidquid scitur a Deo, est
+  necessarium"), as Camestres to the universal negative, not as a
+  modus tollens over the whole class, which would prove only the
+  particular; ad 2 grants the antecedent necessary and distinguishes
+  the consequent.  a.7 and a.16 have
   two conclusions each: no discursion by succession or by causality;
   speculative knowledge (of Himself only that) and practical (of things
   He makes).  A cited text is found by its id, so the ids must be

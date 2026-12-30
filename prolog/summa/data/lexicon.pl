@@ -1666,6 +1666,7 @@ st_adjective(measured_by_things, la('a rebus mensuratus', 'a rebus mensurata', '
 st_adjective(from_eternity, la('ab aeterno existens', 'ab aeterno existens', 'ab aeterno existens'), 'existing from eternity', 'thing existing from eternity').
 st_adjective(intellect_always_in_act, la('intellectus semper in actu', 'intellectus semper in actu', 'intellectus semper in actu'), 'an intellect always in act', 'intellect always in act').
 st_adjective(known_by_god, la('a Deo scitus', 'a Deo scita', 'a Deo scitum'), 'known by God', 'thing known by God').
+st_adjective(effect_of_a_necessary_cause, la('a causa necessaria procedens', 'a causa necessaria procedens', 'a causa necessaria procedens'), 'proceeding from a necessary cause', 'thing proceeding from a necessary cause').
 st_adjective(absolutely_necessary, la('absolute necessarius', 'absolute necessaria', 'absolute necessarium'), 'absolutely necessary', 'thing absolutely necessary').
 st_adjective(present_to_eternity, la('aeternitati praesens', 'aeternitati praesens', 'aeternitati praesens'), 'present to eternity', 'thing present to eternity').
 st_adjective(subsistent_understanding, la('intelligere subsistens', 'intelligere subsistens', 'intelligere subsistens'), 'a subsistent act of understanding', 'subsistent act of understanding').
