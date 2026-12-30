@@ -453,9 +453,10 @@ immutable and one.
 - q.25 a.4 rests on a.3 ("what implies contradiction is not subject to
   the divine omnipotence"). a.6 has three conclusions, after St
   Thomas's twofold goodness: God cannot make a thing better in its
-  essence, can make His things better in goodness outside their
-  essence, and, simply, can make something better than anything He has
-  made; obj 3-4 are answered against the second.
+  essence, can make some of His things better in goodness outside their
+  essence (not all: ad 4), and, simply, can make something better than
+  anything He has made; obj 3-4 are answered against the third, ad 4
+  granting "ex hac parte" for Christ's humanity.
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not

@@ -2488,6 +2488,7 @@ st_adjective(owing_anything_to_anyone_but_himself, la('aliquid alicui nisi sibi 
 st_adjective(able_to_make_other_things_and_impose_another_order_on_them, la('alias res facere et alium eis ordinem imponere potens', 'alias res facere et alium eis ordinem imponere potens', 'alias res facere et alium eis ordinem imponere potens'), 'able to do other things and impose upon them another order', 'thing able to do other things and impose upon them another order').
 st_adjective(able_to_make_something_better_than_anything_he_has_made, la('qualibet re a se facta aliam meliorem facere potens', 'qualibet re a se facta aliam meliorem facere potens', 'qualibet re a se facta aliam meliorem facere potens'), 'able to make something else better than each thing made by Him', 'thing able to make something else better than each thing made by Him').
 st_adjective(able_to_be_made_better_by_god_in_goodness_outside_its_essence, la('secundum bonitatem extra essentiam a Deo melius fieri potens', 'secundum bonitatem extra essentiam a Deo melius fieri potens', 'secundum bonitatem extra essentiam a Deo melius fieri potens'), 'such that God can make it better in a goodness over and above its essence', 'thing such that God can make it better in a goodness over and above its essence').
+st_adjective(such_that_god_can_make_something_better_than_it, la('quo Deus aliquid melius facere potest', 'qua Deus aliquid melius facere potest', 'quo Deus aliquid melius facere potest'), 'such that God can make something better than it', 'thing such that God can make something better than it').
 st_adjective(able_to_be_made_better_by_god, la('a Deo melius fieri potens', 'a Deo melius fieri potens', 'a Deo melius fieri potens'), 'such that God can make it better', 'thing such that God can make it better').
 st_adjective(able_to_make_a_thing_better_in_its_essence_than_it_is, la('aliquam rem quantum ad bonum essentiae meliorem quam ipsa sit facere potens', 'aliquam rem quantum ad bonum essentiae meliorem quam ipsa sit facere potens', 'aliquam rem quantum ad bonum essentiae meliorem quam ipsa sit facere potens'), 'able to make a thing better than it is itself as regards the good of its essence', 'thing able to make a thing better than it is itself as regards the good of its essence').
 st_adjective(made_by_god, la('a Deo factum', 'a Deo factum', 'a Deo factum'), 'made by God', 'thing made by God').
@@ -2529,7 +2530,7 @@ st_sense(sensus(melius_ut_nomen_vel_ex_parte_facti), 'si ly melius sit nomen, ve
 st_sense(sensus(suppositis_istis_rebus), 'suppositis istis rebus', 'supposing these things').
 st_sense(sensus(si_deus_alias_res_faceret_vel_adderet), 'si Deus alias res faceret, vel alias adderet istis rebus factis', 'if God made other things, or added something to the present creation').
 st_sense(sensus(ex_parte_dignitatis_ex_bono_infinito), 'ex parte dignitatis infinitae ex bono infinito quod est Deus', 'on the side of the infinite dignity from the infinite good which is God').
-st_sense(sensus(quantum_ad_bonitatem_extra_essentiam), 'quantum ad omnem bonitatem extra essentiam', 'as to all goodness over and above the essence').
+st_sense(sensus(secundum_se_ut_res_creata), 'secundum se, ut res creata', 'in itself, as a created thing').
 
 %   ---------------------------------------------------------------- derived
 

@@ -386,7 +386,7 @@ st_cite(alias_res_facere, 'unde, licet istis rebus quae nunc sunt, nullus alius 
 %   a.6  Utrum Deus possit facere meliora ea quae facit.
 
 conclusio(st(i, 25, 6), prop(a, god, able_to_make_something_better_than_anything_he_has_made)).
-conclusio(st(i, 25, 6), prop(a, made_by_god, able_to_be_made_better_by_god_in_goodness_outside_its_essence)).
+conclusio(st(i, 25, 6), prop(i, made_by_god, able_to_be_made_better_by_god_in_goodness_outside_its_essence)).
 conclusio(st(i, 25, 6), prop(e, god, able_to_make_a_thing_better_in_its_essence_than_it_is)).
 
 ratio(st(i, 25, 6), obj(1),
@@ -400,12 +400,12 @@ ratio(st(i, 25, 6), obj(2),
 ratio(st(i, 25, 6), obj(3),
       [ universa_valde_bona - prop(a, universum, very_good_as_a_whole),
         maximo_nihil_maius - prop(e, very_good_as_a_whole, able_to_be_made_better_by_god),
-        bonum_universi_non_melius - if(prop(e, universum, able_to_be_made_better_by_god), prop(o, made_by_god, able_to_be_made_better_by_god_in_goodness_outside_its_essence)) ],
-      prop(o, made_by_god, able_to_be_made_better_by_god_in_goodness_outside_its_essence)).
+        bonum_universi_non_melius - if(prop(e, universum, able_to_be_made_better_by_god), prop(e, god, able_to_make_something_better_than_anything_he_has_made)) ],
+      prop(e, god, able_to_make_something_better_than_anything_he_has_made)).
 ratio(st(i, 25, 6), obj(4),
-      [ plenus_gratia_non_melior - prop(e, humanitas_christi, able_to_be_made_better_by_god_in_goodness_outside_its_essence),
-        humanitas_christi_facta - prop(a, humanitas_christi, made_by_god) ],
-      prop(o, made_by_god, able_to_be_made_better_by_god_in_goodness_outside_its_essence)).
+      [ plenus_gratia_non_melior - prop(e, humanitas_christi, such_that_god_can_make_something_better_than_it),
+        non_omnia_meliora - if(prop(e, humanitas_christi, such_that_god_can_make_something_better_than_it), prop(e, god, able_to_make_something_better_than_anything_he_has_made)) ],
+      prop(e, god, able_to_make_something_better_than_anything_he_has_made)).
 ratio(st(i, 25, 6), sed_contra,
       [ abundantius_quam_petimus - prop(a, god, able_to_make_something_better_than_anything_he_has_made) ],
       prop(a, god, able_to_make_something_better_than_anything_he_has_made)).
@@ -419,8 +419,8 @@ ratio(st(i, 25, 6), respondeo(1),
 %   The goodness outside the essence, as virtue and wisdom of man: as to
 %   it God can make the things He has made better.
 ratio(st(i, 25, 6), respondeo(2),
-      [ bonitas_extra_essentiam - prop(a, made_by_god, able_to_be_made_better_by_god_in_goodness_outside_its_essence) ],
-      prop(a, made_by_god, able_to_be_made_better_by_god_in_goodness_outside_its_essence)).
+      [ bonitas_extra_essentiam - prop(i, made_by_god, able_to_be_made_better_by_god_in_goodness_outside_its_essence) ],
+      prop(i, made_by_god, able_to_be_made_better_by_god_in_goodness_outside_its_essence)).
 ratio(st(i, 25, 6), respondeo(3),
       [ simpliciter_loquendo_meliorem - prop(a, god, able_to_make_something_better_than_anything_he_has_made) ],
       prop(a, god, able_to_make_something_better_than_anything_he_has_made)).
@@ -446,9 +446,13 @@ solutio(st(i, 25, 6), 2, nego(invidus_fuisset)).
 solutio(st(i, 25, 6), 3, distinguo(maximo_nihil_maius, sensus(suppositis_istis_rebus), sensus(si_deus_alias_res_faceret_vel_adderet))).
 %   Ad 4: the humanity of Christ united to God, created beatitude as
 %   enjoyment of God, and the Blessed Virgin as Mother of God have a
-%   certain infinite dignity from the infinite good, and from that side
-%   nothing can be better.
-solutio(st(i, 25, 6), 4, distinguo(plenus_gratia_non_melior, sensus(ex_parte_dignitatis_ex_bono_infinito), sensus(quantum_ad_bonitatem_extra_essentiam))).
+%   certain infinite dignity from the infinite good, and "from that
+%   side" (ex hac parte) nothing can be made better than them; the
+%   denied sense is the other side, the created thing in itself (cf. III
+%   q.7 a.12 ad 2: God could make something greater than the habitual
+%   grace of Christ, though not ordered to anything greater than the
+%   union).
+solutio(st(i, 25, 6), 4, distinguo(plenus_gratia_non_melior, sensus(ex_parte_dignitatis_ex_bono_infinito), sensus(secundum_se_ut_res_creata))).
 
 st_cite(potentissime_et_sapientissime, 'quidquid enim Deus facit, potentissime et sapientissime facit', 'whatever God does, He does in a most powerful and wise way').
 st_cite(tanto_melius_quanto_potentius, 'sed tanto fit aliquid melius, quanto fit potentius et sapientius; ergo Deus non potest aliquid facere melius quam facit', 'but a thing is so much the better done as it is more powerfully and wisely done; therefore God cannot do anything better than He does').
@@ -458,7 +462,7 @@ st_cite(universa_valde_bona, 'sicut Augustinus dicit in Enchirid., bona sunt sin
 st_cite(maximo_nihil_maius, 'id quod est maxime et valde bonum, non potest melius fieri, quia maximo nihil est maius', 'that which is very good and the best of all, cannot be bettered; because nothing is better than the best').
 st_cite(bonum_universi_non_melius, 'ergo bonum universi non potest melius fieri a Deo', 'therefore the good in the universe could not be made better by God').
 st_cite(plenus_gratia_non_melior, 'homo Christus est plenus gratia et veritate, et spiritum habet non ad mensuram, et sic non potest esse melior; beatitudo etiam creata dicitur esse summum bonum; beata etiam virgo Maria est super omnes choros Angelorum exaltata; non igitur omnia quae fecit Deus, potest facere meliora', 'the humanity of Christ is full of grace and truth, and has the Spirit without measure; and so it cannot be better; created happiness is described as the highest good; and the Blessed Virgin Mary is raised above all the choirs of angels; therefore not all things that God has made can be made better').
-st_cite(humanitas_christi_facta, '(implicitum:) humanitas Christi est aliquid factum a Deo', '(implied:) the humanity of Christ is something made by God').
+st_cite(non_omnia_meliora, '(implicitum:) non igitur qualibet re a se facta potest Deus facere aliam meliorem', '(implied:) therefore God cannot make something better than each thing made by Him').
 st_cite(abundantius_quam_petimus, 'dicitur ad Ephes. III, quod Deus potens est omnia facere abundantius quam petimus aut intelligimus', 'it is said (Eph. 3:20): God is able to do all things more abundantly than we desire or understand').
 st_cite(quantum_ad_bonum_essentiae, 'bonitas alicuius rei est duplex; una quidem, quae est de essentia rei; sicut esse rationale est de essentia hominis; et quantum ad hoc bonum, Deus non potest facere aliquam rem meliorem quam ipsa sit, licet possit facere aliquam aliam ea meliorem', 'the good of anything is twofold; one, which is of the essence of it, thus, for instance, to be rational pertains to the essence of man; as regards this good, God cannot make a thing better than it is itself; although He can make another thing better than it').
 st_cite(bonitas_extra_essentiam, 'alia bonitas est, quae est extra essentiam rei; sicut bonum hominis est esse virtuosum vel sapientem; et secundum tale bonum, potest Deus res a se factas facere meliores', 'another kind of goodness is that which is over and above the essence; thus, the good of a man is to be virtuous or wise; as regards this kind of goodness, God can make better the things He has made').
