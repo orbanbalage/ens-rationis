@@ -34,8 +34,8 @@ ratio(st(i, 33, 1), obj(2),
         quod_videtur_erroneum - prop(e, filius, created) ],
       prop(e, persona_patris, a_principle)).
 ratio(st(i, 33, 1), obj(3),
-      [ a_prioritate_sumitur - prop(a, nomen_principii, signifying_priority),
-        non_est_prius_et_posterius - prop(e, signifying_priority, to_be_used_in_god) ],
+      [ a_prioritate_sumitur - prop(a, nomen_principii, taken_from_priority),
+        non_est_prius_et_posterius - prop(e, taken_from_priority, to_be_used_in_god) ],
       prop(e, nomen_principii, to_be_used_in_god)).
 ratio(st(i, 33, 1), sed_contra,
       [ principium_totius_deitatis - prop(a, persona_patris, principle_of_the_whole_deity),
@@ -71,8 +71,11 @@ ratio(st(i, 33, 1), ad(3),
       prop(e, nomen_principii, signifying_priority)).
 
 solutio(st(i, 33, 1), 1, nego(principium_et_causa_idem)).
-solutio(st(i, 33, 1), 2, distinguo(filium_principiatum, sensus(si_principiatum_importaret_subiectionem_vel_minorationem), sensus(cum_nihil_ad_subiectionem_vel_minorationem_filio_attribuatur))).
-solutio(st(i, 33, 1), 3, distinguo(a_prioritate_sumitur, sensus(quantum_ad_id_a_quo_imponitur_ad_significandum), sensus(quantum_ad_id_quod_significat_quod_est_origo))).
+solutio(st(i, 33, 1), 2, nego(filium_principiatum)).
+%   Ad 3: what a name signifies is not the same as that from which it
+%   is imposed: "principle" is taken from priority, but signifies
+%   origin.
+solutio(st(i, 33, 1), 3, distinguo(non_est_prius_et_posterius, sensus(si_nomen_significaret_id_a_quo_imponitur), sensus(cum_non_idem_sit_quod_significat_nomen_et_a_quo_imponitur))).
 
 st_cite(principium_et_causa_idem, 'principium enim et causa idem sunt, secundum philosophum', 'the principle and the cause are the same, according to the Philosopher').
 st_cite(non_dicimus_causam, 'sed non dicimus patrem esse causam filii; ergo non debet dici quod sit eius principium', 'but we do not say that the Father is the cause of the Son; therefore we must not say that He is the principle of the Son').
@@ -121,8 +124,7 @@ ratio(st(i, 33, 2), respondeo,
       [ pater_significat_paternitatem - prop(a, nomen_patris, signifying_that_by_which_the_person_is_distinguished_from_all_others),
         nomen_proprium_personae - prop(a, signifying_that_by_which_the_person_is_distinguished_from_all_others, properly_the_name_of_a_divine_person) ],
       prop(a, nomen_patris, properly_the_name_of_a_divine_person)).
-%   Ad 2: a thing is named chiefly from its perfection and end;
-%   paternity signifies the completion of generation.
+%   Ad 2's argument.
 ratio(st(i, 33, 2), ad(2),
       [ paternitas_complementum - prop(a, nomen_patris, signifying_the_completion_of_generation),
         denominatio_a_perfectione - prop(a, signifying_the_completion_of_generation, properly_the_name_of_a_divine_person) ],
@@ -131,7 +133,10 @@ ratio(st(i, 33, 2), ad(2),
 %   Ad 1: with us relation is not a subsisting person; in God the
 %   relation "Father" signifies is the subsisting person.
 solutio(st(i, 33, 2), 1, distinguo(persona_substantia_individua, sensus(apud_nos_ubi_relatio_non_est_subsistens_persona), sensus(in_divinis_ubi_relatio_est_subsistens_persona))).
-solutio(st(i, 33, 2), 2, distinguo(communius_magis_proprie, sensus(quantum_ad_nomina_quae_magis_determinant_modum_creaturae), sensus(quantum_ad_denominationem_quae_fit_a_perfectione_et_fine))).
+%   Ad 2: a thing is named chiefly from its perfection and end;
+%   "begetter" signifies generation in the making, "Father" its
+%   completion.
+solutio(st(i, 33, 2), 2, distinguo(communius_magis_proprie, sensus(quantum_ad_nomina_quae_minus_determinant_modum_creaturae), sensus(cum_denominatio_a_perfectione_et_fine_fieri_debeat))).
 %   Ad 3: the human word is not subsistent, so is not properly
 %   "begotten"; the divine Word subsists in the divine nature, so is
 %   properly Son, and His principle Father.
