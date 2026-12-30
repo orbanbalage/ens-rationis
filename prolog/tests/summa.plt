@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_sixty_two_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 162).
+test(all_one_hundred_sixty_six_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 166).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -159,6 +159,13 @@ test(sed_contra_correcta_concludes_truly, [nondet]) :-
            ( ratio(A, obj(N), _, C), conclusio(A, C0), C0 =@= C,
              ratio(A, ad(N), _, _) )),
     sed_contra_correcta(st(i, 29, 2), 4).
+
+%   q.30: several persons (a.1), only three (a.2), and numeral terms
+%   add only negation (a.3).
+test(three_persons_only, [nondet]) :-
+    conclusio(st(i, 30, 1), prop(a, god, having_several_persons)),
+    conclusio(st(i, 30, 2), prop(a, god, having_only_three_persons)),
+    conclusio(st(i, 30, 3), prop(e, a_numeral_term_said_of_god, adding_something_positive_to_what_it_is_said_of)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
