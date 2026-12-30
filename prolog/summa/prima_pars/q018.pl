@@ -240,6 +240,11 @@ solutio(st(i, 18, 4), 2, distinguo(exemplata_conformari, sensus(secundum_ratione
 %   Ad 3: natural things have truer being simply in the divine mind,
 %   uncreated; but being this, man or horse, truer in their own nature.
 solutio(st(i, 18, 4), 3, distinguo(in_seipsis_in_actu, sensus(esse_hoc_ut_homo), sensus(esse_simpliciter))).
+%   Ad 4 also grants the other half of the objection: what never is,
+%   was or will be can be called life in God as understood by Him,
+%   "secundum quod vivere nominat intelligere tantum", not as life
+%   implies a principle of operation.  Only the inference to evils is
+%   denied, and only it is encoded.
 solutio(st(i, 18, 4), 4, nego(etiam_mala)).
 
 st_cite(in_ipso_movemur, 'dicitur Act. XVII: in ipso vivimus, movemur et sumus; sed non omnia in Deo sunt motus; ergo non omnia in ipso sunt vita',
@@ -250,7 +255,7 @@ st_cite(non_omnia_vivunt, 'non omnia vivunt in seipsis', 'not all things have li
 st_cite(verius_in_deo, 'substantia vivens est melior qualibet substantia non vivente; si igitur ea quae in seipsis non vivunt, in Deo sunt vita, videtur quod verius sint res in Deo quam in seipsis',
         'a living substance is better than a substance that does not live; if, therefore, things which in themselves have not life are life in God, it seems that things exist more truly in God than in themselves').
 st_cite(in_seipsis_in_actu, 'quod tamen videtur esse falsum, cum in seipsis sint in actu, in Deo vero in potentia', 'but this appears to be false; since in themselves they exist actually, but in God potentially').
-st_cite(etiam_mala, 'si omnia sunt vita in Deo, inquantum sunt scita ab ipso, videtur quod etiam mala, et quae nunquam fiunt, sunt vita in Deo', 'if all things are life in God, inasmuch as they are known by Him, it seems that even bad things, and things that will never be made, are life in God').
+st_cite(etiam_mala, 'si omnia sunt vita in Deo, inquantum sunt scita ab ipso, videtur quod etiam mala sunt vita in Deo', 'if all things are life in God, inasmuch as they are known by Him, it seems that even bad things are life in God').
 st_cite(mala_non_vita, 'quod videtur inconveniens', 'this appears inadmissible').
 st_cite(in_ipso_vita_erat, 'dicitur Ioan. I: quod factum est, in ipso vita erat; sed omnia praeter Deum facta sunt', 'it is said (Jn. 1:3,4): what was made, in Him was life; but all things were made, except God').
 st_cite(omnia_in_ipso_ut_intellecta, 'omnia quae facta sunt a Deo, sunt in ipso ut intellecta', 'all things that have been made by God are in Him as things understood').
