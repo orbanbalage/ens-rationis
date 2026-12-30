@@ -2239,6 +2239,60 @@ st_sense(sensus(inquantum_levia_purgantur), 'inquantum per huiusmodi afflictione
 st_sense(sensus(in_dei_cognitione), 'in Dei cognitione', 'in the knowledge of God').
 
 
+%   ---------------------------------------------------------------- I q.22
+
+st_name(providentia_dei, 'providentia Dei', 'the providence of God').
+st_noun(irrational_creature, 'creatura irrationalis', f, 'irrational creature', an).
+st_noun(secondary_cause, 'causa secunda', f, 'secondary cause', a).
+st_noun(provided_by_god, 'a Deo provisum', n, 'thing provided for by God', a).
+st_noun(effect_of_an_existing_per_se_cause_that_it_follows_necessarily, 'effectus habens causam per se, quae iam est vel fuit, ad quam de necessitate sequitur', m, 'effect having a per se cause, present or past, which it necessarily follows', an).
+st_adjective(having_providence, la('providentiam habens', 'providentiam habens', 'providentiam habens'), 'having providence', 'thing having providence').
+st_adjective(having_prudence, la('prudentiam habens', 'prudentiam habens', 'prudentiam habens'), 'having prudence', 'thing having prudence').
+st_adjective(taking_counsel, la('consilians', 'consilians', 'consilians'), 'taking counsel', 'thing taking counsel').
+st_adjective(having_in_mind_the_ratio_of_the_order_of_things_to_their_end, la('rationem ordinis rerum in finem in mente habens', 'rationem ordinis rerum in finem in mente habens', 'rationem ordinis rerum in finem in mente habens'), 'having in mind the type of the order of things towards their end', 'thing having in mind the type of the order of things towards their end').
+st_adjective(having_being_in_any_way, la('quocumque modo esse habens', 'quocumque modo esse habens', 'quocumque modo esse habens'), 'having being in any way', 'thing having being in any way').
+st_adjective(subject_to_divine_providence, la('divinae providentiae subiectum', 'divinae providentiae subiectum', 'divinae providentiae subiectum'), 'subject to divine providence', 'thing subject to divine providence').
+st_adjective(fortuitous, la('fortuitum', 'fortuitum', 'fortuitum'), 'happening by chance', 'thing happening by chance').
+st_adjective(suffering_defect_or_evil, la('defectum vel malum patiens', 'defectum vel malum patiens', 'defectum vel malum patiens'), 'suffering defect or evil', 'thing suffering defect or evil').
+st_adjective(left_to_itself, la('sibi dimissum', 'sibi dimissum', 'sibi dimissum'), 'left to itself', 'thing left to itself').
+st_adjective(within_the_causality_of_god, la('sub causalitate Dei cadens', 'sub causalitate Dei cadens', 'sub causalitate Dei cadens'), 'falling under the causality of God', 'thing falling under the causality of God').
+st_adjective(ordered_by_god_to_an_end, la('a Deo in finem ordinatum', 'a Deo in finem ordinatum', 'a Deo in finem ordinatum'), 'directed by God towards an end', 'thing directed by God towards an end').
+st_adjective(providing_for_all_things_immediately, la('immediate omnibus providens', 'immediate omnibus providens', 'immediate omnibus providens'), 'having immediate providence over all things', 'thing having immediate providence over all things').
+st_adjective(governing_lower_things_through_higher, la('inferiora per superiora gubernans', 'inferiora per superiora gubernans', 'inferiora per superiora gubernans'), 'governing things inferior by superior', 'thing governing things inferior by superior').
+st_adjective(having_ministers_through_whom_he_provides, la('ministros habens quibus mediantibus providet', 'ministros habens quibus mediantibus providet', 'ministros habens quibus mediantibus providet'), 'having ministers through whose mediation He provides', 'thing having ministers through whose mediation He provides').
+st_adjective(cause_of_an_effect_of_providence, la('causa effectus providentiae', 'causa effectus providentiae', 'causa effectus providentiae'), 'a cause of the effect of providence', 'thing a cause of the effect of providence').
+st_adjective(having_whatever_is_better, la('quidquid melius est habens', 'quidquid melius est habens', 'quidquid melius est habens'), 'having whatever is the better', 'thing having whatever is the better').
+st_adjective(not_knowing_vile_things, la('vilia nesciens', 'vilia nesciens', 'vilia nesciens'), 'ignorant of vile things', 'thing ignorant of vile things').
+st_adjective(having_in_his_intellect_the_ratio_of_all_things_even_the_least, la('in suo intellectu rationem omnium etiam minimorum habens', 'in suo intellectu rationem omnium etiam minimorum habens', 'in suo intellectu rationem omnium etiam minimorum habens'), 'having in His intellect the types of everything, even the smallest', 'thing having in His intellect the types of everything, even the smallest').
+st_adjective(executor_of_the_order_of_providence, la('executrix ordinis providentiae', 'executrix ordinis providentiae', 'executrix ordinis providentiae'), 'an executor of the order of providence', 'thing an executor of the order of providence').
+st_adjective(provided_by_a_most_powerful_provider, la('a provisore summe potente provisum', 'a provisore summe potente provisum', 'a provisore summe potente provisum'), 'provided for by a most powerful provider', 'thing provided for by a most powerful provider').
+st_adjective(contingent_by_nature, la('secundum suam naturam contingens', 'secundum suam naturam contingens', 'secundum suam naturam contingens'), 'contingent by its nature', 'thing contingent by its nature').
+st_adjective(having_contingent_causes_prepared_by_god, la('causas contingentes a Deo praeparatas habens', 'causas contingentes a Deo praeparatas habens', 'causas contingentes a Deo praeparatas habens'), 'having contingent causes prepared for it by God', 'thing having contingent causes prepared for it by God').
+st_adjective(having_necessary_causes_prepared_by_god, la('causas necessarias a Deo praeparatas habens', 'causas necessarias a Deo praeparatas habens', 'causas necessarias a Deo praeparatas habens'), 'having necessary causes prepared for it by God', 'thing having necessary causes prepared for it by God').
+st_sense(sensus(consilium_ut_inquisitio_de_dubiis), 'de consilio secundum quod est inquisitio de rebus dubiis', 'of counsel as inquiry into doubtful things').
+st_sense(sensus(consilium_ut_certitudo_cognitionis), 'de consilio propter certitudinem cognitionis, ad quam consiliantes inquirendo perveniunt', 'of counsel by reason of the certainty of knowledge that those who take counsel reach by inquiring').
+st_sense(sensus(quantum_ad_executionem_ordinis), 'quantum ad executionem ordinis, quae dicitur gubernatio', 'as to the execution of order, which is called government').
+st_sense(sensus(quantum_ad_rationem_ordinis), 'quantum ad rationem ordinis, quae dicitur providentia et dispositio', 'as to the type of order, which is called providence and disposition').
+st_sense(sensus(si_voluntas_et_intellectus_differrent), 'si voluntas et intellectus in Deo differrent', 'if will and intellect differed in God').
+st_sense(sensus(cum_voluntas_et_intellectus_sint_idem), 'cum voluntas et intellectus in Deo sint idem', 'since will and intellect in God are the same').
+st_sense(sensus(fortuitum_respectu_causae_universalis), 'de fortuito respectu causae universalis', 'of what is by chance with respect to the universal cause').
+st_sense(sensus(fortuitum_respectu_causae_particularis), 'de fortuito respectu causae particularis', 'of what is by chance with respect to a particular cause').
+st_sense(sensus(de_provisore_particulari), 'de eo qui habet curam alicuius particularis', 'of one who has the care of something particular').
+st_sense(sensus(de_provisore_universali), 'de provisore universali, qui permittit aliquem defectum ne impediatur bonum totius', 'of the universal provider, who permits some defect lest the good of the whole be hindered').
+st_sense(sensus(de_providentia_humana), 'de providentia humana', 'of human providence').
+st_sense(sensus(de_providentia_auctoris_naturae), 'de providentia Dei, qui est auctor naturae', 'of the providence of God, the author of nature').
+st_sense(sensus(totaliter_a_providentia_exclusus), 'de eo qui totaliter a providentia excluditur', 'of what is wholly excluded from providence').
+st_sense(sensus(relictus_in_manu_consilii_sui), 'de eo cui non praefigitur virtus operativa determinata ad unum', 'of one for whom no operative power determined to one is fixed').
+st_sense(sensus(quantum_ad_culpam_et_meritum), 'quantum ad hoc ut ei imputetur aliquid ad culpam vel ad meritum', 'as to something being imputed to it as fault or merit').
+st_sense(sensus(quantum_ad_individua), 'quantum ad individua irrationalium creaturarum', 'as to individual irrational creatures').
+st_sense(sensus(evenire_infallibiliter_eo_modo_quo_providetur), 'evenire infallibiliter eo modo quo providetur, vel contingenter vel necessario', 'to happen infallibly in the way it is provided, contingently or necessarily').
+st_sense(sensus(evenire_ex_necessitate), 'evenire ex necessitate', 'to happen of necessity').
+st_sense(sensus(ut_eveniat_eo_modo_quo_providet), 'ut cuncta eveniant eo modo quo ipse providet', 'that all things happen in the way He provides').
+st_sense(sensus(ut_omnia_necessario_eveniant), 'ut omnia necessario eveniant', 'that all things happen necessarily').
+st_sense(sensus(quantum_ad_certitudinem_providentiae), 'quantum ad certitudinem providentiae, quae non deficit a suo effectu neque a modo eveniendi', 'as to the certainty of providence, which fails neither of its effect nor of the mode of its happening').
+st_sense(sensus(quantum_ad_necessitatem_effectuum), 'quantum ad necessitatem effectuum', 'as to the necessity of the effects').
+
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
