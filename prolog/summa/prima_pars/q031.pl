@@ -116,6 +116,7 @@ st_cite(trinum_importat_distinctionem, 'hoc quod dico trinum, importat distincti
 
 conclusio(st(i, 31, 2), prop(a, filius, other_than_the_father)).
 conclusio(st(i, 31, 2), prop(e, filius, alien_to_the_father)).
+conclusio(st(i, 31, 2), prop(e, filius, diverse_from_the_father)).
 
 ratio(st(i, 31, 2), obj(1),
       [ alius_relativum_diversitatis - prop(a, other_than_the_father, diverse_from_the_father),
@@ -148,6 +149,13 @@ ratio(st(i, 31, 2), respondeo(2),
       [ ne_tollatur_similitudo - prop(a, filius, like_the_father),
         alienum_dissimile - prop(e, like_the_father, alien_to_the_father) ],
       prop(e, filius, alien_to_the_father)).
+%   To avoid the error of Arius we must avoid the name of diversity,
+%   lest the unity of essence be taken away: diversity requires
+%   distinction of substance as essence (ad 1).
+ratio(st(i, 31, 2), respondeo(3),
+      [ ne_tollatur_unitas_essentiae - prop(a, filius, one_in_essence_with_the_father),
+        diversitas_requirit_distinctionem_essentiae - prop(e, one_in_essence_with_the_father, diverse_from_the_father) ],
+      prop(e, filius, diverse_from_the_father)).
 %   Ad 4: the neuter signifies the common essence, the masculine a
 %   determinate suppositum: the Father is other (alius) than the Son,
 %   but not another thing (aliud).
@@ -157,8 +165,8 @@ ratio(st(i, 31, 2), ad(4),
 
 %   Ad 1: "alius" is satisfied by distinction of substance as
 %   hypostasis or person; diversity requires distinction of substance as
-%   essence.
-solutio(st(i, 31, 2), 1, distinguo(alius_relativum_diversitatis, sensus(de_distinctione_substantiae_quae_est_hypostasis_vel_persona), sensus(de_distinctione_substantiae_quae_est_essentia))).
+%   essence; so the Son is other, but not diverse.
+solutio(st(i, 31, 2), 1, nego(alius_relativum_diversitatis)).
 %   Ad 2: difference implies distinction of form, and in God there is
 %   one form; Damascene uses "difference" for distinction.
 solutio(st(i, 31, 2), 2, distinguo(alii_aliquo_modo_differunt, sensus(si_differentia_sumatur_pro_distinctione), sensus(cum_differentia_importet_distinctionem_formae))).
@@ -178,6 +186,8 @@ st_cite(aliud_suppositum, 'unde convenienter dicere possumus quod filius est ali
 st_cite(alius_masculine_distinctio_suppositi, 'hoc autem nomen alius, masculine sumptum, non importat nisi distinctionem suppositi', 'the term other, in the masculine sense, means only distinction of suppositum').
 st_cite(ne_tollatur_similitudo, 'ne vero tollatur similitudo, vitandum est nomen alieni et discrepantis', 'lest we destroy similitude, we avoid the terms alien and discrepant').
 st_cite(alienum_dissimile, 'alienum est quod est extraneum et dissimile; sed hoc non importatur cum dicitur alius (ad 3)', 'alien means what is extraneous and dissimilar; which is not expressed by the term other (ad 3)').
+st_cite(ne_tollatur_unitas_essentiae, 'ad evitandum igitur errorem Arii, vitare debemus in divinis nomen diversitatis et differentiae, ne tollatur unitas essentiae', 'to avoid the Arian heresy we must shun the use of the terms diversity and difference in God, lest we take away the unity of essence').
+st_cite(diversitas_requirit_distinctionem_essentiae, 'sed diversitas requirit distinctionem substantiae quae est essentia; et ideo non possumus dicere quod filius sit diversus a patre, licet sit alius (ad 1)', 'but diversity requires a distinct substance in the sense of essence; and so we cannot say that the Son is diverse from the Father, although He is another (ad 1)').
 st_cite(neutrum_genus_informe, 'neutrum genus est informe, masculinum autem est formatum et distinctum; et ideo, quia in divinis distinctio est secundum personas, non autem secundum essentiam, dicimus quod pater est alius a filio, sed non aliud', 'the neuter gender is formless; whereas the masculine is formed and distinct; and so, because in God distinction is by the persons, and not by the essence, we say that the Father is other than the Son, but not something else').
 
 %   ================================================================
@@ -243,12 +253,12 @@ st_cite(non_tollitur_solitudo, 'non enim tollitur solitudo per associationem ali
 conclusio(st(i, 31, 4), prop(e, an_exclusive_word_joined_to_a_personal_term_with_a_common_predicate, making_a_true_proposition_in_its_proper_sense)).
 
 ratio(st(i, 31, 4), obj(1),
-      [ te_solum_deum_verum - prop(a, locutio_te_solum_deum_verum, said_of_the_person_of_the_father_excluding_the_others),
-        solus_pater_deus_verus - if(prop(a, locutio_te_solum_deum_verum, said_of_the_person_of_the_father_excluding_the_others), prop(i, an_exclusive_word_joined_to_a_personal_term_with_a_common_predicate, making_a_true_proposition_in_its_proper_sense)) ],
+      [ te_solum_deum_verum - prop(a, locutio_te_solum_deum_verum, said_to_the_father),
+        solus_pater_deus_verus - if(prop(a, locutio_te_solum_deum_verum, said_to_the_father), prop(i, an_exclusive_word_joined_to_a_personal_term_with_a_common_predicate, making_a_true_proposition_in_its_proper_sense)) ],
       prop(i, an_exclusive_word_joined_to_a_personal_term_with_a_common_predicate, making_a_true_proposition_in_its_proper_sense)).
 ratio(st(i, 31, 4), obj(2),
-      [ nemo_novit_filium - prop(a, locutio_nemo_novit_filium_nisi_pater, meaning_that_the_father_alone_knows_the_son_excluding_the_others),
-        nosse_filium_commune - if(prop(a, locutio_nemo_novit_filium_nisi_pater, meaning_that_the_father_alone_knows_the_son_excluding_the_others), prop(i, an_exclusive_word_joined_to_a_personal_term_with_a_common_predicate, making_a_true_proposition_in_its_proper_sense)) ],
+      [ nemo_novit_filium - prop(a, locutio_nemo_novit_filium_nisi_pater, meaning_that_the_father_alone_knows_the_son),
+        nosse_filium_commune - if(prop(a, locutio_nemo_novit_filium_nisi_pater, meaning_that_the_father_alone_knows_the_son), prop(i, an_exclusive_word_joined_to_a_personal_term_with_a_common_predicate, making_a_true_proposition_in_its_proper_sense)) ],
       prop(i, an_exclusive_word_joined_to_a_personal_term_with_a_common_predicate, making_a_true_proposition_in_its_proper_sense)).
 ratio(st(i, 31, 4), obj(3),
       [ non_excludit_de_intellectu - prop(e, an_exclusive_word, excluding_what_is_in_the_understanding_of_its_term),
@@ -269,6 +279,16 @@ ratio(st(i, 31, 4), respondeo,
       [ magis_ad_excludendum_alium - prop(a, an_exclusive_word_joined_to_a_personal_term_with_a_common_predicate, excluding_another_person_from_the_predicate_in_its_proper_sense),
         filius_alius_qui_est_deus - prop(e, excluding_another_person_from_the_predicate_in_its_proper_sense, making_a_true_proposition_in_its_proper_sense) ],
       prop(e, an_exclusive_word_joined_to_a_personal_term_with_a_common_predicate, making_a_true_proposition_in_its_proper_sense)).
+%   Ad 1: understood of the whole Trinity; or, if of the Father, the
+%   other persons are not excluded, as "alone" excludes only aliud.
+ratio(st(i, 31, 4), ad(1),
+      [ non_excluduntur_aliae_personae - prop(a, locutio_te_solum_deum_verum, excluding_only_another_thing_and_not_another_person) ],
+      prop(a, locutio_te_solum_deum_verum, excluding_only_another_thing_and_not_another_person)).
+%   Ad 2: when something essential is said of the Father, the Son and
+%   the Holy Ghost are not excluded.
+ratio(st(i, 31, 4), ad(2),
+      [ non_excluditur_filius - prop(a, locutio_nemo_novit_filium_nisi_pater, excluding_only_another_thing_and_not_another_person) ],
+      prop(a, locutio_nemo_novit_filium_nisi_pater, excluding_only_another_thing_and_not_another_person)).
 %   Ad 4: we do not say absolutely that the Son alone is Most High, but
 %   that He alone is Most High with the Holy Ghost, in the glory of God
 %   the Father.
@@ -279,11 +299,11 @@ ratio(st(i, 31, 4), ad(4),
 %   Ad 1: "Thee the only true God" is understood of the whole Trinity;
 %   or, if of the Father, the other persons are not excluded, by the
 %   unity of essence, "alone" excluding only another thing (aliud).
-solutio(st(i, 31, 4), 1, distinguo(te_solum_deum_verum, sensus(ut_solus_excludat_tantum_aliud_propter_unitatem_essentiae), sensus(ut_solus_excludat_alias_personas))).
+solutio(st(i, 31, 4), 1, distinguo(solus_pater_deus_verus, sensus(ut_solus_excludat_alias_personas), sensus(ut_solus_excludat_tantum_aliud_propter_unitatem_essentiae))).
 %   Ad 2: likewise, when something essential is said of the Father, the
 %   Son and Holy Ghost are not excluded; and "nemo" is taken for any
 %   rational nature.
-solutio(st(i, 31, 4), 2, distinguo(nemo_novit_filium, sensus(ut_non_excludatur_filius_vel_spiritus_sanctus_propter_unitatem_essentiae), sensus(ut_excludantur_filius_et_spiritus_sanctus))).
+solutio(st(i, 31, 4), 2, distinguo(nosse_filium_commune, sensus(ut_excludantur_filius_et_spiritus_sanctus), sensus(ut_non_excludatur_filius_vel_spiritus_sanctus_propter_unitatem_essentiae))).
 %   Ad 3: the exclusive word does not exclude what is in the
 %   understanding of its term if it does not differ in suppositum, as
 %   part and universal; the Son differs in suppositum from the Father.
@@ -301,4 +321,6 @@ st_cite(cantatur_ab_ecclesia, '(implicitum:) quod ab Ecclesia cantatur, verum es
 st_cite(duas_expositivas, 'haec locutio, solus pater est Deus, habet duas expositivas, scilicet, pater est Deus, et, nullus alius a patre est Deus; sed haec secunda est falsa, quia filius alius est a patre, qui est Deus; ergo et haec est falsa, solus pater est Deus; et sic de similibus', 'this proposition the Father alone is God includes two assertions, namely, that the Father is God, and that no other besides the Father is God; but this second proposition is false, for the Son is another from the Father, and He is God; therefore this is false, the Father alone is God; and the same of the like sayings').
 st_cite(magis_ad_excludendum_alium, 'secundum vero proprium sensum, excludit a consortio praedicati; sed quia haec dictio solus respicit proprie subiectum, magis se habet ad excludendum alium quam aliud', 'taken in its proper sense it excludes from fellowship in the predicate; but because this word alone properly regards the subject, it tends to exclude another person rather than other things').
 st_cite(filius_alius_qui_est_deus, 'et sic haec propositio est falsa, si excludit alium masculine, quia filius est alius a patre; unde non est extendenda talis locutio, sed pie exponenda, sicubi inveniatur in authentica Scriptura', 'and in that sense the proposition is false if it excludes another person, for the Son is another person from the Father; hence such a way of speaking is not to be taken too literally, but it should be piously expounded, whenever we find it in an authentic work').
+st_cite(non_excluduntur_aliae_personae, 'cum dicimus, te solum Deum verum, non intelligitur de persona patris, sed de tota Trinitate, ut Augustinus exponit; vel, si intelligatur de persona patris, non excluduntur aliae personae, propter essentiae unitatem, prout ly solus excludit tantum aliud', 'when we say, Thee the only true God, we do not understand it as referring to the person of the Father, but to the whole Trinity, as Augustine expounds; or, if understood of the person of the Father, the other persons are not excluded by reason of the unity of essence; in so far as the word only excludes another thing').
+st_cite(non_excluditur_filius, 'cum enim aliquid essentiale dicitur de patre, non excluditur filius vel spiritus sanctus, propter essentiae unitatem', 'for when an essential term is applied to the Father, the Son or the Holy Ghost is not excluded, because of the unity of essence').
 st_cite(cum_spiritu_sancto_in_gloria, 'non dicimus absolute quod solus filius sit altissimus, sed quod solus sit altissimus cum spiritu sancto, in gloria Dei patris', 'we do not say absolutely that the Son alone is Most High; but that He alone is Most High with the Holy Ghost, in the glory of God the Father').
