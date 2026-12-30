@@ -2580,6 +2580,64 @@ st_sense(sensus(quantum_ad_similitudinem_beatitudinis), 'quantum ad id quod habe
 st_sense(sensus(corporaliter), 'de bonis prout sunt corporaliter', 'of goods as they are in a corporeal manner').
 st_sense(sensus(spiritualiter_secundum_modum_suum), 'de bonis prout sunt in Deo spiritualiter, secundum modum suum', 'of goods as they are in God spiritually, after His mode').
 
+%   ---------------------------------------------------------------- I q.27
+
+st_name(processio_verbi, 'processio verbi', 'the procession of the Word').
+st_name(processio_amoris, 'processio amoris', 'the procession of love').
+st_name(natura_divina, 'natura divina', 'the divine nature').
+st_name(spiritus_sanctus, 'Spiritus Sanctus', 'the Holy Ghost').
+st_noun(first_principle, 'primum principium', n, 'first principle', a).
+st_noun(a_generation, 'generatio', f, 'generation', a).
+st_noun(a_change_from_non_being_to_being, 'mutatio de non esse in esse', f, 'change from non-existence to existence', a).
+st_noun(an_intelligible_procession, 'processio secundum modum intelligibilem', f, 'procession according to an intelligible mode', a).
+st_noun(begotten, 'genitum', n, 'thing generated', a).
+st_noun(an_origin_of_a_living_thing_from_a_conjoined_living_principle_in_likeness_of_nature, 'origo alicuius viventis a principio vivente coniuncto secundum similitudinem in eadem natura', f, 'origin of a living being from a conjoined living principle, by way of similitude, in the same nature', an).
+st_noun(a_nature, 'natura', f, 'nature', a).
+st_noun(a_proceeding_person_other_than_the_son, 'procedens alius a Filio', m, 'one who proceeds and is distinct from the Son', none).
+st_noun(a_procession_in_likeness_of_nature, 'processio in similitudine naturae', f, 'procession in the likeness of nature', a).
+st_noun(a_procession_by_reason_of_likeness, 'processio ratione similitudinis', f, 'procession by way of likeness', a).
+st_noun(a_procession_according_to_the_ratio_of_will, 'processio secundum rationem voluntatis', f, 'procession by way of the will', a).
+st_noun(a_principle_of_action_upon_another, 'principium agendi in aliud', n, 'principle whereby one thing acts on another', a).
+st_adjective(having_a_procession_within_him, la('processionem in se habens', 'processionem in se habens', 'processionem in se habens'), 'such that there is procession in Him', 'one in whom there is procession').
+st_adjective(having_movement_towards_something_outside, la('motum ad extra habens', 'motum ad extra habens', 'motum ad extra habens'), 'having outward movement', 'thing having outward movement').
+st_adjective(having_something_proceeding_diverse_from_him, la('aliquid a se diversum procedens habens', 'aliquid a se diversum procedens habens', 'aliquid a se diversum procedens habens'), 'having something proceeding from Him that differs from Him', 'thing having something proceeding from Him that differs from Him').
+st_adjective(understanding_by_an_action_remaining_in_him, la('per actionem in se manentem intelligens', 'per actionem in se manentem intelligens', 'per actionem in se manentem intelligens'), 'understanding by an action that remains within Him', 'thing understanding by an action that remains within Him').
+st_adjective(having_received_being, la('esse receptum habens', 'esse receptum habens', 'esse receptum habens'), 'having a derived existence', 'thing having a derived existence').
+st_adjective(having_self_subsistent_being, la('esse per se subsistens habens', 'esse per se subsistens habens', 'esse per se subsistens habens'), 'having a self-subsisting existence', 'thing having a self-subsisting existence').
+st_adjective(having_a_procession_of_love_besides_that_of_the_word, la('praeter processionem verbi processionem amoris habens', 'praeter processionem verbi processionem amoris habens', 'praeter processionem verbi processionem amoris habens'), 'such that there is in Him a procession of love besides the procession of the Word', 'one in whom there is a procession of love besides the procession of the Word').
+st_adjective(having_processions_to_infinity, la('processiones in infinitum habens', 'processiones in infinitum habens', 'processiones in infinitum habens'), 'having processions going on to infinitude', 'thing having processions going on to infinitude').
+st_adjective(communicated_in_one_mode_only, la('uno tantum modo communicatum', 'uno tantum modo communicatum', 'uno tantum modo communicatum'), 'communicated in one mode only', 'thing communicated in one mode only').
+st_adjective(other_than_the_divine_intellect, la('aliud ab intellectu divino', 'aliud ab intellectu divino', 'aliud ab intellectu divino'), 'other than the divine intellect', 'thing other than the divine intellect').
+st_adjective(having_an_operation_of_will_remaining_in_him, la('operationem voluntatis in se manentem habens', 'operationem voluntatis in se manentem habens', 'operationem voluntatis in se manentem habens'), 'having an operation of the will that remains within Him', 'thing having an operation of the will that remains within Him').
+st_adjective(terminating_the_processions_within_an_intellectual_nature, la('processiones ad intra in natura intellectuali terminans', 'processiones ad intra in natura intellectuali terminans', 'processiones ad intra in natura intellectuali terminans'), 'terminating the processions within an intellectual nature', 'thing terminating the processions within an intellectual nature').
+st_adjective(proceeding_only_from_a_conception_of_the_intellect, la('non nisi a conceptione intellectus procedens', 'non nisi a conceptione intellectus procedens', 'non nisi a conceptione intellectus procedens'), 'proceeding only from a conception of the intellect', 'thing proceeding only from a conception of the intellect').
+st_adjective(having_a_special_name, la('nomen speciale habens', 'nomen speciale habens', 'nomen speciale habens'), 'having a special name', 'thing having a special name').
+st_adjective(able_to_be_called_spiration, la('spiratio nominari potens', 'spiratio nominari potens', 'spiratio nominari potens'), 'such as can be called spiration', 'thing such as can be called spiration').
+st_adjective(having_more_than_two_processions, la('plures processiones quam duas habens', 'plures processiones quam duas habens', 'plures processiones quam duas habens'), 'such that there are more than two processions in Him', 'one in whom there are more than two processions').
+st_adjective(having_processions_by_intellect_and_will, la('processiones secundum intellectum et voluntatem habens', 'processiones secundum intellectum et voluntatem habens', 'processiones secundum intellectum et voluntatem habens'), 'such that there are processions in Him of intellect and will', 'one in whom there are processions of intellect and will').
+st_adjective(having_greater_power_of_fecundity_than_we, la('maiorem fecunditatis virtutem quam nos habens', 'maiorem fecunditatis virtutem quam nos habens', 'maiorem fecunditatis virtutem quam nos habens'), 'having greater power of fecundity than we', 'thing having greater power of fecundity than we').
+st_adjective(having_only_two_actions_remaining_in_him, la('non nisi duas actiones in se manentes habens', 'non nisi duas actiones in se manentes habens', 'non nisi duas actiones in se manentes habens'), 'having only two actions that remain within Him', 'thing having only two actions that remain within Him').
+st_adjective(pertaining_to_the_essence_and_not_to_operation, la('ad essentiam et non ad operationem pertinens', 'ad essentiam et non ad operationem pertinens', 'ad essentiam et non ad operationem pertinens'), 'belonging to the essence and not to the operation', 'thing belonging to the essence and not to the operation').
+st_adjective(understanding_and_willing_all_things_by_one_simple_act, la('uno simplici actu omnia intelligens et volens', 'uno simplici actu omnia intelligens et volens', 'uno simplici actu omnia intelligens et volens'), 'understanding and willing all things by one simple act', 'thing understanding and willing all things by one simple act').
+st_sense(sensus(de_processione_motus_localis_vel_actionis_in_exteriorem), 'de processione quae est motus localis, vel secundum actionem tendentem in exteriorem materiam vel effectum', 'of procession as local movement, or as action tending to external matter or effect').
+st_sense(sensus(de_processione_intelligibili_ad_intra), 'de processione secundum emanationem intelligibilem, quae manet in ipso', 'of procession by way of an intelligible emanation, which remains within').
+st_sense(sensus(de_processione_ad_extra), 'de processione quae est ad extra', 'of procession outward').
+st_sense(sensus(de_processione_ad_intra), 'de processione quae est ad intra, processu intelligibili', 'of procession within, by an intelligible process').
+st_sense(sensus(procedere_ut_extraneum_et_diversum), 'procedere a principio ut extraneum et diversum', 'to proceed from a principle as something extraneous and distinct').
+st_sense(sensus(procedere_ut_intimum_absque_diversitate), 'procedere ut intimum et absque diversitate, per modum intelligibilem', 'to proceed as something intimate and without distinction, in an intelligible manner').
+st_sense(sensus(generatio_communiter_in_generabilibus_et_corruptibilibus), 'de generatione communiter, ut mutatio de non esse ad esse, prout importat exitum de potentia in actum', 'of generation in general, as change from non-existence to existence, implying a passage from potentiality to act').
+st_sense(sensus(generatio_proprie_in_viventibus), 'de generatione proprie in viventibus', 'of generation in its proper sense in living things').
+st_sense(sensus(acceptum_ut_receptum_in_subiecto), 'de esse accepto ut recepto in aliqua materia vel subiecto', 'of existence derived as received in some matter or subject').
+st_sense(sensus(acceptum_ut_habens_esse_divinum_ab_alio), 'de esse accepto inquantum procedens ab alio habet esse divinum', 'of existence derived inasmuch as what proceeds from another has the divine existence').
+st_sense(sensus(in_aliis_rebus), 'in aliis rebus, quarum natura non est quidquid est in eis', 'in other things, whose nature is not all that is in them').
+st_sense(sensus(in_deo_ubi_quidquid_est_deus_est), 'in Deo, ubi quidquid est, Deus est', 'in God, where whatever is, is God').
+st_sense(sensus(si_processiones_distinguerentur_solum_secundum_rem), 'si processiones distinguerentur solum secundum rem', 'if the processions were distinguished only by the reality of will and intellect').
+st_sense(sensus(cum_distinguantur_ordine_ex_ratione_voluntatis_et_intellectus), 'cum ex ratione voluntatis et intellectus processiones se habeant secundum quendam ordinem', 'since by the nature of will and intellect the processions stand in a certain order').
+st_sense(sensus(in_viventibus_creatis), 'in viventibus creatis', 'in created living things').
+st_sense(sensus(in_divinis_ubi_ratio_processionis_ex_ordine_accipitur), 'in divinis, ubi propria ratio processionis ex ordine unius ad aliam accipitur', 'in God, where the proper nature of each procession is taken from the order of one to the other').
+st_sense(sensus(ut_similitudo_sit_principium_amandi), 'inquantum similitudo est principium amandi', 'inasmuch as likeness is the principle of loving').
+st_sense(sensus(ut_amor_ipse_sit_similitudo), 'ut ipse amor sit similitudo', 'as if love itself were a likeness').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
