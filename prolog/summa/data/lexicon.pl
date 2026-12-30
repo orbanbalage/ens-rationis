@@ -2532,6 +2532,54 @@ st_sense(sensus(si_deus_alias_res_faceret_vel_adderet), 'si Deus alias res facer
 st_sense(sensus(ex_parte_dignitatis_ex_bono_infinito), 'ex parte dignitatis infinitae ex bono infinito quod est Deus', 'on the side of the infinite dignity from the infinite good which is God').
 st_sense(sensus(secundum_se_ut_res_creata), 'secundum se, ut res creata', 'in itself, as a created thing').
 
+%   ---------------------------------------------------------------- I q.26
+
+st_name(beatitudo_dei, 'beatitudo divina', 'the divine beatitude').
+st_name(beatitudo_creata, 'beatitudo creata', 'created beatitude').
+st_name(beatitudo_ex_parte_obiecti, 'beatitudo ex parte obiecti considerata', 'beatitude considered on the side of its object').
+st_noun(a_beatitude, 'beatitudo', f, 'beatitude', a).
+st_noun(a_perfection, 'perfectio', f, 'perfection', a).
+st_noun(an_enjoyment_of_god, 'fruitio Dei', f, 'enjoyment of God', an).
+st_noun(the_highest_good, 'summum bonum', n, 'highest good', the).
+st_noun(the_last_end_of_rational_nature, 'finis rationalis naturae ultimus', m, 'last end of the rational nature', the).
+st_noun(the_perfect_good_of_an_intellectual_nature, 'bonum perfectum intellectualis naturae', n, 'perfect good of an intellectual nature', the).
+st_noun(something_created, 'quid creatum', n, 'created thing', a).
+st_noun(likeness_of_beatitude, 'similitudo beatitudinis', f, 'likeness of beatitude', a).
+st_noun(good_in_bodily_things, 'bonum quod est in corporalibus corporaliter', n, 'good that exists in things corporeal in a corporeal manner', a).
+st_adjective(blessed, la('beatus', 'beatus', 'beatus'), 'blessed', 'thing blessed').
+st_adjective(perfect_and_intelligent, la('perfectum et intelligens', 'perfectum et intelligens', 'perfectum et intelligens'), 'perfect and possessed of intelligence', 'thing perfect and possessed of intelligence').
+st_adjective(having_an_aggregation_of_all_goods, la('omnium bonorum aggregationem habens', 'omnium bonorum aggregationem habens', 'omnium bonorum aggregationem habens'), 'possessed of the aggregation of all good things', 'thing possessed of the aggregation of all good things').
+st_adjective(having_beatitude_as_the_reward_of_virtue, la('beatitudinem ut praemium virtutis habens', 'beatitudinem ut praemium virtutis habens', 'beatitudinem ut praemium virtutis habens'), 'such as to have beatitude as the reward of virtue', 'thing that has beatitude as the reward of virtue').
+st_adjective(said_of_god_according_to_intellect, la('in Deo secundum intellectum dictum', 'in Deo secundum intellectum dictum', 'in Deo secundum intellectum dictum'), 'said of God as regards His intellect', 'thing said of God as regards His intellect').
+st_adjective(said_of_god_according_to_essence, la('in Deo secundum essentiam dictum', 'in Deo secundum essentiam dictum', 'in Deo secundum essentiam dictum'), 'said of God as regards His essence', 'thing said of God as regards His essence').
+st_adjective(said_of_god_according_to_will, la('in Deo secundum voluntatem dictum', 'in Deo secundum voluntatem dictum', 'in Deo secundum voluntatem dictum'), 'said of God as regards His will', 'thing said of God as regards His will').
+st_adjective(having_the_ratio_of_end, la('rationem finis habens', 'rationem finis habens', 'rationem finis habens'), 'having the character of end', 'thing having the character of end').
+st_adjective(identical_with_god, la('idem quod Deus', 'idem quod Deus', 'idem quod Deus'), 'the same as God', 'thing the same as God').
+st_adjective(greater_in_one_than_in_another, la('in uno maius quam in altero', 'in uno maius quam in altero', 'in uno maius quam in altero'), 'greater in one than in another', 'thing greater in one than in another').
+st_adjective(comprising_every_beatitude, la('omnem beatitudinem complectens', 'omnem beatitudinem complectens', 'omnem beatitudinem complectens'), 'inclusive of all beatitudes', 'thing inclusive of all beatitudes').
+st_adjective(consisting_in_bodily_things, la('in rebus corporalibus consistens', 'in rebus corporalibus consistens', 'in rebus corporalibus consistens'), 'consisting in things corporeal', 'thing consisting in things corporeal').
+st_adjective(befitting_god, la('Deo conveniens', 'Deo conveniens', 'Deo conveniens'), 'such as can belong to God', 'thing such as can belong to God').
+st_adjective(comprised_in_the_divine_perfection, la('in divina perfectione comprehensum', 'in divina perfectione comprehensum', 'in divina perfectione comprehensum'), 'embraced by the divine perfection', 'thing embraced by the divine perfection').
+st_adjective(having_more_eminently_whatever_is_desirable_in_any_beatitude, la('quidquid in quacumque beatitudine desiderabile est eminentius habens', 'quidquid in quacumque beatitudine desiderabile est eminentius habens', 'quidquid in quacumque beatitudine desiderabile est eminentius habens'), 'having in a more eminent degree whatever is desirable in any beatitude', 'thing having in a more eminent degree whatever is desirable in any beatitude').
+st_adjective(pre_existing_in_the_divine_beatitude, la('in divina beatitudine praeexistens', 'in divina beatitudine praeexistens', 'in divina beatitudine praeexistens'), 'pre-existing in the divine beatitude', 'thing pre-existing in the divine beatitude').
+st_adjective(in_god_spiritually, la('in Deo spiritualiter existens', 'in Deo spiritualiter existens', 'in Deo spiritualiter existens'), 'in God in a spiritual manner', 'thing in God in a spiritual manner').
+st_sense(sensus(per_modum_compositionis), 'per modum compositionis', 'by way of composition').
+st_sense(sensus(per_modum_simplicitatis), 'per modum simplicitatis, quia quae in creaturis multiplicia sunt, in Deo praeexistunt simpliciter et unite', 'by way of simplicity, since what is manifold in creatures pre-exists in God simply and in unity').
+st_sense(sensus(inquantum_aliquis_beatitudinem_acquirit), 'inquantum aliquis beatitudinem acquirit', 'inasmuch as someone acquires beatitude').
+st_sense(sensus(ex_ratione_beatitudinis), 'ex ipsa ratione beatitudinis', 'from the very nature of beatitude').
+st_sense(sensus(ut_deus_sit_beatus_secundum_suam_essentiam), 'ut Deus sit beatus secundum suam essentiam', 'that God is blessed according to His essence').
+st_sense(sensus(secundum_rationem_essentiae), 'ut beatitudo ei conveniat secundum rationem essentiae', 'that beatitude belongs to Him under the aspect of His essence').
+st_sense(sensus(ut_obiectum_voluntatis), 'ut beatitudo, cum sit bonum, sit obiectum voluntatis', 'that beatitude, being good, is the object of the will').
+st_sense(sensus(ut_consistens_in_actu_voluntatis), 'ut beatitudo consistat in actu voluntatis, qui obiectum praeintellectum requirit', 'that beatitude consists in the act of the will, which presupposes the object understood').
+st_sense(sensus(quantum_ad_obiectum_beatitudinis), 'quantum ad obiectum, ut summum bonum simpliciter', 'as regards its object, as the highest good absolutely').
+st_sense(sensus(quantum_ad_actum_in_creaturis_beatis), 'quantum ad actum in creaturis beatis, ubi est summum bonum non simpliciter sed in genere bonorum participabilium', 'as regards the act in beatified creatures, where it is the highest good not absolutely but among goods a creature can share').
+st_sense(sensus(ut_finis_quo), 'ut finis quo, scilicet usus vel fruitio rei', 'as the end by which, namely the use or enjoyment of the thing').
+st_sense(sensus(ut_finis_cuius), 'ut finis cuius, scilicet ipsa res', 'as the end which, namely the thing itself').
+st_sense(sensus(quantum_ad_defectum_a_ratione_verae_beatitudinis), 'quantum ad id quod deficit a ratione verae beatitudinis', 'as to what falls short of the idea of true beatitude').
+st_sense(sensus(quantum_ad_similitudinem_beatitudinis), 'quantum ad id quod habet de similitudine beatitudinis', 'as to what it has of likeness of beatitude').
+st_sense(sensus(corporaliter), 'de bonis prout sunt corporaliter', 'of goods as they are in a corporeal manner').
+st_sense(sensus(spiritualiter_secundum_modum_suum), 'de bonis prout sunt in Deo spiritualiter, secundum modum suum', 'of goods as they are in God spiritually, after His mode').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
