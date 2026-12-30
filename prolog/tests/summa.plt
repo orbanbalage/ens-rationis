@@ -91,8 +91,19 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 104).
+test(all_one_hundred_sixteen_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 116).
+
+%   q.19: will in God follows from intellect in God (q.14 a.1); His will
+%   is immutable as His substance is (q.9 a.1); free choice rests on
+%   a.3, that He wills other things not of necessity.
+test(will_rests_on_intellect, [nondet]) :-
+    rests_on(st(i, 19, 1), st(i, 14, 1)),
+    rests_on(st(i, 19, 7), st(i, 9, 1)),
+    rests_on(st(i, 19, 10), st(i, 19, 3)).
+test(others_not_willed_of_absolute_necessity, [nondet]) :-
+    conclusio(st(i, 19, 3), prop(e, willed_by_god_other_than_himself, willed_by_god_with_absolute_necessity)),
+    conclusio(st(i, 19, 3), prop(a, god, willing_his_own_goodness_of_necessity)).
 
 %   q.18: God's life rests on His understanding being His substance
 %   (q.14 a.4).

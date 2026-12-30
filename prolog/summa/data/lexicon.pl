@@ -1960,6 +1960,169 @@ st_sense(sensus(esse_hoc_ut_homo), 'quantum ad esse hoc, utpote hominem vel equu
 st_sense(sensus(esse_simpliciter), 'quantum ad esse simpliciter, quod in mente divina est increatum', 'as to being simply, which in the divine mind is uncreated').
 
 
+%   ---------------------------------------------------------------- I q.19
+
+st_name(velle_dei, 'velle Dei', 'the willing of God').
+st_name(voluntas_dei, 'voluntas Dei', 'the will of God').
+st_name(operatio_dei, 'operatio Dei', 'the operation of God').
+st_name(salus_omnium_hominum, 'salus omnium hominum', 'the salvation of all men').
+st_name(quinque_signa_voluntatis, 'quinque signa voluntatis divinae: prohibitio, praeceptum, consilium, operatio et permissio', 'the five signs of the divine will: prohibition, precept, counsel, operation and permission').
+st_noun(evil_of_fault, 'malum culpae', n, 'evil of fault', an).
+st_noun(evil_of_natural_defect_or_penalty, 'malum naturalis defectus vel poenae', n, 'evil of natural defect or of penalty', an).
+st_noun(possible_good, 'bonum quod fieri potest', n, 'good that can be done', a).
+st_noun(science_assigning_causes, 'scientia causas effectuum assignans', f, 'science assigning the causes of effects', a).
+st_noun(sign_of_knowledge_in_us, 'quod in nobis solet esse signum scientiae', n, 'what in us is usually a sign of knowledge', none).
+st_noun(sign_of_will_in_us, 'quod in nobis solet esse signum voluntatis', n, 'what in us is usually a sign of will', none).
+st_noun(willed_by_god, 'a Deo volitum', n, 'thing willed by God', a).
+st_noun(willed_by_god_other_than_himself, 'aliud a se a Deo volitum', n, 'thing other than Himself willed by God', a).
+st_noun(rational_will, 'voluntas rationabilis', f, 'reasonable will', a).
+st_noun(good_that_comes_about, 'bonum quod fit', n, 'good that comes about', a).
+st_noun(means_without_which_the_end_can_be, 'id ad finem sine quo finis esse potest', n, 'means without which the end can be', a).
+st_noun(effect_of_a_cause_that_cannot_be_hindered, 'effectus causae quae non potest impediri', m, 'effect of a cause that cannot be hindered', an).
+st_noun(way_of_showing_that_one_wills_something, 'modus quo declaratur aliquem velle aliquid', m, 'way of showing that one wills something', a).
+st_noun(universal_cause_of_all_things, 'universalis causa omnium rerum', f, 'universal cause of all things', a).
+st_noun(first_cause_not_excluding_secondary_causes, 'causa prima non excludens causas medias', f, 'first cause not excluding intermediate causes', a).
+st_noun(cause_as_commanding, 'causa ut imperans', f, 'cause as commanding', a).
+st_noun(sign_of_the_divine_will, 'signum divinae voluntatis', n, 'sign of the divine will', a).
+st_noun(moved_mover, 'movens motum', n, 'mover that is moved', a).
+st_adjective(able_to_be_bent_either_way, la('in utramque partem flecti potens', 'in utramque partem flecti potens', 'in utramque partem flecti potens'), 'able to be inclined to either side', 'thing able to be inclined to either side').
+st_adjective(able_to_choose_evil, la('malum eligere potens', 'malum eligere potens', 'malum eligere potens'), 'able to choose evil', 'thing able to choose evil').
+st_adjective(able_to_will_and_not_to_will_the_same, la('idem velle et non velle potens', 'idem velle et non velle potens', 'idem velle et non velle potens'), 'able to will and not to will the same thing', 'thing able to will and not to will the same thing').
+st_adjective(acting_by_his_essence, la('per essentiam suam agens', 'per essentiam suam agens', 'per essentiam suam agens'), 'acting by its essence', 'thing acting by its essence').
+st_adjective(acting_by_necessity_of_nature, la('per necessitatem naturae agens', 'per necessitatem naturae agens', 'per necessitatem naturae agens'), 'acting by necessity of nature', 'thing acting by necessity of nature').
+st_adjective(acting_by_will, la('per voluntatem agens', 'per voluntatem agens', 'per voluntatem agens'), 'acting by will', 'thing acting by will').
+st_adjective(assigning_fewer_signs_to_evil_than_to_good, la('pauciora signa respectu mali quam respectu boni assignans', 'pauciora signa respectu mali quam respectu boni assignans', 'pauciora signa respectu mali quam respectu boni assignans'), 'assigning fewer signs to evil than to good', 'thing assigning fewer signs to evil than to good').
+st_adjective(bearing_at_times_on_the_same_thing, la('quandoque circa idem existens', 'quandoque circa idem existens', 'quandoque circa idem existens'), 'bearing at times on the same thing', 'thing bearing at times on the same thing').
+st_adjective(called_metaphorically_the_knowledge_of_god, la('metaphorice scientia Dei dictum', 'metaphorice scientia Dei dictum', 'metaphorice scientia Dei dictum'), 'metaphorically called the knowledge of God', 'thing metaphorically called the knowledge of God').
+st_adjective(called_metaphorically_the_will_of_god, la('metaphorice voluntas Dei dictum', 'metaphorice voluntas Dei dictum', 'metaphorice voluntas Dei dictum'), 'metaphorically called the will of God', 'thing metaphorically called the will of God').
+st_adjective(cause_of_things_because_he_is_good, la('causa rerum per hoc quod bonus est', 'causa rerum per hoc quod bonus est', 'causa rerum per hoc quod bonus est'), 'the cause of things by being good', 'thing the cause of things by being good').
+st_adjective(cause_of_things_only_through_the_will, la('causa rerum non nisi per voluntatem', 'causa rerum non nisi per voluntatem', 'causa rerum non nisi per voluntatem'), 'the cause of things only through the will', 'thing the cause of things only through the will').
+st_adjective(changing_his_sentence, la('sententiam suam mutans', 'sententiam suam mutans', 'sententiam suam mutans'), 'changing what he has pronounced', 'thing changing what he has pronounced').
+st_adjective(choosing, la('praeeligens', 'praeeligens', 'praeeligens'), 'choosing', 'thing choosing').
+st_adjective(coming_about_of_necessity, la('ex necessitate eveniens', 'ex necessitate eveniens', 'ex necessitate eveniens'), 'coming about of necessity', 'thing coming about of necessity').
+st_adjective(coming_to_pass, la('eveniens', 'eveniens', 'eveniens'), 'coming to pass', 'thing coming to pass').
+st_adjective(contributing_to_the_perfection_of_the_universe, la('ad perfectionem universi conferens', 'ad perfectionem universi conferens', 'ad perfectionem universi conferens'), 'conducing to the perfection of the universe', 'thing conducing to the perfection of the universe').
+st_adjective(depending_on_the_divine_will_alone, la('ex sola divina voluntate dependens', 'ex sola divina voluntate dependens', 'ex sola divina voluntate dependens'), 'depending on the divine will alone', 'thing depending on the divine will alone').
+st_adjective(depriving_of_order_to_the_divine_good, la('ordinem ad bonum divinum privans', 'ordinem ad bonum divinum privans', 'ordinem ad bonum divinum privans'), 'depriving of order to the divine good', 'thing depriving of order to the divine good').
+st_adjective(desiring_what_it_has_not, la('rem non habitam appetens', 'rem non habitam appetens', 'rem non habitam appetens'), 'desiring what it has not', 'thing desiring what it has not').
+st_adjective(false_or_superfluous_if_assigned_to_god, la('circa voluntatem divinam assignatum aut falsum aut superfluum', 'circa voluntatem divinam assignatum aut falsum aut superfluum', 'circa voluntatem divinam assignatum aut falsum aut superfluum'), 'false or superfluous if assigned to the divine will', 'thing false or superfluous if assigned to the divine will').
+st_adjective(first_in_the_order_of_agents, la('primum in ordine agentium', 'primum in ordine agentium', 'primum in ordine agentium'), 'first in the order of agents', 'thing first in the order of agents').
+st_adjective(fittingly_assigned_as_signs_of_the_divine_will, la('convenienter signa divinae voluntatis positum', 'convenienter signa divinae voluntatis positum', 'convenienter signa divinae voluntatis positum'), 'fittingly assigned as signs of the divine will', 'thing fittingly assigned as signs of the divine will').
+st_adjective(having_a_cause_of_its_willing, la('causam volendi habens', 'causam volendi habens', 'causam volendi habens'), 'having a cause of its willing', 'thing having a cause of its willing').
+st_adjective(having_a_mutable_will, la('mutabilem voluntatem habens', 'mutabilem voluntatem habens', 'mutabilem voluntatem habens'), 'having a changeable will', 'thing having a changeable will').
+st_adjective(having_a_will_determined_by_another, la('voluntatem ab alio determinatam habens', 'voluntatem ab alio determinatam habens', 'voluntatem ab alio determinatam habens'), 'having a will determined by another', 'thing having a will determined by another').
+st_adjective(having_a_will_moved_by_another, la('voluntatem ab alio motam habens', 'voluntatem ab alio motam habens', 'voluntatem ab alio motam habens'), 'having a will moved by another', 'thing having a will moved by another').
+st_adjective(having_a_will_that_determines_itself, la('voluntatem seipsam determinantem habens', 'voluntatem seipsam determinantem habens', 'voluntatem seipsam determinantem habens'), 'having a will that determines itself', 'thing having a will that determines itself').
+st_adjective(having_an_end, la('aliquem finem habens', 'aliquem finem habens', 'aliquem finem habens'), 'having an end', 'thing having an end').
+st_adjective(having_an_intellect, la('intellectum habens', 'intellectum habens', 'intellectum habens'), 'having an intellect', 'thing having an intellect').
+st_adjective(having_determinate_being, la('esse determinatum habens', 'esse determinatum habens', 'esse determinatum habens'), 'having a determinate being', 'thing having a determinate being').
+st_adjective(having_free_choice, la('liberum arbitrium habens', 'liberum arbitrium habens', 'liberum arbitrium habens'), 'having free choice', 'thing having free choice').
+st_adjective(having_necessity_from_something_prior, la('necessitatem ex priori habens', 'necessitatem ex priori habens', 'necessitatem ex priori habens'), 'having necessity from something prior', 'thing having necessity from something prior').
+st_adjective(having_something_greater_than_itself, la('aliquid se maius habens', 'aliquid se maius habens', 'aliquid se maius habens'), 'having something greater than itself', 'thing having something greater than itself').
+st_adjective(having_will, la('voluntatem habens', 'voluntatem habens', 'voluntatem habens'), 'having will', 'thing having will').
+st_adjective(impeded_by_a_defect_of_secondary_causes, la('per defectum causarum secundarum impedibilis', 'per defectum causarum secundarum impedibilis', 'per defectum causarum secundarum impedibilis'), 'able to be hindered by a defect of secondary causes', 'thing able to be hindered by a defect of secondary causes').
+st_adjective(imperfect_in_will, la('secundum voluntatem imperfectum', 'secundum voluntatem imperfectum', 'secundum voluntatem imperfectum'), 'imperfect in will', 'thing imperfect in will').
+st_adjective(inclining_to_produce_what_the_intellect_conceives, la('ad agendum quod intellectu conceptum est inclinans', 'ad agendum quod intellectu conceptum est inclinans', 'ad agendum quod intellectu conceptum est inclinans'), 'inclining to put in act what the intellect has conceived', 'thing inclining to put in act what the intellect has conceived').
+st_adjective(joined_to_a_good_god_wills, la('alicui bono a Deo volito coniunctum', 'alicui bono a Deo volito coniunctum', 'alicui bono a Deo volito coniunctum'), 'joined to some good that God wills', 'thing joined to some good that God wills').
+st_adjective(knowing_every_truth, la('omne verum sciens', 'omne verum sciens', 'omne verum sciens'), 'knowing every truth', 'thing knowing every truth').
+st_adjective(knowing_of_necessity_whatever_he_knows, la('quidquid scit ex necessitate sciens', 'quidquid scit ex necessitate sciens', 'quidquid scit ex necessitate sciens'), 'knowing of necessity whatever He knows', 'thing knowing of necessity whatever it knows').
+st_adjective(making_something_worse, la('aliquid deterius faciens', 'aliquid deterius faciens', 'aliquid deterius faciens'), 'making something worse', 'thing making something worse').
+st_adjective(manifold, la('multiplex', 'multiplex', 'multiplex'), 'manifold', 'thing manifold').
+st_adjective(not_always_doing_the_same_things_voluntarily, la('non semper eadem voluntarie faciens', 'non semper eadem voluntarie faciens', 'non semper eadem voluntarie faciens'), 'not always doing the same things, and doing them voluntarily', 'thing not always doing the same things, and doing them voluntarily').
+st_adjective(of_one_order, la('unius ordinis', 'unius ordinis', 'unius ordinis'), 'of one order', 'thing of one order').
+st_adjective(of_the_will_of_good_pleasure, la('de voluntate beneplaciti', 'de voluntate beneplaciti', 'de voluntate beneplaciti'), 'of the will of good pleasure', 'thing of the will of good pleasure').
+st_adjective(one_and_simple, la('unum et simplex', 'unum et simplex', 'unum et simplex'), 'one and simple', 'thing one and simple').
+st_adjective(other_than_itself, la('aliud a se', 'aliud a se', 'aliud a se'), 'other than itself', 'thing other than itself').
+st_adjective(repenting_of_what_he_has_made, la('de eo quod fecit poenitens', 'de eo quod fecit poenitens', 'de eo quod fecit poenitens'), 'repenting of what he has done', 'thing repenting of what he has done').
+st_adjective(satisfied_by_its_own_goodness, la('sua bonitate satiatus', 'sua bonitate satiatus', 'sua bonitate satiatus'), 'satisfied by its own goodness', 'thing satisfied by its own goodness').
+st_adjective(superfluous, la('supervacuus', 'supervacuus', 'supervacuus'), 'superfluous', 'thing superfluous').
+st_adjective(willed_by_counsel, la('ex consilio voluntatis volitum', 'ex consilio voluntatis volitum', 'ex consilio voluntatis volitum'), 'willed by the counsel of the will', 'thing willed by the counsel of the will').
+st_adjective(willed_by_god_as_such, la('a Deo inquantum huiusmodi volitum', 'a Deo inquantum huiusmodi volitum', 'a Deo inquantum huiusmodi volitum'), 'willed by God as such', 'thing willed by God as such').
+st_adjective(willed_by_god_by_accident, la('a Deo per accidens volitum', 'a Deo per accidens volitum', 'a Deo per accidens volitum'), 'willed by God by accident', 'thing willed by God by accident').
+st_adjective(willed_by_god_from_eternity, la('a Deo ab aeterno volitum', 'a Deo ab aeterno volitum', 'a Deo ab aeterno volitum'), 'willed by God from eternity', 'thing willed by God from eternity').
+st_adjective(willed_by_god_in_any_way, la('a Deo aliquo modo volitum', 'a Deo aliquo modo volitum', 'a Deo aliquo modo volitum'), 'willed by God in any way', 'thing willed by God in any way').
+st_adjective(willed_by_god_naturally, la('a Deo naturaliter volitum', 'a Deo naturaliter volitum', 'a Deo naturaliter volitum'), 'willed by God naturally', 'thing willed by God naturally').
+st_adjective(willed_by_god_with_absolute_necessity, la('a Deo ex necessitate absoluta volitum', 'a Deo ex necessitate absoluta volitum', 'a Deo ex necessitate absoluta volitum'), 'willed by God with absolute necessity', 'thing willed by God with absolute necessity').
+st_adjective(willed_by_god_with_necessity_of_supposition, la('a Deo ex necessitate suppositionis volitum', 'a Deo ex necessitate suppositionis volitum', 'a Deo ex necessitate suppositionis volitum'), 'willed by God with necessity of supposition', 'thing willed by God with necessity of supposition').
+st_adjective(willed_to_come_about_contingently, la('a Deo contingenter fieri volitum', 'a Deo contingenter fieri volitum', 'a Deo contingenter fieri volitum'), 'willed by God to come about contingently', 'thing willed by God to come about contingently').
+st_adjective(willed_to_come_about_necessarily, la('a Deo necessario fieri volitum', 'a Deo necessario fieri volitum', 'a Deo necessario fieri volitum'), 'willed by God to come about necessarily', 'thing willed by God to come about necessarily').
+st_adjective(willing_effects_to_proceed_from_definite_causes, la('effectus ex causis certis provenire volens', 'effectus ex causis certis provenire volens', 'effectus ex causis certis provenire volens'), 'willing effects to proceed from definite causes', 'thing willing effects to proceed from definite causes').
+st_adjective(willing_end_and_means_in_one_act, la('uno actu finem et ea quae sunt ad finem volens', 'uno actu finem et ea quae sunt ad finem volens', 'uno actu finem et ea quae sunt ad finem volens'), 'willing in one act the end and what is for the end', 'thing willing in one act the end and what is for the end').
+st_adjective(willing_every_good_only_in_willing_himself, la('omne bonum non nisi volendo se volens', 'omne bonum non nisi volendo se volens', 'omne bonum non nisi volendo se volens'), 'willing every good only in willing Himself', 'thing willing every good only in willing itself').
+st_adjective(willing_his_own_goodness_of_necessity, la('bonitatem suam ex necessitate volens', 'bonitatem suam ex necessitate volens', 'bonitatem suam ex necessitate volens'), 'willing His own goodness of necessity', 'thing willing its own goodness of necessity').
+st_adjective(willing_many_only_through_one, la('multa non nisi per unum volens', 'multa non nisi per unum volens', 'multa non nisi per unum volens'), 'willing the many only through the one', 'thing willing the many only through the one').
+st_adjective(willing_others_only_for_his_goodness, la('alia non nisi propter suam bonitatem volens', 'alia non nisi propter suam bonitatem volens', 'alia non nisi propter suam bonitatem volens'), 'willing other things only for the sake of His goodness', 'thing willing other things only for the sake of its goodness').
+st_adjective(willing_some_things_not_of_necessity, la('aliqua non ex necessitate volens', 'aliqua non ex necessitate volens', 'aliqua non ex necessitate volens'), 'willing some things not of necessity', 'thing willing some things not of necessity').
+st_adjective(willing_that_evils_of_fault_come_about, la('mala culpae fieri volens', 'mala culpae fieri volens', 'mala culpae fieri volens'), 'willing that evils of fault be done', 'thing willing that evils of fault be done').
+st_adjective(willing_that_evils_of_fault_do_not_come_about, la('mala culpae non fieri volens', 'mala culpae non fieri volens', 'mala culpae non fieri volens'), 'willing that evils of fault be not done', 'thing willing that evils of fault be not done').
+st_adjective(said_of_god_both_properly_and_metaphorically, la('de Deo et proprie et metaphorice dictum', 'de Deo et proprie et metaphorice dicta', 'de Deo et proprie et metaphorice dictum'), 'said of God both properly and metaphorically', 'thing said of God both properly and metaphorically').
+st_adjective(distinguished_into_will_of_good_pleasure_and_will_of_sign, la('in voluntatem beneplaciti et voluntatem signi distinctus', 'in voluntatem beneplaciti et voluntatem signi distincta', 'in voluntatem beneplaciti et voluntatem signi distinctum'), 'distinguished into the will of good pleasure and the will of sign', 'thing distinguished into the will of good pleasure and the will of sign').
+st_adjective(willing_things_other_than_itself, la('alia a se volens', 'alia a se volens', 'alia a se volens'), 'willing things other than itself', 'thing willing things other than itself').
+st_adjective(willing_to_communicate_its_good_to_others, la('bonum suum aliis communicare volens', 'bonum suum aliis communicare volens', 'bonum suum aliis communicare volens'), 'willing to communicate its good to others', 'thing willing to communicate its good to others').
+st_adjective(willing_to_permit_evils_to_come_about, la('mala fieri permittere volens', 'mala fieri permittere volens', 'mala fieri permittere volens'), 'willing to permit evils to be done', 'thing willing to permit evils to be done').
+st_sense(sensus(ab_appetendo_nominata), 'quantum ad nomen, quod ab appetendo sumitur', 'as to the name, which is taken from desiring').
+st_sense(sensus(hunc_solum_actum_habens), 'quasi hunc solum actum habeat, ut appetat quae non habet', 'as if it had only this act, to desire what it has not').
+st_sense(sensus(finis_aliud_a_deo), 'de fine qui sit aliud a Deo', 'of an end that is other than God').
+st_sense(sensus(finis_ipse_deus), 'de fine qui est ipse Deus, finis omnium quae ab eo fiunt', 'of the end that is God Himself, the end of all things made by Him').
+st_sense(sensus(obiecto_extra_voluntatem), 'de voluntate cuius obiectum principale est bonum extra voluntatem', 'of a will whose principal object is a good outside the will').
+st_sense(sensus(obiecto_ipsa_essentia), 'de voluntate cuius obiectum est bonitas sua, quae est eius essentia', 'of a will whose object is its own goodness, which is its essence').
+st_sense(sensus(volita_propter_se), 'de volitis etiam propter se', 'of things willed also for their own sake').
+st_sense(sensus(volita_tantum_propter_finem), 'de volitis tantum propter finem', 'of things willed only for the sake of the end').
+st_sense(sensus(nisi_ratione_suae_bonitatis), 'nihil aliud vult nisi ratione suae bonitatis', 'it wills nothing else except by reason of its goodness').
+st_sense(sensus(nihil_aliud_simpliciter), 'nihil aliud vult simpliciter', 'it wills nothing else at all').
+st_sense(sensus(multa_per_multa_volita), 'si multa per multa volerentur', 'if the many were willed through many').
+st_sense(sensus(multa_per_unum_volita), 'cum multa non velit nisi per unum, quod est bonitas sua', 'since He wills the many only through the one, His goodness').
+st_sense(sensus(ex_suppositione), 'ex suppositione', 'by supposition').
+st_sense(sensus(non_praeter_naturam), 'non innaturale aut contra naturam, quia in Deo nihil est praeter naturam', 'not unnatural or against nature, as nothing in God is over and above His nature').
+st_sense(sensus(ex_necessitate_naturae), 'naturale, quasi ex necessitate naturae', 'natural, as from necessity of nature').
+st_sense(sensus(ex_defectu_voliti), 'ex defectu qui competit volito', 'from a defect belonging to the thing willed').
+st_sense(sensus(ex_defectu_voluntatis), 'ex defectu voluntatis divinae', 'from a defect of the divine will').
+st_sense(sensus(causa_ex_se_contingens), 'de causa quae est ex se contingens', 'of a cause that is contingent of itself').
+st_sense(sensus(causa_ex_se_necessaria), 'de voluntate quae ex se necessitatem habet', 'of a will that is necessary of itself').
+st_sense(sensus(quantum_ad_actum_in_se), 'quantum ad ipsum velle, quod in se est necessarium', 'as to the willing itself, which is necessary in itself').
+st_sense(sensus(quantum_ad_habitudinem_ad_obiecta), 'quantum ad habitudinem ad volita', 'as to the relation to the things willed').
+st_sense(sensus(electio_ut_discretio), 'electio prout discretionem quandam importat', 'choice as it implies a certain discrimination').
+st_sense(sensus(electio_simpliciter), 'electio simpliciter', 'choice simply').
+st_sense(sensus(essentia_quae_non_est_velle), 'si essentia agentis non esset eius velle', 'if the agent''s essence were not its willing').
+st_sense(sensus(essentia_quae_est_velle), 'cum essentia Dei sit eius intelligere et velle', 'since the essence of God is His understanding and willing').
+st_sense(sensus(sicut_ignis_quia_calidus), 'sicut ignis causa est calefactionis, quia est calidus', 'as fire is the cause of heat, being hot').
+st_sense(sensus(bonitas_ut_ratio_volendi), 'inquantum bonitas sua est ei ratio volendi omnia alia', 'inasmuch as His goodness is His reason for willing all other things').
+st_sense(sensus(diversis_actibus_volendi), 'in eo qui alio actu vult finem et alio ea quae sunt ad finem', 'in one who wills the end by one act and the means by another').
+st_sense(sensus(uno_actu_volendi), 'in eo qui uno actu vult finem et ea quae sunt ad finem', 'in one who wills the end and the means in one act').
+st_sense(sensus(causae_quaesitae_ut_primae), 'si aliae causae quaererentur ut primae, et non dependentes a divina voluntate', 'if other causes were sought as first, and not dependent on the divine will').
+st_sense(sensus(causae_dependentes_a_voluntate_divina), 'de causis dependentibus a divina voluntate', 'of causes dependent on the divine will').
+st_sense(sensus(de_primis_effectibus), 'de primis effectibus', 'of the first effects').
+st_sense(sensus(de_effectibus_praesupponentibus_alium), 'de effectibus qui praesupponunt aliquem alium effectum', 'of effects that presuppose some other effect').
+st_sense(sensus(voluntate_antecedente), 'de voluntate antecedente', 'of the antecedent will').
+st_sense(sensus(voluntate_consequente), 'de voluntate consequente, qua simpliciter volumus', 'of the consequent will, by which we will simply').
+st_sense(sensus(ut_res_in_seipsis), 'prout res sunt in seipsis', 'as things are in themselves').
+st_sense(sensus(causa_non_universaliter_prima), 'de causa quae non est universaliter prima', 'of a cause that is not universally first').
+st_sense(sensus(causa_universaliter_prima), 'de causa universaliter prima, sub se omnes causas comprehendente', 'of a cause universally first, comprehending all causes under itself').
+st_sense(sensus(sententia_secundum_causam_primam), 'de sententia secundum causam primam', 'of a sentence according to the first cause').
+st_sense(sensus(sententia_secundum_causas_inferiores), 'de sententia secundum causas inferiores', 'of a sentence according to lower causes').
+st_sense(sensus(mutare_voluntatem), 'quod mutationem velit', 'that he wills a change').
+st_sense(sensus(velle_mutationem), 'quod mutabilem voluntatem habeat', 'that he has a changeable will').
+st_sense(sensus(necessitas_conditionalis), 'de necessitate conditionali', 'of conditional necessity').
+st_sense(sensus(necessitas_absoluta), 'de necessitate absoluta', 'of absolute necessity').
+st_sense(sensus(de_causa_naturali), 'de causa naturali, quae semper idem operatur', 'of a natural cause, which always works in the same way').
+st_sense(sensus(de_voluntate_efficacissima), 'de voluntate efficacissima, qua fiunt res eo modo quo vult', 'of the most efficacious will, by which things come about in the mode it wills').
+st_sense(sensus(necessitas_quam_deus_absolutam_vult), 'de necessitate quam Deus vult esse absolutam', 'of the necessity that God wills to be absolute').
+st_sense(sensus(necessitas_conditionalis_tantum), 'de necessitate quam Deus vult esse conditionalem tantum', 'of the necessity that God wills to be conditional only').
+st_sense(sensus(liberum_arbitrium_creaturae), 'de libero arbitrio quantum ad hoc quod est deflecti in peccatum', 'of free choice as to being turned aside to sin').
+st_sense(sensus(liberum_arbitrium_simpliciter), 'de libero arbitrio simpliciter', 'of free choice simply').
+st_sense(sensus(ad_opposita), 'quantum ad hoc quod ad opposita se habet', 'as to being related to opposites').
+st_sense(sensus(ad_malum_culpae), 'quantum ad malum culpae', 'as to the evil of fault').
+st_sense(sensus(ut_signum_quod_deus_velit), 'quasi sint signa quod Deus velit', 'as if they were signs that God wills').
+st_sense(sensus(ut_quod_in_nobis_signum_est), 'quia ea quae in nobis solent esse signa volendi, in Deo divinae voluntates dicuntur', 'because what in us are signs of willing are called divine wills in God').
+st_sense(sensus(idem_modus_declarandi), 'si eodem modo declararetur', 'if it were shown in the same way').
+st_sense(sensus(diversi_modi_declarandi), 'cum circa eandem rem diversimode declaretur', 'since it is shown in diverse ways about the same thing').
+st_sense(sensus(ut_de_eodem_esse_non_possint), 'quasi de eodem esse non possint', 'as if they could not be of the same thing').
+st_sense(sensus(quantum_ad_creaturas_quas_respiciunt), 'quantum ad creaturas circa quas assignantur', 'as to the creatures regarding which they are assigned').
+st_sense(sensus(quantum_ad_modos_declarandi), 'quantum ad modos declarandi voluntatem', 'as to the ways of showing the will').
+st_sense(sensus(mala_ut_multipliciter_contingunt), 'de malis prout multipliciter contingunt', 'of evils as they happen in many ways').
+st_sense(sensus(mala_ut_discordant_a_voluntate_divina), 'de malis prout conveniunt in hoc quod discordant a voluntate divina', 'of evils as they agree in being at variance with the divine will').
+
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
