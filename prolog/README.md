@@ -223,11 +223,11 @@ The Prima Pars from q.2 to q.26, the treatise *De Deo uno*: whether God is, how 
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-16** (96 articles: the existence of God, His
+- **Arguments, I qq.2-17** (100 articles: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
   q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
-  God, q.13, God's knowledge, q.14, the divine ideas, q.15, and truth, q.16): every
+  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, and falsity, q.17): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -411,6 +411,10 @@ immutable and one.
   not), a.6 (things true by the one first truth; each created
   intellect with its own truth), a.7 and a.8 (divine truth eternal and
   immutable; created truth neither).
+- In q.17 natural things are false only "secundum quid", by relation
+  to our intellect (a.1, two conclusions); sense is capable of falsity
+  about common and accidental sensibles (a.2), the intellect in
+  composing and dividing but not about what a thing is (a.3).
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not
@@ -428,6 +432,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: the arguments of I qq.17-26 (their texts are in), and
+From the Summa: the arguments of I qq.18-26 (their texts are in), and
 everything after I q.26 (later questions need more Corpus Thomisticum
 files: `sth1028.html` begins the Trinity).

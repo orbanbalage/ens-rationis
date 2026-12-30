@@ -91,8 +91,14 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_ninety_six_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 96).
+test(all_one_hundred_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 100).
+
+%   q.17 a.1 rests on q.16 a.1: natural things are true by relation to
+%   the divine intellect, false only in a certain respect, to ours.
+test(falsity_rests_on_truth, [nondet]) :-
+    rests_on(st(i, 17, 1), st(i, 16, 1)),
+    conclusio(st(i, 17, 1), prop(e, natural_thing, false_by_relation_to_the_divine_intellect)).
 
 %   q.16: the true is convertible with being, as the Metaphysics has
 %   the transcendentals; truth in God rests on q.14 a.4.

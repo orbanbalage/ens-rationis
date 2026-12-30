@@ -1883,6 +1883,47 @@ st_sense(sensus(eadem_res), 'quod sit eadem res', 'that it is the same thing').
 st_sense(sensus(eodem_modo_se_habens), 'quod eodem modo se habeat', 'that it stands in the same way').
 
 
+%   ---------------------------------------------------------------- I q.17
+
+st_noun(sense_power, 'sensus', m, 'sense', none).
+st_noun(intellect_knowing_quiddity, 'intellectus cognoscens quod quid est', m, 'intellect knowing what a thing is', an).
+st_adjective(deceiving, la('fallens', 'fallens', 'fallens'), 'deceiving', 'thing that deceives').
+st_adjective(reporting_as_it_is_affected, la('ita nuntians ut afficitur', 'ita nuntians ut afficitur', 'ita nuntians ut afficitur'), 'reporting as it is affected', 'thing reporting as it is affected').
+st_adjective(judging_common_and_accidental_sensibles, la('de sensibilibus communibus et per accidens iudicans', 'de sensibilibus communibus et per accidens iudicans', 'de sensibilibus communibus et per accidens iudicans'), 'judging of common and accidental sensibles', 'thing judging of common and accidental sensibles').
+st_adjective(able_to_attribute_what_does_not_follow, la('rei attribuere potens aliquid quod eam non consequitur', 'rei attribuere potens aliquid quod eam non consequitur', 'rei attribuere potens aliquid quod eam non consequitur'), 'able to attribute to a thing what does not follow from it', 'thing able to attribute to a thing what does not follow from it').
+st_adjective(positing_an_unadequated_acceptance, la('acceptionem rei non adaequatam ponens', 'acceptionem rei non adaequatam ponens', 'acceptionem rei non adaequatam ponens'), 'positing an acceptance not equated to the thing', 'thing positing an acceptance not equated to the thing').
+st_adjective(false_by_relation_to_the_divine_intellect, la('falsus per comparationem ad intellectum divinum', 'falsa per comparationem ad intellectum divinum', 'falsum per comparationem ad intellectum divinum'), 'false by relation to the divine intellect', 'thing false by relation to the divine intellect').
+st_adjective(false_by_relation_to_our_intellect, la('secundum quid falsus per comparationem ad intellectum nostrum', 'secundum quid falsa per comparationem ad intellectum nostrum', 'secundum quid falsum per comparationem ad intellectum nostrum'), 'false in a certain respect, by relation to our intellect', 'thing false in a certain respect, by relation to our intellect').
+st_adjective(dependent_on_the_divine_ordering, la('ex ordinatione divini intellectus procedens', 'ex ordinatione divini intellectus procedens', 'ex ordinatione divini intellectus procedens'), 'proceeding from the ordering of the divine intellect', 'thing proceeding from the ordering of the divine intellect').
+st_adjective(false_as_to_what_does_not_belong_to_it, la('falsus quantum ad id quod ei non inest', 'falsa quantum ad id quod ei non inest', 'falsum quantum ad id quod ei non inest'), 'false as to what does not belong to it', 'thing false as to what does not belong to it').
+st_adjective(capable_of_false_apprehension, la('falsitatis capax', 'falsitatis capax', 'falsitatis capax'), 'capable of falsity', 'thing capable of falsity').
+st_adjective(always_right, la('semper rectus', 'semper recta', 'semper rectum'), 'always right', 'thing always right').
+st_adjective(informed_by_the_likeness_of_its_proper_object, la('similitudine proprii obiecti directe informatus', 'similitudine proprii obiecti directe informata', 'similitudine proprii obiecti directe informatum'), 'directly informed by the likeness of its proper object', 'thing directly informed by the likeness of its proper object').
+st_adjective(false, la('falsus', 'falsa', 'falsum'), 'false', 'false thing').
+st_adjective(contrary_to_the_true, la('vero contrarius', 'vero contraria', 'vero contrarium'), 'contrary to the true', 'thing contrary to the true').
+st_adjective(opposed_as_non_being_to_being, la('oppositus sicut quod non est ei quod est', 'opposita sicut quod non est ei quod est', 'oppositum sicut quod non est ei quod est'), 'opposed as what is not to what is', 'thing opposed as what is not to what is').
+st_adjective(founded_on_the_true, la('in vero fundatus', 'in vero fundata', 'in vero fundatum'), 'founded on the true', 'thing founded on the true').
+st_adjective(not_contrary_to_what_it_is_founded_on, la('ei in quo fundatur non contrarius', 'ei in quo fundatur non contraria', 'ei in quo fundatur non contrarium'), 'not contrary to that on which it is founded', 'thing not contrary to that on which it is founded').
+st_adjective(opposed_to_the_divine_truth, la('veritati divinae oppositus', 'veritati divinae opposita', 'veritati divinae oppositum'), 'opposed to the divine truth', 'thing opposed to the divine truth').
+st_sense(sensus(secundum_id_quod_est), 'secundum id quod est', 'according to what it is').
+st_sense(sensus(secundum_id_quod_non_est), 'secundum id quod non est', 'according to what it is not').
+st_sense(sensus(per_se_fallere), 'per se', 'of themselves').
+st_sense(sensus(per_accidens_fallere), 'per accidens, dando occasionem falsitatis', 'accidentally, by giving occasion of falsity').
+st_sense(sensus(circa_ipsum_sentire), 'circa ipsum sentire', 'about the sensing itself').
+st_sense(sensus(circa_rem), 'circa rem', 'about the thing').
+st_sense(sensus(circa_proprium_obiectum), 'circa proprium obiectum', 'about its proper object').
+st_sense(sensus(circa_sensibilia_communia), 'circa sensibilia communia et per accidens', 'about common and accidental sensibles').
+st_sense(sensus(falsitas_ut_cognita), 'de falsitate ut cognita, sicut in cognoscente verum et falsum', 'of falsity as known, as in what knows the true and the false').
+st_sense(sensus(falsitas_in_apprehensione), 'de falsitate in apprehensione, quae res aliter quam sint apprehendit', 'of falsity in an apprehension of things otherwise than they are').
+st_sense(sensus(proprie_intelligendo), 'proprie intelligendo, reducendo in quod quid est', 'understanding properly, by reducing to what a thing is').
+st_sense(sensus(in_omni_operatione_intellectus), 'in omni operatione intellectus', 'in every operation of the intellect').
+st_sense(sensus(intellectus_principiorum), 'secundum quod intellectus est principiorum', 'as intellect is of principles').
+st_sense(sensus(intellectus_componens), 'secundum quod intellectus componit et dividit', 'as intellect composes and divides').
+st_sense(sensus(in_vero_sibi_contrario), 'in vero sibi contrario', 'in the true contrary to it').
+st_sense(sensus(deus_in_se_consideratus), 'Deo prout in se consideratur', 'to God as considered in Himself').
+st_sense(sensus(in_apprehensione_nostra), 'in apprehensione nostra, ubi verae opinioni contrariatur falsa', 'in our apprehension, where a false opinion is contrary to the true').
+
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
