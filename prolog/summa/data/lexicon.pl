@@ -1855,7 +1855,7 @@ st_sense(sensus(de_ente_rationis), 'de ente rationis', 'of a being of reason').
 st_sense(sensus(ratio_veri_assequitur), 'quod ratio veri assequatur apprehensionem entis', 'that the notion of the true follows the apprehension of being').
 st_sense(sensus(ratio_veri_apprehenditur), 'quod ens non apprehendatur nisi apprehendatur ratio veri', 'that being is not apprehended unless the notion of the true is apprehended').
 st_sense(sensus(in_ordine_appetibilium), 'in ordine appetibilium', 'in the order of things desirable').
-st_sense(sensus(simpliciter_prius), 'simpliciter', 'absolutely').
+st_sense(sensus(in_ordine_intelligibilium), 'in ordine intelligibilium, ubi verum est universale', 'in the order of things intelligible, where the true is the universal').
 st_sense(sensus(prius_in_re), 'prius in re', 'prior in the thing').
 st_sense(sensus(prius_ratione), 'prius ratione, quod prius cadit in intellectu', 'prior in notion, what first falls into the intellect').
 st_sense(sensus(veritas_particularis), 'de veritate particulari, in dictis et factis', 'of a particular truth, in words and deeds').

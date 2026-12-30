@@ -237,7 +237,7 @@ ratio(st(i, 16, 4), ad(2),
 %   Ad 1: the good is universal in the order of things desirable, the
 %   true in the order of things intelligible; so it is not prior
 %   absolutely.
-solutio(st(i, 16, 4), 1, distinguo(bonum_universalius, sensus(in_ordine_appetibilium), sensus(simpliciter_prius))).
+solutio(st(i, 16, 4), 1, distinguo(bonum_universalius, sensus(in_ordine_appetibilium), sensus(in_ordine_intelligibilium))).
 solutio(st(i, 16, 4), 2, distinguo(quae_in_re_priora, sensus(prius_in_re), sensus(prius_ratione))).
 %   Ad 3: the virtue called truth is not truth in general, but a
 %   particular truth by which man shows himself as he is.
