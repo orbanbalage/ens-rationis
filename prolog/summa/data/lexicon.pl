@@ -1746,6 +1746,7 @@ st_sense(sensus(scientia_simplicis_intelligentiae), 'de scientia simplicis intel
 
 %   ---------------------------------------------------------------- I q.15
 
+st_noun(idea_in_god, 'idea in Deo', f, 'idea in God', an).
 st_noun(relation_multiplying_ideas, 'respectus multiplicans ideas', m, 'relation by which the ideas are multiplied', a).
 st_noun(genus_singular_or_accident, 'genus, singulare vel accidens', n, 'genus, singular or accident', a).
 st_adjective(having_ideas, la('ideas in mente habens', 'ideas in mente habens', 'ideas in mente habens'), 'having ideas in its mind', 'thing having ideas in its mind').

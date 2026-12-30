@@ -89,8 +89,9 @@ st_cite(idea_est_essentia_dei, 'idea in Deo nihil est aliud quam Dei essentia', 
 conclusio(st(i, 15, 2), prop(a, god, having_many_ideas)).
 
 ratio(st(i, 15, 2), obj(1),
-      [ idea_essentia_una - if(prop(a, quidditas_dei, one_only), prop(e, god, having_many_ideas)),
-        essentia_una_tantum - prop(a, quidditas_dei, one_only) ],
+      [ idea_est_essentia - prop(a, idea_in_god, the_substance_of_god),
+        essentia_una_tantum - prop(a, the_substance_of_god, one_only),
+        ergo_idea_una - if(prop(a, idea_in_god, one_only), prop(e, god, having_many_ideas)) ],
       prop(e, god, having_many_ideas)).
 ratio(st(i, 15, 2), obj(2),
       [ sicut_ars_et_sapientia - if(prop(e, god, having_many_arts), prop(e, god, having_many_ideas)),
@@ -141,17 +142,18 @@ ratio(st(i, 15, 2), ad(4),
         subintellecta - prop(e, in_god_as_understood_by_him, real_relation) ],
       prop(e, relation_multiplying_ideas, real_relation)).
 
-%   Ad 1: "idea" names the divine essence, not as it is the essence, but
-%   as it is the likeness or ratio of this or that thing.
-solutio(st(i, 15, 2), 1, distinguo(idea_essentia_una, sensus(inquantum_est_essentia), sensus(inquantum_similitudo_rei))).
+%   Ad 1: the idea is the divine essence, but "idea" names it, not as it
+%   is the essence, but as it is the likeness or ratio of this or that
+%   thing; so one essence does not make one idea.
+solutio(st(i, 15, 2), 1, distinguo(ergo_idea_una, sensus(inquantum_est_essentia), sensus(inquantum_similitudo_rei))).
 %   Ad 2: wisdom and art are signified as that by which God understands,
 %   the idea as that which He understands.
 solutio(st(i, 15, 2), 2, distinguo(sicut_ars_et_sapientia, sensus(ut_quo_intelligit), sensus(ut_quod_intelligit))).
 solutio(st(i, 15, 2), 3, nego(temporale_causa_aeterni)).
 solutio(st(i, 15, 2), 4, nego(respectus_reales)).
 
-st_cite(idea_essentia_una, 'idea in Deo est eius essentia; sed essentia Dei est una tantum; ergo et idea est una',
-        'an idea in God is His essence; but God\'s essence is one only; therefore there is only one idea').
+st_cite(idea_est_essentia, 'idea in Deo est eius essentia', 'an idea in God is His essence').
+st_cite(ergo_idea_una, 'ergo et idea est una', 'therefore there is only one idea').
 st_cite(essentia_una_tantum, 'essentia Dei est una tantum', 'God\'s essence is one only').
 st_cite(sicut_ars_et_sapientia, 'sicut idea est principium cognoscendi et operandi, ita ars et sapientia; sed in Deo non sunt plures artes et sapientiae; ergo nec plures ideae',
         'as the idea is the principle of knowing and making, so are art and wisdom; but in God there are not several arts or wisdoms; therefore in Him there is no plurality of ideas').
