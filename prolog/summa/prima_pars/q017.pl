@@ -164,7 +164,7 @@ solutio(st(i, 17, 3), 2, distinguo(intellectus_semper_rectus, sensus(intellectus
 st_cite(qui_fallitur_non_intelligit, 'Augustinus, in libro Octoginta trium Quaest.: omnis qui fallitur, id in quo fallitur, non intelligit; ergo in intellectu non est falsitas',
         'Augustine says (Qq. 83): everyone who is deceived, understands not that in which he is deceived; therefore falsity is not in the intellect').
 st_cite(intellectus_semper_rectus, 'Philosophus dicit, in III de Anima, quod intellectus semper est rectus', 'the Philosopher says (De Anima iii) that the intellect is always right').
-st_cite(rectum_non_falsum, 'non ergo in intellectu est falsitas', 'therefore there is no falsity in the intellect').
+st_cite(rectum_non_falsum, '(implicitum:) quod semper est rectum, falsum non est; non ergo in intellectu est falsitas', '(implied:) what is always right is never false; therefore there is no falsity in the intellect').
 st_cite(ubi_compositio, 'dicitur in III de Anima, quod ubi compositio intellectuum est, ibi verum et falsum est', 'it is said in De Anima iii that where there is composition of objects understood, there is truth and falsehood').
 st_cite(attribuit_quod_non_consequitur, 'in componendo vero vel dividendo potest decipi, dum attribuit rei cuius quidditatem intelligit, aliquid quod eam non consequitur, vel quod ei opponitur',
         'in affirming and denying it may be deceived, by attributing to the thing of which it understands the essence something which is not consequent upon it, or is opposed to it').
