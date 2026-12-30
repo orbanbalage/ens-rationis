@@ -2392,6 +2392,45 @@ st_sense(sensus(adiuvari_per_exsequentem), 'de eo qui adiuvatur per aliquem per 
 st_sense(sensus(per_causas_ordinem_egredientes), 'per causas quae ordinem causae primae egredi possint', 'by causes that could go outside the order of the first cause').
 st_sense(sensus(per_causas_secundas_exsequentes), 'per causas secundas quae ordinem causae primae exsequuntur', 'by secondary causes that carry out the order of the first cause').
 
+%   ---------------------------------------------------------------- I q.24
+
+st_name(liber_vitae, 'liber vitae', 'the book of life').
+st_noun(the_old_and_new_testament, 'novum et vetus testamentum', n, 'Old and New Testament', the).
+st_noun(a_divine_power_recalling_to_each_his_deeds, 'vis divina qua cuique opera sua in memoriam reducantur', f, 'divine energy by which each one''s works are recalled to memory', a).
+st_noun(the_knowledge_of_predestination, 'notitia praedestinationis', f, 'knowledge of predestination', the).
+st_noun(the_knowledge_by_which_god_firmly_retains_that_he_predestined_some, 'notitia Dei qua firmiter retinet se aliquos praedestinasse ad vitam aeternam', f, 'knowledge of God by which He firmly remembers that He has predestined some to eternal life', the).
+st_noun(a_knowledge_of_life, 'notitia vitae', f, 'knowledge of life', a).
+st_noun(a_knowledge_of_the_life_of_glory, 'notitia vitae gloriae', f, 'knowledge of the life of glory', a).
+st_noun(a_knowledge_of_the_life_of_nature, 'notitia vitae naturae', f, 'knowledge of the life of nature', a).
+st_noun(the_writing_down_of_divine_election, 'conscriptio electionis divinae', f, 'inscription of the divine election', the).
+st_noun(written_in_the_book_of_life, 'scriptus in libro vitae', m, 'one written in the book of life', none).
+st_noun(ordained_to_eternal_life_by_divine_predestination, 'ordinatus ad habendum vitam aeternam ex praedestinatione divina', m, 'one ordained to possess eternal life through divine predestination', none).
+st_noun(ordained_to_eternal_life_by_grace_only, 'ordinatus ad habendum vitam aeternam solum ex gratia', m, 'one ordained to eternal life through grace only', none).
+st_noun(foreknown_by_god, 'a Deo praescitum', n, 'thing foreknown by God', a).
+st_adjective(said_of_god_metaphorically, la('de Deo metaphorice dictum', 'de Deo metaphorice dictum', 'de Deo metaphorice dictum'), 'said of God metaphorically', 'thing said of God metaphorically').
+st_adjective(having_a_book_of_death_answering_to_it, la('librum mortis sibi respondentem habens', 'librum mortis sibi respondentem habens', 'librum mortis sibi respondentem habens'), 'having a book of death corresponding to it', 'thing having a book of death corresponding to it').
+st_adjective(differing_in_idea_from_predestination, la('secundum rationem a praedestinatione differens', 'secundum rationem a praedestinatione differens', 'secundum rationem a praedestinatione differens'), 'differing in idea from predestination', 'thing differing in idea from predestination').
+st_adjective(regarding_properly_only_the_life_of_glory, la('proprie solum vitam gloriae respiciens', 'proprie solum vitam gloriae respiciens', 'proprie solum vitam gloriae respiciens'), 'properly regarding the life of glory only', 'thing properly regarding the life of glory only').
+st_adjective(regarding_chiefly_the_divine_life, la('praecipue vitam divinam respiciens', 'praecipue vitam divinam respiciens', 'praecipue vitam divinam respiciens'), 'regarding chiefly the divine life', 'thing regarding chiefly the divine life').
+st_adjective(regarding_also_the_life_of_grace, la('etiam vitam gratiae respiciens', 'etiam vitam gratiae respiciens', 'etiam vitam gratiae respiciens'), 'regarding also the life of grace', 'thing regarding also the life of grace').
+st_adjective(regarding_an_end_above_nature, la('finem supra naturam existentem respiciens', 'finem supra naturam existentem respiciens', 'finem supra naturam existentem respiciens'), 'regarding an end which exceeds the faculty of nature', 'thing regarding an end which exceeds the faculty of nature').
+st_adjective(able_to_be_blotted_out_of_the_book_of_life, la('de libro vitae deleri potens', 'de libro vitae deleri potens', 'de libro vitae deleri potens'), 'able to be blotted out of the book of life', 'thing able to be blotted out of the book of life').
+st_adjective(able_to_have_something_taken_from_it, la('a quo aliquid subtrahi potest', 'a quo aliquid subtrahi potest', 'a quo aliquid subtrahi potest'), 'such that something can be taken away from it', 'thing such that something can be taken away from it').
+st_adjective(being_in_it_after_the_mode_of_the_book_of_life, la('in eo per modum libri vitae existens', 'in eo per modum libri vitae existens', 'in eo per modum libri vitae existens'), 'in it according to the disposition of the book of life', 'thing in it according to the disposition of the book of life').
+st_adjective(being_in_it_immovably_and_indelibly, la('in eo immobiliter et indelebiliter existens', 'in eo immobiliter et indelebiliter existens', 'in eo immobiliter et indelebiliter existens'), 'in it immovably and indelibly', 'thing in it immovably and indelibly').
+st_adjective(written_anew_in_the_book_of_life, la('de novo in libro vitae scriptus', 'de novo in libro vitae scriptus', 'de novo in libro vitae scriptus'), 'written anew in the book of life', 'thing written anew in the book of life').
+st_sense(sensus(conscriptio_electorum_ad_vitam), 'ut conscriptio eorum qui sunt electi ad vitam', 'as the inscription of those chosen to life').
+st_sense(sensus(conscriptio_agendorum_quae_ducunt_in_vitam), 'ut conscriptio eorum quae ducunt in vitam, sicut agendorum', 'as the inscription of what leads to life, as of things to be done').
+st_sense(sensus(conscriptio_iam_factorum), 'ut conscriptio eorum quae ducunt in vitam, sicut iam factorum', 'as the inscription of what leads to life, as of things already done').
+st_sense(sensus(notitia_vitae_ad_quam_aliquis_eligitur), 'de notitia vitae ad quam aliquis eligitur', 'of the knowledge of a life to which one is chosen').
+st_sense(sensus(notitia_cuiuslibet_vitae), 'de notitia cuiuslibet vitae, etiam Deo naturalis', 'of the knowledge of any life, even that natural to God').
+st_sense(sensus(si_deletio_ex_parte_praescientiae), 'si deletio referretur ad librum vitae ex parte praescientiae', 'if blotting out referred to the book of life as regards foreknowledge').
+st_sense(sensus(cum_deletio_ex_parte_praescitorum), 'cum deletio referatur ad librum vitae ex parte praescitorum, quae sunt mutabilia', 'since blotting out refers to it as regards the things foreknown, which can change').
+st_sense(sensus(prout_res_sunt_in_deo), 'prout res sunt in Deo', 'as things are in God').
+st_sense(sensus(prout_res_sunt_in_seipsis), 'prout res sunt in seipsis', 'as things are in themselves').
+st_sense(sensus(quantum_ad_notitiam_divinam), 'quantum ad notitiam divinam, sub qua etiam hoc comprehenditur, licet non de novo', 'as to the divine knowledge, under which this too falls, though not anew').
+st_sense(sensus(quantum_ad_ordinem_per_gratiam_de_novo_incoeptum), 'secundum quod aliquis de novo incipit habere ordinem ad vitam aeternam per gratiam', 'as one begins anew to have an order to eternal life through grace').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
