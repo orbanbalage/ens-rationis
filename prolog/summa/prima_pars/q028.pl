@@ -146,6 +146,7 @@ st_cite(quidquid_in_deo_est_eius_essentia, 'nihil enim est in Deo ut accidens in
 %   a.3  Utrum relationes quae sunt in Deo, realiter ab invicem
 %        distinguantur.
 
+conclusio(st(i, 28, 3), prop(a, a_relation_really_existing_in_god, really_distinct_from_its_opposite_relation)).
 conclusio(st(i, 28, 3), prop(a, paternitas, really_distinct_from_its_opposite_relation)).
 
 ratio(st(i, 28, 3), obj(1),
