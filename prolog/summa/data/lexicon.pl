@@ -1791,6 +1791,98 @@ st_sense(sensus(secundum_positionem_platonis), 'secundum positionem Platonis', '
 st_sense(sensus(secundum_providentiam_divinam), 'secundum providentiam divinam, quae ad singularia se extendit', 'according to divine providence, which extends to singulars').
 
 
+%   ---------------------------------------------------------------- I q.16
+
+st_noun(truth, 'veritas', f, 'truth', none).
+st_noun(truth_of_our_intellect, 'veritas intellectus nostri', f, 'truth of our intellect', none).
+st_noun(natural_thing, 'res naturalis', f, 'natural thing', a).
+st_noun(sense_and_simple_apprehension, 'sensus vel intellectus cognoscens quod quid est', m, 'sense, or intellect knowing what a thing is', none).
+st_noun(intellect_composing_and_dividing, 'intellectus componens et dividens', m, 'intellect composing and dividing', an).
+st_noun(non_being, 'non ens', n, 'non-being', none).
+st_noun(virtue, 'virtus', f, 'virtue', a).
+st_noun(created_truth, 'veritas creata', f, 'created truth', none).
+st_noun(truth_by_which_the_mind_judges, 'veritas secundum quam mens iudicat', f, 'truth by which the mind judges', none).
+st_noun(truth_of_mathematical_propositions, 'veritas rationis circuli et duo et tria esse quinque', f, 'truth of the nature of a circle, and that two and three make five', none).
+st_noun(truth_of_a_future_proposition, 'veritas propositionis de futuro', f, 'truth of a proposition about the future', none).
+st_noun(truth_of_enuntiables, 'veritas enuntiabilium', f, 'truth of enunciables', none).
+st_noun(truth_of_a_proposition, 'veritas propositionis', f, 'truth of a proposition', none).
+st_name(veritas_divini_intellectus, 'veritas divini intellectus', 'the truth of the divine intellect').
+st_adjective(in_things_and_not_in_the_intellect, la('in rebus et non in intellectu existens', 'in rebus et non in intellectu existens', 'in rebus et non in intellectu existens'), 'in things and not in the intellect', 'thing in things and not in the intellect').
+st_adjective(true_only_as_understood_by_us, la('non verum nisi secundum quod a nobis intelligitur', 'non verum nisi secundum quod a nobis intelligitur', 'non verum nisi secundum quod a nobis intelligitur'), 'not true except as understood by us', 'thing not true except as understood by us').
+st_adjective(knowing_truth, la('verum cognoscens', 'verum cognoscens', 'verum cognoscens'), 'knowing the truth', 'thing knowing the truth').
+st_adjective(knowing_the_conformity, la('conformitatem sui ad rem cognoscens', 'conformitatem sui ad rem cognoscens', 'conformitatem sui ad rem cognoscens'), 'knowing its conformity to the thing', 'thing knowing its conformity to the thing').
+st_adjective(having_truth, la('veritatem habens', 'veritatem habens', 'veritatem habens'), 'having truth', 'thing having truth').
+st_adjective(having_its_own_truth, la('propriam veritatem habens', 'propriam veritatem habens', 'propriam veritatem habens'), 'having a truth of its own', 'thing having a truth of its own').
+st_adjective(always_and_everywhere, la('semper et ubique existens', 'semper et ubique existens', 'semper et ubique existens'), 'existing always and everywhere', 'thing existing always and everywhere').
+st_adjective(remaining_after_every_change, la('post omnem mutationem remanens', 'post omnem mutationem remanens', 'post omnem mutationem remanens'), 'remaining after every change', 'thing remaining after every change').
+st_adjective(signifying_as_ordered_by_the_divine_mind, la('significans id quod a mente divina accipit ut significet', 'significans id quod a mente divina accipit ut significet', 'significans id quod a mente divina accipit ut significet'), 'signifying what it receives from the divine mind to signify', 'thing signifying what it receives from the divine mind to signify').
+st_adjective(conformed_to_the_thing, la('rei adaequabilis', 'rei adaequabilis', 'rei adaequabilis'), 'that can be conformed to the thing', 'thing that can be conformed to the thing').
+st_adjective(principally_in_the_intellect, la('principaliter in intellectu', 'principaliter in intellectu', 'principaliter in intellectu'), 'principally in the intellect', 'thing principally in the intellect').
+st_adjective(caused_by_the_thing, la('a re causatus', 'a re causata', 'a re causatum'), 'caused by the thing', 'thing caused by the thing').
+st_adjective(caused_by_the_being_of_the_thing, la('ab esse rei causatus', 'ab esse rei causata', 'ab esse rei causatum'), 'caused by the being of the thing', 'thing caused by the being of the thing').
+st_adjective(term_of_knowledge, la('terminus cognitionis', 'terminus cognitionis', 'terminus cognitionis'), 'the term of knowledge', 'term of knowledge').
+st_adjective(dependent_on_the_divine_intellect, la('secundum esse ab intellectu divino dependens', 'secundum esse ab intellectu divino dependens', 'secundum esse ab intellectu divino dependens'), 'dependent in being on the divine intellect', 'thing dependent in being on the divine intellect').
+st_adjective(true_by_relation_to_the_divine_intellect, la('verus per ordinem ad intellectum divinum', 'vera per ordinem ad intellectum divinum', 'verum per ordinem ad intellectum divinum'), 'true by its relation to the divine intellect', 'thing true by its relation to the divine intellect').
+st_adjective(always_true, la('semper verus', 'semper vera', 'semper verum'), 'always true', 'thing always true').
+st_adjective(knowable, la('cognoscibilis', 'cognoscibilis', 'cognoscibile'), 'knowable', 'knowable thing').
+st_adjective(prior_in_notion_to_being, la('ratione prior ente', 'ratione prior ente', 'ratione prius ente'), 'prior in notion to being', 'thing prior in notion to being').
+st_adjective(prior_in_notion_to_good, la('ratione prior bono', 'ratione prior bono', 'ratione prius bono'), 'prior in notion to the good', 'thing prior in notion to the good').
+st_adjective(a_kind_of_good, la('quoddam bonum', 'quoddam bonum', 'quoddam bonum'), 'a kind of good', 'kind of good').
+st_adjective(in_things, la('in rebus', 'in rebus', 'in rebus'), 'in things', 'thing in things').
+st_adjective(nearer_to_being_than_good, la('propinquior enti quam bonum', 'propinquior enti quam bonum', 'propinquius enti quam bonum'), 'nearer to being than the good is', 'thing nearer to being than the good is').
+st_adjective(supreme_and_first_truth, la('ipsa summa et prima veritas', 'ipsa summa et prima veritas', 'ipsa summa et prima veritas'), 'the supreme and first truth itself', 'supreme and first truth').
+st_adjective(whose_being_is_his_understanding, la('cuius esse est ipsum suum intelligere', 'cuius esse est ipsum suum intelligere', 'cuius esse est ipsum suum intelligere'), 'that whose being is its own understanding', 'thing whose being is its own understanding').
+st_adjective(likeness_to_a_principle, la('similitudo principii', 'similitudo principii', 'similitudo principii'), 'the likeness to a principle', 'likeness to a principle').
+st_adjective(cause_of_the_sin, la('causa peccati', 'causa peccati', 'causa peccati'), 'the cause of sin', 'cause of sin').
+st_adjective(true_by_the_one_first_truth, la('una prima veritate verus', 'una prima veritate vera', 'una prima veritate verum'), 'true by the one first truth', 'thing true by the one first truth').
+st_adjective(greater_than_the_mind, la('mente humana maior', 'mente humana maior', 'mente humana maius'), 'greater than the human mind', 'thing greater than the human mind').
+st_adjective(measured_by_one_time, la('uno tempore mensuratus', 'uno tempore mensurata', 'uno tempore mensuratum'), 'measured by one time', 'thing measured by one time').
+st_adjective(without_beginning_or_end, la('principio et fine carens', 'principio et fine carens', 'principio et fine carens'), 'without beginning or end', 'thing without beginning or end').
+st_adjective(truth_of_a_created_intellect, la('veritas intellectus creati', 'veritas intellectus creati', 'veritas intellectus creati'), 'the truth of a created intellect', 'truth of a created intellect').
+st_adjective(caused_by_the_same_thing_in_every_tense, la('ab eadem re causatus in praesenti, praeterito et futuro', 'ab eadem re causata in praesenti, praeterito et futuro', 'ab eadem re causatum in praesenti, praeterito et futuro'), 'caused by the same thing in present, past and future', 'thing caused by the same thing in present, past and future').
+st_adjective(conformity_that_cannot_vary, la('conformitas quae variari non potest', 'conformitas quae variari non potest', 'conformitas quae variari non potest'), 'a conformity that cannot vary', 'conformity that cannot vary').
+st_adjective(conformity_that_can_vary, la('conformitas quae ex utroque extremo variari potest', 'conformitas quae ex utroque extremo variari potest', 'conformitas quae ex utroque extremo variari potest'), 'a conformity that can vary from either extreme', 'conformity that can vary from either extreme').
+st_sense(sensus(de_veritate_rei), 'de veritate rei', 'of the truth of the thing').
+st_sense(sensus(de_veritate_intellectus), 'de veritate intellectus', 'of the truth of the intellect').
+st_sense(sensus(ad_intellectum_nostrum), 'per comparationem ad intellectum nostrum', 'by relation to our intellect').
+st_sense(sensus(ad_intellectum_divinum), 'per comparationem ad intellectum divinum', 'by relation to the divine intellect').
+st_sense(sensus(ut_in_re_vera), 'ut in quadam re vera', 'as in a true thing').
+st_sense(sensus(ut_cognitum_in_cognoscente), 'ut cognitum in cognoscente', 'as known in the knower').
+st_sense(sensus(de_vero_in_intellectu), 'de vero quod est in intellectu', 'of the true as in the intellect').
+st_sense(sensus(de_vero_in_rebus), 'de vero quod est in rebus, quod convertitur cum ente secundum substantiam', 'of the true as in things, which is convertible with being in substance').
+st_sense(sensus(de_ente_reali), 'de ente reali', 'of real being').
+st_sense(sensus(de_ente_rationis), 'de ente rationis', 'of a being of reason').
+st_sense(sensus(ratio_veri_assequitur), 'quod ratio veri assequatur apprehensionem entis', 'that the notion of the true follows the apprehension of being').
+st_sense(sensus(ratio_veri_apprehenditur), 'quod ens non apprehendatur nisi apprehendatur ratio veri', 'that being is not apprehended unless the notion of the true is apprehended').
+st_sense(sensus(in_ordine_appetibilium), 'in ordine appetibilium', 'in the order of things desirable').
+st_sense(sensus(in_ordine_intelligibilium), 'in ordine intelligibilium, ubi verum est universale', 'in the order of things intelligible, where the true is the universal').
+st_sense(sensus(prius_in_re), 'prius in re', 'prior in the thing').
+st_sense(sensus(prius_ratione), 'prius ratione, quod prius cadit in intellectu', 'prior in notion, what first falls into the intellect').
+st_sense(sensus(veritas_particularis), 'de veritate particulari, in dictis et factis', 'of a particular truth, in words and deeds').
+st_sense(sensus(veritas_communis), 'de veritate communi', 'of truth in general').
+st_sense(sensus(proprie_loquendo), 'proprie loquendo', 'properly speaking').
+st_sense(sensus(resolvendo_in_negativam), 'resolvendo affirmativam in negativam: esse suum non est suo intellectui dissimile', 'resolving the affirmative into a negative: His being is not unlike His intellect').
+st_sense(sensus(quantum_ad_veritatem_apprehensionis), 'quantum ad veritatem quae est in apprehensione', 'as to the truth that is in the apprehension').
+st_sense(sensus(quantum_ad_ipsum_actum), 'quantum ad ipsum actum, per fallaciam accidentis', 'as to the act itself, by a fallacy of accident').
+st_sense(sensus(de_veritate_prima), 'de veritate prima, quae in anima resultat sicut in speculo', 'of the first truth, reflected in the soul as in a mirror').
+st_sense(sensus(de_veritate_creata), 'de veritate creata', 'of created truth').
+st_sense(sensus(de_veritate_rerum), 'secundum quod res dicuntur verae per comparationem ad intellectum divinum', 'as things are called true by relation to the divine intellect').
+st_sense(sensus(in_mente_divina), 'in mente divina', 'in the divine mind').
+st_sense(sensus(in_seipsis), 'in seipsis', 'in themselves').
+st_sense(sensus(habens_unde_se_extendat), 'quod habet in se unde se extendat ad omne tempus', 'what has in itself the means to extend to all time').
+st_sense(sensus(per_abstractionem_ab_hic_et_nunc), 'quod abstrahit ab hic et nunc', 'what abstracts from here and now').
+st_sense(sensus(in_causa_sempiterna), 'in causa sempiterna', 'in its eternal cause').
+st_sense(sensus(in_intellectu_nostro), 'in intellectu nostro', 'in our intellect').
+st_sense(sensus(de_veritate_divina), 'de veritate divina', 'of the divine truth').
+st_sense(sensus(de_veritate_humana), 'de veritate intellectus nostri', 'of the truth of our intellect').
+st_sense(sensus(aliqua_veritas_remanet), 'quod aliqua veritas remaneat', 'that some truth remains').
+st_sense(sensus(eadem_veritas_remanet), 'quod eadem veritas remaneat quae prius erat', 'that the same truth remains that was before').
+st_sense(sensus(veritate_rei), 'veritate rei, inquantum est vox significativa', 'with the truth of a thing, as a significant sound').
+st_sense(sensus(veritate_significationis), 'veritate significationis, inquantum significat opinionem veram', 'with the truth of signification, as it signifies a true opinion').
+st_sense(sensus(eadem_res), 'quod sit eadem res', 'that it is the same thing').
+st_sense(sensus(eodem_modo_se_habens), 'quod eodem modo se habeat', 'that it stands in the same way').
+
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).

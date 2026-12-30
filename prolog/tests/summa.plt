@@ -91,8 +91,16 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_eighty_eight_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 88).
+test(all_ninety_six_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 96).
+
+%   q.16: the true is convertible with being, as the Metaphysics has
+%   the transcendentals; truth in God rests on q.14 a.4.
+test(true_convertible_with_being, [nondet]) :-
+    conclusio(st(i, 16, 3), prop(a, being, true)),
+    conclusio(st(i, 16, 3), prop(a, true, being)),
+    rests_on(st(i, 16, 5), st(i, 14, 4)),
+    rests_on(st(i, 16, 6), st(i, 16, 1)).
 
 %   The many ideas are God's essence known as imitable by each creature
 %   (q.14 a.6); the exemplar belongs to His practical knowledge (a.16).
