@@ -852,9 +852,11 @@ solutio(st(i, 14, 15), 1, distinguo(scientia_relativa, sensus(ad_creaturas_ut_in
 %   Ad 2: God knows also what He can make and does not; so from His
 %   power to make more it follows only of the knowledge of vision.
 solutio(st(i, 14, 15), 2, distinguo(potest_plura_scire, sensus(scientia_visionis), sensus(scientia_simplicis_intelligentiae))).
-%   Ad 3: the enunciable "Christ will be born" is no longer true; but
-%   God, knowing by simple intelligence, knows whatever He knew.
-solutio(st(i, 14, 15), 3, distinguo(nunc_non_scit, sensus(per_modum_enuntiabilium), sensus(per_simplicem_intelligentiam))).
+%   Ad 3: "whatever God knew, He knows" is not true if referred to
+%   enunciables: "Christ will be born" is no longer true.  But this is
+%   no variation in His knowledge, which would vary only if He knew
+%   enunciables by composing and dividing, as we do.
+solutio(st(i, 14, 15), 3, distinguo(nunc_non_scit, sensus(ad_enuntiabilia_relatum), sensus(variatio_scientiae_divinae))).
 
 st_cite(scientia_relativa, 'scientia relativum est ad scibile; ea quae important relationem ad creaturas, dicuntur de Deo ex tempore, et variantur secundum variationem creaturarum; ergo scientia Dei est variabilis',
         'knowledge is related to what is knowable; but whatever imports relation to the creature is applied to God from time, and varies according to the variation of creatures; so the knowledge of God is variable').

@@ -1739,6 +1739,8 @@ st_sense(sensus(sic_ut_modus), 'si "sic" dicat modum cognitionis', 'if "so" name
 st_sense(sensus(sic_ut_medium), 'si "sic" dicat medium cognitionis', 'if "so" names the medium of knowledge').
 st_sense(sensus(sicut_sunt_in_scientia), 'effectus sequitur sicut est in scientia', 'the effect follows as it is in the knowledge').
 st_sense(sensus(ut_ab_aeterno_fiant), 'ut effectus ab aeterno sit', 'that the effect be from eternity').
+st_sense(sensus(ad_enuntiabilia_relatum), 'si ad enuntiabilia referatur', 'if referred to enunciables').
+st_sense(sensus(variatio_scientiae_divinae), 'quasi variatio sit in scientia Dei', 'as if there were a change in the knowledge of God').
 st_sense(sensus(scientia_visionis), 'de scientia visionis', 'of the knowledge of vision').
 st_sense(sensus(scientia_simplicis_intelligentiae), 'de scientia simplicis intelligentiae', 'of the knowledge of simple intelligence').
 
