@@ -91,8 +91,13 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_sixteen_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 116).
+test(all_one_hundred_twenty_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 120).
+
+%   q.20: love in God rests on will in God (q.19 a.1).
+test(love_rests_on_will, [nondet]) :-
+    rests_on(st(i, 20, 1), st(i, 19, 1)),
+    conclusio(st(i, 20, 4), prop(a, better_thing, loved_more_by_god)).
 
 %   q.19: will in God follows from intellect in God (q.14 a.1); His will
 %   is immutable as His substance is (q.9 a.1); free choice rests on

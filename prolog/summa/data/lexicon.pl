@@ -2123,6 +2123,65 @@ st_sense(sensus(mala_ut_multipliciter_contingunt), 'de malis prout multipliciter
 st_sense(sensus(mala_ut_discordant_a_voluntate_divina), 'de malis prout conveniunt in hoc quod discordant a voluntate divina', 'of evils as they agree in being at variance with the divine will').
 
 
+%   ---------------------------------------------------------------- I q.20
+
+st_name(amor_et_gaudium, 'amor et gaudium', 'love and joy').
+st_name(amor_dei, 'amor Dei', 'the love of God').
+st_name(christus_comparatus_generi_humano, 'Christus, toti generi humano comparatus', 'Christ, compared with the whole human race').
+st_name(angelus_comparatus_homini, 'Angelus, homini comparatus', 'an angel, compared with a man').
+st_name(petrus_comparatus_ioanni, 'Petrus, Ioanni comparatus', 'Peter, compared with John').
+st_name(innocens_comparatus_poenitenti, 'innocens, poenitenti comparatus', 'the innocent, compared with the penitent').
+st_name(iustus_praescitus_comparatus_peccatori_praedestinato, 'iustus praescitus, peccatori praedestinato comparatus', 'the just man foreknown, compared with the predestined sinner').
+st_noun(better_thing, 'melius', n, 'better thing', a).
+st_adjective(having_love, la('amorem habens', 'amorem habens', 'amorem habens'), 'having love', 'thing having love').
+st_adjective(having_a_passion, la('passionem habens', 'passionem habens', 'passionem habens'), 'having a passion', 'thing having a passion').
+st_adjective(having_anger_and_sadness_properly, la('iram et tristitiam proprie habens', 'iram et tristitiam proprie habens', 'iram et tristitiam proprie habens'), 'having anger and sorrow properly', 'thing having anger and sorrow properly').
+st_adjective(having_a_uniting_and_binding_force, la('vim unitivam et concretivam habens', 'vim unitivam et concretivam habens', 'vim unitivam et concretivam habens'), 'having a uniting and binding force', 'thing having a uniting and binding force').
+st_adjective(implying_no_imperfection, la('nullam imperfectionem designans', 'nullam imperfectionem designans', 'nullam imperfectionem designans'), 'implying no imperfection', 'thing implying no imperfection').
+st_adjective(loving_all_things, la('omnia amans', 'omnia amans', 'omnia amans'), 'loving all things', 'thing loving all things').
+st_adjective(loving_things_other_than_itself, la('alia a se amans', 'alia a se amans', 'alia a se amans'), 'loving things other than itself', 'thing loving things other than itself').
+st_adjective(infusing_and_creating_goodness_in_things, la('bonitatem in rebus infundens et creans', 'bonitatem in rebus infundens et creans', 'bonitatem in rebus infundens et creans'), 'infusing and creating goodness in things', 'thing infusing and creating goodness in things').
+st_adjective(placed_outside_itself_into_the_beloved, la('extra se positum et in amatum translatum', 'extra se positum et in amatum translatum', 'extra se positum et in amatum translatum'), 'placed outside itself and passing into the beloved', 'thing placed outside itself and passing into the beloved').
+st_adjective(loving_creatures_only_as_they_are_in_himself, la('res non nisi in seipso amans', 'res non nisi in seipso amans', 'res non nisi in seipso amans'), 'loving things only as they are in Himself', 'thing loving things only as they are in Himself').
+st_adjective(loving_irrational_creatures_with_love_of_concupiscence_or_of_friendship, la('creaturas irrationales amore concupiscentiae vel amicitiae amans', 'creaturas irrationales amore concupiscentiae vel amicitiae amans', 'creaturas irrationales amore concupiscentiae vel amicitiae amans'), 'loving irrational creatures with the love of desire or of friendship', 'thing loving irrational creatures with the love of desire or of friendship').
+st_adjective(hating_those_who_work_iniquity, la('omnes qui operantur iniquitatem odio habens', 'omnes qui operantur iniquitatem odio habens', 'omnes qui operantur iniquitatem odio habens'), 'hating all the workers of iniquity', 'thing hating all the workers of iniquity').
+st_adjective(willing_some_good_to_every_existing_thing, la('cuilibet existenti aliquod bonum volens', 'cuilibet existenti aliquod bonum volens', 'cuilibet existenti aliquod bonum volens'), 'willing some good to every existing thing', 'thing willing some good to every existing thing').
+st_adjective(loving_some_things_more_than_others, la('quaedam aliis magis amans', 'quaedam aliis magis amans', 'quaedam aliis magis amans'), 'loving some things more than others', 'thing loving some things more than others').
+st_adjective(loving_some_things_more_by_a_more_intense_act, la('quaedam aliis magis amans actu voluntatis magis intenso', 'quaedam aliis magis amans actu voluntatis magis intenso', 'quaedam aliis magis amans actu voluntatis magis intenso'), 'loving some things more than others by a more intense act of will', 'thing loving some things more than others by a more intense act of will').
+st_adjective(having_equal_care_of_all_things, la('aequaliter curam de omnibus habens', 'aequaliter curam de omnibus habens', 'aequaliter curam de omnibus habens'), 'having equal care of all things', 'thing having equal care of all things').
+st_adjective(loving_by_his_essence, la('per essentiam suam amans', 'per essentiam suam amans', 'per essentiam suam amans'), 'loving by His essence', 'thing loving by His essence').
+st_adjective(knowing_some_things_more_than_others, la('quaedam magis quam alia sciens', 'quaedam magis quam alia sciens', 'quaedam magis quam alia sciens'), 'knowing some things more than others', 'thing knowing some things more than others').
+st_adjective(loving_all_things_by_one_simple_act, la('omnia uno et simplici actu voluntatis amans', 'omnia uno et simplici actu voluntatis amans', 'omnia uno et simplici actu voluntatis amans'), 'loving all things by one simple act of will', 'thing loving all things by one simple act of will').
+st_adjective(willing_a_greater_good_to_some_than_to_others, la('uni maius bonum quam alteri volens', 'uni maius bonum quam alteri volens', 'uni maius bonum quam alteri volens'), 'willing a greater good to one than to another', 'thing willing a greater good to one than to another').
+st_adjective(loved_more_by_god, la('a Deo magis dilectum', 'a Deo magis dilectum', 'a Deo magis dilectum'), 'loved more by God', 'thing loved more by God').
+st_adjective(more_like_god, la('Deo similius', 'Deo similius', 'Deo similius'), 'more like God', 'thing more like God').
+st_adjective(thing_to_which_god_wills_a_greater_good, la('cui Deus maius bonum vult', 'cui Deus maius bonum vult', 'cui Deus maius bonum vult'), 'such that God wills it a greater good', 'thing such that God wills it a greater good').
+st_sense(sensus(actus_appetitus_sensitivi), 'secundum quod significat actum appetitus sensitivi, cum transmutatione corporali annexa', 'as it signifies an act of the sensitive appetite, with a bodily change annexed').
+st_sense(sensus(actus_appetitus_intellectivi), 'secundum quod significat actum appetitus intellectivi', 'as it signifies an act of the intellectual appetite').
+st_sense(sensus(cum_compositione), 'cum compositione', 'with composition').
+st_sense(sensus(absque_compositione), 'absque compositione', 'without composition').
+st_sense(sensus(extra_se_secundum_esse), 'quasi extra se positus secundum esse', 'as if placed outside Himself in being').
+st_sense(sensus(extra_se_per_providentiam), 'inquantum vult amato bonum, et operatur per suam providentiam', 'inasmuch as He wills good to the beloved and works for it by His providence').
+st_sense(sensus(quantum_ad_esse_ab_aeterno), 'quantum ad esse quod ab aeterno habuerunt', 'as to the being they had from eternity').
+st_sense(sensus(quantum_ad_res_in_propriis_naturis), 'quantum ad res, quas ab aeterno in propriis naturis cognovit et amavit', 'as to the things, which He knew and loved from eternity in their own natures').
+st_sense(sensus(amore_concupiscentiae_proprie_vel_amicitiae), 'de amore amicitiae, vel concupiscentiae quasi eis indigeat', 'of the love of friendship, or of desire as if needing them').
+st_sense(sensus(amore_quasi_concupiscentiae), 'de amore quasi concupiscentiae, inquantum ordinat eas ad rationales creaturas et ad seipsum', 'of a love as it were of desire, inasmuch as He orders them to rational creatures and to Himself').
+st_sense(sensus(secundum_idem), 'secundum idem', 'in the same respect').
+st_sense(sensus(secundum_aliud_et_aliud), 'secundum aliud et aliud, ut peccatores inquantum sunt naturae et inquantum sunt peccatores', 'in different respects, as sinners are natures and as they are sinners').
+st_sense(sensus(ex_aequali_sapientia_et_bonitate), 'quia ex aequali sapientia et bonitate omnia administrat', 'as He governs all things with equal wisdom and goodness').
+st_sense(sensus(aequalia_bona_dispensans), 'quasi aequalia bona sua cura omnibus dispenset', 'as if by His care He dealt out equal good to all').
+st_sense(sensus(ex_parte_actus_voluntatis), 'de intensione amoris ex parte actus voluntatis, qui est divina essentia', 'of the intensity of love on the part of the act of will, which is the divine essence').
+st_sense(sensus(ex_parte_boni_voliti), 'de bono quod Deus creaturae vult, quod non est divina essentia', 'of the good that God wills for the creature, which is not the divine essence').
+st_sense(sensus(quantum_ad_traditionem_in_mortem), 'quantum ad hoc quod Deus dedit eum in mortem pro salute humani generis', 'as to God''s giving Him to death for the salvation of the human race').
+st_sense(sensus(quantum_ad_bonum_ei_volitum), 'quantum ad bonum quod ei voluit, nomen quod est super omne nomen', 'as to the good He willed Him, the name which is above every name').
+st_sense(sensus(quantum_ad_indigentiam), 'quantum ad hoc quod plus indigebat', 'as to his needing it more').
+st_sense(sensus(quantum_ad_dilectionem_absolute), 'quasi hominem absolute plus diligeret', 'as if He loved man more absolutely').
+st_sense(sensus(quantum_ad_gaudium), 'quantum ad gaudium, quia poenitentes plerumque cautiores, humiliores et ferventiores resurgunt', 'as to joy, since penitents often rise more cautious, humble and fervent').
+st_sense(sensus(quantum_ad_dilectionem), 'quantum ad dilectionem, quae est secundum quod plus habent de gratia', 'as to love, which goes with their having more grace').
+st_sense(sensus(secundum_aliud_tempus), 'secundum aliquod aliud tempus', 'at some other time').
+st_sense(sensus(secundum_tempus_quo_bonum_dandum), 'secundum illud tempus quo ei dandum est ex divina voluntate maius bonum', 'at the time when a greater good is to be given him by the divine will').
+
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
