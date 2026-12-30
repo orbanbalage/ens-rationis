@@ -91,8 +91,14 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 100).
+test(all_one_hundred_four_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 104).
+
+%   q.18: God's life rests on His understanding being His substance
+%   (q.14 a.4).
+test(life_rests_on_understanding, [nondet]) :-
+    rests_on(st(i, 18, 3), st(i, 14, 4)),
+    conclusio(st(i, 18, 3), prop(a, god, having_life_most_properly)).
 
 %   q.17 a.1 rests on q.16 a.1: natural things are true by relation to
 %   the divine intellect, false only in a certain respect, to ours.
