@@ -91,8 +91,19 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_eighty_five_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 85).
+test(all_eighty_eight_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 88).
+
+%   The many ideas are God's essence known as imitable by each creature
+%   (q.14 a.6); the exemplar belongs to His practical knowledge (a.16).
+test(ideas_rest_on_knowledge, [nondet]) :-
+    rests_on(st(i, 15, 2), st(i, 14, 6)),
+    rests_on(st(i, 15, 3), st(i, 14, 16)).
+
+%   q.15 a.2 ad 4: the relations that multiply the ideas are not real.
+test(ideas_no_real_plurality, [nondet]) :-
+    prove_ratio(st(i, 15, 2), ad(4), _),
+    ratio(st(i, 15, 2), ad(4), _, prop(e, relation_multiplying_ideas, real_relation)).
 
 %   A cited text is found by its id alone, so no id may name two texts.
 test(cited_texts_have_unique_ids) :-

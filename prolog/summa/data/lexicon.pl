@@ -1744,6 +1744,53 @@ st_sense(sensus(variatio_scientiae_divinae), 'quasi variatio sit in scientia Dei
 st_sense(sensus(scientia_visionis), 'de scientia visionis', 'of the knowledge of vision').
 st_sense(sensus(scientia_simplicis_intelligentiae), 'de scientia simplicis intelligentiae', 'of the knowledge of simple intelligence').
 
+%   ---------------------------------------------------------------- I q.15
+
+st_noun(idea_in_god, 'idea in Deo', f, 'idea in God', an).
+st_noun(relation_multiplying_ideas, 'respectus multiplicans ideas', m, 'relation by which the ideas are multiplied', a).
+st_noun(genus_singular_or_accident, 'genus, singulare vel accidens', n, 'genus, singular or accident', a).
+st_adjective(having_ideas, la('ideas in mente habens', 'ideas in mente habens', 'ideas in mente habens'), 'having ideas in its mind', 'thing having ideas in its mind').
+st_adjective(knowing_things_by_an_idea, la('res secundum ideam cognoscens', 'res secundum ideam cognoscens', 'res secundum ideam cognoscens'), 'knowing things by an idea', 'thing knowing things by an idea').
+st_adjective(knowing_himself_by_an_idea, la('seipsum per ideam cognoscens', 'seipsum per ideam cognoscens', 'seipsum per ideam cognoscens'), 'knowing itself by an idea', 'thing knowing itself by an idea').
+st_adjective(acting_through_intellect, la('per intellectum agens, non a casu', 'per intellectum agens, non a casu', 'per intellectum agens, non a casu'), 'acting through intellect, not by chance', 'thing acting through intellect, not by chance').
+st_adjective(having_many_ideas, la('plures ideas habens', 'plures ideas habens', 'plures ideas habens'), 'having many ideas', 'thing having many ideas').
+st_adjective(having_many_arts, la('plures artes et sapientias habens', 'plures artes et sapientias habens', 'plures artes et sapientias habens'), 'having many arts and wisdoms', 'thing having many arts and wisdoms').
+st_adjective(having_real_plurality_besides_the_persons, la('aliam pluralitatem realem quam personarum habens', 'aliam pluralitatem realem quam personarum habens', 'aliam pluralitatem realem quam personarum habens'), 'having a real plurality other than that of the persons', 'thing having a real plurality other than that of the persons').
+st_adjective(intending_the_order_of_the_universe, la('ordinem universi per se intendens', 'ordinem universi per se intendens', 'ordinem universi per se intendens'), 'intending the order of the universe for itself', 'thing intending the order of the universe for itself').
+st_adjective(having_proper_ideas_of_all_parts, la('propriam rationem cuiuslibet partis habens', 'propriam rationem cuiuslibet partis habens', 'propriam rationem cuiuslibet partis habens'), 'having the proper idea of each part', 'thing having the proper idea of each part').
+st_adjective(having_an_idea_in_god, la('ideam in Deo habens', 'ideam in Deo habens', 'ideam in Deo habens'), 'having an idea in God', 'thing having an idea in God').
+st_adjective(having_an_exemplar_in_god, la('exemplar in Deo habens', 'exemplar in Deo habens', 'exemplar in Deo habens'), 'having an exemplar in God', 'thing having an exemplar in God').
+st_adjective(sufficient_principle_of_knowing_and_operating, la('sufficiens principium cognoscendi et operandi omnia', 'sufficiens principium cognoscendi et operandi omnia', 'sufficiens principium cognoscendi et operandi omnia'), 'the sufficient principle of knowing and making all things', 'sufficient principle of knowing and making all things').
+st_adjective(likeness_of_all_things, la('similitudo omnium rerum', 'similitudo omnium rerum', 'similitudo omnium rerum'), 'the likeness of all things', 'likeness of all things').
+st_adjective(having_the_ratio_of_an_idea, la('rationem ideae habens', 'rationem ideae habens', 'rationem ideae habens'), 'having the nature of an idea', 'thing having the nature of an idea').
+st_adjective(operative_principle_of_other_things, la('principium operativum aliorum', 'principium operativum aliorum', 'principium operativum aliorum'), 'the operative principle of other things', 'operative principle of other things').
+st_adjective(one_only, la('unus tantum', 'una tantum', 'unum tantum'), 'one only', 'thing that is one only').
+st_adjective(cause_of_something_eternal, la('causa aeterni', 'causa aeterni', 'causa aeterni'), 'the cause of something eternal', 'cause of something eternal').
+st_adjective(caused_by_the_divine_intellect, la('ab intellectu divino causatus', 'ab intellectu divino causata', 'ab intellectu divino causatum'), 'caused by the divine intellect', 'thing caused by the divine intellect').
+st_adjective(in_god_as_understood_by_him, la('in Deo ut intellectus ab ipso', 'in Deo ut intellecta ab ipso', 'in Deo ut intellectum ab ipso'), 'in God as understood by Him', 'thing in God as understood by Him').
+st_adjective(real_relation, la('realis respectus', 'realis respectus', 'realis respectus'), 'a real relation', 'real relation').
+st_adjective(known_by_god_by_its_proper_ratio, la('a Deo secundum propriam rationem cognitus', 'a Deo secundum propriam rationem cognita', 'a Deo secundum propriam rationem cognitum'), 'known by God according to its proper nature', 'thing known by God according to its proper nature').
+st_adjective(never_made_by_god, la('nullo tempore a Deo factus', 'nullo tempore a Deo facta', 'nullo tempore a Deo factum'), 'made by God at no time', 'thing made by God at no time').
+st_adjective(known_through_its_ratio_in_god, la('per rationem suam in Deo cognitus', 'per rationem suam in Deo cognita', 'per rationem suam in Deo cognitum'), 'known through its ratio in God', 'thing known through its ratio in God').
+st_adjective(made_by_god_at_some_time, la('aliquo tempore a Deo factus', 'aliquo tempore a Deo facta', 'aliquo tempore a Deo factum'), 'made by God at some time', 'thing made by God at some time').
+st_adjective(made_by_gods_practical_knowledge, la('per practicam Dei cognitionem factus', 'per practicam Dei cognitionem facta', 'per practicam Dei cognitionem factum'), 'made through the practical knowledge of God', 'thing made through the practical knowledge of God').
+st_sense(sensus(idea_extra_se_existens), 'secundum ideam extra se existentem', 'by an idea existing outside Him').
+st_sense(sensus(idea_in_intellectu), 'secundum ideam in intellectu suo', 'by an idea in His own intellect').
+st_sense(sensus(ut_ad_ipsum_deum), 'secundum quod essentia comparatur ad ipsum Deum', 'as the essence is compared to God Himself').
+st_sense(sensus(inquantum_est_essentia), 'inquantum est essentia', 'as it is the essence').
+st_sense(sensus(inquantum_similitudo_rei), 'inquantum est similitudo vel ratio huius vel illius rei', 'as it is the likeness or ratio of this or that thing').
+st_sense(sensus(ut_quo_intelligit), 'ut quo Deus intelligit', 'as that by which God understands').
+st_sense(sensus(ut_quod_intelligit), 'ut quod Deus intelligit', 'as that which God understands').
+st_sense(sensus(per_rationem_boni), 'per rationem boni', 'through the ratio of the good').
+st_sense(sensus(per_propriam_rationem), 'per propriam rationem', 'through its own proper ratio').
+st_sense(sensus(idea_ut_exemplar), 'secundum quod idea significat exemplar', 'as idea signifies exemplar').
+st_sense(sensus(idea_ut_ratio), 'secundum quod idea significat rationem', 'as idea signifies ratio').
+st_sense(sensus(idea_distincta_a_composito), 'de idea alia ab idea compositi', 'of an idea other than that of the composite').
+st_sense(sensus(idea_compositi), 'de idea compositi', 'of the idea of the composite').
+st_sense(sensus(secundum_positionem_platonis), 'secundum positionem Platonis', 'according to the position of Plato').
+st_sense(sensus(secundum_providentiam_divinam), 'secundum providentiam divinam, quae ad singularia se extendit', 'according to divine providence, which extends to singulars').
+
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
