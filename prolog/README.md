@@ -223,11 +223,11 @@ The Prima Pars from q.2 to q.26, the treatise *De Deo uno*: whether God is, how 
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-24** (139 articles: the existence of God, His
+- **Arguments, I qq.2-25** (145 articles: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
   q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
-  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, His justice and mercy, q.21, providence, q.22, predestination, q.23, and the book of life, q.24): every
+  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, His justice and mercy, q.21, providence, q.22, predestination, q.23, the book of life, q.24, and the power of God, q.25): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -450,6 +450,13 @@ immutable and one.
   kept as its own argument. a.3 has the book's "written simply" (by
   predestination, never blotted out) and "written relatively" (by grace
   only, can be blotted out) as two conclusions.
+- q.25 a.4 rests on a.3 ("what implies contradiction is not subject to
+  the divine omnipotence"). a.6 has three conclusions, after St
+  Thomas's twofold goodness: God cannot make a thing better in its
+  essence, can make some of His things better in goodness outside their
+  essence (not all: ad 4), and, simply, can make something better than
+  anything He has made; obj 3-4 are answered against the third, ad 4
+  granting "ex hac parte" for Christ's humanity.
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not
@@ -467,6 +474,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: the arguments of I qq.25-26 (their texts are in), and
+From the Summa: the arguments of I q.26 (their texts are in), and
 everything after I q.26 (later questions need more Corpus Thomisticum
 files: `sth1028.html` begins the Trinity).
