@@ -2639,6 +2639,67 @@ st_sense(sensus(in_divinis_ubi_ratio_processionis_ex_ordine_accipitur), 'in divi
 st_sense(sensus(ut_similitudo_sit_principium_amandi), 'inquantum similitudo est principium amandi', 'inasmuch as likeness is the principle of loving').
 st_sense(sensus(ut_amor_ipse_sit_similitudo), 'ut ipse amor sit similitudo', 'as if love itself were a likeness').
 
+%   ---------------------------------------------------------------- I q.28
+
+st_name(paternitas, 'paternitas', 'paternity').
+st_name(trinitas, 'Trinitas', 'the Trinity').
+st_name(aequalitas_et_similitudo_in_deo, 'aequalitas et similitudo in Deo', 'equality and likeness in God').
+st_noun(a_relation_taken_according_to_the_divine_processions, 'relatio quae secundum processiones divinas accipitur', f, 'relation taken according to the divine processions', a).
+st_noun(a_relation_between_a_proceeding_one_and_its_principle_of_the_same_nature, 'relatio inter procedentem et principium eiusdem naturae', f, 'relation between one proceeding and its principle of the same nature', a).
+st_noun(a_relation_of_principle, 'relatio principii', f, 'relation of a principle', a).
+st_noun(a_relation_following_an_operation_of_the_intellect, 'relatio consequens operationem intellectus', f, 'relation following upon the operation of the intellect', a).
+st_noun(a_relation_really_existing_in_god, 'relatio realiter existens in Deo', f, 'relation really existing in God', a).
+st_noun(a_relation_in_god_from_eternity_besides_the_four, 'relatio in Deo ab aeterno praeter quatuor dictas', f, 'relation in God from eternity besides the four named', a).
+st_adjective(real_in_god, la('realiter in Deo', 'realiter in Deo', 'realiter in Deo'), 'really in God', 'thing really in God').
+st_adjective(predicated_of_god, la('de Deo praedicabilis', 'de Deo praedicabilis', 'de Deo praedicabilis'), 'predicated of God', 'thing predicated of God').
+st_adjective(like_the_relation_of_the_same_to_the_same, la('similis relationi eius quod est idem ad id quod est idem', 'similis relationi eius quod est idem ad id quod est idem', 'similis relationi eius quod est idem ad id quod est idem'), 'like the relation of the same to the same', 'thing like the relation of the same to the same').
+st_adjective(really_father, la('realiter pater', 'realiter pater', 'realiter pater'), 'really Father', 'one who is really Father').
+st_adjective(identical_in_reality_with_the_divine_essence, la('idem secundum rem cum divina essentia', 'idem secundum rem cum divina essentia', 'idem secundum rem cum divina essentia'), 'the same in reality as the divine essence', 'thing the same in reality as the divine essence').
+st_adjective(said_according_to_substance, la('secundum substantiam dictus', 'secundum substantiam dictus', 'secundum substantiam dictus'), 'said according to substance', 'thing said according to substance').
+st_adjective(having_the_essence_as_something_other_besides_it, la('essentiam ut aliud praeter se habens', 'essentiam ut aliud praeter se habens', 'essentiam ut aliud praeter se habens'), 'such as to have the essence as something else besides it', 'thing that has the essence as something else besides it').
+st_adjective(having_its_being_towards_another, la('esse ad aliud se habens', 'esse ad aliud se habens', 'esse ad aliud se habens'), 'such that its being is to be referred to another', 'thing whose being is to be referred to another').
+st_adjective(existing_in_god, la('in Deo existens', 'in Deo existens', 'in Deo existens'), 'existing in God', 'thing existing in God').
+st_adjective(really_distinct_from_its_opposite_relation, la('realiter distinctus a relatione sibi opposita', 'realiter distinctus a relatione sibi opposita', 'realiter distinctus a relatione sibi opposita'), 'really distinct from the relation opposed to it', 'thing really distinct from the relation opposed to it').
+st_adjective(distinguished_from_the_essence_only_by_the_ratio_of_the_name, la('secundum nominis rationem tantum ab essentia distinctus', 'secundum nominis rationem tantum ab essentia distinctus', 'secundum nominis rationem tantum ab essentia distinctus'), 'distinguished from the essence only by the meaning of the name', 'thing distinguished from the essence only by the meaning of the name').
+st_adjective(distinct_by_origin_from_it, la('secundum originem ab ea distinctus', 'secundum originem ab ea distinctus', 'secundum originem ab ea distinctus'), 'distinct from it by origin', 'thing distinct from it by origin').
+st_adjective(real_and_not_of_reason_only, la('realis et non rationis tantum', 'realis et non rationis tantum', 'realis et non rationis tantum'), 'real, and not ideal only', 'thing real, and not ideal only').
+st_adjective(really_opposed_relatively_to_another, la('alteri realiter relative oppositus', 'alteri realiter relative oppositus', 'alteri realiter relative oppositus'), 'really and relatively opposed to another', 'thing really and relatively opposed to another').
+st_adjective(having_more_than_four_real_relations, la('plures quam quatuor relationes reales habens', 'plures quam quatuor relationes reales habens', 'plures quam quatuor relationes reales habens'), 'such that there are more than four real relations in Him', 'one in whom there are more than four real relations').
+st_adjective(having_fewer_than_four_real_relations, la('pauciores quam quatuor relationes reales habens', 'pauciores quam quatuor relationes reales habens', 'pauciores quam quatuor relationes reales habens'), 'such that there are fewer than four real relations in Him', 'one in whom there are fewer than four real relations').
+st_adjective(having_real_relations_of_knower_to_known_and_willer_to_willed, la('relationes reales intelligentis ad intellectum et volentis ad volitum habens', 'relationes reales intelligentis ad intellectum et volentis ad volitum habens', 'relationes reales intelligentis ad intellectum et volentis ad volitum habens'), 'such that there are in Him real relations of the knower to the known and of the one willing to the thing willed', 'one in whom there are real relations of the knower to the known and of the one willing to the thing willed').
+st_adjective(having_real_relations_according_to_the_intelligible_procession_of_the_word, la('relationes reales secundum processionem intelligibilem verbi habens', 'relationes reales secundum processionem intelligibilem verbi habens', 'relationes reales secundum processionem intelligibilem verbi habens'), 'such that there are real relations in Him according to the intelligible procession of the Word', 'one in whom there are real relations according to the intelligible procession of the Word').
+st_adjective(having_eternal_ideas_distinguished_by_respect_to_things, la('ideas aeternas secundum respectum ad res distinctas habens', 'ideas aeternas secundum respectum ad res distinctas habens', 'ideas aeternas secundum respectum ad res distinctas habens'), 'such that there are eternal ideas in Him, distinguished by their regard to things', 'one in whom there are eternal ideas, distinguished by their regard to things').
+st_adjective(having_real_relations_only_according_to_two_processions_each_giving_two_opposed_relations, la('relationes reales non nisi secundum duas processiones habens, secundum quamlibet duas oppositas', 'relationes reales non nisi secundum duas processiones habens, secundum quamlibet duas oppositas', 'relationes reales non nisi secundum duas processiones habens, secundum quamlibet duas oppositas'), 'such that there are real relations in Him only according to two processions, each giving two opposed relations', 'one in whom there are real relations only according to two processions, each giving two opposed relations').
+st_adjective(the_same_relation_as_filiation, la('eadem relatio cum filiatione', 'eadem relatio cum filiatione', 'eadem relatio cum filiatione'), 'the same relation as filiation', 'thing that is the same relation as filiation').
+st_sense(sensus(per_modum_inhaerentis_secundum_propriam_rationem_relationis), 'per modum inhaerentis, secundum propriam relationis rationem', 'by way of inherence, according to the proper nature of relation').
+st_sense(sensus(per_modum_ad_aliud_se_habentis), 'per modum ad aliud se habentis', 'by way of being referred to another').
+st_sense(sensus(quantum_ad_hoc_quod_non_diversificatur_substantia), 'quantum ad hoc solum, quod per huiusmodi relationes non diversificatur substantia', 'only in this, that the substance is not diversified by such relations').
+st_sense(sensus(quantum_ad_omnia), 'quantum ad omnia', 'in all respects').
+st_sense(sensus(de_principio_procedentis_in_diversitate_naturae), 'de principio eius quod procedit in diversitate naturae, ut creatura a Deo', 'of the principle of what proceeds in diversity of nature, as the creature from God').
+st_sense(sensus(de_principio_procedentis_in_eadem_natura), 'de principio eius quod procedit in eadem natura', 'of the principle of what proceeds in the same nature').
+st_sense(sensus(quae_consequuntur_solam_operationem_intellectus_in_rebus_intellectis), 'de relationibus quae consequuntur solam operationem intellectus in ipsis rebus intellectis', 'of the relations which follow only the operation of the intellect in the things understood').
+st_sense(sensus(quae_sunt_inter_verbum_procedens_et_id_a_quo_procedit), 'de relationibus quae sunt inter verbum intellectualiter procedens et illud a quo procedit', 'of the relations between the word intellectually proceeding and that from which it proceeds').
+st_sense(sensus(non_praedicatur_per_modum_substantiae_ut_existens_in_eo_de_quo_dicitur), 'non praedicatur secundum modum substantiae, ut existens in eo de quo dicitur', 'it is not predicated by way of substance, as existing in that of which it is said').
+st_sense(sensus(secundum_esse_suum_non_est_idem_divinae_essentiae), 'secundum esse suum non est idem quod divina essentia', 'in its being it is not the same as the divine essence').
+st_sense(sensus(considerata_nominum_ratione), 'considerata nominum ratione', 'considering the meaning of the names').
+st_sense(sensus(quantum_ad_id_quod_significat_nomen_relativum), 'quantum ad id quod significat nomen relativum', 'as to what the relative name signifies').
+st_sense(sensus(quasi_nihil_plus_contineatur_in_perfectione_divina), 'quasi in perfectione divina nihil plus contineatur quam quod significat nomen relativum', 'as if the divine perfection contained nothing more than what the relative name signifies').
+st_sense(sensus(in_his_quae_sunt_idem_re_et_ratione), 'in his quae sunt idem re et ratione', 'in things that are the same in reality and in idea').
+st_sense(sensus(in_his_quae_differunt_ratione_et_oppositos_respectus_important), 'in his quae differunt ratione, et in suis propriis rationibus important oppositos respectus', 'in things that differ in idea, and in their proper notions imply opposite relations').
+st_sense(sensus(in_his_quae_non_important_in_suis_rationibus_oppositionem), 'in his quae non important in suis rationibus aliquam oppositionem, ut potentia et bonitas', 'in things which imply no opposition in their notions, as power and goodness').
+st_sense(sensus(in_his_quae_important_oppositionem_relativam), 'in his quae important oppositionem relativam', 'in things which imply relative opposition').
+st_sense(sensus(proprie_loquendo_ut_relatio_oriatur_ex_relatione), 'proprie loquendo, ut relatio oriatur vel procedat ex relatione', 'properly speaking, as if one relation arose or proceeded from another').
+st_sense(sensus(ut_accipiuntur_per_oppositum_secundum_processionem_alicuius_ab_alio), 'ut relationes accipiuntur per oppositum secundum processionem alicuius ab alio', 'as relations are understood by opposition according to the procession of one from another').
+st_sense(sensus(de_relatione_ad_verbum_ut_procedens_per_actionem_intelligibilem), 'de relatione ad verbum, quod intelligitur ut procedens per actionem intelligibilem', 'of the relation to the word, which is understood as proceeding by an intelligible action').
+st_sense(sensus(de_relatione_ad_rem_intellectam_vel_volitam), 'de relatione intelligentis ad rem intellectam, vel volentis ad rem volitam', 'of the relation of the knower to the thing understood, or of the one willing to the thing willed').
+st_sense(sensus(in_deo_qui_uno_actu_tantum_omnia_intelligit), 'in Deo, qui uno actu tantum omnia intelligit', 'in God, who understands all things by one act only').
+st_sense(sensus(ut_deus_cognoscat_plures_relationes), 'ut Deus cognoscat plures relationes', 'in the sense that God knows many relations').
+st_sense(sensus(ut_sint_plures_relationes_in_deo), 'ut sint plures relationes in Deo', 'in the sense that there are many relations in God').
+st_sense(sensus(de_relatione_rationis_tantum), 'de relatione rationis tantum', 'of a relation of reason only').
+st_sense(sensus(de_relatione_reali), 'de relatione reali', 'of a real relation').
+st_sense(sensus(de_aliquo_absoluto_medio_inter_patrem_et_filium), 'de aliquo absoluto, si esset medium inter patrem et filium', 'of something absolute, if it were midway between Father and Son').
+st_sense(sensus(de_ipsis_respectibus_patris_ad_filium_et_e_converso), 'de ipsis respectibus patris ad filium et e converso', 'of the very relations of the Father to the Son and conversely').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).

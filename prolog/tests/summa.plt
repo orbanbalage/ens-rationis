@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_fifty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 154).
+test(all_one_hundred_fifty_eight_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 158).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -137,6 +137,13 @@ test(two_processions, [nondet]) :-
     conclusio(st(i, 27, 2), prop(a, processio_verbi, a_generation)),
     conclusio(st(i, 27, 4), prop(e, processio_amoris, a_generation)),
     conclusio(st(i, 27, 5), prop(e, god, having_more_than_two_processions)).
+
+%   q.28: the relations are real (a.1), the same in reality as the
+%   essence (a.2), and really distinct from one another (a.3).
+test(real_relations_one_with_the_essence, [nondet]) :-
+    conclusio(st(i, 28, 1), prop(a, paternitas, real_in_god)),
+    conclusio(st(i, 28, 2), prop(a, a_relation_really_existing_in_god, identical_in_reality_with_the_divine_essence)),
+    conclusio(st(i, 28, 3), prop(a, paternitas, really_distinct_from_its_opposite_relation)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
