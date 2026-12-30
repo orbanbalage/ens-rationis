@@ -2598,9 +2598,10 @@ st_noun(a_procession_in_likeness_of_nature, 'processio in similitudine naturae',
 st_noun(a_procession_by_reason_of_likeness, 'processio ratione similitudinis', f, 'procession by way of likeness', a).
 st_noun(a_procession_according_to_the_ratio_of_will, 'processio secundum rationem voluntatis', f, 'procession by way of the will', a).
 st_noun(a_principle_of_action_upon_another, 'principium agendi in aliud', n, 'principle whereby one thing acts on another', a).
-st_adjective(having_a_procession_within_him, la('processionem in se habens', 'processionem in se habens', 'processionem in se habens'), 'such that there is procession in Him', 'one in whom there is procession').
-st_adjective(having_movement_towards_something_outside, la('motum ad extra habens', 'motum ad extra habens', 'motum ad extra habens'), 'having outward movement', 'thing having outward movement').
-st_adjective(having_something_proceeding_diverse_from_him, la('aliquid a se diversum procedens habens', 'aliquid a se diversum procedens habens', 'aliquid a se diversum procedens habens'), 'having something proceeding from Him that differs from Him', 'thing having something proceeding from Him that differs from Him').
+st_adjective(having_procession, la('processionem habens', 'processionem habens', 'processionem habens'), 'such that there is procession in Him', 'one in whom there is procession').
+st_adjective(proceeding_from_another, la('ab alio procedens', 'ab alio procedens', 'ab alio procedens'), 'proceeding from another', 'thing proceeding from another').
+st_adjective(having_movement_towards_something_outside, la('motum ad extra habens', 'motum ad extra habens', 'motum ad extra habens'), 'such as to move outward', 'thing that moves outward').
+st_adjective(having_something_proceeding_diverse_from_him, la('aliquid a se diversum procedens habens', 'aliquid a se diversum procedens habens', 'aliquid a se diversum procedens habens'), 'such that what proceeds from it differs from it', 'thing such that what proceeds from it differs from it').
 st_adjective(understanding_by_an_action_remaining_in_him, la('per actionem in se manentem intelligens', 'per actionem in se manentem intelligens', 'per actionem in se manentem intelligens'), 'understanding by an action that remains within Him', 'thing understanding by an action that remains within Him').
 st_adjective(having_received_being, la('esse receptum habens', 'esse receptum habens', 'esse receptum habens'), 'having a derived existence', 'thing having a derived existence').
 st_adjective(having_self_subsistent_being, la('esse per se subsistens habens', 'esse per se subsistens habens', 'esse per se subsistens habens'), 'having a self-subsisting existence', 'thing having a self-subsisting existence').

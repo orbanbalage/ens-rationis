@@ -20,24 +20,29 @@
 
 %   ================================================================
 %   a.1  Utrum processio sit in divinis.
+%
+%   The objections speak of procession as such ("processio significat
+%   motum ad extra", "omne procedens est diversum"); "having_procession"
+%   is "such that there is procession in it", whatever kind.
 
-conclusio(st(i, 27, 1), prop(a, god, having_a_procession_within_him)).
+conclusio(st(i, 27, 1), prop(a, god, having_procession)).
 
 ratio(st(i, 27, 1), obj(1),
-      [ processio_motus_ad_extra - prop(a, having_a_procession_within_him, having_movement_towards_something_outside),
+      [ processio_motus_ad_extra - prop(a, having_procession, having_movement_towards_something_outside),
         nihil_mobile_neque_extraneum - prop(e, god, having_movement_towards_something_outside) ],
-      prop(e, god, having_a_procession_within_him)).
+      prop(e, god, having_procession)).
 ratio(st(i, 27, 1), obj(2),
-      [ omne_procedens_diversum - prop(a, having_a_procession_within_him, having_something_proceeding_diverse_from_him),
+      [ omne_procedens_diversum - prop(a, having_procession, having_something_proceeding_diverse_from_him),
         summa_simplicitas - prop(e, god, having_something_proceeding_diverse_from_him) ],
-      prop(e, god, having_a_procession_within_him)).
+      prop(e, god, having_procession)).
 ratio(st(i, 27, 1), obj(3),
-      [ procedere_repugnat_primo_principio - prop(e, first_principle, having_a_procession_within_him),
-        deus_primum_principium - prop(a, god, first_principle) ],
-      prop(e, god, having_a_procession_within_him)).
+      [ procedere_repugnat_primo_principio - prop(e, first_principle, proceeding_from_another),
+        deus_primum_principium - prop(a, god, first_principle),
+        processio_est_procedere_ab_alio - if(prop(e, god, proceeding_from_another), prop(e, god, having_procession)) ],
+      prop(e, god, having_procession)).
 ratio(st(i, 27, 1), sed_contra,
-      [ ego_ex_deo_processi - prop(a, god, having_a_procession_within_him) ],
-      prop(a, god, having_a_procession_within_him)).
+      [ ego_ex_deo_processi - prop(a, god, having_procession) ],
+      prop(a, god, having_procession)).
 %   As there is a procession outward by an action passing into outward
 %   matter, so there is a procession within by an action remaining in
 %   the agent, most of all in the intellect: whoever understands, by the
@@ -45,8 +50,8 @@ ratio(st(i, 27, 1), sed_contra,
 %   conception of the thing understood, the word of the heart.
 ratio(st(i, 27, 1), respondeo,
       [ secundum_emanationem_intelligibilem - prop(a, god, understanding_by_an_action_remaining_in_him),
-        quicumque_intelligit_procedit - prop(a, understanding_by_an_action_remaining_in_him, having_a_procession_within_him) ],
-      prop(a, god, having_a_procession_within_him)).
+        quicumque_intelligit_procedit - prop(a, understanding_by_an_action_remaining_in_him, having_procession) ],
+      prop(a, god, having_procession)).
 
 %   Ad 1: the objection proceeds of procession as local motion, or as
 %   action tending to outward matter or effect; such is not in God.
@@ -57,14 +62,21 @@ solutio(st(i, 27, 1), 1, distinguo(processio_motus_ad_extra, sensus(de_processio
 solutio(st(i, 27, 1), 2, distinguo(omne_procedens_diversum, sensus(de_processione_ad_extra), sensus(de_processione_ad_intra))).
 %   Ad 3: to proceed from a principle as extraneous and diverse is
 %   repugnant to a first principle; to proceed as intimate and without
-%   diversity, intelligibly, is included in it.
-solutio(st(i, 27, 1), 3, distinguo(procedere_repugnat_primo_principio, sensus(procedere_ut_extraneum_et_diversum), sensus(procedere_ut_intimum_absque_diversitate))).
+%   diversity, intelligibly, is included in it.  The objection's step
+%   from "nothing in God proceeds from another" to "no procession in
+%   God" holds only of the first kind.
+ratio(st(i, 27, 1), ad(3),
+      [ includitur_in_ratione_primi_principii - prop(a, first_principle, having_procession) ],
+      prop(a, first_principle, having_procession)).
+solutio(st(i, 27, 1), 3, distinguo(processio_est_procedere_ab_alio, sensus(procedere_ut_extraneum_et_diversum), sensus(procedere_ut_intimum_absque_diversitate))).
 
 st_cite(processio_motus_ad_extra, 'processio enim significat motum ad extra', 'procession signifies outward movement').
 st_cite(nihil_mobile_neque_extraneum, 'sed in divinis nihil est mobile, neque extraneum; ergo neque processio', 'but in God there is nothing mobile, nor anything extraneous; therefore neither is there procession in God').
 st_cite(omne_procedens_diversum, 'omne procedens est diversum ab eo a quo procedit', 'everything which proceeds differs from that whence it proceeds').
 st_cite(summa_simplicitas, 'sed in Deo non est aliqua diversitas, sed summa simplicitas; ergo in Deo non est processio aliqua', 'but in God there is no diversity; but supreme simplicity; therefore in God there is no procession').
 st_cite(procedere_repugnat_primo_principio, 'procedere ab alio videtur rationi primi principii repugnare', 'to proceed from another seems to be against the nature of the first principle').
+st_cite(processio_est_procedere_ab_alio, '(implicitum:) si in Deo nihil procedit ab alio, in Deo processio locum non habet', '(implied:) if nothing in God proceeds from another, there is no procession in God').
+st_cite(includitur_in_ratione_primi_principii, 'unde procedere ut intimum et absque diversitate per modum intelligibilem, includitur in ratione primi principii', 'hence to proceed as something intimate and without distinction, in an intelligible manner, is included in the idea of a first principle').
 st_cite(deus_primum_principium, 'sed Deus est primum principium, ut supra ostensum est; ergo in Deo processio locum non habet', 'but God is the first principle, as shown above; therefore in God there is no procession').
 st_cite(ego_ex_deo_processi, 'dicit dominus, Ioan. VIII, ego ex Deo processi', 'our Lord says, from God I proceeded (Jn. 8:42)').
 st_cite(secundum_emanationem_intelligibilem, 'non ergo accipienda est processio secundum quod est in corporalibus, sed secundum emanationem intelligibilem, utpote verbi intelligibilis a dicente, quod manet in ipso; et sic fides Catholica processionem ponit in divinis', 'procession, therefore, is not to be understood from what it is in bodies, but rather it is to be understood by way of an intelligible emanation, for example, of the intelligible word which proceeds from the speaker, yet remains in him; in that sense the Catholic Faith understands procession as existing in God').
