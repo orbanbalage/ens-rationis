@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_seventy_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 174).
+test(all_one_hundred_seventy_eight_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 178).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -180,6 +180,13 @@ test(trinity_not_by_reason_five_notions, [nondet]) :-
     conclusio(st(i, 32, 1), prop(e, trinitas, knowable_by_natural_reason)),
     conclusio(st(i, 32, 3), prop(e, god, having_fewer_than_five_notions)),
     conclusio(st(i, 32, 3), prop(e, god, having_more_than_five_notions)).
+
+%   q.33: the Father is a principle (a.1) and unbegotten, innascibility
+%   being His property (a.4).
+test(father_principle_and_unbegotten, [nondet]) :-
+    conclusio(st(i, 33, 1), prop(a, persona_patris, a_principle)),
+    conclusio(st(i, 33, 4), prop(a, persona_patris, unbegotten)),
+    conclusio(st(i, 33, 4), prop(a, innascibilitas, a_property_proper_to_the_father)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
