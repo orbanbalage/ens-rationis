@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(twenty_five_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 25).
+test(forty_two_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 42).
 
-test(one_hundred_forty_nine_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 149).
+test(two_hundred_twenty_three_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 223).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_forty_nine_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 149).
+test(all_one_hundred_fifty_four_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 154).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -130,6 +130,13 @@ test(beatitude_object_and_act, [nondet]) :-
     conclusio(st(i, 26, 1), prop(a, god, blessed)),
     conclusio(st(i, 26, 3), prop(a, beatitudo_ex_parte_obiecti, identical_with_god)),
     conclusio(st(i, 26, 3), prop(e, beatitudo_creata, identical_with_god)).
+
+%   q.27: two processions in God, of the word, a generation (a.2), and
+%   of love, not a generation (a.4); no more (a.5).
+test(two_processions, [nondet]) :-
+    conclusio(st(i, 27, 2), prop(a, processio_verbi, a_generation)),
+    conclusio(st(i, 27, 4), prop(e, processio_amoris, a_generation)),
+    conclusio(st(i, 27, 5), prop(e, god, having_more_than_two_processions)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.

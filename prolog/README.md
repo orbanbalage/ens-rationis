@@ -210,9 +210,9 @@ an angel), so that "Deus non est compositum" is a singular proposition.
 
 ## The Summa Theologiae
 
-The Prima Pars from q.2 to q.26, the treatise *De Deo uno*: whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude).
+The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), so far as its texts and q.27.
 
-- **Texts, I qq.2-26** (149 articles): every piece of every article (prologue,
+- **Texts, I qq.2-43** (223 articles): every piece of every article (prologue,
   objections, sed contra, respondeo, replies) in Latin and English, as
   `text/3` facts with sources.  Latin: the Leonine text (1888) as
   transcribed by Corpus Thomisticum.  English: the Fathers of the English
@@ -223,11 +223,11 @@ The Prima Pars from q.2 to q.26, the treatise *De Deo uno*: whether God is, how 
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-26** (149 articles, all of *De Deo uno*: the existence of God, His
+- **Arguments, I qq.2-27** (154 articles: all of *De Deo uno*, and the first question on the Trinity: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
   q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
-  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, His justice and mercy, q.21, providence, q.22, predestination, q.23, the book of life, q.24, the power of God, q.25, and His beatitude, q.26): every
+  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, His justice and mercy, q.21, providence, q.22, predestination, q.23, the book of life, q.24, the power of God, q.25, His beatitude, q.26, and the processions in God, q.27): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -462,6 +462,12 @@ immutable and one.
   of the act, is something created and not God. The objections are
   stated of created beatitude, which ad 1-2 distinguish (object and
   act; "finis cuius" and "finis quo").
+- q.27 begins the Trinity. The texts of I qq.27-43 come from Corpus
+  Thomisticum `sth1028.html` (q.27 is the last question of
+  `sth1015.html`). Where the Leonine labels as "s. c." an argument that
+  is answered by an "ad N" after the objections (I q.28 a.4, q.29 a.2,
+  q.32 a.3), it is kept as an objection, as the English numbers it; the
+  one closing reply of I q.39 a.8 is kept as a reply to all.
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not
@@ -479,5 +485,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: everything after I q.26 (later questions need more Corpus Thomisticum
-files: `sth1028.html` begins the Trinity).
+From the Summa: the arguments of I qq.28-43 (their texts are in), and
+everything after I q.43 (later questions need more Corpus Thomisticum
+files, after `sth1028.html`).

@@ -23,7 +23,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CT = ROOT / "sources/aquinas/corpusthomisticum"
 ISI = ROOT / "sources/aquinas/summa/FP"
-CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html"]
+CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html"]
+
+AD_ALL = [(39, 8)]
+SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2}
 
 ORDINALS = ["primo", "secundo", "tertio", "quarto", "quinto", "sexto",
             "septimo", "octavo", "nono", "decimo", "undecimo",
@@ -44,12 +47,13 @@ def clean(s):
 def latin_pieces():
     """{(q, a, piece): text}; a = 0 for the prologue."""
     out = {}
+    sc_seen = {}
     for f in CT_FILES:
         s = (CT / f).read_text(encoding="utf-8", errors="replace")
         for title, body in re.findall(
                 r'<P TITLE="I q\. ([^"]+)">(.*?)</P>', s, flags=re.S):
             body = re.sub(r'<SPAN CLASS="ref">.*?</SPAN>', "", body, flags=re.S)
-            m = re.fullmatch(r"(\d+) (?:pr\.|a\. (\d+) (arg\. \d+|s\. c\.|co\.|ad \d+|ad arg\.)(?: \d+)?)",
+            m = re.fullmatch(r"(\d+) (?:pr\.|a\. (\d+) (arg\. \d+|s\. c\.|co\.|ad \d+|ad arg\.)(?: (\d+))?)",
                              title.strip())
             if not m:
                 raise SystemExit("unknown Latin piece: " + title)
@@ -68,8 +72,31 @@ def latin_pieces():
                 piece = "ad(all)"
             else:
                 piece = "ad(%s)" % p.split()[1]
+            if piece == "sed_contra":
+                sc_seen.setdefault((q, a), []).append(m.group(4))
+                piece = "sed_contra#%d" % len(sc_seen[(q, a)])
             key = (q, a, piece)
             out[key] = (out[key] + " " if key in out else "") + clean(body)
+    # A sed contra that argues against the respondeo and is answered by
+    # an "ad N" after the objections; the English numbers it as an
+    # objection (I q.28 a.4 "Sed contra, videtur quod sint pauciores",
+    # answered "ad quintum"; I q.29 a.2 and q.32 a.3, s. c. 1-2,
+    # answered "ad 4-5").
+    # Not so I q.13 a.5, whose ad 4 answers a true sed contra.
+    for (q, a), n in SC_AS_OBJ.items():
+        n_obj = max(int(p[4:-1]) for (qq, aa, p) in out
+                    if (qq, aa) == (q, a) and p.startswith("obj("))
+        for i in range(n):
+            out[(q, a, "obj(%d)" % (n_obj + 1 + i))] = out.pop((q, a, "sed_contra#%d" % (i + 1)))
+    # I q.39 a.8 has one closing reply, "Ad illud vero quod de aliis
+    # quaeritur", which the Leonine numbers "ad 1" but which answers the
+    # remaining points of all five objections.
+    for (q, a) in AD_ALL:
+        out[(q, a, "ad(all)")] = out.pop((q, a, "ad(1)"))
+    for (q, a, p) in sorted(k for k in out if k[2].startswith("sed_contra#")):
+        text = out.pop((q, a, p))
+        key = (q, a, "sed_contra")
+        out[key] = (out[key] + " " if key in out else "") + text
     return out
 
 
@@ -212,12 +239,31 @@ LATIN_QTITLES = {
     24: "De libro vitae",
     25: "De divina potentia",
     26: "De divina beatitudine",
+    27: "De processione divinarum personarum",
+    28: "De relationibus divinis",
+    29: "De personis divinis",
+    30: "De pluralitate personarum in divinis",
+    31: "De his quae ad unitatem vel pluralitatem pertinent in divinis",
+    32: "De divinarum personarum cognitione",
+    33: "De persona Patris",
+    34: "De persona Filii",
+    35: "De imagine",
+    36: "De persona Spiritus Sancti",
+    37: "De nomine Spiritus Sancti quod est Amor",
+    38: "De nomine Spiritus Sancti quod est Donum",
+    39: "De personis ad essentiam relatis",
+    40: "De personis in comparatione ad relationes sive proprietates",
+    41: "De personis in comparatione ad actus notionales",
+    42: "De aequalitate et similitudine divinarum personarum ad invicem",
+    43: "De missione divinarum personarum",
 }
 
 
 def en_qtitle(t):
-    t = t.capitalize()
-    return re.sub(r"\bgod\b", "God", t)
+    t = t.capitalize().replace("\u2014", ", as ")
+    for name in ("God", "Father", "Son", "Holy Ghost"):
+        t = re.sub(r"\b%s\b" % name.lower(), name, t)
+    return t
 
 
 def ref(q, a, piece):
