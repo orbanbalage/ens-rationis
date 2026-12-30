@@ -747,6 +747,7 @@ st_cite(respectu_non_necessariorum, 'liberum arbitrium habemus respectu eorum qu
 %   a.11  Utrum sit distinguenda in Deo voluntas signi.
 
 conclusio(st(i, 19, 11), prop(a, sign_of_will_in_us, called_metaphorically_the_will_of_god)).
+conclusio(st(i, 19, 11), prop(a, voluntas_dei, distinguished_into_will_of_good_pleasure_and_will_of_sign)).
 
 ratio(st(i, 19, 11), obj(1),
       [ sicut_scientia_causa - if(prop(e, sign_of_knowledge_in_us, called_metaphorically_the_knowledge_of_god), prop(e, sign_of_will_in_us, called_metaphorically_the_will_of_god)),
@@ -766,9 +767,13 @@ ratio(st(i, 19, 11), sed_contra,
 %   But will is also said of God properly, anger never: so in God will
 %   properly said (of good pleasure) is distinguished from will
 %   metaphorically said (of sign).
-ratio(st(i, 19, 11), respondeo,
+ratio(st(i, 19, 11), respondeo(1),
       [ secundum_similitudinem_effectus - prop(a, sign_of_will_in_us, called_metaphorically_the_will_of_god) ],
       prop(a, sign_of_will_in_us, called_metaphorically_the_will_of_god)).
+ratio(st(i, 19, 11), respondeo(2),
+      [ voluntas_proprie_de_deo - prop(a, voluntas_dei, said_of_god_both_properly_and_metaphorically),
+        proprie_et_metaphorice_dicta - prop(a, said_of_god_both_properly_and_metaphorically, distinguished_into_will_of_good_pleasure_and_will_of_sign) ],
+      prop(a, voluntas_dei, distinguished_into_will_of_good_pleasure_and_will_of_sign)).
 %   Ad 1: knowledge is not the cause of what is done except through the
 %   will; so a sign is not attributed to knowledge as to the will.
 ratio(st(i, 19, 11), ad(1),
@@ -790,6 +795,8 @@ st_cite(in_omnes_voluntates_eius, 'voluntas Dei est una, cum ipsa sit Dei essent
         'the will of God is one, since it is the very essence of God; yet sometimes it is spoken of as many, as in the words of Ps. 110:2: great are the works of the Lord, sought out according to all His wills; therefore sometimes the sign must be taken for the will').
 st_cite(secundum_similitudinem_effectus, 'id quod solet esse in nobis signum voluntatis, quandoque metaphorice in Deo voluntas dicitur; sicut, cum aliquis praecipit aliquid, signum est quod velit illud fieri, unde praeceptum divinum quandoque metaphorice voluntas Dei dicitur',
         'what is usually with us an expression of will is sometimes metaphorically called will in God; just as when anyone lays down a precept, it is a sign that he wishes that precept obeyed; hence a divine precept is sometimes called by metaphor the will of God').
+st_cite(voluntas_proprie_de_deo, 'hoc distat inter voluntatem et iram, quia ira de Deo nunquam proprie dicitur, cum in suo principali intellectu includat passionem, voluntas autem proprie de Deo dicitur', 'there is this difference between will and anger, that anger is never attributed properly to God, since in its primary meaning it includes passion; whereas will is attributed to Him properly').
+st_cite(proprie_et_metaphorice_dicta, 'et ideo in Deo distinguitur voluntas proprie, et metaphorice dicta; voluntas enim proprie dicta, vocatur voluntas beneplaciti, voluntas autem metaphorice dicta, est voluntas signi', 'therefore in God there are distinguished will in its proper sense, and will as attributed to Him by metaphor; will in its proper sense is called the will of good pleasure; and will metaphorically taken is the will of expression').
 st_cite(scientia_non_causa_nisi_per_voluntatem, 'scientia non est causa eorum quae fiunt, nisi per voluntatem, non enim quae scimus facimus, nisi velimus; et ideo signum non attribuitur scientiae, sicut attribuitur voluntati',
         'knowledge is not the cause of a thing being done, unless through the will; for we do not put into act what we know, unless we will to do so; accordingly signs are not attributed to knowledge, but to will').
 
