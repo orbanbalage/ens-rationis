@@ -91,8 +91,15 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_twenty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 124).
+test(all_one_hundred_twenty_eight_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 128).
+
+%   q.22: providence imposes necessity on some things provided, not on
+%   all, as the will of God does on things willed (q.19 a.8).
+test(providence_necessity_on_some, [nondet]) :-
+    conclusio(st(i, 22, 4), prop(i, provided_by_god, coming_about_of_necessity)),
+    conclusio(st(i, 22, 4), prop(o, provided_by_god, coming_about_of_necessity)),
+    conclusio(st(i, 19, 8), prop(o, willed_by_god, coming_about_of_necessity)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.

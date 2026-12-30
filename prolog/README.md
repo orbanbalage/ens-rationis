@@ -223,11 +223,11 @@ The Prima Pars from q.2 to q.26, the treatise *De Deo uno*: whether God is, how 
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-21** (124 articles: the existence of God, His
+- **Arguments, I qq.2-22** (128 articles: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
   q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
-  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, and His justice and mercy, q.21): every
+  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, His justice and mercy, q.21, and providence, q.22): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -434,6 +434,10 @@ immutable and one.
 - q.21 a.4 has "showing justice" and "showing mercy" as two
   conclusions; the sed contra (Ps. 24:10, "mercy and truth") is
   encoded for mercy, as the respondeo proves justice separately.
+- q.22 a.2 gives each objection as a particular counter-instance
+  ("some being is by chance", "some being suffers evil") against the
+  universal "whatever has being in any way is subject to divine
+  providence"; each reply distinguishes the universal premiss.
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not
@@ -451,6 +455,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: the arguments of I qq.22-26 (their texts are in), and
+From the Summa: the arguments of I qq.23-26 (their texts are in), and
 everything after I q.26 (later questions need more Corpus Thomisticum
 files: `sth1028.html` begins the Trinity).
