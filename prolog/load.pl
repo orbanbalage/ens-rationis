@@ -55,39 +55,10 @@
 :- ensure_loaded(kb(summa/data/prima_pars/q002)).
 :- ensure_loaded(kb(summa/data/prima_pars/q003)).
 :- ensure_loaded(kb(summa/data/prima_pars/q004)).
-:- ensure_loaded(kb(summa/prima_pars/q005)).
-:- ensure_loaded(kb(summa/prima_pars/q006)).
-:- ensure_loaded(kb(summa/prima_pars/q007)).
-:- ensure_loaded(kb(summa/prima_pars/q008)).
-:- ensure_loaded(kb(summa/prima_pars/q009)).
-:- ensure_loaded(kb(summa/prima_pars/q010)).
-:- ensure_loaded(kb(summa/prima_pars/q011)).
-:- ensure_loaded(kb(summa/prima_pars/q012)).
-:- ensure_loaded(kb(summa/prima_pars/q013)).
 :- ensure_loaded(kb(summa/data/prima_pars/q005)).
-:- ensure_loaded(kb(summa/prima_pars/q006)).
-:- ensure_loaded(kb(summa/prima_pars/q007)).
-:- ensure_loaded(kb(summa/prima_pars/q008)).
-:- ensure_loaded(kb(summa/prima_pars/q009)).
-:- ensure_loaded(kb(summa/prima_pars/q010)).
-:- ensure_loaded(kb(summa/prima_pars/q011)).
-:- ensure_loaded(kb(summa/prima_pars/q012)).
-:- ensure_loaded(kb(summa/prima_pars/q013)).
 :- ensure_loaded(kb(summa/data/prima_pars/q006)).
-:- ensure_loaded(kb(summa/prima_pars/q007)).
-:- ensure_loaded(kb(summa/prima_pars/q008)).
-:- ensure_loaded(kb(summa/prima_pars/q009)).
-:- ensure_loaded(kb(summa/prima_pars/q010)).
-:- ensure_loaded(kb(summa/prima_pars/q011)).
-:- ensure_loaded(kb(summa/prima_pars/q012)).
-:- ensure_loaded(kb(summa/prima_pars/q013)).
 :- ensure_loaded(kb(summa/data/prima_pars/q007)).
 :- ensure_loaded(kb(summa/data/prima_pars/q008)).
-:- ensure_loaded(kb(summa/prima_pars/q009)).
-:- ensure_loaded(kb(summa/prima_pars/q010)).
-:- ensure_loaded(kb(summa/prima_pars/q011)).
-:- ensure_loaded(kb(summa/prima_pars/q012)).
-:- ensure_loaded(kb(summa/prima_pars/q013)).
 :- ensure_loaded(kb(summa/data/prima_pars/q009)).
 :- ensure_loaded(kb(summa/data/prima_pars/q010)).
 :- ensure_loaded(kb(summa/data/prima_pars/q011)).
@@ -118,6 +89,7 @@
 :- ensure_loaded(kb(summa/prima_pars/q011)).
 :- ensure_loaded(kb(summa/prima_pars/q012)).
 :- ensure_loaded(kb(summa/prima_pars/q013)).
+:- ensure_loaded(kb(summa/prima_pars/q014)).
 
 % The Summa: reasoning.
 :- use_module(kb(summa/argue)).

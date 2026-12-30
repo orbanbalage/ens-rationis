@@ -223,11 +223,11 @@ The Prima Pars from q.2 to q.26, the treatise *De Deo uno*: whether God is, how 
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-13** (69 articles: the existence of God, His
+- **Arguments, I qq.2-14** (85 articles: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
-  q.5 and q.11 aa.1-2, how God is known by us, q.12, and the names of
-  God, q.13): every
+  q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
+  God, q.13, and God's knowledge, q.14): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -380,6 +380,21 @@ immutable and one.
   ...; sed probat tantum quod supra (ad 4)").  `univocal`, `equivocal` and `analogous`
   are the Logic's own division of terms.  a.7 agrees with Thesis VI:
   God's relation to creatures is of reason, theirs to Him real.
+- In q.14 "intelligere Dei" (a.4) and "scientia Dei" (aa.8, 15) are
+  singular terms, as St Thomas makes them the subject.  a.1 rests on
+  God's immateriality (q.3 a.1), a.2 and a.4 on His being pure act, a.6
+  on a.3 (He knows His essence as imitable by each thing), and a.15 on
+  His immutability (q.9 a.1).  In a.13 the first two objections are
+  read, as their Latin concludes ("quidquid scitur a Deo, est
+  necessarium"), as Camestres to the universal negative, not as a
+  modus tollens over the whole class, which would prove only the
+  particular; ad 2 grants the antecedent necessary and distinguishes
+  the consequent.  a.7 and a.16 have
+  two conclusions each: no discursion by succession or by causality;
+  speculative knowledge (of Himself only that) and practical (of things
+  He makes).  A cited text is found by its id, so the ids must be
+  unique; a test now checks this, which caught three ids reused for
+  different texts in qq.5, 7 and 13 (renamed).
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not
@@ -397,6 +412,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: the arguments of I qq.14-26 (their texts are in), and
+From the Summa: the arguments of I qq.15-26 (their texts are in), and
 everything after I q.26 (later questions need more Corpus Thomisticum
 files: `sth1028.html` begins the Trinity).

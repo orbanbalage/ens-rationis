@@ -32,7 +32,7 @@ article(st(i, 14, 16), st(i, 14), 16, 2).
 label(st(i, 14), la, 'De scientia Dei').
 label(st(i, 14), en, 'Of God\'s knowledge').
 label(st(i, 14, 1), la, 'Utrum in Deo sit scientia').
-label(st(i, 14, 1), en, 'Whether there is knowledge [Scientia]?').
+label(st(i, 14, 1), en, 'Whether there is knowledge?').
 label(st(i, 14, 2), la, 'Utrum Deus intelligat seipsum').
 label(st(i, 14, 2), en, 'Whether God understands Himself?').
 label(st(i, 14, 3), la, 'Utrum comprehendat se').

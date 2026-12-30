@@ -32,7 +32,7 @@ ratio(st(i, 7, 1), obj(3),
         deus_est_hoc - prop(a, god, this_and_not_another) ],
       prop(e, god, infinite)).
 ratio(st(i, 7, 1), sed_contra,
-      [ damascenus - prop(a, god, infinite) ],
+      [ damascenus_infinitus - prop(a, god, infinite) ],
       prop(a, god, infinite)).
 %   Form is limited by matter; esse is the most formal of all; the
 %   divine esse is not received in anything but is subsistent esse
@@ -62,7 +62,7 @@ st_cite(hoc_non_aliud, 'quod ita est hoc quod non est aliud, est finitum secundu
         'what is this and not another is finite in substance').
 st_cite(deus_est_hoc, 'Deus est hoc, et non est aliud, non enim est lapis nec lignum',
         'God is this and not another, for He is not a stone or wood').
-st_cite(damascenus, 'Damascenus: Deus est infinitus et aeternus et incircumscriptibilis',
+st_cite(damascenus_infinitus, 'Damascenus: Deus est infinitus et aeternus et incircumscriptibilis',
         'Damascene: God is infinite and eternal and boundless').
 st_cite(non_receptum, 'esse divinum non est esse receptum in aliquo, sed ipse est suum esse subsistens',
         'the divine being is not a being received in anything, but He is His own subsistent being').

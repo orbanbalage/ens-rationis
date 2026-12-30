@@ -91,8 +91,22 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_sixty_nine_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 69).
+test(all_eighty_five_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 85).
+
+%   A cited text is found by its id alone, so no id may name two texts.
+test(cited_texts_have_unique_ids) :-
+    findall(Id, st_cite(Id, _, _), Ids),
+    msort(Ids, Sorted), sort(Ids, Set),
+    Sorted == Set.
+
+%   God's knowledge rests on His immateriality (q.3), His understanding
+%   on His being pure act; its invariability on His immutability.
+test(knowledge_rests_on_simplicity, [nondet]) :-
+    rests_on(st(i, 14, 1), st(i, 3, 1)),
+    rests_on(st(i, 14, 4), st(i, 3, 1)),
+    rests_on(st(i, 14, 15), st(i, 9, 1)),
+    rests_on(st(i, 14, 6), st(i, 14, 3)).
 
 %   Each question from q.4 on rests on the one before it.
 test(eternity_rests_on_immutability, [nondet]) :-
@@ -296,5 +310,11 @@ test(relation_to_creatures_of_reason, [nondet]) :-
     conclusio(st(i, 13, 7), prop(e, god, really_related_to_creatures)),
     relation_kind(god_to_creature, of_reason),
     relation_kind(creature_to_god, real).
+
+%   q.14 a.15 and the effatum of immutability: God's knowledge, being
+%   His substance, cannot vary.
+test(knowledge_invariable_as_god_immutable, [nondet]) :-
+    conclusio(st(i, 14, 15), prop(e, scientia_dei, variable)),
+    divine_attribute(god, immutable, _).
 
 :- end_tests(summa_and_metaphysics).
