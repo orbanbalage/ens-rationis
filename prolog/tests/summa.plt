@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_forty_five_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 145).
+test(all_one_hundred_forty_nine_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 149).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -123,6 +123,13 @@ test(past_not_subject_to_omnipotence, [nondet]) :-
     ratio(st(i, 25, 4), respondeo, P, _),
     memberchk(supra(st(i, 25, 3)) - prop(e, implying_contradiction, subject_to_divine_omnipotence), P),
     conclusio(st(i, 25, 4), prop(e, the_past_not_having_been, subject_to_divine_omnipotence)).
+
+%   q.26: God is blessed (a.1); as to the object, God alone is
+%   beatitude, created beatitude is not God (a.3).
+test(beatitude_object_and_act, [nondet]) :-
+    conclusio(st(i, 26, 1), prop(a, god, blessed)),
+    conclusio(st(i, 26, 3), prop(a, beatitudo_ex_parte_obiecti, identical_with_god)),
+    conclusio(st(i, 26, 3), prop(e, beatitudo_creata, identical_with_god)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
