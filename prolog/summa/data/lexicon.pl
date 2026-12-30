@@ -1924,6 +1924,42 @@ st_sense(sensus(deus_in_se_consideratus), 'Deo prout in se consideratur', 'to Go
 st_sense(sensus(in_apprehensione_nostra), 'in apprehensione nostra, ubi verae opinioni contrariatur falsa', 'in our apprehension, where a false opinion is contrary to the true').
 
 
+%   ---------------------------------------------------------------- I q.18
+
+st_noun(inanimate_body, 'corpus inanimatum', n, 'inanimate body', an).
+st_noun(element, 'elementum', n, 'element', an).
+st_noun(life_properly, 'vita proprie sumpta', f, 'life properly taken', none).
+st_adjective(living, la('vivens', 'vivens', 'vivens'), 'living', 'living thing').
+st_adjective(having_a_principle_of_local_motion, la('principium motus localis habens', 'principium motus localis habens', 'principium motus localis habens'), 'having a principle of local motion', 'thing having a principle of local motion').
+st_adjective(having_life_most_properly, la('maxime proprie vitam habens', 'maxime proprie vitam habens', 'maxime proprie vitam habens'), 'having life most properly', 'thing having life most properly').
+st_adjective(having_a_principle_of_life, la('aliquod vivendi principium habens', 'aliquod vivendi principium habens', 'aliquod vivendi principium habens'), 'having some principle of life', 'thing having some principle of life').
+st_adjective(having_a_vegetative_soul, la('animam vegetabilem habens', 'animam vegetabilem habens', 'animam vegetabilem habens'), 'having a vegetative soul', 'thing having a vegetative soul').
+st_adjective(signifying_the_substance_that_moves_itself, la('substantiam significans cui convenit movere seipsam', 'substantiam significans cui convenit movere seipsam', 'substantiam significans cui convenit movere seipsam'), 'signifying the substance to which it belongs to move itself', 'thing signifying the substance to which it belongs to move itself').
+st_adjective(below_plants, la('infra plantas', 'infra plantas', 'infra plantas'), 'below plants', 'thing below plants').
+st_adjective(moved_only_by_another, la('ab alio tantum motus', 'ab alio tantum mota', 'ab alio tantum motum'), 'moved only by another', 'thing moved only by another').
+st_adjective(the_being_of_the_living, la('ipsum esse viventium', 'ipsum esse viventium', 'ipsum esse viventium'), 'the very being of living things', 'being of living things').
+st_adjective(an_operation, la('operatio quaedam', 'operatio quaedam', 'operatio quaedam'), 'an operation', 'operation').
+st_adjective(divided_into_operations, la('per operationes divisus', 'per operationes divisa', 'per operationes divisum'), 'divided by operations', 'thing divided by operations').
+st_adjective(distinguished_by_operations, la('secundum operationes diversificatus', 'secundum operationes diversificata', 'secundum operationes diversificatum'), 'distinguished by operations', 'thing distinguished by operations').
+st_adjective(substantial_predicate, la('praedicatum substantiale', 'praedicatum substantiale', 'praedicatum substantiale'), 'a substantial predicate', 'substantial predicate').
+st_adjective(the_divine_life_as_in_god, la('in Deo ipsa vita divina', 'in Deo ipsa vita divina', 'in Deo ipsa vita divina'), 'in God the divine life itself', 'thing that is in God the divine life itself').
+st_adjective(motion_in_god, la('in Deo motus', 'in Deo motus', 'in Deo motus'), 'motion in God', 'thing that is motion in God').
+st_adjective(truer_in_god_than_in_itself, la('verius in Deo quam in seipso', 'verius in Deo quam in seipsa', 'verius in Deo quam in seipso'), 'truer in God than in itself', 'thing truer in God than in itself').
+st_sense(sensus(per_proprietatem), 'per proprietatem', 'properly').
+st_sense(sensus(a_movente_intrinseco), 'de his quae a movente intrinseco, seipsis, moventur', 'of what is moved by an intrinsic mover, by itself').
+st_sense(sensus(a_movente_extrinseco), 'de his quae a motore extrinseco moventur', 'of what is moved by an extrinsic mover').
+st_sense(sensus(pro_esse_sic_operantium), 'pro ipso esse sic operantium, idest habere naturam ad operandum', 'for the being of what so operates, that is, having a nature for operating').
+st_sense(sensus(pro_operationibus), 'pro ipsis operationibus', 'for the operations themselves').
+st_sense(sensus(in_natura_corruptibili), 'in natura corruptibili', 'in a corruptible nature').
+st_sense(sensus(in_rebus_incorruptibilibus), 'in rebus incorruptibilibus', 'in incorruptible things').
+st_sense(sensus(ut_contenta_virtute_divina), 'inquantum continentur et conservantur virtute divina', 'as they are contained and preserved by the divine power').
+st_sense(sensus(ut_in_cognoscente), 'sicut in cognoscente, per proprias rationes', 'as in the knower, by their proper ideas').
+st_sense(sensus(secundum_rationem_formae), 'secundum rationem formae', 'as to the nature of the form').
+st_sense(sensus(secundum_modum_essendi), 'secundum modum essendi', 'as to the mode of being').
+st_sense(sensus(esse_hoc_ut_homo), 'quantum ad esse hoc, utpote hominem vel equum', 'as to being this, as man or horse').
+st_sense(sensus(esse_simpliciter), 'quantum ad esse simpliciter, quod in mente divina est increatum', 'as to being simply, which in the divine mind is uncreated').
+
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
