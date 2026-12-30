@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_thirty_nine_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 139).
+test(all_one_hundred_forty_five_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 145).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -116,6 +116,13 @@ test(book_of_life_rests_on_predestination, [nondet]) :-
     ratio(st(i, 24, 2), sed_contra, P, _),
     memberchk(supra(st(i, 24, 1)) - prop(a, liber_vitae, the_knowledge_of_predestination), P),
     conclusio(st(i, 24, 3), prop(e, ordained_to_eternal_life_by_divine_predestination, able_to_be_blotted_out_of_the_book_of_life)).
+
+%   q.25: what implies contradiction is not subject to omnipotence
+%   (a.3), so neither is that the past should not have been (a.4).
+test(past_not_subject_to_omnipotence, [nondet]) :-
+    ratio(st(i, 25, 4), respondeo, P, _),
+    memberchk(supra(st(i, 25, 3)) - prop(e, implying_contradiction, subject_to_divine_omnipotence), P),
+    conclusio(st(i, 25, 4), prop(e, the_past_not_having_been, subject_to_divine_omnipotence)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.

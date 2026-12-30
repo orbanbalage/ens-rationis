@@ -2431,6 +2431,106 @@ st_sense(sensus(prout_res_sunt_in_seipsis), 'prout res sunt in seipsis', 'as thi
 st_sense(sensus(quantum_ad_notitiam_divinam), 'quantum ad notitiam divinam, sub qua etiam hoc comprehenditur, licet non de novo', 'as to the divine knowledge, under which this too falls, though not anew').
 st_sense(sensus(quantum_ad_ordinem_per_gratiam_de_novo_incoeptum), 'secundum quod aliquis de novo incipit habere ordinem ad vitam aeternam per gratiam', 'as one begins anew to have an order to eternal life through grace').
 
+%   ---------------------------------------------------------------- I q.25
+
+st_name(potentia_dei, 'potentia Dei', 'the power of God').
+st_name(scientia_et_voluntas_dei, 'scientia et voluntas Dei', 'God''s knowledge and will').
+st_name(universum, 'universum', 'the universe').
+st_name(humanitas_christi, 'humanitas Christi', 'the humanity of Christ').
+st_noun(a_principle_of_things, 'principium rerum', n, 'principle of things', a).
+st_noun(a_sinner, 'peccator', m, 'sinner', a).
+st_noun(an_active_principle, 'principium activum', n, 'active principle', an).
+st_noun(another_course_for_the_things_made, 'alius cursus rebus factis', m, 'other course for the things made', an).
+st_noun(incorporeal_mover, 'movens incorporeum', n, 'incorporeal mover', an).
+st_noun(lost_charity, 'caritas amissa', f, 'charity that is lost', a).
+st_noun(lost_virginity, 'virginitas amissa', f, 'virginity that is lost', a).
+st_noun(thing_in_nature, 'res', f, 'thing in nature', a).
+st_noun(the_past_not_having_been, 'praeterita non fuisse', n, 'past''s not having been', the).
+st_noun(the_corrupted_not_having_been_corrupted, 'corruptam non fuisse corruptam', n, 'corrupted thing''s not having been corrupted', the).
+st_noun(the_power_of_an_agent_acting_by_an_infinite_form, 'potentia agentis per formam infinitam', f, 'power of an agent acting by an infinite form', a).
+st_adjective(having_power, la('potentiam habens', 'potentiam habens', 'potentiam habens'), 'endowed with power', 'thing endowed with power').
+st_adjective(having_active_power, la('potentiam activam habens', 'potentiam activam habens', 'potentiam activam habens'), 'endowed with active power', 'thing endowed with active power').
+st_adjective(having_passive_power, la('potentiam passivam habens', 'potentiam passivam habens', 'potentiam passivam habens'), 'subject to passive power', 'thing subject to passive power').
+st_adjective(having_act, la('actum habens', 'actum habens', 'actum habens'), 'in act', 'thing in act').
+st_adjective(having_in_it_something_better_than_its_power, la('aliquid sua potentia melius in se habens', 'aliquid sua potentia melius in se habens', 'aliquid sua potentia melius in se habens'), 'such as to have in it something better than its power', 'thing that has in it something better than its power').
+st_adjective(having_a_principle_of_its_operation, la('principium suae operationis habens', 'principium suae operationis habens', 'principium suae operationis habens'), 'such as to have a principle of its operation', 'thing that has a principle of its operation').
+st_adjective(deficient_and_imperfect, la('deficiens et imperfectum', 'deficiens et imperfectum', 'deficiens et imperfectum'), 'deficient and imperfect', 'thing deficient and imperfect').
+st_adjective(divided_against_act, la('contra actum divisum', 'contra actum divisum', 'contra actum divisum'), 'contrary to act', 'thing contrary to act').
+st_adjective(differing_from_gods_knowledge_and_will_only_in_idea, la('a scientia et voluntate Dei solum secundum rationem differens', 'a scientia et voluntate Dei solum secundum rationem differens', 'a scientia et voluntate Dei solum secundum rationem differens'), 'differing from God''s knowledge and will only logically', 'thing differing from God''s knowledge and will only logically').
+st_adjective(imperfect, la('imperfectum', 'imperfectum', 'imperfectum'), 'imperfect', 'thing imperfect').
+st_adjective(immense, la('immensum', 'immensum', 'immensum'), 'beyond measure', 'thing beyond measure').
+st_adjective(able_to_produce_an_infinite_effect, la('effectum infinitum facere potens', 'effectum infinitum facere potens', 'effectum infinitum facere potens'), 'able to produce an infinite effect', 'thing able to produce an infinite effect').
+st_adjective(moving_in_an_instant, la('in instanti movens', 'in instanti movens', 'in instanti movens'), 'causing instantaneous movement', 'thing causing instantaneous movement').
+st_adjective(omnipotent, la('omnipotens', 'omnipotens', 'omnipotens'), 'omnipotent', 'thing omnipotent').
+st_adjective(omnipotent_by_active_power, la('secundum potentiam activam omnipotens', 'secundum potentiam activam omnipotens', 'secundum potentiam activam omnipotens'), 'omnipotent in respect of active power', 'thing omnipotent in respect of active power').
+st_adjective(subject_to_divine_omnipotence, la('divinae omnipotentiae subiectum', 'divinae omnipotentiae subiectum', 'divinae omnipotentiae subiectum'), 'within the scope of the divine omnipotence', 'thing within the scope of the divine omnipotence').
+st_adjective(implying_contradiction, la('contradictionem implicans', 'contradictionem implicans', 'contradictionem implicans'), 'implying a contradiction', 'thing implying a contradiction').
+st_adjective(lacking_the_ratio_of_the_possible, la('a ratione possibilis deficiens', 'a ratione possibilis deficiens', 'a ratione possibilis deficiens'), 'falling short of the nature of possibility', 'thing falling short of the nature of possibility').
+st_adjective(able_to_do_whatever_does_not_imply_contradiction, la('omnia quae contradictionem non implicant facere potens', 'omnia quae contradictionem non implicant facere potens', 'omnia quae contradictionem non implicant facere potens'), 'able to do whatever implies not a contradiction', 'thing able to do whatever implies not a contradiction').
+st_adjective(able_to_be_moved_and_to_suffer, la('moveri et pati potens', 'moveri et pati potens', 'moveri et pati potens'), 'able to be moved and to be passive', 'thing able to be moved and to be passive').
+st_adjective(able_to_sin, la('peccare potens', 'peccare potens', 'peccare potens'), 'able to sin', 'thing able to sin').
+st_adjective(able_to_fail_in_acting, la('in agendo deficere potens', 'in agendo deficere potens', 'in agendo deficere potens'), 'able to fall short in action', 'thing able to fall short in action').
+st_adjective(manifesting_his_omnipotence_most_in_sparing_and_having_mercy, la('omnipotentiam suam parcendo maxime et miserando manifestans', 'omnipotentiam suam parcendo maxime et miserando manifestans', 'omnipotentiam suam parcendo maxime et miserando manifestans'), 'one who manifests His omnipotence especially by sparing and having mercy', 'one who manifests His omnipotence especially by sparing and having mercy').
+st_adjective(necessary_in_its_being, la('in suo esse necessarium', 'in suo esse necessarium', 'in suo esse necessarium'), 'necessary', 'thing necessary').
+st_adjective(impossible_per_se, la('impossibile per se', 'impossibile per se', 'impossibile per se'), 'impossible in itself', 'thing impossible in itself').
+st_adjective(impossible_per_accidens, la('impossibile per accidens', 'impossibile per accidens', 'impossibile per accidens'), 'impossible accidentally', 'thing impossible accidentally').
+st_adjective(able_now_to_do_whatever_he_could_do, la('nunc quidquid potuit facere potens', 'nunc quidquid potuit facere potens', 'nunc quidquid potuit facere potens'), 'able now to do whatever He could do', 'thing able now to do whatever He could do').
+st_adjective(restorable_by_god, la('a Deo reparabile', 'a Deo reparabile', 'a Deo reparabile'), 'such as God can supply', 'thing such as God can supply').
+st_adjective(made_by_god_not_to_have_sinned, la('a Deo factus ut non peccaverit', 'a Deo factus ut non peccaverit', 'a Deo factus ut non peccaverit'), 'made by God not to have sinned', 'thing made by God not to have sinned').
+st_adjective(able_to_do_other_things_than_he_does, la('alia facere quam quae facit potens', 'alia facere quam quae facit potens', 'alia facere quam quae facit potens'), 'able to do other things than He does', 'thing able to do other things than He does').
+st_adjective(having_preordained_other_things_than_he_does, la('alia quam quae facit se facturum praeordinans', 'alia quam quae facit se facturum praeordinans', 'alia quam quae facit se facturum praeordinans'), 'such as to have pre-ordained that He would do other things than He does', 'one who has pre-ordained that He would do other things than He does').
+st_adjective(owing_to_do_what_he_does_not_do, la('debens facere quae non facit', 'debens facere quae non facit', 'debens facere quae non facit'), 'bound to do what He does not', 'thing bound to do what He does not').
+st_adjective(good_and_fitting, la('bonum et conveniens', 'bonum et conveniens', 'bonum et conveniens'), 'good and befitting', 'thing good and befitting').
+st_adjective(having_for_end_a_goodness_exceeding_creatures_beyond_proportion, la('bonitatem res creatas improportionabiliter excedentem pro fine habens', 'bonitatem res creatas improportionabiliter excedentem pro fine habens', 'bonitatem res creatas improportionabiliter excedentem pro fine habens'), 'having for His end a goodness exceeding created things beyond all proportion', 'thing having for His end a goodness exceeding created things beyond all proportion').
+st_adjective(having_a_wisdom_not_determined_to_a_certain_order_of_things, la('sapientiam ad aliquem certum ordinem rerum non determinatam habens', 'sapientiam ad aliquem certum ordinem rerum non determinatam habens', 'sapientiam ad aliquem certum ordinem rerum non determinatam habens'), 'having a wisdom not restricted to any particular order of things', 'thing having a wisdom not restricted to any particular order of things').
+st_adjective(able_by_his_nature_not_because_he_wills, la('non quia vult, sed quia talis est in sua natura potens', 'non quia vult, sed quia talis est in sua natura potens', 'non quia vult, sed quia talis est in sua natura potens'), 'able not from His will but from His nature', 'one able not from His will but from His nature').
+st_adjective(owing_anything_to_anyone_but_himself, la('aliquid alicui nisi sibi debens', 'aliquid alicui nisi sibi debens', 'aliquid alicui nisi sibi debens'), 'bound to anybody but Himself', 'thing bound to anybody but Himself').
+st_adjective(able_to_make_other_things_and_impose_another_order_on_them, la('alias res facere et alium eis ordinem imponere potens', 'alias res facere et alium eis ordinem imponere potens', 'alias res facere et alium eis ordinem imponere potens'), 'able to do other things and impose upon them another order', 'thing able to do other things and impose upon them another order').
+st_adjective(able_to_make_something_better_than_anything_he_has_made, la('qualibet re a se facta aliam meliorem facere potens', 'qualibet re a se facta aliam meliorem facere potens', 'qualibet re a se facta aliam meliorem facere potens'), 'able to make something else better than each thing made by Him', 'thing able to make something else better than each thing made by Him').
+st_adjective(able_to_be_made_better_by_god_in_goodness_outside_its_essence, la('secundum bonitatem extra essentiam a Deo melius fieri potens', 'secundum bonitatem extra essentiam a Deo melius fieri potens', 'secundum bonitatem extra essentiam a Deo melius fieri potens'), 'such that God can make it better in a goodness over and above its essence', 'thing such that God can make it better in a goodness over and above its essence').
+st_adjective(able_to_be_made_better_by_god, la('a Deo melius fieri potens', 'a Deo melius fieri potens', 'a Deo melius fieri potens'), 'such that God can make it better', 'thing such that God can make it better').
+st_adjective(able_to_make_a_thing_better_in_its_essence_than_it_is, la('aliquam rem quantum ad bonum essentiae meliorem quam ipsa sit facere potens', 'aliquam rem quantum ad bonum essentiae meliorem quam ipsa sit facere potens', 'aliquam rem quantum ad bonum essentiae meliorem quam ipsa sit facere potens'), 'able to make a thing better than it is itself as regards the good of its essence', 'thing able to make a thing better than it is itself as regards the good of its essence').
+st_adjective(made_by_god, la('a Deo factum', 'a Deo factum', 'a Deo factum'), 'made by God', 'thing made by God').
+st_adjective(made_most_powerfully_and_wisely, la('potentissime et sapientissime factum', 'potentissime et sapientissime factum', 'potentissime et sapientissime factum'), 'made in a most powerful and wise way', 'thing made in a most powerful and wise way').
+st_adjective(envious, la('invidus', 'invidus', 'invidus'), 'envious', 'thing envious').
+st_adjective(very_good_as_a_whole, la('simul universa valde bonum', 'simul universa valde bonum', 'simul universa valde bonum'), 'very good taken all together', 'thing very good taken all together').
+st_adjective(such_that_it_is_of_its_ratio_to_be_better_than_god_made_it, la('de cuius ratione est quod sit melius quam a Deo factum est', 'de cuius ratione est quod sit melius quam a Deo factum est', 'de cuius ratione est quod sit melius quam a Deo factum est'), 'such that it is of its nature to be better than God made it', 'thing such that it is of its nature to be better than God made it').
+st_sense(sensus(de_potentia_passiva), 'de potentia passiva, quae dividitur contra actum', 'of passive power, which is contrary to act').
+st_sense(sensus(de_potentia_activa), 'de potentia activa, quae fundatur in actu', 'of active power, which is founded on act').
+st_sense(sensus(quandocumque_actus_est_aliud_a_potentia), 'quandocumque actus est aliud a potentia', 'whenever act is something other than power').
+st_sense(sensus(ubi_actio_non_est_aliud_a_potentia), 'ubi actio non est aliud a potentia, sed utrumque est essentia divina', 'where action is not other than power, but both are the divine essence').
+st_sense(sensus(in_rebus_creatis), 'in rebus creatis, ubi potentia est principium actionis et effectus', 'in created things, where power is the principle both of action and of effect').
+st_sense(sensus(si_potentia_differret_secundum_rem), 'si potentia differret a scientia et voluntate secundum rem', 'if power differed really from knowledge and will').
+st_sense(sensus(cum_potentia_differat_solum_secundum_rationem), 'cum potentia differat a scientia et voluntate solum secundum rationem', 'since power differs from knowledge and will only logically').
+st_sense(sensus(infinitum_ex_parte_materiae_non_terminatae), 'de infinito quod est ex parte materiae non terminatae per formam', 'of the infinite on the part of matter not terminated by form').
+st_sense(sensus(infinitum_ut_essentia_divina), 'de infinito sicut divina essentia infinita est', 'of the infinite as the divine essence is infinite').
+st_sense(sensus(de_potentia_agentis_univoci), 'de potentia agentis univoci', 'of the power of a univocal agent').
+st_sense(sensus(de_potentia_agentis_non_univoci), 'de potentia agentis non univoci', 'of the power of an agent not univocal').
+st_sense(sensus(de_potentia_corporis), 'de potentia corporis', 'of the power of a body').
+st_sense(sensus(de_potentia_motoris_incorporei), 'de potentia motoris incorporei', 'of the power of an incorporeal mover').
+st_sense(sensus(si_omnipotens_secundum_potentiam_passivam), 'si Deus diceretur omnipotens secundum potentiam passivam', 'if God were called omnipotent in respect of passive power').
+st_sense(sensus(cum_omnipotens_secundum_potentiam_activam), 'cum Deus dicatur omnipotens secundum potentiam activam', 'since God is called omnipotent in respect of active power').
+st_sense(sensus(si_possibile_diceretur_secundum_potentiam_divinam), 'si possibile absolutum diceretur secundum potentiam divinam', 'if the absolutely possible were named after the divine power').
+st_sense(sensus(cum_possibile_absolutum_dicatur_secundum_seipsum), 'cum possibile absolutum dicatur secundum seipsum, et possibile secundum aliquam potentiam secundum proximam causam', 'since the absolutely possible is so called in itself, and the possible by some power after the proximate cause').
+st_sense(sensus(si_consideretur_id_quod_est_praeteritum), 'si consideretur id quod est praeteritum, ut cursus Socratis', 'if what is past be considered, as the running of Socrates').
+st_sense(sensus(si_consideretur_praeteritum_sub_ratione_praeteriti), 'si consideretur praeteritum sub ratione praeteriti', 'if the past be considered as past').
+st_sense(sensus(dum_erant_fienda), 'de his dum erant fienda', 'of things while they were yet to be done').
+st_sense(sensus(dum_sunt_facta), 'de his dum sunt facta', 'of things when they have been done').
+st_sense(sensus(quantum_ad_auferendam_omnem_corruptionem), 'quantum ad auferendam omnem corruptionem mentis et corporis', 'as to taking away all corruption of mind and body').
+st_sense(sensus(quantum_ad_hoc_quod_corrupta_non_fuerit), 'quantum ad hoc quod corrupta non fuerit', 'as to her not having been corrupted').
+st_sense(sensus(de_potentia_ordinata), 'de potentia ordinata, secundum quod exequitur imperium voluntatis iustae', 'of ordained power, as it carries out the command of the just will').
+st_sense(sensus(de_potentia_absoluta), 'de potentia absoluta, secundum se considerata', 'of absolute power, considered in itself').
+st_sense(sensus(quod_si_faceret_esset_conveniens_et_iustum), 'id quod, si faceret, esset conveniens et iustum', 'what, if He did it, would be suitable and just').
+st_sense(sensus(quod_modo_conveniens_est_et_iustum), 'quod modo conveniens est et iustum', 'what is now suitable and just').
+st_sense(sensus(si_potentia_dei_ad_istas_res_limitaretur), 'si divina potentia ad istas res quae nunc sunt limitaretur', 'if the divine power were limited to the things that now exist').
+st_sense(sensus(cum_possit_alias_res_facere), 'cum Deus possit alias res facere et alium eis imponere ordinem', 'since God can do other things and impose another order upon them').
+st_sense(sensus(melius_ut_adverbium_ex_parte_facientis), 'si ly melius sit adverbium et importet modum ex parte facientis', 'if better is an adverb implying the manner on the part of the maker').
+st_sense(sensus(melius_ut_nomen_vel_ex_parte_facti), 'si ly melius sit nomen, vel importet modum ex parte facti', 'if better is a noun, or implies the manner on the part of the thing made').
+st_sense(sensus(suppositis_istis_rebus), 'suppositis istis rebus', 'supposing these things').
+st_sense(sensus(si_deus_alias_res_faceret_vel_adderet), 'si Deus alias res faceret, vel alias adderet istis rebus factis', 'if God made other things, or added something to the present creation').
+st_sense(sensus(ex_parte_dignitatis_ex_bono_infinito), 'ex parte dignitatis infinitae ex bono infinito quod est Deus', 'on the side of the infinite dignity from the infinite good which is God').
+st_sense(sensus(quantum_ad_bonitatem_extra_essentiam), 'quantum ad omnem bonitatem extra essentiam', 'as to all goodness over and above the essence').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
