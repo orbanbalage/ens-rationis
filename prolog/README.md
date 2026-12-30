@@ -223,11 +223,11 @@ The Prima Pars from q.2 to q.26, the treatise *De Deo uno*: whether God is, how 
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-18** (104 articles: the existence of God, His
+- **Arguments, I qq.2-19** (116 articles: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
   q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
-  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, and the life of God, q.18): every
+  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, and the will of God, q.19): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -420,6 +420,14 @@ immutable and one.
   operations (ad 1-3, each a *distinguo*).  a.4: whatever God has made
   is, as understood by Him, the divine life itself; evils are not
   (ad 4, a *nego*, as they have no idea in God, q.15 a.3 ad 1).
+- q.19 a.3 keeps apart what God wills of necessity (His own goodness)
+  and the things other than Himself, willed neither with absolute
+  necessity nor without necessity of supposition.  a.6 ad 1 is encoded
+  by the third of St Thomas's readings of 1 Tim. 2:4 (antecedent and
+  consequent will).  a.9 keeps "willed as such", "willed in any way"
+  (denied of evil of fault) and "willed by accident" (granted of evil
+  of penalty and natural defect) as distinct predicates.  a.12 has no
+  sed contra.
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not
@@ -437,6 +445,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: the arguments of I qq.19-26 (their texts are in), and
+From the Summa: the arguments of I qq.20-26 (their texts are in), and
 everything after I q.26 (later questions need more Corpus Thomisticum
 files: `sth1028.html` begins the Trinity).
