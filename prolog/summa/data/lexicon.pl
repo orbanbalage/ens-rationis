@@ -2293,6 +2293,104 @@ st_sense(sensus(quantum_ad_certitudinem_providentiae), 'quantum ad certitudinem 
 st_sense(sensus(quantum_ad_necessitatem_effectuum), 'quantum ad necessitatem effectuum', 'as to the necessity of the effects').
 
 
+%   ---------------------------------------------------------------- I q.23
+
+st_name(praedestinatio, 'praedestinatio', 'predestination').
+st_name(reprobatio, 'reprobatio', 'reprobation').
+st_name(divina_bonitas, 'divina bonitas', 'the divine goodness').
+st_name(numerus_praedestinatorum, 'numerus praedestinatorum', 'the number of the predestined').
+st_name(petrus_praedestinatus, 'Petrus praedestinatus', 'Peter, one predestined').
+st_name(praeordinatio_divina, 'ipsa praeordinatio divina', 'the divine preordination itself').
+st_noun(predestined_by_god, 'praedestinatus a Deo', m, 'one predestined by God', none).
+st_noun(reprobated_by_god, 'reprobatus a Deo', m, 'one reprobated by God', none).
+st_noun(loved_by_god, 'dilectus a Deo', m, 'one loved by God', none).
+st_noun(brought_to_eternal_life_as_sent_by_god, 'in vitam aeternam quasi a Deo transmissus perductus', m, 'one led to eternal life as directed by God', none).
+st_noun(permitted_by_god_to_fall_away_from_eternal_life, 'permissus a Deo a fine vitae aeternae deficere', m, 'one permitted by God to fall away from eternal life', none).
+st_noun(receiving_grace_and_glory_from_god, 'gratiam et gloriam a Deo participans', m, 'one receiving grace and glory from God', none).
+st_noun(one_whose_salvation_god_wills_before_others, 'cuius salutem Deus prae aliis vult', m, 'one whose salvation God wills in preference to others', none).
+st_noun(foreseen_merit, 'meritum praescitum', n, 'foreseen merit', a).
+st_noun(an_action, 'actio', f, 'action', an).
+st_noun(a_preparation, 'praeparatio', f, 'preparation', a).
+st_noun(a_foreknowledge, 'praescientia', f, 'foreknowledge', a).
+st_noun(part_of_providence, 'pars providentiae', f, 'part of providence', a).
+st_noun(the_ratio_of_sending_the_rational_creature_to_eternal_life, 'ratio transmissionis creaturae rationalis in finem vitae aeternae', f, 'type of the direction of a rational creature towards the end of life eternal', a).
+st_noun(the_reason_of_predestination_as_a_whole, 'ratio totius effectus praedestinationis in communi', f, 'reason of the whole effect of predestination in general', a).
+st_noun(a_ratio_existing_in_the_divine_mind, 'ratio ordinis in salutem aeternam in mente divina existens', f, 'type of ordering towards eternal salvation existing in the divine mind', a).
+st_noun(cause_of_fault, 'causa culpae', f, 'cause of guilt', a).
+st_noun(cause_of_the_perdition_of_the_reprobate, 'causa perditionis reproborum', f, 'cause of the loss of the reprobate', a).
+st_adjective(capable_of_eternal_life, la('vitae aeternae capax', 'vitae aeternae capax', 'vitae aeternae capax'), 'capable of eternal life', 'thing capable of eternal life').
+st_adjective(in_our_power_through_free_choice, la('in nobis per liberum arbitrium', 'in nobis per liberum arbitrium', 'in nobis per liberum arbitrium'), 'in our power through free will', 'thing in our power through free will').
+st_adjective(pertaining_to_merit_or_demerit, la('ad meritum vel demeritum pertinens', 'ad meritum vel demeritum pertinens', 'ad meritum vel demeritum pertinens'), 'pertaining to merit or demerit', 'thing pertaining to merit or demerit').
+st_adjective(predestined_from_a_state_of_misery, la('ex statu miseriae praedestinatum', 'ex statu miseriae praedestinatum', 'ex statu miseriae praedestinatum'), 'predestined from a state of unhappiness', 'thing predestined from a state of unhappiness').
+st_adjective(knowing_his_own_predestination, la('suam praedestinationem noscens', 'suam praedestinationem noscens', 'suam praedestinationem noscens'), 'knowing his own predestination', 'thing knowing his own predestination').
+st_adjective(putting_something_in_the_things_it_concerns, la('aliquid in eis de quibus est ponens', 'aliquid in eis de quibus est ponens', 'aliquid in eis de quibus est ponens'), 'putting something in those it concerns', 'thing putting something in those it concerns').
+st_adjective(only_of_what_exists, la('non nisi alicuius existentis', 'non nisi alicuius existentis', 'non nisi alicuius existentis'), 'only of someone who exists', 'thing only of someone who exists').
+st_adjective(having_something_temporal_in_its_definition, la('aliquid temporale in definitione habens', 'aliquid temporale in definitione habens', 'aliquid temporale in definitione habens'), 'having something temporal in its definition', 'thing having something temporal in its definition').
+st_adjective(perishing_without_its_being_imputed_to_him, la('pereuns sine imputatione', 'pereuns sine imputatione', 'pereuns sine imputatione'), 'perishing without its being imputed to him', 'thing perishing without its being imputed to him').
+st_adjective(falling_into_sin_by_his_own_free_will, la('ex libero arbitrio in peccatum labens', 'ex libero arbitrio in peccatum labens', 'ex libero arbitrio in peccatum labens'), 'falling into sin through his own free will', 'thing falling into sin through his own free will').
+st_adjective(chosen_and_loved_by_god, la('a Deo electum et dilectum', 'a Deo electum et dilectum', 'a Deo electum et dilectum'), 'chosen and loved by God', 'thing chosen and loved by God').
+st_adjective(not_existing_when_predestined, la('cum praedestinatur non existens', 'cum praedestinatur non existens', 'cum praedestinatur non existens'), 'not existing when predestined', 'thing not existing when predestined').
+st_adjective(discriminated_from_others_in_gods_will_to_save, la('in voluntate salvandi Dei ab aliis discretum', 'in voluntate salvandi Dei ab aliis discretum', 'in voluntate salvandi Dei ab aliis discretum'), 'discriminated from others in God''s will to save', 'thing discriminated from others in God''s will to save').
+st_adjective(having_a_reason, la('rationem habens', 'rationem habens', 'rationem habens'), 'having a reason', 'thing having a reason').
+st_adjective(giving_unequal_things_to_equals_unjustly, la('aequalibus inaequalia inique dans', 'aequalibus inaequalia inique dans', 'aequalibus inaequalia inique dans'), 'unjustly giving unequal things to equals', 'thing unjustly giving unequal things to equals').
+st_adjective(comprised_under_the_effect_of_predestination, la('sub effectu praedestinationis comprehensum', 'sub effectu praedestinationis comprehensum', 'sub effectu praedestinationis comprehensum'), 'included under the effect of predestination', 'thing included under the effect of predestination').
+st_adjective(certain_of_its_effect, la('suum effectum certissime consequens', 'suum effectum certissime consequens', 'suum effectum certissime consequens'), 'certain of its effect', 'thing certain of its effect').
+st_adjective(imposing_necessity_on_its_effect, la('effectui necessitatem imponens', 'effectui necessitatem imponens', 'effectui necessitatem imponens'), 'imposing necessity on its effect', 'thing imposing necessity on its effect').
+st_adjective(having_an_effect_that_can_be_lost, la('effectum qui perdi potest habens', 'effectum qui perdi potest habens', 'effectum qui perdi potest habens'), 'having an effect that can be lost', 'thing having an effect that can be lost').
+st_adjective(able_to_die_in_mortal_sin, la('in peccato mortali mori potens', 'in peccato mortali mori potens', 'in peccato mortali mori potens'), 'able to die in mortal sin', 'thing able to die in mortal sin').
+st_adjective(able_now_not_to_predestine_whom_he_predestined, la('nunc potens non praedestinare quem praedestinavit', 'nunc potens non praedestinare quem praedestinavit', 'nunc potens non praedestinare quem praedestinavit'), 'able now not to predestine whom He predestined', 'thing able now not to predestine whom He predestined').
+st_adjective(certain_to_god, la('Deo certum', 'Deo certum', 'Deo certum'), 'certain to God', 'thing certain to God').
+st_adjective(admitting_of_addition, la('additionem recipiens', 'additionem recipiens', 'additionem recipiens'), 'admitting of addition', 'thing admitting of addition').
+st_adjective(disposing_something_without_reason, la('aliquid sine ratione disponens', 'aliquid sine ratione disponens', 'aliquid sine ratione disponens'), 'arranging something without a reason', 'thing arranging something without a reason').
+st_adjective(greater_than_the_number_of_the_damned, la('numero damnandorum maior', 'numero damnandorum maior', 'numero damnandorum maior'), 'greater than the number of the lost', 'thing greater than the number of the lost').
+st_adjective(fixed_by_a_principal_predefinition, la('per modum principalis praefinitionis definitum', 'per modum principalis praefinitionis definitum', 'per modum principalis praefinitionis definitum'), 'fixed by way of a principal pre-ordination', 'thing fixed by way of a principal pre-ordination').
+st_adjective(having_its_reason_in_the_proportion_of_parts_to_the_good_of_the_universe, la('rationem habens ex proportione partium ad bonum universi', 'rationem habens ex proportione partium ad bonum universi', 'rationem habens ex proportione partium ad bonum universi'), 'having its reason in the proportion of the parts to the good of the whole', 'thing having its reason in the proportion of the parts to the good of the whole').
+st_adjective(helped_by_the_prayers_of_the_saints, la('precibus sanctorum iutum', 'precibus sanctorum iutum', 'precibus sanctorum iutum'), 'helped by the prayers of the saints', 'thing helped by the prayers of the saints').
+st_adjective(defective_in_power, la('virtute deficiens', 'virtute deficiens', 'virtute deficiens'), 'defective in power', 'thing defective in power').
+st_adjective(able_to_be_hindered, la('impediri potens', 'impediri potens', 'impediri potens'), 'able to be hindered', 'thing able to be hindered').
+st_adjective(comprising_under_its_order_whatever_promotes_salvation, la('sub suo ordine comprehendens quidquid hominem promovet in salutem', 'sub suo ordine comprehendens quidquid hominem promovet in salutem', 'sub suo ordine comprehendens quidquid hominem promovet in salutem'), 'including under its order whatever helps a man towards salvation', 'thing including under its order whatever helps a man towards salvation').
+st_sense(sensus(praedeterminatio_ut_impositio_necessitatis), 'de praedeterminatione ut impositione necessitatis, sicut in rebus naturalibus quae sunt praedeterminatae ad unum', 'of predetermination as the imposition of necessity, as in natural things predetermined to one').
+st_sense(sensus(praedestinatio_ut_transmissio_in_finem), 'de praedestinatione ut transmissione creaturae rationalis in finem vitae aeternae', 'of predestination as the direction of the rational creature to the end of eternal life').
+st_sense(sensus(misericordia_ut_collatio_boni_supra_debitum), 'prout omnis collatio boni supra debitum ad misericordiam pertinet', 'inasmuch as every bestowal of good beyond what is due belongs to mercy').
+st_sense(sensus(ut_a_statu_miseriae), 'ut si praedestinatio semper esset ex statu miseriae', 'as if predestination were always from a state of unhappiness').
+st_sense(sensus(ex_speciali_privilegio_aliquibus), 'de revelatione aliquibus ex speciali privilegio', 'of revelation to some by special privilege').
+st_sense(sensus(omnibus), 'de revelatione omnibus', 'of revelation to all').
+st_sense(sensus(actio_in_exteriorem_materiam_transiens), 'de actione in exteriorem materiam transeunte, ut calefacere', 'of action passing into external matter, as heating').
+st_sense(sensus(actio_in_agente_manens), 'de actione in agente manente, ut intelligere et velle', 'of action remaining in the agent, as understanding and willing').
+st_sense(sensus(destinatio_ut_realis_missio), 'de destinatione ut reali missione', 'of destination as an actual sending').
+st_sense(sensus(destinatio_ut_missio_mente_concepta), 'de destinatione ut missione quam aliquis mente concipit', 'of destination as a sending conceived in the mind').
+st_sense(sensus(praeparatio_patientis), 'de praeparatione patientis, ut patiatur', 'of the preparation of a patient, that it may undergo').
+st_sense(sensus(praeparatio_agentis), 'de praeparatione agentis per intellectum, qui praeconcipit rationem operis', 'of the preparation of an agent by intellect, which preconceives the type of the work').
+st_sense(sensus(quasi_de_essentia_eius), 'quasi aliquid de essentia eius', 'as part of its essence').
+st_sense(sensus(ut_respectus_ad_effectum), 'inquantum praedestinatio importat respectum ad gratiam ut causae ad effectum', 'inasmuch as predestination implies a relation to grace as of cause to effect').
+st_sense(sensus(dilectus_quantum_ad_vitam_aeternam), 'de dilectione qua alicui vult bonum vitae aeternae', 'of the love by which one wills to someone the good of eternal life').
+st_sense(sensus(dilectus_quantum_ad_aliquod_bonum), 'de dilectione qua omnibus vult aliquod bonum, non tamen omne bonum', 'of the love by which He wills to all some good, though not every good').
+st_sense(sensus(causa_derelictionis_et_poenae), 'ut causa derelictionis a Deo et poenae aeternae', 'as the cause of abandonment by God and of eternal punishment').
+st_sense(sensus(causa_culpae), 'ut causa culpae', 'as the cause of guilt').
+st_sense(sensus(impossibilitas_absoluta), 'de impossibilitate absoluta', 'of absolute impossibility').
+st_sense(sensus(impossibilitas_conditionata), 'de impossibilitate conditionata', 'of conditional impossibility').
+st_sense(sensus(communicatio_bonitatis_in_communi), 'quantum ad communicationem bonitatis in communi', 'as to the communication of goodness in general').
+st_sense(sensus(communicatio_istius_vel_illius_boni), 'quantum ad communicationem istius vel illius boni, ut gratiae et gloriae', 'as to the communication of this or that particular good, as grace and glory').
+st_sense(sensus(electio_provocata_a_bono_praeexistente), 'de electione ubi voluntas eligentis provocatur ad eligendum a bono praeexistente in re', 'of a choice where the will of the chooser is provoked to choose by a good pre-existing in the thing').
+st_sense(sensus(electio_divina), 'de electione divina, cuius voluntas est causa boni in rebus', 'of divine choice, whose will is the cause of good in things').
+st_sense(sensus(secundum_rationem_causae_finalis_in_particulari), 'secundum rationem causae finalis, ut unus effectus sit ratio alterius', 'by way of final cause, one effect being the reason of another').
+st_sense(sensus(ut_ratio_totius_effectus), 'ut ratio totius effectus praedestinationis in communi', 'as the reason of the whole effect of predestination in general').
+st_sense(sensus(si_effectus_ex_debito_redderetur), 'si praedestinationis effectus ex debito redderetur', 'if the effect of predestination were granted as a debt').
+st_sense(sensus(cum_effectus_ex_gratia_detur), 'cum praedestinationis effectus ex gratia detur', 'since the effect of predestination is given gratuitously').
+st_sense(sensus(ex_merito_gratiae), 'corona ut alicuius ex merito gratiae', 'the crown as one''s own by the merit of grace').
+st_sense(sensus(ex_praedestinatione_divina), 'corona ut alicuius ex praedestinatione divina', 'the crown as one''s own by divine predestination').
+st_sense(sensus(secundum_se_consideratum), 'praedestinato secundum se considerato', 'the predestined considered in himself').
+st_sense(sensus(posito_eum_esse_praedestinatum), 'posito eum esse praedestinatum', 'supposing that he is predestined').
+st_sense(sensus(absolute_considerando), 'absolute considerando', 'considered absolutely').
+st_sense(sensus(de_praenotatis_respectu_praesentis_iustitiae), 'de praenotatis a Deo respectu praesentis iustitiae', 'of those foreknown by God with respect to present justice').
+st_sense(sensus(de_praedestinatis), 'de praedestinatis', 'of the predestined').
+st_sense(sensus(quantum_ad_ipsam_praeordinationem), 'quantum ad ipsam praeordinationem', 'as to the preordination itself').
+st_sense(sensus(quantum_ad_effectum_praedestinationis), 'quantum ad effectum praedestinationis', 'as to the effect of predestination').
+st_sense(sensus(adiuvari_accipiendo_virtutem), 'de eo qui adiuvatur accipiendo ab alio virtutem', 'of one helped by receiving power from another').
+st_sense(sensus(adiuvari_per_exsequentem), 'de eo qui adiuvatur per aliquem per quem suam operationem exsequitur', 'of one helped by another through whom he carries out his work').
+st_sense(sensus(per_causas_ordinem_egredientes), 'per causas quae ordinem causae primae egredi possint', 'by causes that could go outside the order of the first cause').
+st_sense(sensus(per_causas_secundas_exsequentes), 'per causas secundas quae ordinem causae primae exsequuntur', 'by secondary causes that carry out the order of the first cause').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
