@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_eighty_three_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 183).
+test(all_one_hundred_eighty_seven_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 187).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -201,6 +201,18 @@ test(image_proper_to_son, [nondet]) :-
     conclusio(st(i, 35, 1), prop(a, nomen_imaginis, a_personal_name_in_god)),
     conclusio(st(i, 35, 2), prop(a, nomen_imaginis, proper_to_the_son)),
     conclusio(st(i, 35, 2), prop(e, spiritus_sanctus, an_image_in_god)).
+
+%   q.36: the Holy Ghost proceeds from the Son (a.2), from the Father
+%   through the Son (a.3), and the Father and the Son are one principle
+%   of Him (a.4), rendered with a plural copula.
+test(filioque_one_principle, [nondet]) :-
+    conclusio(st(i, 36, 2), prop(a, spiritus_sanctus, proceeding_from_the_son)),
+    conclusio(st(i, 36, 3), prop(a, spiritus_sanctus, proceeding_from_the_father_through_the_son)),
+    conclusio(st(i, 36, 4), prop(a, pater_et_filius, one_principle_of_the_holy_ghost)),
+    render:render(prop(a, pater_et_filius, one_principle_of_the_holy_ghost), la, La),
+    sub_string(La, _, _, _, " sunt "),
+    render:render(prop(a, pater_et_filius, one_principle_of_the_holy_ghost), en, En),
+    sub_string(En, _, _, _, " are ").
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.

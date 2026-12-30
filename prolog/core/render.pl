@@ -108,7 +108,10 @@ render_prop(la, F, S, P, Str) :-
     la_noun(S, nom, SForm, G),
     la_predicate(P, G, PForm),
     (   singular(S)
-    ->  ( F == a -> Copula = 'est' ; Copula = 'non est' ),
+    ->  (   user:plural_name(S)
+        ->  ( F == a -> Copula = 'sunt' ; Copula = 'non sunt' )
+        ;   ( F == a -> Copula = 'est' ; Copula = 'non est' )
+        ),
         format(string(Str0), "~w ~w ~w.", [SForm, Copula, PForm]),
         capitalise(Str0, Str)
     ;   la_sign(F, G, Sign, Copula),
@@ -123,7 +126,10 @@ render_prop(en, F, S, P, Str) :-
     en_noun(S, SForm),
     en_predicate(P, PForm),
     (   singular(S)
-    ->  ( F == a -> Copula = 'is' ; Copula = 'is not' ),
+    ->  (   user:plural_name(S)
+        ->  ( F == a -> Copula = 'are' ; Copula = 'are not' )
+        ;   ( F == a -> Copula = 'is' ; Copula = 'is not' )
+        ),
         format(string(Str0), "~w ~w ~w.", [SForm, Copula, PForm]),
         capitalise(Str0, Str)
     ;   en_sign(F, Sign, Copula),

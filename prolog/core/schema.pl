@@ -25,6 +25,9 @@
                                    individual of the Porphyrian tree
                                    (God, an angel), so propositions with
                                    it as subject are singular.
+      plural_name(Id)              a singular name that names several
+                                   together ("pater et filius"), so its
+                                   copula is plural: sunt / are.
 
     The Summa (summa/) adds:
 
@@ -65,6 +68,7 @@
 
 :- multifile
     singular_name/1,
+    plural_name/1,
     question/3,
     article/4,
     conclusio/2,
@@ -84,6 +88,7 @@
 
 :- dynamic
     singular_name/1,
+    plural_name/1,
     question/3,
     article/4,
     conclusio/2,
@@ -103,6 +108,7 @@
 
 :- discontiguous
     singular_name/1,
+    plural_name/1,
     question/3,
     article/4,
     conclusio/2,
