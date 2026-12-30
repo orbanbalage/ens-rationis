@@ -3070,6 +3070,33 @@ st_sense(sensus(ita_ut_nomen_personale_essentiam_in_significatione_includere_non
 st_sense(sensus(ut_expressivum_et_factivum), 'ut expressivum et factivum', 'as expressive and operative').
 st_sense(sensus(ut_expressivum_et_manifestativum), 'ut expressivum et manifestativum', 'as expressive and manifestative').
 
+%   ---------------------------------------------------------------- I q.35
+
+st_name(nomen_imaginis, 'hoc nomen imago', 'the name "Image"').
+st_noun(an_image_in_god, 'imago in divinis', f, 'image in God', an).
+st_adjective(called_the_image_of_god, la('imago Dei dictus', 'imago Dei dictus', 'imago Dei dictus'), 'called the image of God', 'one called the image of God').
+st_adjective(implying_procession_from_another_like_it_in_species, la('processionem ab alio simili in specie importans', 'processionem ab alio simili in specie importans', 'processionem ab alio simili in specie importans'), 'a name implying that one proceeds from another like to it in species', 'name implying that one proceeds from another like to it in species').
+st_adjective(proceeding_as_love_of_whose_ratio_likeness_in_species_is_not, la('procedens ut amor, de cuius ratione non est similitudo speciei', 'procedens ut amor, de cuius ratione non est similitudo speciei', 'procedens ut amor, de cuius ratione non est similitudo speciei'), 'such as to proceed as love, to whose nature likeness in species does not belong', 'one that proceeds as love, to whose nature likeness in species does not belong').
+st_adjective(proceeding_from_another_by_way_of_likeness, la('ab alio secundum modum similitudinis procedens', 'ab alio secundum modum similitudinis procedens', 'ab alio secundum modum similitudinis procedens'), 'such as to proceed from another by way of similitude', 'one that proceeds from another by way of similitude').
+st_adjective(proper_to_the_son, la('proprium filio', 'proprium filio', 'proprium filio'), 'proper to the Son', 'name proper to the Son').
+st_adjective(said_of_the_one_divinity_of_the_trinity, la('de una divinitate Trinitatis dictus', 'de una divinitate Trinitatis dictus', 'de una divinitate Trinitatis dictus'), 'said of the one Godhead of the Trinity', 'name said of the one Godhead of the Trinity').
+st_adjective(said_relatively_in_god, la('relative in divinis dictus', 'relative in divinis dictus', 'relative in divinis dictus'), 'said relatively in God', 'name said relatively in God').
+st_adjective(signifying_a_likeness_in_species_of_the_ratio_of_the_procession, la('similitudinem speciei de ratione processionis existentem significans', 'similitudinem speciei de ratione processionis existentem significans', 'similitudinem speciei de ratione processionis existentem significans'), 'a name signifying a likeness in species that belongs to the nature of the procession', 'name signifying a likeness in species that belongs to the nature of the procession').
+st_adjective(signifying_the_species_or_form_of_a_thing, la('speciem sive formam rei significans', 'speciem sive formam rei significans', 'speciem sive formam rei significans'), 'a name signifying the species or form of a thing', 'name signifying the species or form of a thing').
+st_adjective(taken_from_imitation, la('ab imitando dictus', 'ab imitando dictus', 'ab imitando dictus'), 'a name derived from imitation', 'name derived from imitation').
+st_sense(sensus(improprie_prout_imago_pro_exemplari_sumitur), 'improprie, prout imago pro exemplari sumitur', 'improperly, as image is taken for exemplar').
+st_sense(sensus(proprie_prout_imago_est_quod_procedit_ad_similitudinem_alterius), 'proprie, prout imago est quod procedit ad similitudinem alterius', 'properly, as an image is what proceeds forth in likeness to another').
+st_sense(sensus(de_specie_absolute_sumpta), 'de specie absolute sumpta', 'of species taken absolutely').
+st_sense(sensus(de_specie_prout_importat_formam_deductam_in_aliquo_ab_alio), 'de specie prout importat formam deductam in aliquo ab alio', 'of species as it implies a form derived in one thing from another').
+st_sense(sensus(si_imitatio_posterioritatem_significaret), 'si imitatio posterioritatem significaret', 'if imitation signified posteriority').
+st_sense(sensus(cum_imitatio_in_divinis_solam_assimilationem_significet), 'cum imitatio in divinis personis non posterioritatem, sed solam assimilationem significet', 'since imitation in the divine persons signifies not posteriority, but only assimilation').
+st_sense(sensus(prout_imago_pro_perfecta_similitudine_sumitur), 'prout imago pro perfecta similitudine sumitur', 'as image is used for perfect similitude').
+st_sense(sensus(proprie_prout_imago_procedit_ut_verbum_simile_in_specie), 'proprie, prout imago procedit ut verbum, simile in specie ei a quo procedit', 'properly, as the image proceeds as word, like in species to that whence it proceeds').
+st_sense(sensus(si_similitudo_speciei_sit_de_ratione_processionis_ut_in_verbo), 'si similitudo speciei sit de ratione processionis, ut in verbo', 'if likeness in species belongs to the nature of the procession, as in the word').
+st_sense(sensus(si_similitudo_conveniat_processioni_non_ex_eius_ratione_ut_in_amore), 'si similitudo conveniat procedenti non ex ratione processionis, ut in amore', 'if likeness belongs to the one proceeding not from the nature of the procession, as in love').
+st_sense(sensus(ut_imago_in_re_alterius_naturae_unde_homo_dicitur_ad_imaginem), 'ut imago in re alterius naturae, unde homo dicitur ad imaginem', 'as an image in a thing of another nature, whence man is said to be to the image').
+st_sense(sensus(ut_imago_in_re_eiusdem_naturae_sicut_filius_est_imago_patris), 'ut imago in re eiusdem naturae secundum speciem, sicut filius est imago patris', 'as an image in a thing of the same nature in species, as the Son is the image of the Father').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).

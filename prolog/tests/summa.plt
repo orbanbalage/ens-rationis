@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_eighty_one_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 181).
+test(all_one_hundred_eighty_three_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 183).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -194,6 +194,13 @@ test(word_personal_proper_to_son, [nondet]) :-
     conclusio(st(i, 34, 1), prop(a, nomen_verbi, a_personal_name_in_god)),
     conclusio(st(i, 34, 2), prop(a, nomen_verbi, the_proper_name_of_the_son)),
     conclusio(st(i, 34, 3), prop(a, nomen_verbi, implying_a_relation_to_creatures)).
+
+%   q.35: "Image" is personal and proper to the Son; the Holy Ghost is
+%   not an image.
+test(image_proper_to_son, [nondet]) :-
+    conclusio(st(i, 35, 1), prop(a, nomen_imaginis, a_personal_name_in_god)),
+    conclusio(st(i, 35, 2), prop(a, nomen_imaginis, proper_to_the_son)),
+    conclusio(st(i, 35, 2), prop(e, spiritus_sanctus, an_image_in_god)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
