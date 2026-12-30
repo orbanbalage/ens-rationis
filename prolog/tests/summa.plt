@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_fifty_eight_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 158).
+test(all_one_hundred_sixty_two_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 162).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -144,6 +144,21 @@ test(real_relations_one_with_the_essence, [nondet]) :-
     conclusio(st(i, 28, 1), prop(a, paternitas, real_in_god)),
     conclusio(st(i, 28, 2), prop(a, a_relation_really_existing_in_god, identical_in_reality_with_the_divine_essence)),
     conclusio(st(i, 28, 3), prop(a, paternitas, really_distinct_from_its_opposite_relation)).
+
+%   q.29: Boethius's definition stands (a.1); "person" is said of God
+%   (a.3) and there signifies relation (a.4).
+test(person_signifies_relation_in_god, [nondet]) :-
+    conclusio(st(i, 29, 1), prop(a, definitio_boetii, a_fitting_definition_of_person)),
+    conclusio(st(i, 29, 3), prop(a, nomen_personae, fittingly_said_of_god)),
+    conclusio(st(i, 29, 4), prop(a, nomen_personae_in_divinis, signifying_relation)).
+
+%   I q.29 a.2: the Leonine "sed contra" (objections 4-5) concludes
+%   truly, and its corrected premisses are met by the replies.
+test(sed_contra_correcta_concludes_truly, [nondet]) :-
+    forall(sed_contra_correcta(A, N),
+           ( ratio(A, obj(N), _, C), conclusio(A, C0), C0 =@= C,
+             ratio(A, ad(N), _, _) )),
+    sed_contra_correcta(st(i, 29, 2), 4).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
