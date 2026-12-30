@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_twenty_eight_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 128).
+test(all_one_hundred_thirty_six_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 136).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -100,6 +100,15 @@ test(providence_necessity_on_some, [nondet]) :-
     conclusio(st(i, 22, 4), prop(i, provided_by_god, coming_about_of_necessity)),
     conclusio(st(i, 22, 4), prop(o, provided_by_god, coming_about_of_necessity)),
     conclusio(st(i, 19, 8), prop(o, willed_by_god, coming_about_of_necessity)).
+
+%   q.23: predestination is a part of providence (a.1), so it is in the
+%   one predestining only (a.2) and certain of its effect (a.6).
+test(predestination_rests_on_providence, [nondet]) :-
+    ratio(st(i, 23, 2), respondeo(1), P2, _),
+    memberchk(supra(st(i, 23, 1)) - prop(a, praedestinatio, part_of_providence), P2),
+    ratio(st(i, 23, 6), respondeo(1), P6, _),
+    memberchk(supra(st(i, 23, 1)) - _, P6),
+    conclusio(st(i, 23, 1), prop(a, praedestinatio, part_of_providence)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
