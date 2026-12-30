@@ -2308,6 +2308,7 @@ st_noun(brought_to_eternal_life_as_sent_by_god, 'in vitam aeternam quasi a Deo t
 st_noun(permitted_by_god_to_fall_away_from_eternal_life, 'permissus a Deo a fine vitae aeternae deficere', m, 'one permitted by God to fall away from eternal life', none).
 st_noun(receiving_grace_and_glory_from_god, 'gratiam et gloriam a Deo participans', m, 'one receiving grace and glory from God', none).
 st_noun(one_whose_salvation_god_wills_before_others, 'cuius salutem Deus prae aliis vult', m, 'one whose salvation God wills in preference to others', none).
+st_noun(a_reason_of_predestination, 'ratio praedestinationis', f, 'reason of predestination', a).
 st_noun(foreseen_merit, 'meritum praescitum', n, 'foreseen merit', a).
 st_noun(an_action, 'actio', f, 'action', an).
 st_noun(a_preparation, 'praeparatio', f, 'preparation', a).

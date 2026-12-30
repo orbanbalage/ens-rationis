@@ -218,7 +218,7 @@ ratio(st(i, 23, 3), ad(3),
 %   Ad 1: God loves all men, willing to all some good, not every good;
 %   inasmuch as He does not will to some the good of eternal life, He is
 %   said to hate or reprobate them.
-solutio(st(i, 23, 3), 1, distinguo(nullus_reprobat_quem_diligit, sensus(dilectus_quantum_ad_vitam_aeternam), sensus(dilectus_quantum_ad_aliquod_bonum))).
+solutio(st(i, 23, 3), 1, distinguo(diligis_omnia_quae_sunt, sensus(dilectus_quantum_ad_aliquod_bonum), sensus(dilectus_quantum_ad_vitam_aeternam))).
 solutio(st(i, 23, 3), 2, distinguo(sicut_praedestinatio_causa_salutis, sensus(causa_derelictionis_et_poenae), sensus(causa_culpae))).
 solutio(st(i, 23, 3), 3, distinguo(nulli_imputandum_inevitabile, sensus(impossibilitas_absoluta), sensus(impossibilitas_conditionata))).
 
@@ -292,7 +292,8 @@ conclusio(st(i, 23, 5), prop(e, foreseen_merit, the_reason_of_predestination_as_
 conclusio(st(i, 23, 5), prop(a, divina_bonitas, the_reason_of_predestination_as_a_whole)).
 
 ratio(st(i, 23, 5), obj(1),
-      [ quos_praescivit_praedestinavit - prop(a, foreseen_merit, the_reason_of_predestination_as_a_whole) ],
+      [ quos_praescivit_praedestinavit - prop(a, foreseen_merit, a_reason_of_predestination),
+        ratio_praedestinationis_simpliciter - prop(a, a_reason_of_predestination, the_reason_of_predestination_as_a_whole) ],
       prop(a, foreseen_merit, the_reason_of_predestination_as_a_whole)).
 ratio(st(i, 23, 5), obj(2),
       [ voluntas_non_irrationabilis - prop(a, praedestinatio, having_a_reason),
@@ -335,13 +336,15 @@ ratio(st(i, 23, 5), ad(3),
       prop(e, god, giving_unequal_things_to_equals_unjustly)).
 
 %   Ad 1: the foreseen use of grace is not the reason of conferring
-%   grace, except as a final cause.
+%   grace, except as a final cause; so one effect of predestination is
+%   the reason of another, but not of the whole.
 solutio(st(i, 23, 5), 1, distinguo(quos_praescivit_praedestinavit, sensus(secundum_rationem_causae_finalis_in_particulari), sensus(ut_ratio_totius_effectus))).
 solutio(st(i, 23, 5), 2, nego(nulla_alia_ratio_nisi_praescientia)).
 solutio(st(i, 23, 5), 3, distinguo(inaequalia_aequalibus_iniquum, sensus(si_effectus_ex_debito_redderetur), sensus(cum_effectus_ex_gratia_detur))).
 
 st_cite(quos_praescivit_praedestinavit, 'dicit apostolus, Rom. VIII: quos praescivit, hos et praedestinavit; et Glossa Ambrosii, super illud Rom. IX: miserebor cui miserebor etc., dicit: misericordiam illi dabo, quem praescio toto corde reversurum ad me; ergo videtur quod praescientia meritorum sit causa praedestinationis',
         'the Apostle says (Rom. 8:29): whom He foreknew, He also predestinated; and the gloss of Ambrose on Rom. 9:15, I will have mercy upon whom I will have mercy, says: I will give mercy to him who, I foresee, will turn to Me with his whole heart; therefore it seems the foreknowledge of merits is the cause of predestination').
+st_cite(ratio_praedestinationis_simpliciter, '(implicitum:) quod est ratio praedestinationis, est ratio totius praedestinationis', '(implied:) what is a reason of predestination is the reason of predestination as a whole').
 st_cite(voluntas_non_irrationabilis, 'praedestinatio divina includit divinam voluntatem, quae irrationabilis esse non potest, cum praedestinatio sit propositum miserendi', 'divine predestination includes the divine will, which by no means can be irrational; since predestination is the purpose to have mercy').
 st_cite(nulla_alia_ratio_nisi_praescientia, 'sed nulla alia ratio potest esse praedestinationis nisi praescientia meritorum; ergo praescientia meritorum est causa vel ratio praedestinationis', 'but there can be no other reason for predestination than the foreknowledge of merits; therefore it must be the cause or reason of predestination').
 st_cite(inaequalia_aequalibus_iniquum, 'iniquum autem esse videtur, ut aequalibus inaequalia dentur; non igitur inaequalia praeparat Deus hominibus, praedestinando et reprobando, nisi propter differentium meritorum praescientiam', 'now it would seem unjust that unequal things be given to equals; therefore God does not prepare unequal things for men by predestinating and reprobating, unless through the foreknowledge of their various merits').
@@ -507,9 +510,9 @@ ratio(st(i, 23, 8), respondeo(2),
         orationes_sub_ordine - prop(a, comprising_under_its_order_whatever_promotes_salvation, helped_by_the_prayers_of_the_saints) ],
       prop(a, praedestinatio, helped_by_the_prayers_of_the_saints)).
 
-%   Ad 1: the argument shows that predestination is not helped by the
-%   prayers of the saints as to the preordination itself.
-solutio(st(i, 23, 8), 1, distinguo(aeternum_non_iuvatur_a_temporali, sensus(quantum_ad_ipsam_praeordinationem), sensus(quantum_ad_effectum_praedestinationis))).
+%   Ad 1: the argument proceeds of predestination as to the
+%   preordination itself, which is eternal; its effect is not.
+solutio(st(i, 23, 8), 1, distinguo(praedestinatio_aeterna, sensus(quantum_ad_ipsam_praeordinationem), sensus(quantum_ad_effectum_praedestinationis))).
 %   Ad 2: one is helped by another either by receiving power from him,
 %   which belongs to the weak; or as one through whom he executes his
 %   operation, as a master by a servant: so God is helped by us.
