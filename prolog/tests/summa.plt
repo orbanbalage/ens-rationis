@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_thirty_six_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 136).
+test(all_one_hundred_thirty_nine_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 139).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -109,6 +109,13 @@ test(predestination_rests_on_providence, [nondet]) :-
     ratio(st(i, 23, 6), respondeo(1), P6, _),
     memberchk(supra(st(i, 23, 1)) - _, P6),
     conclusio(st(i, 23, 1), prop(a, praedestinatio, part_of_providence)).
+
+%   q.24: the book of life is the knowledge of predestination (a.1), so
+%   it regards properly the life of glory (a.2, sed contra).
+test(book_of_life_rests_on_predestination, [nondet]) :-
+    ratio(st(i, 24, 2), sed_contra, P, _),
+    memberchk(supra(st(i, 24, 1)) - prop(a, liber_vitae, the_knowledge_of_predestination), P),
+    conclusio(st(i, 24, 3), prop(e, ordained_to_eternal_life_by_divine_predestination, able_to_be_blotted_out_of_the_book_of_life)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
