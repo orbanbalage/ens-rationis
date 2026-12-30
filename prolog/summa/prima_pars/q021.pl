@@ -211,8 +211,9 @@ ratio(st(i, 21, 4), obj(3),
       prop(o, work_of_god, showing_justice)).
 ratio(st(i, 21, 4), obj(4),
       [ creatio_nihil_praesupponit - prop(a, creatio, presupposing_nothing),
-        iustitia_et_misericordia_praesupponunt - prop(e, presupposing_nothing, showing_justice) ],
-      prop(e, creatio, showing_justice)).
+        iustitia_et_misericordia_praesupponunt - prop(e, presupposing_nothing, showing_justice),
+        subintellecta - prop(a, creatio, work_of_god) ],
+      prop(o, work_of_god, showing_justice)).
 ratio(st(i, 21, 4), sed_contra,
       [ omnes_viae_domini - prop(a, work_of_god, showing_mercy) ],
       prop(a, work_of_god, showing_mercy)).
@@ -221,8 +222,7 @@ ratio(st(i, 21, 4), sed_contra,
 %   proportion, in which the ratio of justice consists.
 ratio(st(i, 21, 4), respondeo(1),
       [ secundum_convenientem_ordinem - prop(a, work_of_god, done_in_fitting_order_and_proportion),
-        ratio_iustitiae - prop(a, done_in_fitting_order_and_proportion, showing_justice),
-        subintellecta - prop(a, creatio, work_of_god) ],
+        ratio_iustitiae - prop(a, done_in_fitting_order_and_proportion, showing_justice) ],
       prop(a, work_of_god, showing_justice)).
 %   The work of justice always presupposes the work of mercy: what is
 %   due to a creature is due because of something prior, and, as there
