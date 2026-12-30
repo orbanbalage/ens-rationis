@@ -2182,6 +2182,63 @@ st_sense(sensus(secundum_aliud_tempus), 'secundum aliquod aliud tempus', 'at som
 st_sense(sensus(secundum_tempus_quo_bonum_dandum), 'secundum illud tempus quo ei dandum est ex divina voluntate maius bonum', 'at the time when a greater good is to be given him by the divine will').
 
 
+%   ---------------------------------------------------------------- I q.21
+
+st_name(iustitia_dei, 'iustitia Dei', 'the justice of God').
+st_name(iustitia_liberalitas_magnificentia, 'iustitia, liberalitas et magnificentia', 'justice, liberality and magnificence').
+st_name(damnatio_impiorum, 'damnatio impiorum', 'the damnation of the wicked').
+st_name(conversio_gentium, 'conversio gentium', 'the conversion of the Gentiles').
+st_name(afflictio_iustorum, 'afflictio iustorum in hoc mundo', 'the affliction of the just in this world').
+st_name(creatio, 'creatio', 'creation').
+st_noun(work_of_god, 'opus Dei', n, 'work of God', a).
+st_noun(moral_virtue_about_operations_in_the_will, 'virtus moralis circa operationes in voluntate existens', f, 'moral virtue about operations, residing in the will', a).
+st_adjective(having_commutative_justice, la('iustitiam commutativam habens', 'iustitiam commutativam habens', 'iustitiam commutativam habens'), 'having commutative justice', 'thing having commutative justice').
+st_adjective(having_distributive_justice, la('iustitiam distributivam habens', 'iustitiam distributivam habens', 'iustitiam distributivam habens'), 'having distributive justice', 'thing having distributive justice').
+st_adjective(having_justice, la('iustitiam habens', 'iustitiam habens', 'iustitiam habens'), 'having justice', 'thing having justice').
+st_adjective(having_temperance, la('temperantiam habens', 'temperantiam habens', 'temperantiam habens'), 'having temperance', 'thing having temperance').
+st_adjective(doing_all_things_at_the_pleasure_of_his_will, la('omnia pro libito suae voluntatis faciens', 'omnia pro libito suae voluntatis faciens', 'omnia pro libito suae voluntatis faciens'), 'doing all things at the pleasure of his will', 'thing doing all things at the pleasure of his will').
+st_adjective(rendering_what_is_due, la('debitum reddens', 'debitum reddens', 'debitum reddens'), 'paying what is due', 'thing paying what is due').
+st_adjective(the_essence_of_god, la('essentia Dei', 'essentia Dei', 'essentia Dei'), 'the essence of God', 'thing the essence of God').
+st_adjective(exchanging_by_mutual_giving_and_receiving, la('in mutua datione et acceptione communicans', 'in mutua datione et acceptione communicans', 'in mutua datione et acceptione communicans'), 'exchanging by mutual giving and receiving', 'thing exchanging by mutual giving and receiving').
+st_adjective(giving_to_each_according_to_its_dignity, la('unicuique secundum suam dignitatem dans', 'unicuique secundum suam dignitatem dans', 'unicuique secundum suam dignitatem dans'), 'giving to each according to its dignity', 'thing giving to each according to its dignity').
+st_adjective(attributable_to_god_properly, la('Deo proprie attribuendum', 'Deo proprie attribuendum', 'Deo proprie attribuendum'), 'attributable to God properly', 'thing attributable to God properly').
+st_adjective(fittingly_called_truth, la('convenienter veritas nominatum', 'convenienter veritas nominatum', 'convenienter veritas nominatum'), 'fittingly called truth', 'thing fittingly called truth').
+st_adjective(residing_in_the_will, la('in voluntate existens', 'in voluntate existens', 'in voluntate existens'), 'residing in the will', 'thing residing in the will').
+st_adjective(the_virtue_of_truth, la('veritas quae est virtus a iustitia alia', 'veritas quae est virtus a iustitia alia', 'veritas quae est virtus a iustitia alia'), 'the virtue of truth distinct from justice', 'thing the virtue of truth distinct from justice').
+st_adjective(setting_up_an_order_conformable_to_his_wisdom, la('ordinem in rebus conformem rationi sapientiae suae constituens', 'ordinem in rebus conformem rationi sapientiae suae constituens', 'ordinem in rebus conformem rationi sapientiae suae constituens'), 'establishing in things an order conformable to the rule of His wisdom', 'thing establishing in things an order conformable to the rule of His wisdom').
+st_adjective(merciful, la('misericors', 'misericors', 'misericors'), 'merciful', 'thing merciful').
+st_adjective(merciful_as_to_effect, la('misericors secundum effectum', 'misericors secundum effectum', 'misericors secundum effectum'), 'merciful as to effect', 'thing merciful as to effect').
+st_adjective(merciful_as_to_the_affection_of_passion, la('misericors secundum passionis affectum', 'misericors secundum passionis affectum', 'misericors secundum passionis affectum'), 'merciful as to the affection of passion', 'thing merciful as to the affection of passion').
+st_adjective(sorrowing_over_the_misery_of_another, la('de miseria alterius tristatus', 'de miseria alterius tristatus', 'de miseria alterius tristatus'), 'sorrowing over the misery of another', 'thing sorrowing over the misery of another').
+st_adjective(relaxing_what_belongs_to_justice, la('id quod ad iustitiam pertinet praetermittens', 'id quod ad iustitiam pertinet praetermittens', 'id quod ad iustitiam pertinet praetermittens'), 'remitting what appertains to justice', 'thing remitting what appertains to justice').
+st_adjective(dispelling_the_misery_of_another, la('miseriam alterius repellens', 'miseriam alterius repellens', 'miseriam alterius repellens'), 'dispelling the misery of another', 'thing dispelling the misery of another').
+st_adjective(showing_justice, la('in quo iustitia invenitur', 'in quo iustitia invenitur', 'in quo iustitia invenitur'), 'one in which justice is found', 'thing one in which justice is found').
+st_adjective(showing_mercy, la('in quo misericordia invenitur', 'in quo misericordia invenitur', 'in quo misericordia invenitur'), 'one in which mercy is found', 'thing one in which mercy is found').
+st_adjective(presupposing_nothing, la('nihil praesupponens', 'nihil praesupponens', 'nihil praesupponens'), 'presupposing nothing', 'thing presupposing nothing').
+st_adjective(done_in_fitting_order_and_proportion, la('secundum convenientem ordinem et proportionem factum', 'secundum convenientem ordinem et proportionem factum', 'secundum convenientem ordinem et proportionem factum'), 'done according to proper order and proportion', 'thing done according to proper order and proportion').
+st_adjective(rooted_first_in_the_divine_goodness_alone, la('in sola bonitate divinae voluntatis prima radice fundatum', 'in sola bonitate divinae voluntatis prima radice fundatum', 'in sola bonitate divinae voluntatis prima radice fundatum'), 'rooted at first in the goodness of the divine will alone', 'thing rooted at first in the goodness of the divine will alone').
+st_sense(sensus(voluntas_non_regulata_lege), 'de voluntate quae non regulatur lege sapientiae', 'of a will not ruled by the law of wisdom').
+st_sense(sensus(voluntas_quae_sibi_ipsi_est_lex), 'de voluntate quae non vult nisi quod ratio suae sapientiae habet, sibi ipsi lex', 'of a will that wills only what the ratio of its wisdom holds, a law unto itself').
+st_sense(sensus(ut_debitor_ad_alia_ordinatus), 'ut debitor, quasi ad alia ordinatus', 'as a debtor, as if ordered to others').
+st_sense(sensus(reddens_debitum_sibi_et_creaturis), 'ut reddens debitum et sibi et creaturis', 'as paying what is due both to Himself and to creatures').
+st_sense(sensus(quantum_ad_hoc_quod_respicit_actum), 'quantum ad hoc quod iustitia respicit actum', 'as to justice regarding act').
+st_sense(sensus(quasi_excludatur_esse_essentiam), 'quasi per hoc excludatur quin sit essentia Dei', 'as if this excluded its being the essence of God').
+st_sense(sensus(quantum_ad_imperium), 'quantum ad imperium, quo opera regulantur secundum legem', 'as to the command by which works are regulated by the law').
+st_sense(sensus(quantum_ad_legem_regulantem), 'quantum ad legem regulantem', 'as to the law that regulates').
+st_sense(sensus(conformitas_signi_ad_significatum), 'de veritate quae consistit in conformitate signi ad significatum', 'of the truth that consists in the conformity of sign to signified').
+st_sense(sensus(conformitas_effectus_ad_regulam), 'de veritate quae consistit in conformitate effectus ad causam et regulam', 'of the truth that consists in the conformity of effect to cause and rule').
+st_sense(sensus(quantum_ad_passionis_affectum), 'de misericordia quantum ad passionis affectum', 'of mercy as to the affection of passion').
+st_sense(sensus(quantum_ad_effectum), 'de misericordia quantum ad effectum', 'of mercy as to its effect').
+st_sense(sensus(supra_iustitiam_operando), 'aliquid supra iustitiam operando', 'by doing something above justice').
+st_sense(sensus(contra_iustitiam_faciendo), 'contra iustitiam faciendo', 'by acting against justice').
+st_sense(sensus(misericordia_totaliter_relaxans), 'de misericordia totaliter relaxante', 'of mercy wholly remitting').
+st_sense(sensus(misericordia_aliqualiter_allevians), 'de misericordia aliqualiter alleviante, dum punit citra condignum', 'of mercy somewhat alleviating, in punishing short of what is deserved').
+st_sense(sensus(quantum_ad_promissiones_patribus_factas), 'quantum ad rationem iustitiae ex promissionibus patribus factis', 'as to the ratio of justice from the promises made to the fathers').
+st_sense(sensus(secundum_apparentiam), 'secundum quod apparet', 'as it appears').
+st_sense(sensus(inquantum_levia_purgantur), 'inquantum per huiusmodi afflictiones aliqua levia in eis purgantur, et in Deum magis eriguntur', 'inasmuch as by such afflictions light faults are cleansed in them, and they are raised up more to God').
+st_sense(sensus(in_dei_cognitione), 'in Dei cognitione', 'in the knowledge of God').
+
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
