@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_sixty_six_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 166).
+test(all_one_hundred_seventy_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 170).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -166,6 +166,13 @@ test(three_persons_only, [nondet]) :-
     conclusio(st(i, 30, 1), prop(a, god, having_several_persons)),
     conclusio(st(i, 30, 2), prop(a, god, having_only_three_persons)),
     conclusio(st(i, 30, 3), prop(e, a_numeral_term_said_of_god, adding_something_positive_to_what_it_is_said_of)).
+
+%   q.31: the Trinity is in God (a.1); the Son is other (alius) than
+%   the Father (a.2), but not something else (aliud) (a.2 ad 4).
+test(son_other_but_not_another_thing, [nondet]) :-
+    conclusio(st(i, 31, 1), prop(a, trinitas, existing_in_god)),
+    conclusio(st(i, 31, 2), prop(a, filius, other_than_the_father)),
+    ratio(st(i, 31, 2), ad(4), _, prop(e, filius, another_thing_than_the_father)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
