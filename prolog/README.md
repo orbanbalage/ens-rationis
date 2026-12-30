@@ -473,6 +473,12 @@ immutable and one.
   "not more than four" and "not fewer than four".
 - q.29 aa.2-4 are about names, so their subjects are the names
   themselves ("nomen personae", "nomen hypostasis"), as singular terms.
+- I q.29 a.2's "s. c." (objections 4-5 in the English) concludes
+  truly that "person" differs from "subsistence" and "hypostasis", but
+  from premisses St Thomas corrects in ad 4-5.
+  `sed_contra_correcta/2` marks such pieces: the check requires that
+  St Thomas holds the conclusion, and that each reply's argument meets
+  the premiss it corrects.
 - Latin article titles are St Thomas's own list in each question's
   prologue ("Secundo, utrum sit demonstrabile"); question titles are the
   Leonine ones ("De Dei simplicitate"), which Corpus Thomisticum does not

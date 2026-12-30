@@ -115,14 +115,19 @@ ratio(st(i, 29, 2), obj(3),
       [ usia_compositum - prop(a, nomen_essentiae, signifying_the_composite_of_matter_and_form),
         compositum_hypostasis_et_persona - if(prop(a, nomen_essentiae, signifying_the_composite_of_matter_and_form), prop(a, nomen_personae, the_same_in_signification_as_essence)) ],
       prop(a, nomen_personae, the_same_in_signification_as_essence)).
+%   The 4th and 5th are the Leonine "sed contra": they conclude truly
+%   that "person" differs from "subsistence" and "hypostasis", but from
+%   premisses that the replies correct.
+sed_contra_correcta(st(i, 29, 2), 4).
+sed_contra_correcta(st(i, 29, 2), 5).
 ratio(st(i, 29, 2), obj(4),
-      [ genera_et_species_subsistunt - prop(a, nomen_subsistentiae, said_of_genera_and_species),
-        non_sunt_idem_quod_subsistentiae - if(prop(a, nomen_subsistentiae, said_of_genera_and_species), prop(e, nomen_personae, signifying_a_subsistence_and_hypostasis_of_a_rational_nature)) ],
-      prop(e, nomen_personae, signifying_a_subsistence_and_hypostasis_of_a_rational_nature)).
+      [ genera_et_species_subsistunt - prop(a, nomen_subsistentiae, said_of_genera_and_species_as_subsisting),
+        non_sunt_idem_quod_subsistentiae - if(prop(a, nomen_subsistentiae, said_of_genera_and_species_as_subsisting), prop(e, nomen_personae, the_same_in_signification_as_subsistence)) ],
+      prop(e, nomen_personae, the_same_in_signification_as_subsistence)).
 ratio(st(i, 29, 2), obj(5),
       [ hypostasis_dicitur_materia - prop(a, nomen_hypostasis, signifying_matter),
-        neque_forma_neque_materia_persona - if(prop(a, nomen_hypostasis, signifying_matter), prop(e, nomen_personae, signifying_a_subsistence_and_hypostasis_of_a_rational_nature)) ],
-      prop(e, nomen_personae, signifying_a_subsistence_and_hypostasis_of_a_rational_nature)).
+        neque_forma_neque_materia_persona - if(prop(a, nomen_hypostasis, signifying_matter), prop(e, nomen_personae, the_same_in_signification_as_hypostasis)) ],
+      prop(e, nomen_personae, the_same_in_signification_as_hypostasis)).
 %   Substance is said in two ways: the quiddity, which the definition
 %   signifies, the essence; and the subject or suppositum subsisting in
 %   the genus of substance, named "subsistence", "thing of nature" and
@@ -150,6 +155,16 @@ ratio(st(i, 29, 2), respondeo(4),
 ratio(st(i, 29, 2), ad(2),
       [ maluerunt_transferre_subsistentiam - prop(a, nomen_subsistentiae, put_by_the_latins_for_hypostasis_lest_there_be_occasion_of_error) ],
       prop(a, nomen_subsistentiae, put_by_the_latins_for_hypostasis_lest_there_be_occasion_of_error)).
+%   Ad 4: subsisting belongs to the individuals under genera and
+%   species, not to genera and species themselves.
+ratio(st(i, 29, 2), ad(4),
+      [ individuis_competit_subsistere - prop(a, nomen_subsistentiae, said_of_genera_and_species_only_as_the_individuals_under_them_subsist) ],
+      prop(a, nomen_subsistentiae, said_of_genera_and_species_only_as_the_individuals_under_them_subsist)).
+%   Ad 5: Boethius attributes hypostasis to matter as matter is the
+%   principle of standing under.
+ratio(st(i, 29, 2), ad(5),
+      [ materia_principium_substandi - prop(a, nomen_hypostasis, attributed_to_matter_as_the_principle_of_substanding) ],
+      prop(a, nomen_hypostasis, attributed_to_matter_as_the_principle_of_substanding)).
 
 %   Ad 1: "hypostasis" by its proper signification means any individual
 %   of substance; by usage, the individual of a rational nature.
@@ -177,6 +192,8 @@ st_cite(compositum_hypostasis_et_persona, 'id autem quod est compositum ex mater
 st_cite(genera_et_species_subsistunt, 'Boetius dicit, in libro de Duab. Natur., quod genera et species subsistunt tantum; individua vero non modo subsistunt, verum etiam substant; sed a subsistendo dicuntur subsistentiae, sicut a substando substantiae vel hypostases', 'Boethius says (De Duab. Nat.) that genera and species only subsist; whereas individuals are not only subsistent, but also substand; but subsistences are so called from subsisting, as substance or hypostasis is so called from substanding').
 st_cite(non_sunt_idem_quod_subsistentiae, 'cum igitur esse hypostases vel personas non conveniat generibus vel speciebus, hypostases vel personae non sunt idem quod subsistentiae', 'therefore, since genera and species are not hypostases or persons, these are not the same as subsistences').
 st_cite(hypostasis_dicitur_materia, 'Boetius dicit, in commento praedicamentorum, quod hypostasis dicitur materia, usiosis autem, idest subsistentia, dicitur forma', 'Boethius says (Com. Praed.) that matter is called hypostasis, and form is called ousiosis, that is, subsistence').
+st_cite(individuis_competit_subsistere, 'Boetius dicit genera et species subsistere, inquantum individuis aliquibus competit subsistere, ex eo quod sunt sub generibus et speciebus in praedicamento substantiae comprehensis, non quod ipsae species vel genera subsistant, nisi secundum opinionem Platonis', 'Boethius says that genera and species subsist, inasmuch as it belongs to some individual things to subsist, from the fact that they belong to genera and species comprised in the predicament of substance, but not because the species and genera themselves subsist; except in the opinion of Plato').
+st_cite(materia_principium_substandi, 'propter hoc ergo hypostasim attribuit materiae, et usiosim, sive subsistentiam, formae, quia materia est principium substandi, et forma est principium subsistendi', 'for this reason Boethius attributes hypostasis to matter, and ousiosis, or subsistence, to the form, because the matter is the principle of substanding, and form is the principle of subsisting').
 st_cite(neque_forma_neque_materia_persona, 'sed neque forma neque materia potest dici persona; ergo persona differt a praedictis', 'but neither form nor matter can be called person; therefore person differs from the others').
 st_cite(persona_in_genere_rationalium, 'quod autem haec tria nomina significant communiter in toto genere substantiarum, hoc nomen persona significat in genere rationalium substantiarum', 'what these three names signify in common to the whole genus of substances, this name person signifies in the genus of rational substances').
 st_cite(ergo_subsistentia_rationalis, 'secundum enim quod per se existit et non in alio, vocatur subsistentia; secundum vero quod supponitur accidentibus, dicitur hypostasis vel substantia', 'for, as it exists in itself and not in another, it is called subsistence; as it underlies some accident, it is called hypostasis or substance').

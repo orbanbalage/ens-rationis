@@ -31,6 +31,11 @@
          answered in reply Ad: it must not follow from the premisses, St
          Thomas must hold its opposite, and the ratio states what does
          follow ("non univoce").
+      8. an argument the Leonine labels "sed contra" but answers in a
+         reply after the objections (I q.29 a.2, the 4th and 5th),
+         sed_contra_correcta(Art, N): its conclusion is true, so St
+         Thomas must hold it, and the premiss the reply corrects is met
+         by an argument of that reply.
 
     Since every objection is valid in form, 4 and 5 are what the method
     claims: the error is in a premiss, and the reply finds it.
@@ -121,8 +126,14 @@ problem(A, no_objection(N)) :-
     \+ user:ratio(A, obj(N), _, _).
 problem(A, objection_not_opposed(N)) :-
     user:ratio(A, obj(N), _, C),
+    \+ user:sed_contra_correcta(A, N),
     measure(A, N, Props),
     \+ ( opposite(C, X), member(Y, Props), Y =@= X ).
+problem(A, correcta_not_held(N)) :-
+    user:sed_contra_correcta(A, N),
+    user:ratio(A, obj(N), _, C),
+    established_closure(A, Props),
+    \+ ( member(Y, Props), Y =@= C ).
 problem(A, no_solutio(N)) :-
     user:ratio(A, obj(N), _, _),
     \+ user:solutio(A, N, _).
@@ -183,6 +194,9 @@ problem(A, unrendered(Piece, Lang)) :-
 %   distinguo: it does so together with what the reply grants, the other
 %   premisses of the objection (which must not themselves be false).
 %   A hypothetical premiss is denied by an argument of the reply.
+refuted(A, N, _, _) :-
+    user:sed_contra_correcta(A, N), !,
+    prove_ratio(A, ad(N), _).
 refuted(A, _, nego(_), F) :-
     F = prop(_, _, _), !,
     established_closure(A, Props),

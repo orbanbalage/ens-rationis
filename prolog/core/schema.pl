@@ -44,6 +44,10 @@
       solutio(Article, N, How)     how the reply meets objection N:
                                    nego(PremId) or
                                    distinguo(PremId, Concedo, Nego).
+      sed_contra_correcta(Article, N)
+                                   objection N is a Leonine "sed contra"
+                                   that St Thomas answers in reply N: its
+                                   conclusion is true, a premiss is not.
       conclusio_dicta(Article, Piece, Stated, ad(N))
                                    the conclusion an argument states
                                    when its premisses prove less, as
@@ -67,6 +71,7 @@
     ratio/4,
     solutio/3,
     conclusio_dicta/4,
+    sed_contra_correcta/2,
     citation/3,
     concept/2,
     about/2,
@@ -85,6 +90,7 @@
     ratio/4,
     solutio/3,
     conclusio_dicta/4,
+    sed_contra_correcta/2,
     citation/3,
     concept/2,
     about/2,
@@ -103,6 +109,7 @@
     ratio/4,
     solutio/3,
     conclusio_dicta/4,
+    sed_contra_correcta/2,
     citation/3,
     concept/2,
     about/2,

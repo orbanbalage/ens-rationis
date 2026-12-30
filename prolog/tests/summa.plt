@@ -152,6 +152,14 @@ test(person_signifies_relation_in_god, [nondet]) :-
     conclusio(st(i, 29, 3), prop(a, nomen_personae, fittingly_said_of_god)),
     conclusio(st(i, 29, 4), prop(a, nomen_personae_in_divinis, signifying_relation)).
 
+%   I q.29 a.2: the Leonine "sed contra" (objections 4-5) concludes
+%   truly, and its corrected premisses are met by the replies.
+test(sed_contra_correcta_concludes_truly, [nondet]) :-
+    forall(sed_contra_correcta(A, N),
+           ( ratio(A, obj(N), _, C), conclusio(A, C0), C0 =@= C,
+             ratio(A, ad(N), _, _) )),
+    sed_contra_correcta(st(i, 29, 2), 4).
+
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
 test(justice_distributive_mercy_in_effect, [nondet]) :-
