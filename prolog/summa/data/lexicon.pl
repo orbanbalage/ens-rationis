@@ -4532,6 +4532,73 @@ st_sense(sensus(secundum_quod_libertas_est_remotio_coactionis), 'secundum quod i
 st_sense(sensus(secundum_quod_nominant_simplicem_voluntatis_actum), 'secundum quod nominant simplicem voluntatis actum', 'as they name a simple act of the will').
 st_sense(sensus(secundum_quod_sunt_passiones), 'secundum quod sunt passiones', 'as they are passions').
 
+%   ---------------------------------------------------------------- I q.60
+
+st_name(praeceptum_de_diligendo_deum_supra_seipsum, 'praeceptum de diligendo Deum supra seipsum', 'the precept of loving God above oneself').
+st_noun(love_of_an_angel, 'dilectio Angeli', f, 'love of an angel', a).
+st_noun(a_moral_precept_of_the_law, 'praeceptum morale legis', n, 'moral precept of the law', a).
+st_adjective(acted_upon_rather_than_acting, la('magis actus quam agens', 'magis actus quam agens', 'magis actus quam agens'), 'acted upon rather than acting', 'thing acted upon rather than acting').
+st_adjective(agreeing_in_nature_with_another_angel, la('cum alio Angelo in natura conveniens', 'cum alio Angelo in natura conveniens', 'cum alio Angelo in natura conveniens'), 'agreeing in nature with another angel', 'thing agreeing in nature with another angel').
+st_adjective(belonging_by_nature_to_god_the_universal_good, la('naturaliter Dei, qui est bonum universale, existens', 'naturaliter Dei, qui est bonum universale, existens', 'naturaliter Dei, qui est bonum universale, existens'), 'belonging by nature to God, the universal good', 'thing belonging by nature to God, the universal good').
+st_adjective(desiring_some_good_for_itself_by_choice, la('aliquod bonum sibi per electionem desiderans', 'aliquod bonum sibi per electionem desiderans', 'aliquod bonum sibi per electionem desiderans'), 'desiring some good for itself by choice', 'thing desiring some good for itself by choice').
+st_adjective(having_a_nature_reflected_upon_itself, la('naturam in seipsam reflexam habens', 'naturam in seipsam reflexam habens', 'naturam in seipsam reflexam habens'), 'having a nature reflected upon itself', 'thing having a nature reflected upon itself').
+st_adjective(having_a_perfect_will_tending_to_the_end_and_to_what_is_for_the_end, la('voluntatem perfectam in finem et in ea quae sunt ad finem tendentem habens', 'voluntatem perfectam in finem et in ea quae sunt ad finem tendentem habens', 'voluntatem perfectam in finem et in ea quae sunt ad finem tendentem habens'), 'having a perfect will tending to the end and to what is for the end', 'thing having a perfect will tending to the end and to what is for the end').
+st_adjective(having_an_intellectual_nature, la('naturam intellectualem habens', 'naturam intellectualem habens', 'naturam intellectualem habens'), 'having an intellectual nature', 'thing having an intellectual nature').
+st_adjective(having_charity_by_nature, la('caritatem naturaliter habens', 'caritatem naturaliter habens', 'caritatem naturaliter habens'), 'having charity by nature', 'thing having charity by nature').
+st_adjective(having_elective_love, la('dilectionem electivam habens', 'dilectionem electivam habens', 'dilectionem electivam habens'), 'having elective love', 'thing having elective love').
+st_adjective(having_elective_love_though_knowing_only_naturally, la('dilectionem electivam habens, quamvis naturaliter tantum cognoscat', 'dilectionem electivam habens, quamvis naturaliter tantum cognoscat', 'dilectionem electivam habens, quamvis naturaliter tantum cognoscat'), 'having elective love, though it knows only naturally', 'thing having elective love, though it knows only naturally').
+st_adjective(having_intellectual_love, la('amorem intellectualem habens', 'amorem intellectualem habens', 'amorem intellectualem habens'), 'having intellectual love', 'thing having intellectual love').
+st_adjective(having_natural_knowledge, la('cognitionem naturalem habens', 'cognitionem naturalem habens', 'cognitionem naturalem habens'), 'having natural knowledge', 'thing having natural knowledge').
+st_adjective(having_natural_love, la('dilectionem naturalem habens', 'dilectionem naturalem habens', 'dilectionem naturalem habens'), 'having natural love', 'thing having natural love').
+st_adjective(having_natural_love_towards_the_other_angels, la('dilectionem naturalem ad alios Angelos habentes', 'dilectionem naturalem ad alios Angelos habentes', 'dilectionem naturalem ad alios Angelos habentes'), 'having natural love towards the other angels', 'things having natural love towards the other angels').
+st_adjective(having_only_natural_knowledge_besides_infused, la('praeter infusam non nisi cognitionem naturalem habens', 'praeter infusam non nisi cognitionem naturalem habens', 'praeter infusam non nisi cognitionem naturalem habens'), 'having only natural knowledge, besides infused knowledge', 'thing having only natural knowledge, besides infused knowledge').
+st_adjective(having_rational_love, la('amorem rationalem habens', 'amorem rationalem habens', 'amorem rationalem habens'), 'having rational love', 'thing having rational love').
+st_adjective(knowing_another_angel_as_itself, la('alium Angelum sicut seipsum cognoscens', 'alium Angelum sicut seipsum cognoscens', 'alium Angelum sicut seipsum cognoscens'), 'knowing another angel as itself', 'thing knowing another angel as itself').
+st_adjective(loving_another_angel_naturally_as_itself, la('alium Angelum naturaliter sicut seipsum diligens', 'alium Angelum naturaliter sicut seipsum diligens', 'alium Angelum naturaliter sicut seipsum diligens'), 'loving another angel naturally as itself', 'thing loving another angel naturally as itself').
+st_adjective(loving_another_with_a_love_derived_from_its_self_love, la('alium dilectione a dilectione sui derivata diligens', 'alium dilectione a dilectione sui derivata diligens', 'alium dilectione a dilectione sui derivata diligens'), 'loving another with a love derived from its love of itself', 'thing loving another with a love derived from its love of itself').
+st_adjective(loving_another_with_friendship, la('alterum amicabiliter diligens', 'alterum amicabiliter diligens', 'alterum amicabiliter diligens'), 'loving another with friendship', 'thing loving another with friendship').
+st_adjective(loving_god_as_the_universal_good_with_natural_love, la('Deum ut universale bonum naturali dilectione diligens', 'Deum ut universale bonum naturali dilectione diligens', 'Deum ut universale bonum naturali dilectione diligens'), 'loving God as the universal good with natural love', 'thing loving God as the universal good with natural love').
+st_adjective(loving_god_more_than_itself_with_natural_love, la('Deum plus quam seipsum naturali dilectione diligens', 'Deum plus quam seipsum naturali dilectione diligens', 'Deum plus quam seipsum naturali dilectione diligens'), 'loving God more than itself with natural love', 'thing loving God more than itself with natural love').
+st_adjective(loving_god_more_than_themselves, la('Deum plus quam seipsos diligentes', 'Deum plus quam seipsos diligentes', 'Deum plus quam seipsos diligentes'), 'loving God more than themselves', 'things loving God more than themselves').
+st_adjective(loving_god_naturally_inasmuch_as_he_is_good_to_it, la('Deum naturaliter inquantum est ei bonus diligens', 'Deum naturaliter inquantum est ei bonus diligens', 'Deum naturaliter inquantum est ei bonus diligens'), 'loving God naturally inasmuch as He is good to it', 'thing loving God naturally inasmuch as He is good to it').
+st_adjective(loving_it_as_an_end_with_a_love_that_cannot_be_removed, la('ipsum tanquam finem dilectione quae removeri non potest diligens', 'ipsum tanquam finem dilectione quae removeri non potest diligens', 'ipsum tanquam finem dilectione quae removeri non potest diligens'), 'loving it as an end with a love that cannot be removed', 'thing loving it as an end with a love that cannot be removed').
+st_adjective(loving_its_like, la('sibi simile diligens', 'sibi simile diligens', 'sibi simile diligens'), 'loving its like', 'thing loving its like').
+st_adjective(loving_itself, la('seipsum diligens', 'seipsum diligens', 'seipsum diligens'), 'loving itself', 'thing loving itself').
+st_adjective(loving_itself_with_elective_love, la('seipsum dilectione electiva diligens', 'seipsum dilectione electiva diligens', 'seipsum dilectione electiva diligens'), 'loving itself with elective love', 'thing loving itself with elective love').
+st_adjective(loving_itself_with_natural_and_elective_love_in_different_respects, la('seipsum dilectione naturali et electiva secundum diversa diligens', 'seipsum dilectione naturali et electiva secundum diversa diligens', 'seipsum dilectione naturali et electiva secundum diversa diligens'), 'loving itself with natural and elective love in different respects', 'thing loving itself with natural and elective love in different respects').
+st_adjective(loving_itself_with_natural_love, la('seipsum dilectione naturali diligens', 'seipsum dilectione naturali diligens', 'seipsum dilectione naturali diligens'), 'loving itself with natural love', 'thing loving itself with natural love').
+st_adjective(meriting_or_demeriting_by_its_love, la('sua dilectione merens vel demerens', 'sua dilectione merens vel demerens', 'sua dilectione merens vel demerens'), 'meriting or demeriting by its love', 'thing meriting or demeriting by its love').
+st_adjective(more_one_by_nature_with_god_than_with_itself, la('magis unum per naturam cum Deo quam secum', 'magis unum per naturam cum Deo quam secum', 'magis unum per naturam cum Deo quam secum'), 'more one by nature with God than with itself', 'thing more one by nature with God than with itself').
+st_adjective(naturally_desiring_its_own_good_and_perfection, la('suum bonum et suam perfectionem naturaliter appetens', 'suum bonum et suam perfectionem naturaliter appetens', 'suum bonum et suam perfectionem naturaliter appetens'), 'naturally desiring its own good and perfection', 'thing naturally desiring its own good and perfection').
+st_adjective(of_the_law_of_nature, la('de lege naturae', 'de lege naturae', 'de lege naturae'), 'of the law of nature', 'thing of the law of nature').
+st_adjective(pertaining_to_charity_or_to_iniquity, la('ad caritatem vel ad iniquitatem pertinens', 'ad caritatem vel ad iniquitatem pertinens', 'ad caritatem vel ad iniquitatem pertinens'), 'pertaining to charity or to iniquity', 'thing pertaining to charity or to iniquity').
+st_adjective(tending_into_another, la('in alterum tendens', 'in alterum tendens', 'in alterum tendens'), 'tending to something else', 'thing tending to something else').
+st_adjective(uniting_diverse_things_into_one, la('diversa in unum uniens', 'diversa in unum uniens', 'diversa in unum uniens'), 'uniting diverse things into one', 'thing uniting diverse things into one').
+st_adjective(natural, la(naturalis, naturalis, naturale), natural, 'thing natural').
+st_sense(sensus(cum_sicut_designet_similitudinem), 'cum ly sicut designet similitudinem', 'since "as" designates likeness').
+st_sense(sensus(de_amore_ad_alia_qui_a_se_derivatur), 'de amore ad alia, qui a se derivatur', 'of the love of others, which is derived from the love of self').
+st_sense(sensus(de_amore_ad_seipsum_qui_magis_unus_est), 'de amore ad seipsum, qui magis unus est', 'of the love of self, which is more one').
+st_sense(sensus(de_amore_naturali_in_natura_intellectuali), 'de amore naturali ut est in natura intellectuali', 'of natural love as it is in an intellectual nature').
+st_sense(sensus(de_amore_qui_est_solum_naturalis), 'de amore qui est solum naturalis, naturae quae non addit sensum aut intellectum', 'of the love that is natural only, of a nature that adds no sense or intellect').
+st_sense(sensus(ex_parte_cogniti_et_dilecti), 'ex parte cogniti et dilecti', 'on the part of the one known and loved').
+st_sense(sensus(ex_parte_diligentis_et_cognoscentis), 'ex parte diligentis et cognoscentis', 'on the part of the one loving and knowing').
+st_sense(sensus(in_his_quae_ex_aequo_dividuntur), 'in his quae ex aequo dividuntur', 'in things equally divided').
+st_sense(sensus(in_his_quorum_unum_est_tota_ratio_existendi_alteri), 'in his quorum unum est tota ratio existendi et bonitatis alteri', 'in things of which one is the whole ground of the other\'s existing and goodness').
+st_sense(sensus(inquantum_deus_est_bonum_commune_omnium), 'inquantum Deus est bonum commune omnium', 'inasmuch as God is the common good of all').
+st_sense(sensus(inquantum_inclinatio_naturalis_est_eis_indita_ab_auctore_naturae), 'inquantum inclinatio naturalis est eis indita ab auctore naturae', 'inasmuch as their natural inclination is given them by the author of nature').
+st_sense(sensus(quantum_ad_commune_et_bonum_universale), 'quantum ad commune et ad bonum universale', 'as to the common and the universal good').
+st_sense(sensus(quantum_ad_effectus_particulares_voluntati_contrarios), 'quantum ad effectus particulares qui voluntati contrariantur', 'as to particular effects contrary to the will').
+st_sense(sensus(quantum_ad_id_quod_est_ei_singulare), 'quantum ad id quod est ei singulare tantum', 'as to what is singular to it only').
+st_sense(sensus(secundum_diversa), 'secundum diversa', 'in different respects').
+st_sense(sensus(secundum_quod_deus_est_bonum_beatificans), 'secundum quod Deus est bonum beatificans supernaturali beatitudine', 'as God is the good that beatifies with supernatural beatitude').
+st_sense(sensus(secundum_quod_deus_est_universale_bonum), 'secundum quod Deus est universale bonum, a quo dependet omne bonum naturale', 'as God is the universal good on which all natural good depends').
+st_sense(sensus(si_inquantum_dicat_finem), 'si ly inquantum dicat finem', 'if "inasmuch as" names the end').
+st_sense(sensus(si_inquantum_dicat_rationem_amoris_ex_parte_amantis), 'si ly inquantum dicat rationem amoris ex parte amantis', 'if "inasmuch as" names the ground of love on the part of the lover').
+st_sense(sensus(si_sicut_designet_aequalitatem), 'si ly sicut designet aequalitatem', 'if "as" designates equality').
+st_sense(sensus(sic_quod_non_agant), 'sic quod non agant', 'so as not to act').
+st_sense(sensus(tanquam_bonum_quod_quis_vult_sibi_et_per_consequens_alii), 'tanquam bonum quod quis vult sibi, et per consequens alii', 'as the good one wills to oneself, and so to another').
+st_sense(sensus(tanquam_cui_aliquis_velit_bonum), 'tanquam cui aliquis velit bonum', 'as that to which one wills good').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
