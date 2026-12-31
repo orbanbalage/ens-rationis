@@ -8095,6 +8095,52 @@ st_sense(sensus(maiores_actu), 'actu', 'actually').
 st_sense(sensus(si_potestas_sit_naturae), 'de potestate naturae', 'of the power of nature').
 st_sense(sensus(si_potestas_sit_gratiae), 'de potestate gratiae', 'of the power of grace').
 
+%   ---------------------------------------------------------------- I q.118
+
+st_name(anima_sensitiva, 'anima sensitiva', 'the sensitive soul').
+st_name(anima_intellectiva, 'anima intellectiva', 'the intellectual soul').
+st_name(anima_sensitiva_hominis, 'anima sensitiva in homine', 'the sensitive soul in man').
+st_name(virtus_activa_seminis, 'virtus activa quae est in semine', 'the active power in the semen').
+st_name(virtus_generativa_animalis, 'virtus generativa animalis', 'the generating power of an animal').
+st_noun(anima_animalis_ex_putrefactione_generati, 'anima animalis ex putrefactione generati', f, 'soul of an animal generated from putrefaction', a).
+st_noun(principium_transcendens_materiam, 'principium transcendens materiam', n, 'principle transcending matter', a).
+st_noun(substantia_immaterialis_subsistens, 'substantia immaterialis subsistens', f, 'subsisting immaterial substance', a).
+st_noun(substantia_perfecta_non_composita, 'substantia perfecta quae non est composita ex materia et forma', f, 'perfect substance not composed of matter and form', a).
+st_adjective(actually_in_the_semen, la('actu in semine existens', 'actu in semine existens', 'actu in semine existens'), 'actually in the semen', 'thing actually in the semen').
+st_adjective(beginning_to_be_without_the_perfection_of_its_nature, la('sine suae naturae perfectione esse incipiens', 'sine suae naturae perfectione esse incipiens', 'sine suae naturae perfectione esse incipiens'), 'beginning to be without the perfection of its nature', 'thing beginning to be without the perfection of its nature').
+st_adjective(below_the_sensitive_soul, la('infra animam sensitivam existens', 'infra animam sensitivam existens', 'infra animam sensitivam existens'), 'of a lower order than the sensitive soul', 'thing of a lower order than the sensitive soul').
+st_adjective(caused_by_the_generator, la('a generante causatus', 'a generante causata', 'a generante causatum'), 'caused by the begetter', 'thing caused by the begetter').
+st_adjective(caused_by_the_power_in_the_semen, la('ex virtute quae est in semine causatus', 'ex virtute quae est in semine causata', 'ex virtute quae est in semine causatum'), 'caused by the power in the semen', 'thing caused by the power in the semen').
+st_adjective(causing_the_sensitive_soul, la('animam sensitivam causans', 'animam sensitivam causans', 'animam sensitivam causans'), 'causing the sensitive soul', 'thing causing the sensitive soul').
+st_adjective(coming_out_of_the_thigh_of_a_man, la('de femore hominis egressus', 'de femore hominis egressa', 'de femore hominis egressum'), 'coming out of the thigh of a man', 'thing coming out of the thigh of a man').
+st_adjective(constituting_the_human_species, la('speciem humanam constituens', 'speciem humanam constituens', 'speciem humanam constituens'), 'constituting the human species', 'thing constituting the human species').
+st_adjective(cooperating_with_sinners, la('peccantibus cooperans', 'peccantibus cooperans', 'peccantibus cooperans'), 'concurring in sin', 'one concurring in sin').
+st_adjective(created_together_with_the_body, la('simul cum corpore creatus', 'simul cum corpore creata', 'simul cum corpore creatum'), 'created together with the body', 'thing created together with the body').
+st_adjective(formed_by_the_power_of_the_semen, la('per virtutem seminis formatus', 'per virtutem seminis formata', 'per virtutem seminis formatum'), 'formed by the power of the semen', 'thing formed by the power of the semen').
+st_adjective(of_the_same_nature_as_the_angels, la('eiusdem naturae cum Angelis', 'eiusdem naturae cum Angelis', 'eiusdem naturae cum Angelis'), 'of the same nature as the angels', 'thing of the same nature as the angels').
+st_adjective(perfect_from_the_beginning, la('a principio perfectus', 'a principio perfecta', 'a principio perfectum'), 'perfect from the beginning', 'thing perfect from the beginning').
+st_adjective(perfect_from_the_beginning_as_to_the_number_of_species, la('a principio perfectus quantum ad numerum specierum', 'a principio perfecta quantum ad numerum specierum', 'a principio perfectum quantum ad numerum specierum'), 'perfect from the beginning as to the number of species', 'thing perfect from the beginning as to the number of species').
+st_adjective(produced_by_corporeal_agents_through_a_corporeal_power, la('a corporalibus agentibus per virtutem corpoream productus', 'a corporalibus agentibus per virtutem corpoream producta', 'a corporalibus agentibus per virtutem corpoream productum'), 'brought into being by corporeal agents through a corporeal power', 'thing brought into being by corporeal agents through a corporeal power').
+st_adjective(produced_by_creation, la('per creationem productus', 'per creationem producta', 'per creationem productum'), 'produced by creation', 'thing produced by creation').
+st_adjective(produced_by_the_power_in_the_elements, la('ex virtute quae est in elementis productus', 'ex virtute quae est in elementis producta', 'ex virtute quae est in elementis productum'), 'produced by the elemental power', 'thing produced by the elemental power').
+st_adjective(remaining_after_the_animal_is_generated, la('manens, generato iam animali', 'manens, generato iam animali', 'manens, generato iam animali'), 'remaining after the animal is begotten', 'thing remaining after the animal is begotten').
+st_adjective(remaining_when_the_body_is_destroyed, la('remanens destructo corpore', 'remanens destructo corpore', 'remanens destructo corpore'), 'remaining when the body perishes', 'thing remaining when the body perishes').
+st_adjective(resting_from_all_his_work, la('ab omni opere suo requiescens', 'ab omni opere suo requiescens', 'ab omni opere suo requiescens'), 'resting from all His work', 'one resting from all His work').
+st_sense(sensus(si_agat_virtute_propria), 'si agat solum in virtute propria', 'if it acts by its own virtue only').
+st_sense(sensus(si_agat_in_virtute_totius_animae), 'si agat in virtute totius animae cuius est potentia', 'if it acts by virtue of the whole soul of which it is a power').
+st_sense(sensus(per_synecdochen_anima_pro_toto_homine), 'per synecdochen, anima pro toto homine', 'by synecdoche, the soul for the whole man').
+st_sense(sensus(de_anima_proprie_sumpta), 'de anima proprie sumpta', 'of the soul taken properly').
+st_sense(sensus(de_anima_sensitiva_in_embryone_praeexistente), 'de anima sensitiva quae in embryone praeexistit et postea corrumpitur', 'of the sensitive soul that pre-exists in the embryo and is afterwards corrupted').
+st_sense(sensus(de_anima_quae_simul_est_intellectiva_et_sensitiva), 'de anima quae simul est intellectiva et sensitiva', 'of the soul that is at once intellectual and sensitive').
+st_sense(sensus(in_agentibus_non_ordinatis), 'in diversis agentibus non ordinatis ad invicem', 'of diverse agents not ordered to one another').
+st_sense(sensus(in_agentibus_ordinatis), 'in multis agentibus ordinatis', 'of many agents ordered to one another').
+st_sense(sensus(quantum_ad_dispositionem_materiae), 'quantum ad dispositionem materiae ad susceptionem talis formae', 'as to the disposing of the matter for the reception of such a form').
+st_sense(sensus(quantum_ad_ipsam_formam), 'quantum ad ipsam formam', 'as to the form itself').
+st_sense(sensus(quantum_ad_inordinatam_voluptatem), 'quantum ad id quod est inordinatae voluptatis', 'as to what there is of inordinate lust').
+st_sense(sensus(quantum_ad_id_quod_est_naturae), 'quantum ad id quod est naturae', 'as to what is of nature').
+st_sense(sensus(a_novis_rerum_generibus_et_speciebus_condendis), 'a novis rerum generibus et speciebus condendis', 'from the creation of new genera and species').
+st_sense(sensus(ab_omni_opere), 'ab omni opere', 'from all work').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -8289,6 +8335,11 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(anima_sensitiva, f).
+name_gender(anima_intellectiva, f).
+name_gender(anima_sensitiva_hominis, f).
+name_gender(virtus_activa_seminis, f).
+name_gender(virtus_generativa_animalis, f).
 name_gender(scientia, f).
 name_gender(anima_pueri_a_simone_interfecti, f).
 name_gender(voluntas_vel_potestas_dei, f).
