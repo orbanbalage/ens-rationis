@@ -5110,6 +5110,53 @@ st_sense(sensus(quantum_ad_substantiam_solis), 'quantum ad substantiam solis', '
 st_sense(sensus(secundum_primam_impositionem), 'secundum primam impositionem', 'in its first imposition').
 st_sense(sensus(secundum_usum_loquentium), 'secundum usum loquentium', 'in the common use of speech').
 
+%   ---------------------------------------------------------------- I q.68
+
+st_name(firmamentum, 'firmamentum', 'the firmament').
+st_name(caelum, 'caelum', 'the heaven').
+st_name(terra, 'terra', 'the earth').
+st_name(aquae_supra_firmamentum, 'aquae supra firmamentum', 'the waters above the firmament').
+st_name(aquae_supra_et_infra_firmamentum, 'aquae supra et infra firmamentum', 'the waters above and below the firmament').
+st_noun(the_boundary_of_each_of_the_waters, 'terminus utrarumque aquarum', m, 'boundary of each of the waters', the).
+st_adjective(existing_above_the_firmament, la('supra firmamentum existens', 'supra firmamentum existentes', 'supra firmamentum existens'), 'existing above the firmament', 'thing existing above the firmament').
+st_adjective(heavy_by_nature, la('naturaliter gravis', 'naturaliter graves', 'naturaliter grave'), 'heavy by nature', 'thing heavy by nature').
+st_adjective(fluid_by_nature, la('naturaliter fluidus', 'naturaliter fluidae', 'naturaliter fluidum'), 'fluid by nature', 'thing fluid by nature').
+st_adjective(there_in_vain, la('frustra ibi existens', 'frustra ibi existentes', 'frustra ibi existens'), 'there in vain', 'thing there in vain').
+st_adjective(divided_by_god_from_the_waters_under_the_firmament, la('a Deo ab aquis quae sub firmamento sunt divisus', 'a Deo ab aquis quae sub firmamento sunt divisae', 'a Deo ab aquis quae sub firmamento sunt divisum'), 'divided by God from the waters under the firmament', 'thing divided by God from the waters under the firmament').
+st_adjective(affirmed_by_scripture_to_be_above_the_firmament, la('a Scriptura supra firmamentum esse dictus', 'a Scriptura supra firmamentum esse dictae', 'a Scriptura supra firmamentum esse dictum'), 'affirmed by scripture to be above the firmament', 'thing affirmed by scripture to be above the firmament').
+st_adjective(bidden_to_praise_god_as_fire_and_hail_are, la('ad laudandum Deum invitatus sicut ignis et grando', 'ad laudandum Deum invitatae sicut ignis et grando', 'ad laudandum Deum invitatum sicut ignis et grando'), 'bidden to praise God as fire and hail are', 'thing bidden to praise God as fire and hail are').
+st_adjective(rational_creatures, la('creatura rationalis', 'creaturae rationales', 'creatura rationalis'), 'rational creatures', 'rational creature').
+st_adjective(serving_for_rain_or_the_daily_movement_or_to_temper_the_heat_of_the_heavens, la('ad pluvias vel ad motum diurnum vel ad contemperandum calorem caelestium corporum serviens', 'ad pluvias vel ad motum diurnum vel ad contemperandum calorem caelestium corporum servientes', 'ad pluvias vel ad motum diurnum vel ad contemperandum calorem caelestium corporum serviens'), 'such as to serve for rain, or the daily movement, or to temper the heat of the heavenly bodies', 'thing serving for rain, or the daily movement, or to temper the heat of the heavenly bodies').
+st_adjective(of_one_species, la('eiusdem speciei', 'eiusdem speciei', 'eiusdem speciei'), 'of one species', 'thing of one species').
+st_adjective(having_one_natural_place, la('unum locum naturalem habens', 'unum locum naturalem habentes', 'unum locum naturalem habens'), 'such as to have one natural place', 'thing having one natural place').
+st_adjective(differing_in_species, la('specie differens', 'specie differentes', 'specie differens'), 'differing in species', 'thing differing in species').
+st_adjective(made_on_the_second_day, la('secunda die factum', 'secunda die factum', 'secunda die factum'), 'made on the second day', 'thing made on the second day').
+st_adjective(called_heaven_by_god, la('a Deo caelum vocatum', 'a Deo caelum vocatum', 'a Deo caelum vocatum'), 'called heaven by God', 'thing called heaven by God').
+st_adjective(made_before_all_the_days, la('ante omnem diem factum', 'ante omnem diem factum', 'ante omnem diem factum'), 'made before all the days', 'thing made before all the days').
+st_adjective(naturally_prior_to_the_water_and_the_earth, la('naturaliter prius aqua et terra', 'naturaliter prius aqua et terra', 'naturaliter prius aqua et terra'), 'naturally prior to the water and the earth', 'thing naturally prior to the water and the earth').
+st_adjective(formed_out_of_matter_created_before_all_the_days, la('ex materia ante omnem diem creata formatum', 'ex materia ante omnem diem creata formatum', 'ex materia ante omnem diem creata formatum'), 'formed out of matter created before all the days', 'thing formed out of matter created before all the days').
+st_adjective(said_by_scripture_to_be_made_on_the_second_day, la('a Scriptura secunda die factum esse dictum', 'a Scriptura secunda die factum esse dictum', 'a Scriptura secunda die factum esse dictum'), 'said by scripture to be made on the second day', 'thing said by scripture to be made on the second day').
+st_adjective(formed_in_some_way_on_the_second_day, la('secunda die aliqualiter formatum', 'secunda die aliqualiter formatum', 'secunda die aliqualiter formatum'), 'formed in some way on the second day', 'thing formed in some way on the second day').
+st_adjective(dividing_the_waters_from_the_waters, la('aquas ab aquis dividens', 'aquas ab aquis dividens', 'aquas ab aquis dividens'), 'such as to divide the waters from the waters', 'thing dividing the waters from the waters').
+st_adjective(dividing_lower_transparent_bodies_from_higher, la('corpora inferiora diaphana a superioribus dividens', 'corpora inferiora diaphana a superioribus dividens', 'corpora inferiora diaphana a superioribus dividens'), 'such as to divide the lower transparent bodies from the higher', 'thing dividing the lower transparent bodies from the higher').
+st_adjective(touched_by_waters_on_either_side, la('ex utraque parte ab aquis contactum', 'ex utraque parte ab aquis contactum', 'ex utraque parte ab aquis contactum'), 'touched by waters on either side', 'thing touched by waters on either side').
+st_adjective(containing_several_distinct_heavens, la('plures caelos distinctos continens', 'plures caelos distinctos continens', 'plures caelos distinctos continens'), 'such as to contain several distinct heavens', 'thing containing several distinct heavens').
+st_adjective(consisting_of_the_whole_of_its_matter, la('ex tota sua materia constans', 'ex tota sua materia constans', 'ex tota sua materia constans'), 'such as to consist of the whole of its matter', 'thing consisting of the whole of its matter').
+st_adjective(said_of_many_by_one_common_notion, la('de pluribus secundum unam rationem communem dictum', 'de pluribus secundum unam rationem communem dictum', 'de pluribus secundum unam rationem communem dictum'), 'said of many by one common notion', 'thing said of many by one common notion').
+st_adjective(spoken_of_by_scripture_as_heavens_of_heavens, la('a Scriptura caeli caelorum dictum', 'a Scriptura caeli caelorum dictum', 'a Scriptura caeli caelorum dictum'), 'spoken of by Scripture as heavens of heavens', 'thing spoken of by Scripture as heavens of heavens').
+st_adjective(standing_to_the_earth_as_circumference_to_centre, la('ad terram se habens ut circumferentia ad centrum', 'ad terram se habens ut circumferentia ad centrum', 'ad terram se habens ut circumferentia ad centrum'), 'such as to stand to the earth as a circumference to its centre', 'thing standing to the earth as a circumference to its centre').
+st_adjective(made_one_by_the_oneness_of_its_centre, la('per unitatem centri unum factum', 'per unitatem centri unum factum', 'per unitatem centri unum factum'), 'made one by the oneness of its centre', 'thing made one by the oneness of its centre').
+st_adjective(having_sublimity_and_some_luminosity_in_all_its_kinds, la('sublimitatem et aliquam luminositatem in omnibus caelis habens', 'sublimitatem et aliquam luminositatem in omnibus caelis habens', 'sublimitatem et aliquam luminositatem in omnibus caelis habens'), 'such as to have sublimity and some luminosity in all its kinds', 'thing having sublimity and some luminosity in all its kinds').
+st_sense(sensus(aequivoce), 'aequivoce', 'equivocally').
+st_sense(sensus(de_aqua_elementari_spissa_circa_terram), 'de aqua elementari spissa, quae est circa terram', 'of the dense elemental water about the earth').
+st_sense(sensus(de_aquis_tenuibus_circa_caelum_vel_de_materia_corporum), 'de aquis tenuibus circa caelum, vel de materia corporum quae per aquam intelligitur', 'of the rare waters about the heaven, or of the matter of bodies understood by water').
+st_sense(sensus(eadem_ratione), 'eadem ratione', 'for the same purpose').
+st_sense(sensus(non_eadem_ratione_sed_generationis_et_quietis), 'non eadem ratione, sed ut locus generationis et locus quietis', 'not for the same purpose, but as the place of generation and the place of rest').
+st_sense(sensus(quantum_ad_aliquam_formationem), 'quantum ad aliquam formationem', 'as to some formation').
+st_sense(sensus(quantum_ad_substantiam), 'quantum ad substantiam', 'as to substance').
+st_sense(sensus(secundum_quod_dicitur_proprie_et_naturaliter), 'secundum quod caelum dicitur proprie et naturaliter', 'as heaven is said in its proper and natural sense').
+st_sense(sensus(secundum_quod_importat_universitatem_creaturarum_corporalium), 'secundum quod importat universitatem creaturarum corporalium', 'as it means the whole of corporeal creatures').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -5125,7 +5172,7 @@ lex(Id, en, noun(N, a)) :- st_adjective(Id, _, _, N).
 
 label(Id, la, L) :- st_name(Id, L, _).
 label(Id, en, L) :- st_name(Id, _, L).
-lex(Id, la, noun(L, n)) :- st_name(Id, L, _).
+lex(Id, la, noun(L, G)) :- st_name(Id, L, _), ( name_gender(Id, G0) -> G = G0 ; G = n ).
 lex(Id, en, noun(L, none)) :- st_name(Id, _, L).
 singular_name(Id) :- st_name(Id, _, _).
 
@@ -5175,6 +5222,11 @@ plural_name(cognitio_matutina_et_vespertina).
 plural_name(bonum_et_verum).
 plural_name(intellectus_et_voluntas).
 plural_name(homines_mali).
+plural_name(aquae_supra_firmamentum).
+plural_name(aquae_supra_et_infra_firmamentum).
+name_gender(terra, f).
+name_gender(aquae_supra_firmamentum, f).
+name_gender(aquae_supra_et_infra_firmamentum, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
