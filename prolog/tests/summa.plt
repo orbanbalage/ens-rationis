@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_eighty_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 280).
+test(all_two_hundred_eighty_seven_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 287).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,17 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.58: the angel knows without discursion, composition or falsity,
+%   with a morning and an evening knowledge that are not one.
+test(mode_of_angelic_knowledge, [nondet]) :-
+    prove_ratio(st(i, 58, 1), respondeo, _),
+    prove_ratio(st(i, 58, 2), respondeo(2), _),
+    conclusio(st(i, 58, 3), prop(e, angel, knowing_by_discursion)),
+    prove_ratio(st(i, 58, 4), respondeo, _),
+    prove_ratio(st(i, 58, 5), respondeo(3), _),
+    prove_ratio(st(i, 58, 6), respondeo, _),
+    conclusio(st(i, 58, 7), prop(e, cognitio_matutina_et_vespertina, one_and_the_same_knowledge)).
 
 %   q.57: angels know material things and singulars, the future only in
 %   its causes, thoughts only in their effects, and some mysteries of
