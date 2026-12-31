@@ -25,13 +25,13 @@ CT = ROOT / "sources/aquinas/corpusthomisticum"
 ISI = ROOT / "sources/aquinas/summa/FP"
 CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html",
             "sth1044.html", "sth1050.html", "sth1065.html",
-            "sth1075.html", "sth1077.html", "sth1084.html"]
+            "sth1075.html", "sth1077.html", "sth1084.html", "sth1090.html"]
 
 # Questions of one article (I qq.71-72): no prologue and no article
 # title of their own.  The Leonine prints the prologue's sentence at the
 # head of arg. 1, and isidore.co puts it in the first row of the table.
 SINGLE = {71, 72}
-AD_ALL = [(39, 8), (52, 2), (54, 5), (58, 5)]
+AD_ALL = [(39, 8), (52, 2), (54, 5), (58, 5), (90, 3), (97, 4)]
 # Misprints on isidore.co: (wrong, right).  q.70 a.2: "illuminent
 # terram" is printed "give life to the earth".
 EN_FIXES = {46: [("Objection 1:</i></b>: Further, eternal action", "Objection 10:</i></b> Further, eternal action"),
@@ -40,7 +40,9 @@ EN_FIXES = {46: [("Objection 1:</i></b>: Further, eternal action", "Objection 10
             82: [("the will desires nothing.", "the will desires nothing of necessity."),
                  ("that it anything is necessary", "that if anything is necessary"),
                  ("holds the intellect to be the higher power than the intellect.",
-                  "holds the intellect to be the highest power of the soul.")]}
+                  "holds the intellect to be the highest power of the soul.")],
+            # q.90 a.1 arg. 3: "quaecumque sunt, et nullo modo differunt".
+            90: [("things that exist and do differ are the same", "things that exist and do not differ are the same")]}
 SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2, (48, 5): 1, (74, 1): 2}
 # Pieces the Dominican translation leaves out.  isidore.co supplies its
 # own English for them, marked "[missing in Benziger]"; those are kept
@@ -395,6 +397,19 @@ LATIN_QTITLES = {
     87: "Quomodo anima intellectiva cognoscat seipsam, et ea quae in se sunt",
     88: "Quomodo anima humana cognoscat ea quae supra se sunt",
     89: "De cognitione animae separatae",
+    90: "De prima hominis productione quantum ad animam",
+    91: "De productione corporis primi hominis",
+    92: "De productione mulieris",
+    93: "De fine sive termino productionis hominis",
+    94: "De statu et conditione primi hominis quantum ad intellectum",
+    95: "De his quae pertinent ad voluntatem primi hominis, scilicet de gratia et iustitia",
+    96: "De dominio quod competebat homini in statu innocentiae",
+    97: "De conservatione individui secundum primum statum",
+    98: "De conservatione speciei",
+    99: "De conditione prolis generandae quantum ad corpus",
+    100: "De conditione prolis generandae quantum ad iustitiam",
+    101: "De conditione prolis generandae quantum ad scientiam",
+    102: "De loco hominis, qui est Paradisus",
 }
 
 
