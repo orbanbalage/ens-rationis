@@ -99,8 +99,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_thirty_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 330).
+test(all_three_hundred_thirty_four_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 334).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -228,6 +228,14 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.67: light is not a body but a sensible quality; its production
+%   was fittingly placed on the first day.
+test(light_of_the_first_day, [nondet]) :-
+    prove_ratio(st(i, 67, 1), respondeo(1), _),
+    prove_ratio(st(i, 67, 2), respondeo(2), _),
+    prove_ratio(st(i, 67, 3), respondeo(5), _),
+    prove_ratio(st(i, 67, 4), respondeo(1), _).
 
 %   q.66: prime matter was not formless before its formation in time;
 %   heavenly bodies have not the matter of the elements.

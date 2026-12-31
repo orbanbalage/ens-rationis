@@ -5047,6 +5047,69 @@ st_sense(sensus(si_genus_consideretur_physice), 'si genus consideretur physice',
 st_sense(sensus(unitate_materiae), 'unitate materiae', 'with the unity of matter').
 st_sense(sensus(unitate_ordinis), 'unitate ordinis', 'with the unity of order').
 
+%   ---------------------------------------------------------------- I q.67
+
+st_name(lux, 'lux', 'light').
+st_name(nomen_lucis, 'nomen lucis', 'the name "light"').
+st_name(productio_lucis, 'productio lucis', 'the production of light').
+st_name(sol, 'sol', 'the sun').
+st_name(motus_circularis_caeli, 'motus circularis caeli', 'the circular movement of the heaven').
+st_name(tenebrae_spirituales, 'tenebra spiritualis', 'spiritual darkness').
+st_noun(a_division_from_a_darkness_not_then_existing_but_foreseen_or_from_unformed_creatures, 'divisio a tenebris non quae tunc essent sed praevisis, vel ab informitate creaturae non formatae', f, 'division from a darkness not then existing but foreseen, or from the formlessness of creatures not yet formed', a).
+st_noun(a_local_movement_of_a_body, 'motus localis corporis', m, 'local movement of a body', a).
+st_noun(a_sensible_quality, 'qualitas sensibilis', f, 'sensible quality', a).
+st_noun(a_species_of_fire, 'species ignis', f, 'species of fire', a).
+st_noun(a_substantial_form, 'forma substantialis', f, 'substantial form', a).
+st_noun(an_active_quality_following_the_substantial_form_of_a_body, 'qualitas activa consequens formam substantialem alicuius corporis', f, 'active quality following the substantial form of a body', an).
+st_noun(an_intelligible_name_of_god, 'nomen intelligibile Dei', n, 'intellectual name of God', an).
+st_noun(the_production_of_an_accident, 'productio accidentis', f, 'production of an accident', the).
+st_noun(the_production_of_that_by_which_all_other_things_are_made_manifest, 'productio eius per quod omnia alia manifestantur', f, 'production of that by which all other things are made manifest', the).
+st_noun(the_production_of_that_without_which_there_can_be_no_day, 'productio eius sine quo non potest esse dies', f, 'production of that without which there can be no day', the).
+st_noun(the_production_of_the_quality_of_the_first_body, 'productio qualitatis primi corporis', f, 'production of the quality of the first body', the).
+st_noun(the_production_of_what_is_common_to_the_lower_and_higher_bodies, 'productio eius in quo communicant inferiora corpora cum superioribus', f, 'production of what is common to the lower and higher bodies', the).
+st_noun(the_substantial_form_of_the_air_it_is_in, 'forma substantialis aeris in quo est', f, 'substantial form of the air it is in', the).
+st_adjective(among_the_names_said_metaphorically_of_god, la('inter ea quae de Deo metaphorice dicuntur positum', 'inter ea quae de Deo metaphorice dicuntur positum', 'inter ea quae de Deo metaphorice dicuntur positum'), 'among the names said metaphorically of God', 'thing among the names said metaphorically of God').
+st_adjective(carried_intersected_and_reflected, la('quae fertur, intersecatur et reflectitur', 'quae fertur, intersecatur et reflectitur', 'quod fertur, intersecatur et reflectitur'), 'carried intersected and reflected', 'thing carried intersected and reflected').
+st_adjective(causing_natural_changes, la('transmutationes naturales causans', 'transmutationes naturales causans', 'transmutationes naturales causans'), 'such as to cause natural changes', 'thing causing natural changes').
+st_adjective(causing_substantial_forms_in_lower_things, la('formas substantiales in istis inferioribus causans', 'formas substantiales in istis inferioribus causans', 'formas substantiales in istis inferioribus causans'), 'such as to cause substantial forms in lower things', 'thing causing substantial forms in lower things').
+st_adjective(corrupted_when_the_air_grows_dark, la('aere obtenebrescente corrupta', 'aere obtenebrescente corrupta', 'aere obtenebrescente corrupta'), 'corrupted when the air grows dark', 'thing corrupted when the air grows dark').
+st_adjective(denominating_the_air, la('aerem denominans', 'aerem denominans', 'aerem denominans'), 'such as to give its name to the air', 'thing giving its name to the air').
+st_adjective(existing_in_the_beginning, la('in principio existens', 'in principio existens', 'in principio existens'), 'existing in the beginning', 'thing existing in the beginning').
+st_adjective(extended_by_use_to_whatever_makes_manifest_in_any_knowledge, la('secundum usum ad omne quod facit manifestationem secundum quamcumque cognitionem extensum', 'secundum usum ad omne quod facit manifestationem secundum quamcumque cognitionem extensum', 'secundum usum ad omne quod facit manifestationem secundum quamcumque cognitionem extensum'), 'extended by use to whatever makes manifest in any knowledge', 'thing extended by use to whatever makes manifest in any knowledge').
+st_adjective(first_imposed_to_signify_what_makes_manifest_to_the_sight, la('primo institutum ad significandum id quod facit manifestationem in sensu visus', 'primo institutum ad significandum id quod facit manifestationem in sensu visus', 'primo institutum ad significandum id quod facit manifestationem in sensu visus'), 'first imposed to signify what makes manifest to the sight', 'thing first imposed to signify what makes manifest to the sight').
+st_adjective(fittingly_placed_on_the_first_day, la('convenienter in prima die posita', 'convenienter in prima die posita', 'convenienter in prima die posita'), 'fittingly placed on the first day', 'thing fittingly placed on the first day').
+st_adjective(having_a_contrary, la('contrarium habens', 'contrarium habens', 'contrarium habens'), 'such as to have a contrary', 'thing having a contrary').
+st_adjective(having_diverse_effects_according_to_the_natures_of_the_bodies_it_is_from, la('diversos effectus secundum diversas naturas corporum habens', 'diversos effectus secundum diversas naturas corporum habens', 'diversos effectus secundum diversas naturas corporum habens'), 'such as to have diverse effects according to the natures of the bodies it is from', 'thing having diverse effects according to the natures of the bodies it is from').
+st_adjective(having_only_intentional_being, la('esse intentionale tantum habens', 'esse intentionale tantum habens', 'esse intentionale tantum habens'), 'such as to have only intentional being', 'thing having only intentional being').
+st_adjective(holding_the_first_place_among_bodies, la('in corporibus primum locum tenens', 'in corporibus primum locum tenens', 'in corporibus primum locum tenens'), 'such as to hold the first place among bodies', 'thing holding the first place among bodies').
+st_adjective(in_the_same_place_as_the_air, la('simul cum aere in eodem loco', 'simul cum aere in eodem loco', 'simul cum aere in eodem loco'), 'in the same place as the air', 'thing in the same place as the air').
+st_adjective(instituted_on_the_first_day, la('primo die institutus', 'primo die institutus', 'primo die institutus'), 'instituted on the first day', 'thing instituted on the first day').
+st_adjective(made_in_an_instant, la('in instanti', 'in instanti', 'in instanti'), 'made in an instant', 'thing made in an instant').
+st_adjective(made_on_the_first_day, la('prima die factus', 'prima die factus', 'prima die factus'), 'made on the first day', 'thing made on the first day').
+st_adjective(remaining_in_its_subject_after_the_agent_has_gone, la('in subiecto permanens postquam agens discesserit', 'in subiecto permanens postquam agens discesserit', 'in subiecto permanens postquam agens discesserit'), 'such as to remain in its subject after the agent has gone', 'thing remaining in its subject after the agent has gone').
+st_adjective(said_properly_of_spiritual_things, la('proprie in spiritualibus dictum', 'proprie in spiritualibus dictum', 'proprie in spiritualibus dictum'), 'said properly of spiritual things', 'thing said properly of spiritual things').
+st_adjective(said_properly_of_spiritual_things_as_extended_by_use, la('secundum usum loquentium proprie in spiritualibus dictum', 'secundum usum loquentium proprie in spiritualibus dictum', 'secundum usum loquentium proprie in spiritualibus dictum'), 'said properly of spiritual things as extended by use', 'thing said properly of spiritual things as extended by use').
+st_adjective(said_properly_of_spiritual_things_in_its_first_imposition, la('secundum primam impositionem proprie in spiritualibus dictum', 'secundum primam impositionem proprie in spiritualibus dictum', 'secundum primam impositionem proprie in spiritualibus dictum'), 'said properly of spiritual things in its first imposition', 'thing said properly of spiritual things in its first imposition').
+st_adjective(sensible_of_itself, la('per se sensibilis', 'per se sensibilis', 'per se sensibilis'), 'sensible of itself', 'thing sensible of itself').
+st_adjective(signifying_whatever_makes_manifest, la('omne quod manifestat significans', 'omne quod manifestat significans', 'omne quod manifestat significans'), 'such as to signify whatever makes manifest', 'thing signifying whatever makes manifest').
+st_sense(sensus(cum_non_fit_transmutatio_materiae), 'cum non fit transmutatio materiae ad susceptionem formae substantialis', 'when there is no change of matter towards a substantial form').
+st_sense(sensus(cum_subiectum_transmutatur_ad_formam), 'cum materia recipit formam quam qualitas consequitur', 'when matter receives the form the quality follows').
+st_sense(sensus(de_causa_instrumentali), 'de causa instrumentali', 'of an instrumental cause').
+st_sense(sensus(de_causa_principali), 'de causa principali', 'of a principal cause').
+st_sense(sensus(de_motibus_propriis_diversorum_corporum), 'de motibus propriis diversorum corporum', 'of the proper movements of the different bodies').
+st_sense(sensus(de_motu_communi_toti_caelo), 'de motu communi toti caelo', 'of the movement common to the whole heaven').
+st_sense(sensus(de_qualitate_primi_corporis_alterantis), 'de qualitate primi corporis alterantis', 'of the quality of the first body that causes alteration').
+st_sense(sensus(de_qualitatibus_corporum_contrarietati_subiectorum), 'de qualitatibus corporum contrarietati subiectorum', 'of the qualities of bodies subject to contrariety').
+st_sense(sensus(inter_formationes_accidentales), 'inter formationes secundum conditiones accidentales', 'among the formations as to accidental conditions').
+st_sense(sensus(inter_omnia_creata), 'inter omnia creata', 'among all things created').
+st_sense(sensus(pro_corpore_lucido_in_actu), 'pro corpore lucido in actu, scilicet pro igne', 'for a body actually luminous, namely fire').
+st_sense(sensus(pro_igne_in_propria_materia), 'pro igne in propria materia', 'for fire in its own matter').
+st_sense(sensus(pro_ipsa_luce), 'pro ipsa luce', 'for light itself').
+st_sense(sensus(quantum_ad_specialem_et_determinatam_virtutem), 'quantum ad specialem et determinatam virtutem', 'as to its special and determinate power').
+st_sense(sensus(quantum_ad_substantiam_solis), 'quantum ad substantiam solis', 'as to the substance of the sun').
+st_sense(sensus(secundum_primam_impositionem), 'secundum primam impositionem', 'in its first imposition').
+st_sense(sensus(secundum_usum_loquentium), 'secundum usum loquentium', 'in the common use of speech').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
