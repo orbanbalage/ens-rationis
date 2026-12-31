@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 497).
+    aggregate_all(count, encoded_article(_), 501).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,15 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.104: creatures need to be kept in being by God (a.1), some through
+%   intermediate causes (a.2); God can reduce them to nothing (a.3), but
+%   nothing is reduced to nothing (a.4).
+test(preservation_of_things, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 1-respondeo(3), 2-respondeo(1), 2-respondeo(2),
+                        3-respondeo, 4-respondeo(1)]),
+           prove_ratio(st(i, 104, A), P, _)),
+    conclusio(st(i, 104, 4), prop(e, creature, reduced_to_nothing)).
+
 %   q.103: the world is governed (a.1), for an end outside it (a.2), by
 %   one (a.3); all things are subject to that government (a.5), and
 %   nothing happens outside its order (a.7) or resists it (a.8).
