@@ -292,6 +292,13 @@ def pl_atom(s):
 
 # The question titles of the Leonine edition; Corpus Thomisticum prints
 # only "Quaestio N".
+# Where the prologue lists two articles in another order than the
+# Leonine text has them, the titles are swapped back: in I q.76 the
+# prologue puts "mediante aliquo alio corpore" sixth and "mediante aliquo
+# accidente" seventh, while a.6 is on the accidental dispositions and a.7
+# on the body in between.
+PROLOGUE_SWAPS = {76: [(6, 7)]}
+
 LATIN_QTITLES = {
     2: "De Deo, an Deus sit",
     3: "De Dei simplicitate",
@@ -405,6 +412,8 @@ def write_question(q, la, en, outdir):
         raise SystemExit("q%d: articles differ: %s vs %s" % (q, arts, en_arts))
     titles = ([LATIN_QTITLES[q]] if q in SINGLE
               else latin_titles(la[(q, 0, "prologue")], len(arts)))
+    for a, b in PROLOGUE_SWAPS.get(q, []):
+        titles[a - 1], titles[b - 1] = titles[b - 1], titles[a - 1]
     L = []
     w = L.append
     w("/*  summa/data/prima_pars/q%03d.pl -- Summa Theologiae I q.%d, %s." % (q, q, en_qtitle(en["qtitle"])))
