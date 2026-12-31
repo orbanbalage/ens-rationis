@@ -7234,6 +7234,17 @@ st_adjective(seeing_god_in_his_essence, la('Deum per essentiam videns', 'Deum pe
 st_sense(sensus(quantum_ad_executionem_actus_iustitiae), 'quantum ad executionem actus iustitiae', 'as referring to the execution of the act of righteousness').
 st_sense(sensus(quantum_ad_habitum_iustitiae), 'quantum ad habitum iustitiae', 'as referring to the habit of righteousness').
 
+%   ---------------------------------------------------------------- I q.101
+
+st_adjective(begotten_by_a_parent_perfect_in_knowledge, la('a parente in scientia perfecto genitus', 'a parente in scientia perfecto genita', 'a parente in scientia perfecto genitum'), 'begotten by a parent gifted with perfect knowledge', 'thing begotten by a parent gifted with perfect knowledge').
+st_adjective(born_with_perfect_knowledge, la('in scientia perfectus natus', 'in scientia perfecta nata', 'in scientia perfectum natum'), 'born with perfect knowledge', 'thing born with perfect knowledge').
+st_adjective(free_of_ignorance, la('ignorantiae expers', 'ignorantiae expers', 'ignorantiae expers'), 'free of ignorance', 'thing free of ignorance').
+st_adjective(free_of_the_burden_of_a_corruptible_body, la('a corpore corruptibili non aggravatus', 'a corpore corruptibili non aggravata', 'a corpore corruptibili non aggravatum'), 'free of the load of a corruptible body', 'thing free of the load of a corruptible body').
+st_adjective(having_at_birth_the_perfect_use_of_reason, la('mox natus habens perfectum usum rationis', 'mox nata habens perfectum usum rationis', 'mox natum habens perfectum usum rationis'), 'one having at birth the perfect use of reason', 'one having at birth the perfect use of reason').
+st_adjective(one_whose_interior_sensitive_powers_are_hindered, la('cuius interiores vires sensitivae impediuntur', 'cuius interiores vires sensitivae impediuntur', 'cuius interiores vires sensitivae impediuntur'), 'one whose interior sensitive powers are hampered', 'one whose interior sensitive powers are hampered').
+st_adjective(one_whose_soul_is_by_nature_like_a_blank_tablet, la('cuius anima per naturam est sicut tabula rasa', 'cuius anima per naturam est sicut tabula rasa', 'cuius anima per naturam est sicut tabula rasa'), 'one whose soul is naturally like a blank tablet', 'one whose soul is naturally like a blank tablet').
+st_adjective(one_whose_soul_needs_the_body_to_acquire_knowledge_through_the_senses, la('cuius anima indiget corpore ut scientiam per sensus acquirat', 'cuius anima indiget corpore ut scientiam per sensus acquirat', 'cuius anima indiget corpore ut scientiam per sensus acquirat'), 'one whose soul needs the body to acquire knowledge through the senses', 'one whose soul needs the body to acquire knowledge through the senses').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
