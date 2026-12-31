@@ -31,9 +31,11 @@ CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html",
 # head of arg. 1, and isidore.co puts it in the first row of the table.
 SINGLE = {71, 72}
 AD_ALL = [(39, 8), (52, 2), (54, 5), (58, 5)]
-# Misprinted labels on isidore.co: (wrong, right).
+# Misprints on isidore.co: (wrong, right).  q.70 a.2: "illuminent
+# terram" is printed "give life to the earth".
 EN_FIXES = {46: [("Objection 1:</i></b>: Further, eternal action", "Objection 10:</i></b> Further, eternal action"),
-           ("Reply to Objection 1:</i></b>: Given the action", "Reply to Objection 10:</i></b> Given the action")]}
+           ("Reply to Objection 1:</i></b>: Given the action", "Reply to Objection 10:</i></b> Given the action")],
+            70: [("firmament and give life to the earth", "firmament and give light to the earth")]}
 SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2, (48, 5): 1, (74, 1): 2}
 
 ORDINALS = ["primo", "secundo", "tertio", "quarto", "quinto", "sexto",
