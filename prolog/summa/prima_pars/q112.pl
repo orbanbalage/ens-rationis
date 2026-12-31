@@ -173,6 +173,11 @@ ratio(st(i, 112, 2), ad(4),
       prop(o, angelus_habens_inferiorem_angelum, executing_the_divine_ministries_through_the_inferior_angels)).
 
 solutio(st(i, 112, 2), 1, nego(implicitum_qui_in_ministerium_mittitur_ad_exterius_ministerium_mittitur)).
+%   Ad 2: following Dionysius, the angel sent was of a lower order and was
+%   called a Seraph only equivocally ("incendens"), so the premiss that he
+%   was of the highest order is denied.  St Thomas's other answer (the
+%   Seraph purified the lips through a lower angel, as the Pope absolves
+%   through another) denies instead that the Seraph was himself sent.
 solutio(st(i, 112, 2), 2, nego(angelus_missus_ad_isaiam_erat_de_ordine_seraphim)).
 solutio(st(i, 112, 2), 3, nego(divinae_personae_mittuntur_in_ministerium)).
 solutio(st(i, 112, 2), 4, nego(superiores_angeli_exequuntur_divina_ministeria_per_inferiores_et_quilibet_habet_inferiorem)).
