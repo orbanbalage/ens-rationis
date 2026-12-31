@@ -3481,6 +3481,78 @@ st_sense(sensus(si_generandi_sit_gerundivum_verbi_activi), 'si generandi sit ger
 st_sense(sensus(quantum_ad_hoc_quod_non_generare_non_est_ex_impotentia_filii), 'quantum ad hoc quod non generare non est ex impotentia filii', 'as meaning that His not begetting is not from the Son''s impotence').
 st_sense(sensus(quantum_ad_hoc_quod_filius_posset_generare_filium), 'quantum ad hoc quod filius posset generare filium', 'as meaning that the Son could beget a son').
 
+%   ---------------------------------------------------------------- I q.42
+
+st_name(ordo_naturae, 'ordo naturae in divinis', 'the order of nature in God').
+st_name(ordo_essentiae, 'ordo essentiae in divinis', 'an order of essence in God').
+st_name(nomen_naturae, 'hoc nomen natura', 'the word "nature"').
+st_name(locutio_pater_maior_me_est, 'haec locutio: pater maior me est', 'the saying "the Father is greater than I"').
+st_name(locutio_non_potest_filius_a_se_facere_quidquam, 'haec locutio: non potest filius a se facere quidquam', 'the saying "the Son cannot do anything of Himself"').
+st_adjective(equal_to_one_another, la('sibi invicem aequales', 'sibi invicem aequales', 'sibi invicem aequales'), 'equal to one another', 'thing equal to another').
+st_adjective(having_one_quantity, la('unam quantitatem habentes', 'unam quantitatem habentes', 'unam quantitatem habentes'), 'such as to have one quantity', 'thing having one quantity').
+st_adjective(agreeing_in_one_form, la('in una forma convenientes', 'in una forma convenientes', 'in una forma convenientes'), 'such as to agree in one form', 'thing agreeing in one form').
+st_adjective(equal_to_the_son, la('filio aequalis', 'filio aequalis', 'filio aequalis'), 'equal to the Son', 'one equal to the Son').
+st_adjective(related_by_a_real_relation_common_to_all_the_persons, la('relatione reali omnibus personis communi relati', 'relatione reali omnibus personis communi relati', 'relatione reali omnibus personis communi relati'), 'related by a real relation common to all the persons', 'thing related by a real relation common to all the persons').
+st_adjective(having_one_quantity_in_number_which_is_the_essence, la('unam numero quantitatem habentes, quae est essentia', 'unam numero quantitatem habentes, quae est essentia', 'unam numero quantitatem habentes, quae est essentia'), 'such as to have one quantity in number, which is the essence', 'thing having one quantity in number, which is the essence').
+st_adjective(coeternal_with_the_father, la('patri coaeternus', 'patri coaeternus', 'patri coaeternus'), 'coeternal with the Father', 'one coeternal with the Father').
+st_adjective(proceeding_by_one_of_the_modes_by_which_one_thing_is_from_another, la('procedens aliquo modorum quibus aliquid est ex altero', 'procedens aliquo modorum quibus aliquid est ex altero', 'procedens aliquo modorum quibus aliquid est ex altero'), 'one proceeding by one of the modes whereby one thing comes from another', 'one proceeding by one of the modes whereby one thing comes from another').
+st_adjective(having_a_principle, la('principium habens', 'principium habens', 'principium habens'), 'one having a principle', 'one having a principle').
+st_adjective(begotten_by_the_father, la('a patre genitus', 'a patre genitus', 'a patre genitus'), 'begotten by the Father', 'one begotten by the Father').
+st_adjective(begotten_by_a_nature_perfect_from_eternity_by_no_successive_action, la('genitus natura ab aeterno perfecta, actione non successiva', 'genitus natura ab aeterno perfecta, actione non successiva', 'genitus natura ab aeterno perfecta, actione non successiva'), 'begotten by a nature perfect from eternity, by an action that is not successive', 'one begotten by a nature perfect from eternity').
+st_adjective(ever_born_in_the_standing_now_of_eternity, la('semper natus in nunc aeternitatis stante', 'semper natus in nunc aeternitatis stante', 'semper natus in nunc aeternitatis stante'), 'ever born, in the standing now of eternity', 'one ever born in eternity').
+st_adjective(found_in_the_divine_persons, la('in divinis personis inventus', 'in divinis personis inventus', 'in divinis personis inventus'), 'found in the divine persons', 'thing found in the divine persons').
+st_adjective(either_essence_or_person_or_notion, la('vel essentia vel persona vel notio', 'vel essentia vel persona vel notio', 'vel essentia vel persona vel notio'), 'either the essence, or a person, or a notion', 'thing that is either the essence, or a person, or a notion').
+st_adjective(implying_that_one_person_is_prior_to_another, la('unam personam priorem alia importans', 'unam personam priorem alia importans', 'unam personam priorem alia importans'), 'such as to imply that one person is prior to another', 'order implying that one person is prior to another').
+st_adjective(an_ordering_of_the_nature_itself, la('ordinatio ipsius naturae', 'ordinatio ipsius naturae', 'ordinatio ipsius naturae'), 'an ordering of the nature itself', 'ordering of the nature itself').
+st_adjective(that_without_which_plurality_is_confusion, la('id sine quo pluralitas est confusio', 'id sine quo pluralitas est confusio', 'id sine quo pluralitas est confusio'), 'that without which plurality is confusion', 'thing without which plurality is confusion').
+st_adjective(an_order_according_to_origin_without_priority, la('ordo secundum originem absque prioritate', 'ordo secundum originem absque prioritate', 'ordo secundum originem absque prioritate'), 'an order according to origin, without priority', 'order according to origin, without priority').
+st_adjective(signifying_the_notion_of_origin_in_general, la('notionem originis in communi significans', 'notionem originis in communi significans', 'notionem originis in communi significans'), 'such as to signify the notion of origin in general', 'thing signifying the notion of origin in general').
+st_adjective(importing_somehow_the_ratio_of_principle, la('quodammodo rationem principii importans', 'quodammodo rationem principii importans', 'quodammodo rationem principii importans'), 'a word importing in a certain way the idea of a principle', 'word importing in a certain way the idea of a principle').
+st_adjective(equal_to_the_father_in_greatness, la('patri aequalis in magnitudine', 'patri aequalis in magnitudine', 'patri aequalis in magnitudine'), 'equal to the Father in greatness', 'one equal to the Father in greatness').
+st_adjective(pertaining_to_the_dignity_of_the_father, la('ad dignitatem patris pertinens', 'ad dignitatem patris pertinens', 'ad dignitatem patris pertinens'), 'part of the Father''s dignity', 'thing pertaining to the Father''s dignity').
+st_adjective(having_fewer_notions_than_the_father, la('pauciores notiones habens quam pater', 'pauciores notiones habens quam pater', 'pauciores notiones habens quam pater'), 'one having fewer notions than the Father', 'one having fewer notions than the Father').
+st_adjective(attaining_by_generation_the_perfection_of_the_fathers_nature, la('per generationem pertingens ad perfectionem naturae patris', 'per generationem pertingens ad perfectionem naturae patris', 'per generationem pertingens ad perfectionem naturae patris'), 'one attaining by generation to the perfection of the Father''s nature', 'one attaining by generation to the perfection of the Father''s nature').
+st_adjective(equal_according_to_the_godhead_less_according_to_the_manhood, la('aequalis patri secundum divinitatem, minor patre secundum humanitatem', 'aequalis patri secundum divinitatem, minor patre secundum humanitatem', 'aequalis patri secundum divinitatem, minor patre secundum humanitatem'), 'equal to the Father as touching His Godhead, less than the Father as touching His manhood', 'one equal according to the Godhead, less according to the manhood').
+st_adjective(having_whatever_dignity_the_father_has, la('habens quidquid dignitatis habet pater', 'habens quidquid dignitatis habet pater', 'habens quidquid dignitatis habet pater'), 'one possessing whatever dignity the Father has', 'one possessing whatever dignity the Father has').
+st_adjective(in_the_father, la('in patre existens', 'in patre existens', 'in patre existens'), 'in the Father', 'one in the Father').
+st_adjective(in_another_by_one_of_the_eight_modes_of_the_philosopher, la('in alio secundum aliquem octo modorum philosophi', 'in alio secundum aliquem octo modorum philosophi', 'in alio secundum aliquem octo modorum philosophi'), 'in another by one of the Philosopher''s eight modes', 'thing in another by one of the Philosopher''s eight modes').
+st_adjective(gone_forth_from_the_father, la('a patre egressus', 'a patre egressus', 'a patre egressus'), 'one gone forth from the Father', 'one gone forth from the Father').
+st_adjective(relatively_opposed_to_the_father, la('patri relative oppositus', 'patri relative oppositus', 'patri relative oppositus'), 'relatively opposed to the Father', 'one relatively opposed to the Father').
+st_adjective(his_own_essence_which_is_in_the_father, la('sua essentia, quae est in patre', 'sua essentia, quae est in patre', 'sua essentia, quae est in patre'), 'His own essence, which is in the Father', 'one who is His own essence, which is in the Father').
+st_adjective(equal_to_the_father_in_power, la('patri aequalis in potentia', 'patri aequalis in potentia', 'patri aequalis in potentia'), 'equal to the Father in power', 'one equal to the Father in power').
+st_adjective(hearing_and_obeying_the_father, la('patrem audiens et ei obediens', 'patrem audiens et ei obediens', 'patrem audiens et ei obediens'), 'one hearing and obeying the Father', 'one hearing and obeying the Father').
+st_adjective(able_to_beget_a_son_equal_to_himself, la('potens generare filium sibi aequalem', 'potens generare filium sibi aequalem', 'potens generare filium sibi aequalem'), 'able to beget a Son equal to Himself', 'one able to beget a Son equal to Himself').
+st_adjective(doing_likewise_whatever_the_father_does, la('quaecumque pater facit similiter faciens', 'quaecumque pater facit similiter faciens', 'quaecumque pater facit similiter faciens'), 'one doing in like manner whatever the Father does', 'one doing in like manner whatever the Father does').
+st_adjective(having_his_power_from_the_father_from_whom_he_has_his_nature, la('potestatem habens a patre, a quo habet naturam', 'potestatem habens a patre, a quo habet naturam', 'potestatem habens a patre, a quo habet naturam'), 'one having His power from the Father, of whom He has His nature', 'one having His power from the Father').
+st_sense(sensus(de_quantitate_molis_vel_dimensiva), 'de quantitate molis vel dimensiva', 'of quantity of bulk or dimension').
+st_sense(sensus(de_quantitate_virtutis), 'de quantitate virtutis', 'of quantity of virtue').
+st_sense(sensus(de_his_quae_inaequaliter_formam_participant), 'de his quae inaequaliter formam participant', 'of things that share a form unequally').
+st_sense(sensus(de_his_in_quibus_una_forma_aeque_perfecte_est), 'de his in quibus una forma aeque perfecte est', 'of things in which one form is equally perfect').
+st_sense(sensus(quantum_ad_verba_quae_aequalitatem_cum_motu_significant), 'quantum ad verba quae aequalitatem cum motu significant, ut coaequari', 'as to verbs, which signify equality with motion, as "to be made equal"').
+st_sense(sensus(quantum_ad_nomina_quibus_mutua_aequalitas_dicitur), 'quantum ad nomina, quibus mutua aequalitas dicitur', 'as to nouns, by which mutual equality is said').
+st_sense(sensus(de_modis_processionis_inventis_in_creaturis), 'de modis processionis inventis in creaturis', 'of the modes of procession found in creatures').
+st_sense(sensus(de_processione_verbi_ab_intellectu_semper_in_actu), 'de processione verbi ab intellectu semper in actu', 'of the procession of the word from an intellect always in act').
+st_sense(sensus(de_principio_durationis), 'de principio durationis', 'of a principle of duration').
+st_sense(sensus(de_principio_originis), 'de principio originis', 'of a principle of origin').
+st_sense(sensus(de_generatione_quae_est_transmutatio), 'de generatione quae est transmutatio', 'of generation that is a change').
+st_sense(sensus(de_generatione_divina_quae_non_est_transmutatio), 'de generatione divina, quae non est transmutatio', 'of the divine generation, which is not a change').
+st_sense(sensus(de_ordine_naturae_in_rebus_creatis), 'de ordine naturae in rebus creatis', 'of the order of nature in creatures').
+st_sense(sensus(de_ordine_naturae_in_divinis_qui_est_absque_prioritate), 'de ordine naturae in divinis, qui est absque prioritate', 'of the order of nature in God, which is without priority').
+st_sense(sensus(de_christo_secundum_humanam_naturam), 'de Christo secundum humanam naturam', 'of Christ according to His human nature').
+st_sense(sensus(de_filio_secundum_naturam_divinam), 'de filio secundum naturam divinam', 'of the Son according to His divine nature').
+st_sense(sensus(ubi_est_totum_et_pars_quae_secundum_esse_distinguuntur), 'ubi est totum et pars, quae secundum esse distinguuntur', 'where there are a whole and parts distinct in being').
+st_sense(sensus(ubi_omnes_relationes_sunt_unum_secundum_essentiam_et_esse), 'ubi omnes relationes sunt unum secundum essentiam et esse', 'where all the relations are one in essence and being').
+st_sense(sensus(de_his_quae_sunt_in_creaturis), 'de his quae sunt in creaturis', 'of what is in creatures').
+st_sense(sensus(de_his_quae_dei_sunt_quae_creaturae_non_sufficienter_repraesentant), 'de his quae Dei sunt, quae creaturae non sufficienter repraesentant', 'of what is of God, which creatures do not sufficiently represent').
+st_sense(sensus(de_exitu_secundum_essentialem_distantiam), 'de exitu secundum essentialem aliquam distantiam', 'of a going forth by some essential distance').
+st_sense(sensus(de_exitu_secundum_processionem_interiorem), 'de exitu secundum modum processionis interioris', 'of a going forth by way of interior procession').
+st_sense(sensus(de_oppositis_secundum_essentiam), 'de oppositis secundum essentiam', 'of things opposed in essence').
+st_sense(sensus(de_oppositis_relative), 'de oppositis relative', 'of things opposed relatively').
+st_sense(sensus(inquantum_pater_communicat_filio_scientiam_sicut_et_essentiam), 'inquantum pater communicat filio scientiam, sicut et essentiam', 'inasmuch as the Father communicates knowledge to the Son, as He does the essence').
+st_sense(sensus(quasi_filius_minoris_potentiae_obediat), 'quasi filius, minoris potentiae, obediat', 'as if the Son, being of less power, obeyed').
+st_sense(sensus(si_eadem_potentia_haberetur_cum_eadem_relatione_dantis), 'si eadem potentia haberetur cum eadem relatione dantis', 'if the same power were had with the same relation, as giving').
+st_sense(sensus(cum_eadem_potentia_habeatur_cum_alia_relatione_accipientis), 'cum eadem potentia habeatur cum alia relatione, ut accipientis', 'since the same power is had with another relation, as receiving').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
