@@ -7245,6 +7245,47 @@ st_adjective(one_whose_interior_sensitive_powers_are_hindered, la('cuius interio
 st_adjective(one_whose_soul_is_by_nature_like_a_blank_tablet, la('cuius anima per naturam est sicut tabula rasa', 'cuius anima per naturam est sicut tabula rasa', 'cuius anima per naturam est sicut tabula rasa'), 'one whose soul is naturally like a blank tablet', 'one whose soul is naturally like a blank tablet').
 st_adjective(one_whose_soul_needs_the_body_to_acquire_knowledge_through_the_senses, la('cuius anima indiget corpore ut scientiam per sensus acquirat', 'cuius anima indiget corpore ut scientiam per sensus acquirat', 'cuius anima indiget corpore ut scientiam per sensus acquirat'), 'one whose soul needs the body to acquire knowledge through the senses', 'one whose soul needs the body to acquire knowledge through the senses').
 
+%   ---------------------------------------------------------------- I q.102
+
+st_name(paradisus, 'Paradisus', 'paradise').
+st_noun(a_corporeal_place, 'locus corporeus', m, 'corporeal place', a).
+st_noun(a_place_fit_for_human_habitation, 'locus conveniens habitationi humanae', m, 'place fit for human habitation', a).
+st_noun(a_temperate_place, 'locus temperatus', m, 'place of even temperature', a).
+st_noun(the_abode_of_the_blessed, 'locus beatorum', m, 'abode of the blessed', an).
+st_noun(a_place_where_the_four_rivers_rise, 'locus in quo quatuor flumina oriuntur', m, 'place where the four rivers rise', a).
+st_noun(a_place_where_the_tree_of_life_is, 'locus in quo est lignum vitae', m, 'place where the tree of life grows', a).
+st_noun(a_place_whose_trees_were_produced_on_the_third_day, 'locus cuius ligna tertio die producta sunt', m, 'place whose trees were produced on the third day', a).
+st_noun(a_place_whose_trees_were_produced_in_act_after_the_six_days, 'locus cuius ligna post opera sex dierum in actu producta sunt', m, 'place whose trees were actually produced after the work of the six days', a).
+st_noun(a_place_of_temperate_air_and_ever_flowering_plants, 'locus temperato aere circumfulgens et plantis semper floridis comatus', m, 'place of temperate, pure air, decked with ever-flowering plants', a).
+st_noun(a_place_showing_gods_kindness_to_man_and_what_man_lost_by_sin, 'locus quo ostenditur benignitas Dei ad hominem et quid homo peccando amiserit', m, 'place showing God\'s kindness to man and what man lost by sin', a).
+st_noun(a_dwelling_worthy_of_him_who_was_made_to_gods_image, 'conversatio digna eius qui secundum imaginem Dei erat', f, 'dwelling worthy of him who was made to God\'s image', a).
+st_adjective(both_corporeal_and_spiritual, la('et corporalis et spiritualis', 'et corporalis et spiritualis', 'et corporale et spirituale'), 'both corporeal and spiritual', 'thing both corporeal and spiritual').
+st_adjective(either_heaven_or_a_place_common_to_the_other_animals, la('vel caelum vel locus aliis animalibus communis', 'vel caelum vel locus aliis animalibus communis', 'vel caelum vel locus aliis animalibus communis'), 'either heaven or a place common to the other animals', 'thing that is either heaven or a place common to the other animals').
+st_adjective(fearing_a_violent_invader, la('timens violentum invasorem', 'timens violentum invasorem', 'timens violentum invasorem'), 'one fearing trespass with violence', 'one fearing trespass with violence').
+st_adjective(instituted_by_god_in_vain, la('a Deo in vanum institutus', 'a Deo in vanum instituta', 'a Deo in vanum institutum'), 'made by God to no purpose', 'thing made by God to no purpose').
+st_adjective(made_for_the_sake_of_paradise, la('propter Paradisum factus', 'propter Paradisum facta', 'propter Paradisum factum'), 'made for the sake of paradise', 'thing made for the sake of paradise').
+st_adjective(made_in_paradise, la('in Paradiso factus', 'in Paradiso facta', 'in Paradiso factum'), 'made in paradise', 'thing made in paradise').
+st_adjective(one_for_whom_paradise_was_a_fitting_abode, la('cui Paradisus fuit locus congruus habitationis', 'cui Paradisus fuit locus congruus habitationis', 'cui Paradisus fuit locus congruus habitationis'), 'one for whom paradise was a fitting abode', 'one for whom paradise was a fitting abode').
+st_adjective(one_who_would_have_been_preserved_in_paradise, la('in Paradiso conservandus', 'in Paradiso conservanda', 'in Paradiso conservandum'), 'one who would have remained in paradise', 'one who would have remained in paradise').
+st_adjective(one_whose_incorruption_was_by_a_supernatural_gift_of_god, la('cuius incorruptio erat ex supernaturali Dei dono', 'cuius incorruptio erat ex supernaturali Dei dono', 'cuius incorruptio erat ex supernaturali Dei dono'), 'one whose incorruptibility was by a supernatural gift of God', 'one whose incorruptibility was by a supernatural gift of God').
+st_adjective(placed_in_paradise_to_dress_and_keep_it, la('in Paradiso positus ut operaretur et custodiret illum', 'in Paradiso posita ut operaretur et custodiret illum', 'in Paradiso positum ut operaretur et custodiret illum'), 'placed in paradise to dress and keep it', 'thing placed in paradise to dress and keep it').
+st_adjective(reaching_to_the_lunar_circle, la('pertingens usque ad lunarem circulum', 'pertingens usque ad lunarem circulum', 'pertingens usque ad lunarem circulum'), 'reaching to the lunar circle', 'thing reaching to the lunar circle').
+st_adjective(set_forth_in_scripture_as_history, la('in Scriptura per modum narrationis historicae propositus', 'in Scriptura per modum narrationis historicae proposita', 'in Scriptura per modum narrationis historicae propositum'), 'set down in Scripture as matter of history', 'thing set down in Scripture as matter of history').
+st_adjective(situated_in_the_east, la('in orientis partibus constitutus', 'in orientis partibus constituta', 'in orientis partibus constitutum'), 'situated in the east', 'thing situated in the east').
+st_adjective(situated_in_the_noblest_place_of_the_whole_earth, la('in nobilissimo loco totius terrae constitutus', 'in nobilissimo loco totius terrae constituta', 'in nobilissimo loco totius terrae constitutum'), 'situated in the most excellent part of the earth', 'thing situated in the most excellent part of the earth').
+st_adjective(subject_to_a_punishment_of_sin, la('poenae peccati subiectus', 'poenae peccati subiecta', 'poenae peccati subiectum'), 'subject to a punishment of sin', 'thing subject to a punishment of sin').
+st_adjective(taken_by_god_and_placed_in_paradise, la('a Deo sumptus et in Paradiso positus', 'a Deo sumpta et in Paradiso posita', 'a Deo sumptum et in Paradiso positum'), 'taken by God and placed in paradise', 'thing taken by God and placed in paradise').
+st_adjective(unmentioned_by_those_who_explored_the_habitable_earth, la('ab inquirentibus loca terrae habitabilis non memoratus', 'ab inquirentibus loca terrae habitabilis non memorata', 'ab inquirentibus loca terrae habitabilis non memoratum'), 'unmentioned by those who explored the habitable world', 'thing unmentioned by those who explored the habitable world').
+st_adjective(worthier_than_the_woman, la('dignior muliere', 'dignior muliere', 'dignius muliere'), 'greater than woman', 'thing greater than woman').
+st_sense(sensus(secundum_similitudinem_perpetuae_temperiei_aeris), 'non secundum situs eminentiam, sed secundum similitudinem, quia est ibi perpetua aeris temperies', 'figuratively, because the atmosphere there is of a continually even temperature').
+st_sense(sensus(secundum_situs_eminentiam), 'secundum situs eminentiam, secundum sensum manifestum', 'literally, by height of situation, in its obvious sense').
+st_sense(sensus(homini_ratione_beatitudinis_finalis), 'homini ratione beatitudinis finalis, in quam illuc transferendus erat', 'to man in regard to his final beatitude, in which he was to be transferred thither').
+st_sense(sensus(homini_secundum_suam_naturam_a_principio), 'homini secundum suam naturam a principio', 'to man by his nature from the beginning').
+st_sense(sensus(de_loco_qui_congruit_secundum_naturam), 'de loco qui congruit etiam secundum naturam, ut caelum Empyreum Angelis', 'of a place befitting even by nature, as the empyrean heaven the angels').
+st_sense(sensus(de_loco_qui_congruit_ex_supernaturali_dono), 'de loco qui congruit ex supernaturali dono, ut Paradisus homini', 'of a place befitting by a supernatural gift, as paradise man').
+st_sense(sensus(de_locis_quae_congruunt_animalibus_secundum_naturam), 'de locis quae congruunt animalibus secundum suam naturam', 'of places that befit animals in their nature').
+st_sense(sensus(de_loco_conservationis_ex_dono_gratiae), 'de loco conservationis ex dono gratiae', 'of a place of preservation by a gift of grace').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7439,6 +7480,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(paradisus, m).
 name_gender(iustitia_originalis, f).
 name_gender(status_innocentiae, m).
 name_gender(homo_post_peccatum, m).

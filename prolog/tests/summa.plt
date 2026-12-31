@@ -127,7 +127,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 485).
+    aggregate_all(count, encoded_article(_), 489).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -339,6 +339,14 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.102: paradise is a corporeal place in the east (a.1), fit for human
+%   habitation (a.2); man was placed there to dress and keep it (a.3),
+%   but not made there (a.4).
+test(paradise, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 2-respondeo, 3-respondeo(1), 4-respondeo]),
+           prove_ratio(st(i, 102, A), P, _)),
+    conclusio(st(i, 102, 4), prop(e, primus_homo, made_in_paradise)).
+
 %   q.101: children in innocence would not have been born perfect in
 %   knowledge (a.1), nor with the perfect use of reason (a.2).
 test(condition_of_the_offspring_as_to_knowledge, [nondet]) :-
