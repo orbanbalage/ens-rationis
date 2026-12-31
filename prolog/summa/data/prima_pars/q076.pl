@@ -33,9 +33,9 @@ label(st(i, 76, 4), la, 'Utrum sit in eo aliqua alia forma substantialis').
 label(st(i, 76, 4), en, 'Whether in man there is another form besides the intellectual soul?').
 label(st(i, 76, 5), la, 'Quale debeat esse corpus cuius intellectivum principium est forma').
 label(st(i, 76, 5), en, 'Whether the intellectual soul is properly united to such a body?').
-label(st(i, 76, 6), la, 'Utrum tali corpori uniatur mediante aliquo alio corpore').
+label(st(i, 76, 6), la, 'Utrum mediante aliquo accidente').
 label(st(i, 76, 6), en, 'Whether the intellectual soul is united to the body through the medium of accidental dispositions?').
-label(st(i, 76, 7), la, 'Utrum mediante aliquo accidente').
+label(st(i, 76, 7), la, 'Utrum tali corpori uniatur mediante aliquo alio corpore').
 label(st(i, 76, 7), en, 'Whether the soul is united to the animal body by means of a body?').
 label(st(i, 76, 8), la, 'Utrum anima sit tota in qualibet parte corporis').
 label(st(i, 76, 8), en, 'Whether the soul is in each part of the body?').

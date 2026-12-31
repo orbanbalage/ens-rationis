@@ -119,8 +119,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_fifty_eight_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 358).
+test(all_three_hundred_sixty_six_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 366).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -256,6 +256,19 @@ test(the_essence_of_the_soul, [nondet]) :-
     forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 2-respondeo(1), 3-respondeo,
                         4-respondeo(2), 5-respondeo(3), 6-respondeo(1), 7-respondeo]),
            prove_ratio(st(i, 75, A), P, _)).
+
+%   q.76: the intellectual principle is the form of the body (a.1),
+%   multiplied with the bodies (a.2), the one soul in man (a.3) and his
+%   only substantial form (a.4), united to such a body fittingly (a.5),
+%   through no accidental dispositions (a.6) and no body (a.7), and whole
+%   in each part (a.8).
+test(the_union_of_soul_and_body, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo(1), 3-respondeo(1), 4-respondeo,
+                        5-respondeo, 6-respondeo, 7-respondeo(2), 8-respondeo(2)]),
+           prove_ratio(st(i, 76, A), P, _)),
+    conclusio(st(i, 76, 2), prop(e, principium_intellectivum, one_in_all_men)),
+    conclusio(st(i, 76, 4), prop(a, anima_humana, the_only_substantial_form_in_man)),
+    label(st(i, 76, 6), la, 'Utrum mediante aliquo accidente').
 
 %   q.74: the seven days are sufficiently enumerated, are distinguished
 %   by some order on either reading, and the words of Scripture for them
