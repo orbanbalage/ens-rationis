@@ -4909,7 +4909,7 @@ st_sense(sensus(de_eodem), 'de eodem', 'about the same thing').
 st_sense(sensus(de_dolore_de_malo_culpae_propter_se), 'de dolore de malo culpae propter se', 'of sorrow for the evil of sin on its own account').
 st_sense(sensus(de_dolore_de_malo_poenae_vel_culpae_propter_poenam), 'de dolore de malo poenae, vel de malo culpae propter poenam', 'of sorrow for the evil of punishment, or for the evil of sin on account of the punishment').
 st_sense(sensus(de_his_qui_poenitentiae_capaces_non_sunt), 'de his qui poenitentiae capaces non sunt', 'of those who are not capable of repentance').
-st_sense(sensus(de_libero_arbitrio_flexibili_et_post_electionem), 'de libero arbitrio flexibili ad oppositum et ante electionem et post', 'of a free choice flexible to the opposite both before and after choice').
+st_sense(sensus(de_libero_arbitrio_hominis_flexibili_et_ante_et_post_electionem), 'de libero arbitrio hominis, quod flexibile est ad oppositum et ante electionem et post', 'of man\'s free choice, which is flexible to the opposite both before and after choice').
 st_sense(sensus(de_libero_arbitrio_secundum_modum_et_conditionem_naturae_angelicae), 'de libero arbitrio secundum modum et conditionem naturae angelicae', 'of free choice according to the manner and condition of the angelic nature').
 st_sense(sensus(de_poenitentibus), 'de poenitentibus', 'of those who repent').
 st_sense(sensus(de_timore_dei_cohibente_a_peccato), 'de timore Dei cohibente a peccato', 'of the fear of God that restrains from sin').

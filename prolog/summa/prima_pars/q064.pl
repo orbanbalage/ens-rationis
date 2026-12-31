@@ -144,8 +144,8 @@ ratio(st(i, 64, 2), obj(3),
         superbia_non_manet - prop(e, diabolus, retaining_the_sin_by_which_he_first_sinned) ],
       prop(e, daemones, obstinate_in_evil)).
 ratio(st(i, 64, 2), obj(4),
-      [ inferiores_per_primum_ceciderunt - prop(a, daemones, fallen_through_another),
-        homo_per_alium_reparari - prop(a, fallen_through_another, restorable_through_another),
+      [ homo_per_alium_reparari - prop(a, homines, restorable_through_another),
+        ergo_casus_daemonum_per_alium_reparari - if(prop(a, homines, restorable_through_another), prop(a, daemones, restorable_through_another)),
         ergo_non_obstinati - prop(e, restorable_through_another, obstinate_in_evil) ],
       prop(e, daemones, obstinate_in_evil)).
 ratio(st(i, 64, 2), obj(5),
@@ -184,13 +184,16 @@ ratio(st(i, 64, 2), ad(4),
 
 %   Ad 1: they have free choice, but according to the manner and
 %   condition of their nature.
-solutio(st(i, 64, 2), 1, distinguo(libertas_prius_ordinatur_ad_bonum, sensus(de_libero_arbitrio_flexibili_et_post_electionem), sensus(de_libero_arbitrio_secundum_modum_et_conditionem_naturae_angelicae))).
+solutio(st(i, 64, 2), 1, distinguo(libertas_prius_ordinatur_ad_bonum, sensus(de_libero_arbitrio_hominis_flexibili_et_ante_et_post_electionem), sensus(de_libero_arbitrio_secundum_modum_et_conditionem_naturae_angelicae))).
 %   Ad 2: God's mercy frees from sin those who repent; not those who are
 %   not capable of repentance.
 solutio(st(i, 64, 2), 2, distinguo(nullus_redit_nisi_per_misericordiam, sensus(de_poenitentibus), sensus(de_his_qui_poenitentiae_capaces_non_sunt))).
 %   Ad 3: not as to believing he can obtain it, but as to desire.
 solutio(st(i, 64, 2), 3, distinguo(superbia_non_manet, sensus(quantum_ad_hoc_quod_credat_se_posse_obtinere), sensus(quantum_ad_appetitum))).
-solutio(st(i, 64, 2), 4, nego(homo_per_alium_reparari)).
+%   Ad 4: Gregory's saying of man is granted; but falling through
+%   another is not the whole cause why man's sin is remissible, so the
+%   consequence to the demons does not follow.
+solutio(st(i, 64, 2), 4, nego(ergo_casus_daemonum_per_alium_reparari)).
 %   Ad 5: his deliberate act is always evil, even when he does something
 %   good; his natural act can be good.
 solutio(st(i, 64, 2), 5, distinguo(daemon_aliqua_bona_opera_facit, sensus(de_actu_naturali), sensus(de_actu_ex_voluntate_deliberata_procedente))).
@@ -201,9 +204,9 @@ st_cite(misericordia_maior_quam_malitia, 'maior est misericordia Dei, quae est i
 st_cite(nullus_redit_nisi_per_misericordiam, 'a malitia autem culpae ad bonitatem iustitiae nullus redit nisi per Dei misericordiam; ergo etiam Daemones a statu malitiae possunt redire ad statum iustitiae', 'but no one returns from the malice of sin to the goodness of justice save through God\'s mercy; therefore the demons can likewise return from their state of malice to the state of justice').
 st_cite(maxime_obstinati_in_peccato_quo_peccaverunt, 'si Daemones habent voluntatem obstinatam in malo, maxime haberent eam obstinatam in peccato quo peccaverunt', 'if the demons have a will obstinate in evil, then their will would be especially obstinate in the sin whereby they fell').
 st_cite(superbia_non_manet, 'sed illud peccatum in eis nunc non manet, scilicet superbia quia nec motivum manet, scilicet excellentia', 'but that sin, namely, pride, is in them no longer; because the motive for the sin no longer endures, namely, excellence').
-st_cite(inferiores_per_primum_ceciderunt, 'sed Daemones inferiores per primum ceciderunt, ut supra dictum est', 'but, as was observed already, the lower demons fell through the highest one').
+st_cite(ergo_casus_daemonum_per_alium_reparari, 'sed Daemones inferiores per primum ceciderunt, ut supra dictum est; ergo eorum casus per alium reparari potest', 'but, as was observed already, the lower demons fell through the highest one; therefore their fall can be repaired by another').
 st_cite(homo_per_alium_reparari, 'Gregorius dicit quod homo per alium reparari potuit, quia per alium cecidit', 'Gregory says (Moral. iv) that man can be reinstated by another, since he fell through another').
-st_cite(ergo_non_obstinati, 'ergo eorum casus per alium reparari potest; ergo non sunt in malitia obstinati', 'therefore their fall can be repaired by another; consequently they are not obstinate in malice').
+st_cite(ergo_non_obstinati, 'ergo non sunt in malitia obstinati', 'consequently they are not obstinate in malice').
 st_cite(obstinatus_nunquam_bonum_opus, 'quicumque est in malitia obstinatus, nunquam aliquod bonum opus operatur', 'whoever is obstinate in malice, never performs any good work').
 st_cite(daemon_aliqua_bona_opera_facit, 'sed Daemon aliqua bona opera facit, confitetur enim veritatem, dicens Christo, scio quia sis sanctus Dei; ... Daemones etiam credunt et contremiscunt', 'but the demon performs some good works: for he confesses the truth, saying to Christ: I know Who Thou art, the holy one of God; ... the demons also believe and tremble').
 st_cite(superbia_ascendit_semper, 'dicitur in Psalmo LXXIII, superbia eorum qui te oderunt, ascendit semper; quod de Daemonibus exponitur', 'it is said (Ps. 73:23): The pride of them that hate Thee, ascendeth continually; and this is understood of the demons').
