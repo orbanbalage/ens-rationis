@@ -54,9 +54,11 @@ ratio(st(i, 62, 1), respondeo(2),
 %   Ad 1: beatitude is taken there for the natural perfection the angel
 %   had in the state of innocence.
 solutio(st(i, 62, 1), 1, distinguo(in_qua_creati_sunt_beatitudine, sensus(pro_perfectione_naturali_in_statu_innocentiae), sensus(pro_ultima_beatitudine))).
-%   Ad 2: the angel had at once the perfection of its nature, not that to
-%   which it was to come by its operation.
-solutio(st(i, 62, 1), 2, distinguo(formatio_per_beatitudinem, sensus(de_perfectione_ad_quam_per_operationem_pervenire_debebat), sensus(de_perfectione_naturae))).
+%   Ad 2: as the corporeal creature had not at once the perfection it was
+%   to reach by operation, so the angel had at once the perfection of its
+%   nature, not that to which it was to come by its operation; so the
+%   minor is distinguished.
+solutio(st(i, 62, 1), 2, distinguo(nec_angelicam_informem, sensus(de_perfectione_naturae), sensus(de_perfectione_ad_quam_per_operationem_pervenire_debebat))).
 %   Ad 3: the angel knows the Word naturally, by its likeness shining in
 %   its nature, and by glory, through its essence; the first it had from
 %   the beginning, not the second.
@@ -479,8 +481,9 @@ ratio(st(i, 62, 8), ad(3),
       prop(o, having_undiminished_free_choice, able_to_sin)).
 
 %   Ad 1: created good considered in itself can fail; but by its perfect
-%   union with the uncreated good it cannot sin.
-solutio(st(i, 62, 8), 1, distinguo(quod_deficere_potest_peccare_potest, sensus(de_bono_creato_in_se_considerato), sensus(ex_coniunctione_perfecta_ad_bonum_increatum))).
+%   union with the uncreated good, in beatitude, it cannot sin; so the
+%   minor is distinguished.
+solutio(st(i, 62, 8), 1, distinguo(naturae_creatae_quod_possit_deficere, sensus(de_bono_creato_in_se_considerato), sensus(ex_coniunctione_perfecta_ad_bonum_increatum))).
 %   Ad 2: rational powers are to opposites in what they are not naturally
 %   ordered to, but not as to God, whom they see to be goodness itself.
 solutio(st(i, 62, 8), 2, distinguo(potestates_rationales_ad_opposita, sensus(quantum_ad_ea_ad_quae_non_naturaliter_ordinantur), sensus(quantum_ad_ipsum_deum_quem_vident_esse_essentiam_bonitatis))).
