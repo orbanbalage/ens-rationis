@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_sixty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 264).
+test(all_two_hundred_sixty_nine_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 269).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,16 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.54: the angel's action is not its substance, nor its understanding
+%   its being, nor its power its essence; it has no active and possible
+%   intellect and no sensitive powers.
+test(angels_knowledge, [nondet]) :-
+    conclusio(st(i, 54, 1), prop(e, angel, whose_action_is_its_substance)),
+    prove_ratio(st(i, 54, 2), respondeo, _),
+    prove_ratio(st(i, 54, 3), respondeo, _),
+    conclusio(st(i, 54, 5), prop(e, angel, having_sensitive_powers)),
+    prove_ratio(st(i, 54, 5), respondeo, _).
 
 %   q.53: a blessed angel can move locally; continuously through the
 %   middle, or not, without it; and its movement is in time.
