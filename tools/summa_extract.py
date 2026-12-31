@@ -24,13 +24,17 @@ ROOT = Path(__file__).resolve().parent.parent
 CT = ROOT / "sources/aquinas/corpusthomisticum"
 ISI = ROOT / "sources/aquinas/summa/FP"
 CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html",
-            "sth1044.html", "sth1050.html"]
+            "sth1044.html", "sth1050.html", "sth1065.html"]
 
+# Questions of one article (I qq.71-72): no prologue and no article
+# title of their own.  The Leonine prints the prologue's sentence at the
+# head of arg. 1, and isidore.co puts it in the first row of the table.
+SINGLE = {71, 72}
 AD_ALL = [(39, 8), (52, 2), (54, 5), (58, 5)]
 # Misprinted labels on isidore.co: (wrong, right).
 EN_FIXES = {46: [("Objection 1:</i></b>: Further, eternal action", "Objection 10:</i></b> Further, eternal action"),
            ("Reply to Objection 1:</i></b>: Given the action", "Reply to Objection 10:</i></b> Given the action")]}
-SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2, (48, 5): 1}
+SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2, (48, 5): 1, (74, 1): 2}
 
 ORDINALS = ["primo", "secundo", "tertio", "quarto", "quinto", "sexto",
             "septimo", "octavo", "nono", "decimo", "undecimo",
@@ -62,11 +66,16 @@ def latin_pieces():
             body = re.sub(r'<SPAN CLASS="ref">.*?</SPAN>', "", body, flags=re.S)
             m = re.fullmatch(r"(\d+) (?:pr\.|a\. (\d+) (arg\. \d+|s\. c\.|co\.|ad \d+|ad arg\.)(?: (\d+))?)",
                              title.strip())
-            if not m:
+            m1 = re.fullmatch(r"(\d+) (arg\. \d+|s\. c\.|co\.|ad \d+)", title.strip())
+            if m1 and int(m1.group(1)) in SINGLE:
+                q, a, p = int(m1.group(1)), 1, m1.group(2)
+                m = None
+            elif not m:
                 raise SystemExit("unknown Latin piece: " + title)
-            q = int(m.group(1))
-            a = int(m.group(2) or 0)
-            p = m.group(3)
+            else:
+                q = int(m.group(1))
+                a = int(m.group(2) or 0)
+                p = m.group(3)
             if p is None:
                 piece = "prologue"
             elif p.startswith("arg."):
@@ -79,8 +88,13 @@ def latin_pieces():
                 piece = "ad(all)"
             else:
                 piece = "ad(%s)" % p.split()[1]
+            if piece == "obj(1)" and q in SINGLE:
+                pro, rest = re.split(r"(?=Et videtur quod)", clean(body), maxsplit=1)
+                out[(q, 0, "prologue")] = pro.strip()
+                out[(q, a, piece)] = rest
+                continue
             if piece == "sed_contra":
-                sc_seen.setdefault((q, a), []).append(m.group(4))
+                sc_seen.setdefault((q, a), []).append(m.group(4) if m else None)
                 piece = "sed_contra#%d" % len(sc_seen[(q, a)])
             key = (q, a, piece)
             out[key] = (out[key] + " " if key in out else "") + clean(body)
@@ -138,6 +152,14 @@ def english_question(q, la):
         s = s.replace(bad, good)
     parts = re.split(r'<a name="FPQ%dA(\d+)THEP1"' % q, s)
     head, arts = parts[0], parts[1:]
+    if q in SINGLE:
+        # One table: its first row is the prologue, the rest the article,
+        # whose title is the question's.
+        h3 = re.search(r"<h3[^>]*>.*?</h3>", s, flags=re.S).group(0)
+        table = re.search(r"<table.*?</table>", s, flags=re.S).group(0)
+        rows = re.split(r"(?=<tr[^>]*>)", table)
+        head = h3 + rows[0] + rows[1] + "</table>"
+        arts = ["1", h3 + "".join(rows[2:])]
     out = {}
     # Question title: last line of the h3 ("THE EXISTENCE OF GOD (THREE ARTICLES)").
     h3 = re.search(r"<h3[^>]*>(.*?)</h3>", head, flags=re.S).group(1)
@@ -292,6 +314,16 @@ LATIN_QTITLES = {
     62: "De perfectione angelorum in esse gratiae et gloriae",
     63: "De malitia angelorum quantum ad culpam",
     64: "De poena daemonum",
+    65: "De opere creationis creaturae corporalis",
+    66: "De ordine creationis ad distinctionem",
+    67: "De opere distinctionis secundum se",
+    68: "De opere secundae diei",
+    69: "De opere tertiae diei",
+    70: "De opere ornatus, quantum ad quartam diem",
+    71: "De opere quintae diei",
+    72: "De opere sextae diei",
+    73: "De his quae pertinent ad septimum diem",
+    74: "De omnibus septem diebus in communi",
 }
 
 
@@ -314,7 +346,8 @@ def write_question(q, la, en, outdir):
     en_arts = sorted({k[0] for k in en if isinstance(k, tuple) and k[0] > 0})
     if arts != en_arts:
         raise SystemExit("q%d: articles differ: %s vs %s" % (q, arts, en_arts))
-    titles = latin_titles(la[(q, 0, "prologue")], len(arts))
+    titles = ([LATIN_QTITLES[q]] if q in SINGLE
+              else latin_titles(la[(q, 0, "prologue")], len(arts)))
     L = []
     w = L.append
     w("/*  summa/data/prima_pars/q%03d.pl -- Summa Theologiae I q.%d, %s." % (q, q, en_qtitle(en["qtitle"])))
@@ -340,7 +373,8 @@ def write_question(q, la, en, outdir):
     w("label(st(i, %d), en, %s)." % (q, pl_atom(en_qtitle(en["qtitle"]))))
     for n, a in enumerate(arts):
         w("label(st(i, %d, %d), la, %s)." % (q, a, pl_atom(titles[n])))
-        w("label(st(i, %d, %d), en, %s)." % (q, a, pl_atom(en[(a, "title")])))
+        w("label(st(i, %d, %d), en, %s)." % (q, a, pl_atom(en_qtitle(en["qtitle"]) if q in SINGLE
+                                                         else en[(a, "title")])))
     w("")
     pieces = [(0, "prologue")]
     for a in arts:

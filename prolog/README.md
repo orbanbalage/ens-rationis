@@ -210,9 +210,9 @@ an angel), so that "Deus non est compositum" is a singular proposition.
 
 ## The Summa Theologiae
 
-The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-64 proved.
+The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-64 proved; and the work of the six days (qq.65-74), whose texts are in.
 
-- **Texts, I qq.2-64** (322 articles): every piece of every article (prologue,
+- **Texts, I qq.2-74** (351 articles): every piece of every article (prologue,
   objections, sed contra, respondeo, replies) in Latin and English, as
   `text/3` facts with sources.  Latin: the Leonine text (1888) as
   transcribed by Corpus Thomisticum.  English: the Fathers of the English
@@ -479,6 +479,13 @@ immutable and one.
   the Leonine labels as "ad tertium" the reply that the good of the species
   outweighs the good of the individual; it is kept as the reply to
   objection 3, on souls.
+- q.65 begins the work of the six days. The texts of I qq.65-74 come from
+  Corpus Thomisticum `sth1065.html`. I qq.71-72 have one article each and
+  no prologue of their own: the Leonine prints the prologue's sentence at
+  the head of the first objection, and the article takes the question's
+  title. I q.74 a.1's two "s. c.", answered by "ad 4-5", are objections
+  4-5, and I q.74 a.3 has neither sed contra nor respondeo: St Thomas
+  answers its seven objections one by one.
 - q.28 a.4's "s. c." argues for *fewer* than four relations and has its
   own reply, so it is objection 5; the article's two conclusions are
   "not more than four" and "not fewer than four".
@@ -512,5 +519,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: everything after I q.64 (later questions need more Corpus Thomisticum
-files, after `sth1050.html`).
+From the Summa: the arguments of I qq.65-74 (their texts are in), and
+everything after I q.74 (later questions need more Corpus Thomisticum
+files, after `sth1065.html`).

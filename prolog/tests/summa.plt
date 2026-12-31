@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(sixty_three_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 63).
+test(seventy_three_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 73).
 
-test(three_hundred_twenty_two_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 322).
+test(three_hundred_fifty_one_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 351).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -40,12 +40,20 @@ test(article_pieces, [forall(article(A, _, _, NObj)), nondet]) :-
     A = st(i, Q, N),
     forall(between(1, NObj, K),
            ( text(st(i, Q, N, obj(K)), la, _), text(st(i, Q, N, obj(K)), en, _) )),
-    text(st(i, Q, N, respondeo), la, _),
-    text(st(i, Q, N, respondeo), en, _),
+    (   no_respondeo(A)
+    ->  true
+    ;   text(st(i, Q, N, respondeo), la, _),
+        text(st(i, Q, N, respondeo), en, _)
+    ),
     (   text(st(i, Q, N, ad(all)), la, _)
     ->  true
     ;   forall(between(1, NObj, K), answered(st(i, Q, N), K))
     ).
+
+%   I q.74 a.3, on the words of Scripture for the six days, has neither
+%   sed contra nor respondeo: St Thomas answers the seven objections one
+%   by one.
+no_respondeo(st(i, 74, 3)).
 
 %   One reply may answer two objections: "Et similiter dicendum ad
 %   secundum et tertium" (I q.13 a.10 ad 2).
