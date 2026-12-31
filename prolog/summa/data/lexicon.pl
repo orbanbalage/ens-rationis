@@ -3971,14 +3971,14 @@ st_sense(sensus(ex_parte_qua_attingit_actum), 'ex ea parte qua attingit actum', 
 st_sense(sensus(ex_parte_qua_tenet_se_cum_subiecto), 'ex ea parte qua tenet se cum subiecto', 'where it touches the subject').
 st_sense(sensus(de_diminutione_per_subtractionem_ut_in_quantitate), 'de diminutione per subtractionem, ut in quantitatibus', 'of diminution by subtraction, as in quantities').
 st_sense(sensus(de_diminutione_per_remissionem_ut_in_qualitatibus), 'de diminutione per remissionem, ut in qualitatibus et formis, quae in infinitum fit per accidens', 'of diminution by remission, as in qualities and forms, which may go on infinitely, accidentally').
-st_sense(sensus(si_omnis_defectus_esset_malum), 'si omnis defectus boni esset malum', 'if every defect of good were an evil').
-st_sense(sensus(cum_malum_sit_defectus_boni_quod_natum_est_et_debet_haberi), 'cum malum sit defectus boni quod natum est et debet haberi, quod non est iste defectus', 'since evil is the defect of a good which is naturally due, which this defect is not').
+st_sense(sensus(de_defectu_boni_quod_natum_est_et_debet_haberi), 'de defectu boni quod natum est et debet haberi', 'of the defect of a good which is naturally due').
+st_sense(sensus(de_defectu_eius_quod_est_contra_rationem_rei), 'de defectu eius quod est contra rationem rei', 'of the defect of what is against the nature of the thing').
 st_sense(sensus(si_poena_et_culpa_dividerent_malum_simpliciter), 'si poena et culpa dividerent malum simpliciter', 'if pain and fault divided evil absolutely considered').
 st_sense(sensus(cum_dividant_malum_in_rebus_voluntariis), 'cum dividant malum in rebus voluntariis', 'since they divide evil in voluntary things').
 st_sense(sensus(in_eo_qui_tentatur_non_immutato), 'in eo qui tentatur, nisi aliqualiter immutetur', 'in the one tempted, unless some change is wrought in him').
 st_sense(sensus(in_tentante_aut_in_tentato_immutato_ad_malum), 'in tentante, aut in tentato immutato ad malum', 'in the tempter, or in the tempted when changed to evil').
-st_sense(sensus(si_omne_quod_nocet_esset_poenale), 'si omne quod nocet esset poenale', 'if whatever hurts were penal').
-st_sense(sensus(cum_nocere_agenti_in_sua_actione_sit_de_ratione_culpae), 'cum de ratione culpae sit quod noceat agenti in sua actione, poenae quod noceat agenti in seipso', 'since fault injures the agent in his operation, and pain injures him in himself').
+st_sense(sensus(quod_nocet_agenti_in_seipso), 'quod nocet agenti in seipso', 'of what injures the agent in himself').
+st_sense(sensus(quod_nocet_agenti_in_sua_actione), 'quod nocet agenti in sua actione', 'of what injures the agent in his operation').
 st_sense(sensus(quantum_ad_terminationem), 'quantum ad terminationem, quia culpa terminatur ad poenam', 'as to its outcome, since fault results in pain').
 st_sense(sensus(quantum_ad_intentionem), 'quantum ad intentionem, quia culpa non intenditur propter poenam', 'as to intention, since fault is not intended for the pain').
 st_sense(sensus(bono_agentis_quod_est_perfectio_prima), 'bono agentis quod est perfectio prima', 'to the good of the agent which is the first perfection').

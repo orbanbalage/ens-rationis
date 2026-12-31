@@ -201,7 +201,7 @@ solutio(st(i, 48, 3), 2, distinguo(non_ens_non_requirit_ens, sensus(de_non_ente_
 solutio(st(i, 48, 3), 3, distinguo(unum_contrariorum_non_subiectum, sensus(de_bono_quod_malo_opponitur), sensus(de_quodam_alio_bono))).
 solutio(st(i, 48, 3), 4, nego(subiectum_mali_malum)).
 
-st_cite(omnia_bona_existentia, 'omnia enim bona sunt existentia', 'for good is something that exists').
+st_cite(omnia_bona_existentia, '(implicitum:) quod est in bono sicut in subiecto, est in existentibus; omnia enim bona sunt existentia', '(implicit:) what is in good as in its subject is in what exists; for good is something that exists').
 st_cite(malum_non_in_existentibus, 'sed Dionysius dicit, IV cap. de Div. Nom., quod malum non est existens, neque in existentibus', 'but Dionysius says (Div. Nom. iv, 4) that evil does not exist, nor is it in that which exists').
 st_cite(non_ens_non_requirit_ens, 'sed non ens non requirit ens, in quo sit sicut in subiecto', 'but non-being does not require being as its subject').
 st_cite(malum_non_ens, 'malum non est ens, bonum vero est ens', 'evil is not a being; whereas good is a being').
@@ -277,8 +277,9 @@ conclusio(st(i, 48, 5), prop(a, malum_in_rebus_voluntariis, either_pain_or_fault
 conclusio(st(i, 48, 5), prop(a, divisio_mali_per_poenam_et_culpam, a_fitting_division)).
 
 ratio(st(i, 48, 5), obj(1),
-      [ omnis_defectus_malum - if(prop(a, divisio_mali_per_poenam_et_culpam, a_fitting_division), prop(a, defectus_creaturae_se_in_esse_non_conservandi, either_pain_or_fault)),
-        defectus_nec_poena_nec_culpa - prop(e, defectus_creaturae_se_in_esse_non_conservandi, either_pain_or_fault) ],
+      [ omnis_defectus_malum - prop(a, defectus_creaturae_se_in_esse_non_conservandi, an_evil),
+        defectus_nec_poena_nec_culpa - prop(e, defectus_creaturae_se_in_esse_non_conservandi, either_pain_or_fault),
+        non_ergo_sufficienter_dividitur - if(prop(o, an_evil, either_pain_or_fault), prop(e, divisio_mali_per_poenam_et_culpam, a_fitting_division)) ],
       prop(e, divisio_mali_per_poenam_et_culpam, a_fitting_division)).
 ratio(st(i, 48, 5), obj(2),
       [ si_omne_malum_poena_vel_culpa - if(prop(a, divisio_mali_per_poenam_et_culpam, a_fitting_division), prop(a, corruptio_in_rebus_irrationalibus, either_pain_or_fault)),
@@ -290,7 +291,8 @@ ratio(st(i, 48, 5), obj(3),
       prop(e, divisio_mali_per_poenam_et_culpam, a_fitting_division)).
 ratio(st(i, 48, 5), obj(4),
       [ malum_dicitur_quia_nocet - prop(a, malum_in_rebus_voluntariis, hurting),
-        quod_nocet_poenale - if(prop(a, malum_in_rebus_voluntariis, hurting), prop(e, divisio_mali_per_poenam_et_culpam, a_fitting_division)) ],
+        quod_nocet_poenale - prop(a, hurting, a_pain),
+        divisio_superflua - if(prop(a, malum_in_rebus_voluntariis, a_pain), prop(e, divisio_mali_per_poenam_et_culpam, a_fitting_division)) ],
       prop(e, divisio_mali_per_poenam_et_culpam, a_fitting_division)).
 %   Evil is the privation of good, which consists in act; act is first
 %   (form and integrity) and second (operation); in voluntary things
@@ -325,20 +327,22 @@ ratio(st(i, 48, 5), ad(4),
         culpa_non_poena - prop(e, culpa, a_pain) ],
       prop(o, hurting, a_pain)).
 
-solutio(st(i, 48, 5), 1, distinguo(omnis_defectus_malum, sensus(si_omnis_defectus_esset_malum), sensus(cum_malum_sit_defectus_boni_quod_natum_est_et_debet_haberi))).
+solutio(st(i, 48, 5), 1, distinguo(omnis_defectus_malum, sensus(de_defectu_boni_quod_natum_est_et_debet_haberi), sensus(de_defectu_eius_quod_est_contra_rationem_rei))).
 solutio(st(i, 48, 5), 2, distinguo(si_omne_malum_poena_vel_culpa, sensus(si_poena_et_culpa_dividerent_malum_simpliciter), sensus(cum_dividant_malum_in_rebus_voluntariis))).
 solutio(st(i, 48, 5), 3, distinguo(tentatio_nec_culpa_nec_poena, sensus(in_eo_qui_tentatur_non_immutato), sensus(in_tentante_aut_in_tentato_immutato_ad_malum))).
-solutio(st(i, 48, 5), 4, distinguo(quod_nocet_poenale, sensus(si_omne_quod_nocet_esset_poenale), sensus(cum_nocere_agenti_in_sua_actione_sit_de_ratione_culpae))).
+solutio(st(i, 48, 5), 4, distinguo(quod_nocet_poenale, sensus(quod_nocet_agenti_in_seipso), sensus(quod_nocet_agenti_in_sua_actione))).
 
 st_cite(omnis_defectus_malum, 'omnis enim defectus malum quoddam esse videtur; sed in omnibus creaturis est quidam defectus, quod se in esse conservare non possunt', 'for every defect is a kind of evil; but in all creatures there is the defect of not being able to preserve their own existence').
+st_cite(non_ergo_sufficienter_dividitur, 'non ergo sufficienter malum dividitur per poenam et culpam', 'therefore evil is inadequately divided into pain and fault').
 st_cite(omne_malum_in_voluntariis_poena_vel_culpa, 'sic igitur omne malum in rebus voluntariis consideratum vel est poena vel culpa', 'therefore every evil in voluntary things is to be looked upon as a pain or a fault').
-st_cite(defectus_nec_poena_nec_culpa, 'qui tamen nec poena nec culpa est; non ergo sufficienter malum dividitur per poenam et culpam', 'which nevertheless is neither a pain nor a fault; therefore evil is inadequately divided into pain and fault').
+st_cite(defectus_nec_poena_nec_culpa, 'qui tamen nec poena nec culpa est', 'which nevertheless is neither a pain nor a fault').
 st_cite(si_omne_malum_poena_vel_culpa, '(implicitum:) si malum sufficienter dividitur per poenam et culpam, et corruptio in rebus irrationalibus, quae ad rationem mali pertinet, est poena vel culpa', '(implicit:) if evil is adequately divided into pain and fault, corruption in irrational things, which is an evil, is a pain or a fault').
 st_cite(in_irrationalibus_nec_culpa_nec_poena, 'in rebus irrationalibus non invenitur culpa nec poena; invenitur tamen in eis corruptio et defectus, quae ad rationem mali pertinent; ergo non omne malum est poena vel culpa', 'in irrational creatures there is neither fault nor pain; but, nevertheless, they have corruption and defect, which are evils; therefore not every evil is a pain or a fault').
 st_cite(tentatio_quoddam_malum, 'tentatio quoddam malum est; ... insufficienter ergo malum dividitur per poenam et culpam', 'temptation is an evil; ... therefore, evil is not sufficiently divided into pain and fault').
 st_cite(tentatio_nec_culpa_nec_poena, 'nec tamen est culpa, quia tentatio cui non consentitur, non est peccatum, sed materia exercendae virtutis, ut dicitur in Glossa II Cor. XII; nec etiam poena, quia tentatio praecedit culpam, poena autem subsequitur', 'but it is not a fault; for temptation which involves no consent, is not a sin, but an occasion for the exercise of virtue, as is said in a gloss on 2 Cor. 12; nor is it a pain; because temptation precedes the fault, and the pain follows afterwards').
 st_cite(malum_dicitur_quia_nocet, 'ut enim Augustinus dicit, in Enchirid., malum dicitur quia nocet', 'for, as Augustine says (Enchiridion 12), a thing is evil because it hurts').
-st_cite(quod_nocet_poenale, 'sed contra, videtur quod divisio sit superflua; ... quod autem nocet, poenale est; omne ergo malum sub poena continetur', 'on the contrary, it would seem that this division is superfluous; ... but whatever hurts is penal; therefore every evil comes under pain').
+st_cite(quod_nocet_poenale, 'quod autem nocet, poenale est', 'but whatever hurts is penal').
+st_cite(divisio_superflua, 'sed contra, videtur quod divisio sit superflua; ... omne ergo malum sub poena continetur', 'on the contrary, it would seem that this division is superfluous; ... therefore every evil comes under pain').
 st_cite(subtractio_formae_vel_operationis, 'actus quidem primus est forma et integritas rei, actus autem secundus est operatio; contingit ergo malum esse dupliciter; uno modo, per subtractionem formae, aut alicuius partis, quae requiritur ad integritatem rei; ... alio modo, per subtractionem debitae operationis', 'the first act is the form and integrity of a thing; the second act is its operation; therefore evil also is twofold; in one way it occurs by the subtraction of the form, or of any part required for the integrity of the thing; ... in another way evil exists by the withdrawal of the due operation').
 st_cite(habet_rationem_poenae_vel_culpae, 'malum igitur quod est per subtractionem formae vel integritatis rei, habet rationem poenae; ... malum autem quod consistit in subtractione debitae operationis in rebus voluntariis, habet rationem culpae; ... sic igitur omne malum in rebus voluntariis consideratum vel est poena vel culpa', 'therefore the evil which comes from the withdrawal of the form and integrity of the thing, has the nature of a pain; ... but the evil which consists in the subtraction of the due operation in voluntary things has the nature of a fault; ... thus every evil in voluntary things is to be looked upon as a pain or a fault').
 st_cite(iste_defectus_non_malum, 'similiter etiam contra rationem creaturae est, quod in esse conservetur a seipsa, quia idem dat esse et conservat; unde iste defectus non est malum creaturae', 'so, likewise, it is against the nature of a creature to be preserved in existence by itself, because existence and conservation come from one and the same source; hence this kind of defect is not an evil as regards a creature').
