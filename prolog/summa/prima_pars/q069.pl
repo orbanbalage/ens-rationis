@@ -27,16 +27,16 @@ ratio(st(i, 69, 1), obj(1),
         non_solum_verbo_congregationis - prop(e, congregatio_aquarum, expressed_by_the_word_of_making) ],
       prop(e, congregatio_aquarum, fittingly_said_to_be_made_on_the_third_day)).
 ratio(st(i, 69, 1), obj(2),
-      [ non_erat_locus_ubi_aquae_congregari_possent - if(prop(a, congregatio_aquarum, fittingly_said_to_be_made_on_the_third_day), prop(a, congregatio_aquarum, having_a_place_on_the_earth_to_gather_into)),
-        terra_undique_aquis_cooperta - prop(e, congregatio_aquarum, having_a_place_on_the_earth_to_gather_into) ],
+      [ si_congregatae_erat_locus - if(prop(a, congregatio_aquarum, fittingly_said_to_be_made_on_the_third_day), prop(a, congregatio_aquarum, having_a_place_on_the_earth_to_gather_into)),
+        non_erat_locus_super_terram - prop(e, congregatio_aquarum, having_a_place_on_the_earth_to_gather_into) ],
       prop(e, congregatio_aquarum, fittingly_said_to_be_made_on_the_third_day)).
 ratio(st(i, 69, 1), obj(3),
       [ quae_non_sunt_continuata_non_habent_unum_locum - prop(a, gathered_into_one_place, continuous_with_one_another),
         non_omnes_aquae_continuae - prop(e, omnes_aquae, continuous_with_one_another) ],
       prop(e, omnes_aquae, gathered_into_one_place)).
 ratio(st(i, 69, 1), obj(4),
-      [ aquae_naturaliter_ad_mare_currentes - prop(a, a_local_movement_natural_to_the_waters, needing_no_divine_command),
-        congregatio_ad_motum_localem_pertinet - prop(a, congregatio_aquarum, a_local_movement_natural_to_the_waters) ],
+      [ motus_naturalis_non_indiget_divino_praecepto - prop(a, a_local_movement_natural_to_the_waters, needing_no_divine_command),
+        aquae_naturaliter_ad_mare_currentes - prop(a, congregatio_aquarum, a_local_movement_natural_to_the_waters) ],
       prop(a, congregatio_aquarum, needing_no_divine_command)).
 ratio(st(i, 69, 1), obj(5),
       [ terra_nominatur_in_principio - prop(a, terra, named_at_the_beginning_of_creation),
@@ -93,9 +93,14 @@ ratio(st(i, 69, 1), ad(4),
       prop(e, a_local_movement_natural_to_the_waters, needing_no_divine_command)).
 
 solutio(st(i, 69, 1), 1, nego(ergo_debuit_exprimi_verbo_factionis)).
-solutio(st(i, 69, 1), 2, nego(terra_undique_aquis_cooperta)).
+%   Ad 2: on the others' reading the earth was covered, but the waters
+%   were heaped higher where they were gathered; what is denied is that
+%   there was no place for them.
+solutio(st(i, 69, 1), 2, nego(non_erat_locus_super_terram)).
 solutio(st(i, 69, 1), 3, distinguo(quae_non_sunt_continuata_non_habent_unum_locum, sensus(si_unus_locus_accipiatur_simpliciter), sensus(si_unus_locus_sit_unus_terminus_vel_seorsum_a_terra))).
-solutio(st(i, 69, 1), 4, nego(aquae_naturaliter_ad_mare_currentes)).
+%   Ad 4: St Thomas grants that the waters flow naturally to the sea,
+%   and denies that a natural movement needs no command of God.
+solutio(st(i, 69, 1), 4, nego(motus_naturalis_non_indiget_divino_praecepto)).
 %   Ad 5: for Augustine the earth first named is prime matter, now the
 %   element; for Basil, first by its nature, now by its chief property,
 %   dryness; for Rabbi Moses, "vocavit" marks an equivocal name: the dry
@@ -104,12 +109,12 @@ solutio(st(i, 69, 1), 5, distinguo(terra_nominatur_in_principio, sensus(pro_mate
 
 st_cite(ergo_debuit_exprimi_verbo_factionis, 'ea enim quae facta sunt prima et secunda die, verbo factionis exprimuntur ... sed tertia dies condividitur duabus primis. Ergo opus tertiae diei debuit exprimi verbo factionis', 'for what was made on the first and second days is expressly said to have been made ... but the third day is contradistinguished from the first and the second days; therefore the work of the third day should have been described as a making').
 st_cite(non_solum_verbo_congregationis, '(implicitum:) opus tertiae diei non exprimitur verbo factionis, sed verbo congregationis', '(implicitum:) the work of the third day is described not as a making but as a gathering together').
-st_cite(non_erat_locus_ubi_aquae_congregari_possent, '(implicitum:) si aquae tertia die congregatae sunt, erat aliquis locus super terram, in quo congregari possent', '(implicitum:) if the waters were gathered together on the third day, there was some place on the earth to which they could be gathered').
-st_cite(terra_undique_aquis_cooperta, 'terra prius undique erat aquis cooperta, propter hoc enim invisibilis dicebatur. Non erat ergo aliquis locus super terram, in quo aquae congregari possent', 'the earth hitherto had been completely covered by the waters, wherefore it was described as invisible; there was then no place on the earth to which the waters could be gathered together').
+st_cite(si_congregatae_erat_locus, '(implicitum:) si aquae tertia die congregatae sunt, erat aliquis locus super terram, in quo congregari possent', '(implicitum:) if the waters were gathered together on the third day, there was some place on the earth to which they could be gathered').
+st_cite(non_erat_locus_super_terram, 'terra prius undique erat aquis cooperta, propter hoc enim invisibilis dicebatur. Non erat ergo aliquis locus super terram, in quo aquae congregari possent', 'the earth hitherto had been completely covered by the waters, wherefore it was described as invisible; there was then no place on the earth to which the waters could be gathered together').
 st_cite(quae_non_sunt_continuata_non_habent_unum_locum, 'quae non sunt continuata ad invicem, non habent unum locum', 'things which are not in continuous contact cannot occupy one place').
 st_cite(non_omnes_aquae_continuae, 'sed non omnes aquae habent ad invicem continuitatem', 'but not all the waters are in continuous contact').
-st_cite(aquae_naturaliter_ad_mare_currentes, 'sed aquae naturaliter videntur fluentes, et ad mare currentes. Non ergo fuit necessarium ad hoc divinum praeceptum adhiberi', 'but the waters flow naturally, and take their course towards the sea; in their case, therefore, a Divine precept of this kind was unnecessary').
-st_cite(congregatio_ad_motum_localem_pertinet, 'congregatio ad motum localem pertinet', 'a gathering together is a mode of local movement').
+st_cite(motus_naturalis_non_indiget_divino_praecepto, '(implicitum:) motus aquis naturalis non indiget divino praecepto; unde non ergo fuit necessarium ad hoc divinum praeceptum adhiberi', '(implicitum:) a movement natural to the waters needs no Divine command; whence, a Divine precept of this kind was unnecessary').
+st_cite(aquae_naturaliter_ad_mare_currentes, 'congregatio ad motum localem pertinet. Sed aquae naturaliter videntur fluentes, et ad mare currentes', 'a gathering together is a mode of local movement; but the waters flow naturally, and take their course towards the sea').
 st_cite(terra_nominatur_in_principio, 'terra etiam in principio suae creationis nominatur, cum dicitur, in principio creavit Deus caelum et terram', 'the earth is given its name at its first creation by the words, In the beginning God created heaven and earth').
 st_cite(inconvenienter_tertia_die_nomen_impositum, 'inconvenienter ergo dicitur tertia die nomen terrae impositum', 'therefore the imposition of its name on the third day seems to be recorded without necessity').
 st_cite(sufficit_auctoritas_scripturae, 'sed in contrarium sufficit auctoritas Scripturae', 'the authority of Scripture suffices').
