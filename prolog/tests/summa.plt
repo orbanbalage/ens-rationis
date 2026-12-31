@@ -127,7 +127,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 477).
+    aggregate_all(count, encoded_article(_), 479).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -339,6 +339,13 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.98: in the state of innocence there would have been generation
+%   (a.1), by coition, without immoderate concupiscence (a.2).
+test(preservation_of_the_species, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 2-respondeo(1), 2-respondeo(2)]),
+           prove_ratio(st(i, 98, A), P, _)),
+    conclusio(st(i, 98, 2), prop(a, homo_in_statu_innocentiae, begetting_by_coition)).
+
 %   q.97: man in innocence was immortal, not by nature (a.1),
 %   impassible in the proper sense (a.2), needed food (a.3), and the
 %   tree of life warded off corruption without making him immortal
