@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(seventy_three_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 73).
+test(eighty_eight_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 88).
 
-test(three_hundred_fifty_one_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 351).
+test(four_hundred_forty_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 440).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -63,6 +63,11 @@ answered(st(i, Q, N), K) :-
     K > 1, J is K - 1,
     text(st(i, Q, N, ad(J)), la, T),
     sub_string(T, _, _, _, " et ").
+%   ... or the first two: "Et per hoc solvuntur duo prima obiecta"
+%   (I q.78 a.1 ad 1).
+answered(st(i, Q, N), 2) :-
+    text(st(i, Q, N, ad(1)), la, T),
+    sub_string(T, _, _, _, "duo prima obiecta").
 
 
 test(latin_titles_from_the_prologue, [nondet]) :-
@@ -99,8 +104,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_fifty_one_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 351).
+test(all_three_hundred_fifty_eight_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 358).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -228,6 +233,14 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.75: the soul is not a body but the act of a body; the human soul
+%   is subsistent and incorruptible, not composed of matter and form,
+%   not man, and not of one species with the angel.
+test(the_essence_of_the_soul, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 2-respondeo(1), 3-respondeo,
+                        4-respondeo(2), 5-respondeo(3), 6-respondeo(1), 7-respondeo]),
+           prove_ratio(st(i, 75, A), P, _)).
 
 %   q.74: the seven days are sufficiently enumerated, are distinguished
 %   by some order on either reading, and the words of Scripture for them

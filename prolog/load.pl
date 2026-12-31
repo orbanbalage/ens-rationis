@@ -125,6 +125,21 @@
 :- ensure_loaded(kb(summa/data/prima_pars/q072)).
 :- ensure_loaded(kb(summa/data/prima_pars/q073)).
 :- ensure_loaded(kb(summa/data/prima_pars/q074)).
+:- ensure_loaded(kb(summa/data/prima_pars/q075)).
+:- ensure_loaded(kb(summa/data/prima_pars/q076)).
+:- ensure_loaded(kb(summa/data/prima_pars/q077)).
+:- ensure_loaded(kb(summa/data/prima_pars/q078)).
+:- ensure_loaded(kb(summa/data/prima_pars/q079)).
+:- ensure_loaded(kb(summa/data/prima_pars/q080)).
+:- ensure_loaded(kb(summa/data/prima_pars/q081)).
+:- ensure_loaded(kb(summa/data/prima_pars/q082)).
+:- ensure_loaded(kb(summa/data/prima_pars/q083)).
+:- ensure_loaded(kb(summa/data/prima_pars/q084)).
+:- ensure_loaded(kb(summa/data/prima_pars/q085)).
+:- ensure_loaded(kb(summa/data/prima_pars/q086)).
+:- ensure_loaded(kb(summa/data/prima_pars/q087)).
+:- ensure_loaded(kb(summa/data/prima_pars/q088)).
+:- ensure_loaded(kb(summa/data/prima_pars/q089)).
 :- ensure_loaded(kb(summa/prima_pars/q002)).
 :- ensure_loaded(kb(summa/prima_pars/q003)).
 :- ensure_loaded(kb(summa/prima_pars/q004)).
@@ -198,6 +213,7 @@
 :- ensure_loaded(kb(summa/prima_pars/q072)).
 :- ensure_loaded(kb(summa/prima_pars/q073)).
 :- ensure_loaded(kb(summa/prima_pars/q074)).
+:- ensure_loaded(kb(summa/prima_pars/q075)).
 
 % The Summa: reasoning.
 :- use_module(kb(summa/argue)).

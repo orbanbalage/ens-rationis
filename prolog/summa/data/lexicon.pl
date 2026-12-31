@@ -4039,7 +4039,7 @@ st_adjective(incorporeal_only_as_regards_us, la('incorporeus quantum ad nos tant
 st_adjective(always_mobile, la('semper mobilis', 'semper mobilis', 'semper mobilis'), 'ever movable', 'ever movable thing').
 st_adjective(circumscribed_by_limits, la('certis limitibus circumscriptus', 'certis limitibus circumscriptus', 'certis limitibus circumscriptus'), 'limited within certain bounds', 'thing limited within certain bounds').
 st_adjective(an_intellectual_creature, la('creatura intellectualis', 'creatura intellectualis', 'creatura intellectualis'), 'an intellectual creature', 'intellectual creature').
-st_adjective(composed_of_matter_and_form, la('ex materia et forma compositus', 'ex materia et forma compositus', 'ex materia et forma compositus'), 'composed of matter and form', 'thing composed of matter and form').
+st_adjective(composed_of_matter_and_form, la('ex materia et forma compositus', 'ex materia et forma composita', 'ex materia et forma compositum'), 'composed of matter and form', 'thing composed of matter and form').
 st_adjective(a_form_without_matter, la('forma tantum, sine materia', 'forma tantum, sine materia', 'forma tantum, sine materia'), 'a form only, without matter', 'form without matter').
 st_adjective(receiving_and_being_a_subject, la('recipiens et substans', 'recipiens et substans', 'recipiens et substans'), 'such as to receive and to substand', 'thing that receives and substands').
 st_adjective(an_intellectual_substance, la('substantia intellectualis', 'substantia intellectualis', 'substantia intellectualis'), 'an intellectual substance', 'intellectual substance').
@@ -5429,6 +5429,81 @@ st_sense(sensus(si_ponantur_ut_termini_vel_principia_temporum), 'si ponantur ut 
 st_sense(sensus(si_solus_ordo_dierum_designaretur), 'si solus ordo dierum designaretur', 'if only the order of the days were denoted').
 st_sense(sensus(si_designetur_mensura_diei_naturalis), 'si designetur mensura diei naturalis', 'if the measure of a natural day is to be fixed').
 
+%   ---------------------------------------------------------------- I q.75
+
+st_name(anima_et_angelus, 'anima et Angelus', 'the soul and the angel').
+st_noun(a_mover_that_is_moved, 'movens motum', n, 'mover moved', a).
+st_noun(a_knower_of_corporeal_things, 'cognoscens res corporeas', n, 'knower of corporeal things', a).
+st_noun(a_first_principle_of_life, 'primum principium vitae', n, 'first principle of life', a).
+st_noun(an_act_of_a_body, 'actus corporis', m, 'act of a body', an).
+st_noun(this_particular_thing, 'hoc aliquid', n, '"this particular thing"', none).
+st_noun(soul_of_a_brute_animal, 'anima bruti animalis', f, 'soul of a brute animal', a).
+st_noun(a_soul_every_operation_of_which_belongs_to_the_composite, 'anima cuius omnis operatio est coniuncti', f, 'soul every operation of which belongs to the composite', a).
+st_noun(that_which_is_within_man, 'quod est intus in homine', n, 'thing within man', a).
+st_noun(a_particular_substance_of_human_nature, 'substantia particularis humanae naturae', f, 'particular substance of human nature', a).
+st_noun(a_human_person, 'persona humana', f, 'human person', a).
+st_noun(a_composite_of_soul_and_body, 'compositum ex anima et corpore', n, 'composite of soul and body', a).
+st_noun(a_part_of_the_human_species, 'pars speciei humanae', f, 'part of the human species', a).
+st_noun(a_form_of_a_body, 'forma corporis', f, 'form of a body', a).
+st_noun(a_form_participating_being, 'forma participans esse', f, 'form having existence by participation', a).
+st_adjective(not_occupying_space_by_its_bulk, la('mole non diffusus per spatium loci', 'mole non diffusa per spatium loci', 'mole non diffusum per spatium loci'), 'a thing that does not occupy space by its bulk', 'thing that does not occupy space by its bulk').
+st_adjective(touching_what_it_moves, la('tangens id quod movet', 'tangens id quod movet', 'tangens id quod movet'), 'a thing touching what it moves', 'thing touching what it moves').
+st_adjective(in_potency_to_the_likenesses_of_corporeal_things, la('in potentia ad similitudines rerum corporearum', 'in potentia ad similitudines rerum corporearum', 'in potentia ad similitudines rerum corporearum'), 'in potentiality to the likenesses of corporeal things', 'thing in potentiality to the likenesses of corporeal things').
+st_adjective(something_subsistent, la('aliquid subsistens', 'aliquid subsistens', 'aliquid subsistens'), 'something subsistent', 'subsistent thing').
+st_adjective(said_to_operate, la('dictus operari', 'dicta operari', 'dictum operari'), 'said to operate', 'thing said to operate').
+st_adjective(having_some_operation_apart_from_the_body, la('habens aliquam operationem sine corpore', 'habens aliquam operationem sine corpore', 'habens aliquam operationem sine corpore'), 'a thing having some operation apart from the body', 'thing having some operation apart from the body').
+st_adjective(having_an_operation_per_se_in_which_the_body_does_not_share, la('habens operationem per se, cui non communicat corpus', 'habens operationem per se, cui non communicat corpus', 'habens operationem per se, cui non communicat corpus'), 'a thing having an operation "per se" in which the body does not share', 'thing having an operation "per se" in which the body does not share').
+st_adjective(able_to_know_the_natures_of_all_bodies, la('potens cognoscere naturas omnium corporum', 'potens cognoscere naturas omnium corporum', 'potens cognoscere naturas omnium corporum'), 'able to know the natures of all bodies', 'thing able to know the natures of all bodies').
+st_adjective(apprehending_its_objects_apart_from_the_body, la('apprehendens sua obiecta sine corpore', 'apprehendens sua obiecta sine corpore', 'apprehendens sua obiecta sine corpore'), 'a thing perceiving its objects apart from the body', 'thing perceiving its objects apart from the body').
+st_adjective(moving_the_body, la('movens corpus', 'movens corpus', 'movens corpus'), 'a thing moving the body', 'thing moving the body').
+st_adjective(differing_in_species_from_the_other_animals, la('specie differens ab aliis animalibus', 'specie differens ab aliis animalibus', 'specie differens ab aliis animalibus'), 'different in species from the other animals', 'thing different in species from the other animals').
+st_adjective(differing_from_the_other_animals_in_form, la('secundum formam ab aliis animalibus differens', 'secundum formam ab aliis animalibus differens', 'secundum formam ab aliis animalibus differens'), 'different from the other animals in form', 'thing different from the other animals in form').
+st_adjective(acted_on_by_the_sensible_with_a_change_in_the_body, la('patiens a sensibili cum corporis immutatione', 'patiens a sensibili cum corporis immutatione', 'patiens a sensibili cum corporis immutatione'), 'acted on by the sensible with a change in the body', 'thing acted on by the sensible with a change in the body').
+st_adjective(moving_by_an_appetite_whose_operation_is_with_a_change_in_the_body, la('movens per appetitum cuius operatio est cum corporis immutatione', 'movens per appetitum cuius operatio est cum corporis immutatione', 'movens per appetitum cuius operatio est cum corporis immutatione'), 'a thing moving by an appetite whose operation is with a change in the body', 'thing moving by an appetite whose operation is with a change in the body').
+st_adjective(performing_an_operation_that_is_not_of_the_soul_alone, la('operans operationem quae non est animae tantum', 'operans operationem quae non est animae tantum', 'operans operationem quae non est animae tantum'), 'a thing performing an operation that is not of the soul alone', 'thing performing an operation that is not of the soul alone').
+st_adjective(participating_primary_matter_as_part_of_itself, la('participans materiam primam tanquam partem sui', 'participans materiam primam tanquam partem sui', 'participans materiam primam tanquam partem sui'), 'a thing participating of primary matter as part of itself', 'thing participating of primary matter as part of itself').
+st_adjective(a_subject_that_is_changed, la('subiectum quod transmutatur', 'subiectum quod transmutatur', 'subiectum quod transmutatur'), 'a subject that is changed', 'subject that is changed').
+st_adjective(having_a_cause_of_its_being, la('habens causam sui esse', 'habens causam sui esse', 'habens causam sui esse'), 'a thing having a cause of its existence', 'thing having a cause of its existence').
+st_adjective(knowing_a_thing_in_its_nature_absolutely, la('cognoscens rem in sua natura absolute', 'cognoscens rem in sua natura absolute', 'cognoscens rem in sua natura absolute'), 'a thing knowing a thing in its nature absolutely', 'thing knowing a thing in its nature absolutely').
+st_adjective(receiving_forms_absolutely, la('recipiens formas absolute', 'recipiens formas absolute', 'recipiens formas absolute'), 'a thing receiving forms absolutely', 'thing receiving forms absolutely').
+st_adjective(made_out_of_nothing, la('ex nihilo factus', 'ex nihilo facta', 'ex nihilo factum'), 'made out of nothing', 'thing made out of nothing').
+st_adjective(able_to_return_to_nothing, la('vertibilis in nihilum', 'vertibilis in nihilum', 'vertibile in nihilum'), 'able to return to nothingness', 'thing able to return to nothingness').
+st_adjective(having_its_proper_operation_only_with_the_body, la('habens propriam operationem non sine corpore', 'habens propriam operationem non sine corpore', 'habens propriam operationem non sine corpore'), 'a thing having its proper operation only with the body', 'thing having its proper operation only with the body').
+st_adjective(surviving_the_dissolution_of_the_body, la('remanens destructo corpore', 'remanens destructo corpore', 'remanens destructo corpore'), 'a thing surviving the dissolution of the body', 'thing surviving the dissolution of the body').
+st_adjective(without_contrariety, la('absque contrarietate', 'absque contrarietate', 'absque contrarietate'), 'without contrariety', 'thing without contrariety').
+st_adjective(naturally_desiring_always_to_exist, la('naturaliter desiderans esse semper', 'naturaliter desiderans esse semper', 'naturaliter desiderans esse semper'), 'a thing naturally desiring always to exist', 'thing naturally desiring always to exist').
+st_adjective(produced_by_god_and_not_by_a_power_of_the_body, la('a Deo, non ex virtute corporea, productus', 'a Deo, non ex virtute corporea, producta', 'a Deo, non ex virtute corporea, productum'), 'produced by God and not by a power of the body', 'thing produced by God and not by a power of the body').
+st_adjective(unlike_the_soul_of_a_brute_in_its_beginning, la('animae bruti quantum ad principium dissimilis', 'animae bruti quantum ad principium dissimilis', 'animae bruti quantum ad principium dissimilis'), 'unlike the soul of a brute in its beginning', 'thing unlike the soul of a brute in its beginning').
+st_adjective(ordained_to_the_same_end, la('ad eundem finem ordinatus', 'ad eundem finem ordinati', 'ad eundem finem ordinatum'), 'ordained to the same end', 'thing ordained to the same end').
+st_adjective(agreeing_in_intellectual_nature, la('conveniens in intellectuali esse', 'convenientes in intellectuali esse', 'conveniens in intellectuali esse'), 'alike in intellectual nature', 'thing alike in intellectual nature').
+st_adjective(agreeing_in_the_ultimate_specific_difference, la('conveniens in ultima differentia specifica', 'convenientes in ultima differentia specifica', 'conveniens in ultima differentia specifica'), 'alike in the ultimate specific difference', 'thing alike in the ultimate specific difference').
+st_adjective(differing_solely_by_the_union_of_the_soul_with_the_body, la('differens solum per unionem animae ad corpus', 'differentes solum per unionem animae ad corpus', 'differens solum per unionem animae ad corpus'), 'different solely by the union of the soul with the body', 'thing different solely by the union of the soul with the body').
+st_adjective(having_different_natural_operations, la('habens diversas operationes naturales', 'habentes diversas operationes naturales', 'habens diversas operationes naturales'), 'of different natural operations', 'thing of different natural operations').
+st_adjective(incorporeal_substances_distinct_in_number, la('numero distinctus inter substantias incorporeas', 'substantiae incorporeae numero distinctae', 'numero distinctum inter substantias incorporeas'), 'incorporeal substances distinct in number', 'thing distinct in number among incorporeal substances').
+st_adjective(differing_in_grade_of_intellectuality, la('gradu intellectualitatis differens', 'gradu intellectualitatis differentes', 'gradu intellectualitatis differens'), 'different in grade of intellectuality', 'thing different in grade of intellectuality').
+st_sense(sensus(mota_per_accidens), 'mota per accidens', 'moved accidentally').
+st_sense(sensus(mota_per_se), 'mota per se', 'moved essentially').
+st_sense(sensus(de_contactu_quantitatis), 'de contactu quantitatis', 'of contact of "quantity"').
+st_sense(sensus(de_contactu_virtutis), 'de contactu virtutis', 'of contact of "power"').
+st_sense(sensus(pro_subsistente_completo_in_natura_speciei), 'pro subsistente completo in natura alicuius speciei', 'for that which subsists, and is complete in a specific nature').
+st_sense(sensus(pro_quocumque_subsistente), 'pro quocumque subsistente', 'for anything subsistent').
+st_sense(sensus(magis_proprie_cum_homo_intelligat_per_animam), 'magis proprie, cum homo intelligat per animam', 'more correctly, since man understands through the soul').
+st_sense(sensus(sicut_oculus_dicitur_videre), 'sicut oculus videt', 'as the eye sees').
+st_sense(sensus(ratione_obiecti_quia_phantasma_comparatur_ad_intellectum_sicut_color_ad_visum), 'ratione obiecti, phantasma enim comparatur ad intellectum sicut color ad visum', 'on the part of the object; for the phantasm is to the intellect what color is to the sight').
+st_sense(sensus(sicut_organo_quo_actio_exerceatur), 'sicut organo quo talis actio exerceatur', 'as its origin of action').
+st_sense(sensus(secundum_quod_principale_in_homine_dicitur_homo), 'secundum quod principale in homine dicitur homo', 'in that what is principal in man is said to be man').
+st_sense(sensus(proprie_et_simpliciter), 'proprie et simpliciter', 'properly and simply').
+st_sense(sensus(de_subiectione_et_transmutatione_materiae_primae), 'de subiici et transmutari materiae primae', 'of the subjection and change of primary matter').
+st_sense(sensus(de_subiectione_et_transmutatione_intellectus_ad_species_intelligibiles), 'de subiici et transmutari intellectus, secundum quod est in potentia ad species intelligibiles', 'of the subjection and change of the intelligence, by reason of its being in potentiality with regard to the intelligible species').
+st_sense(sensus(de_causa_formali_et_transmutante_de_potentia_in_actum), 'de causa formali et transmutante de potentia in actum', 'of the formal cause, and the cause transmuting from potentiality to act').
+st_sense(sensus(de_causa_creante), 'de causa creante', 'of the creating cause').
+st_sense(sensus(per_potentiam_ad_non_esse_in_creatura), 'per potentiam ad non esse in creatura', 'by a potentiality to non-existence in the creature').
+st_sense(sensus(per_potentiam_creatoris_ad_hoc_quod_esse_non_influat), 'per potentiam in creatore ad hoc quod esse non influat', 'by the power in the Creator of ceasing to sustain existence').
+st_sense(sensus(secundum_quod_corpori_est_unita), 'secundum quod corpori est unita', 'by virtue of its union with the body').
+st_sense(sensus(separata_a_corpore), 'separata a corpore', 'after separation from the body').
+st_sense(sensus(de_fine_proximo_et_naturali), 'de fine proximo et naturali', 'of the proximate and natural end').
+st_sense(sensus(de_fine_ultimo_et_supernaturali), 'de fine ultimo et supernaturali', 'of the ultimate and supernatural end').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -5497,6 +5572,7 @@ plural_name(homines_mali).
 plural_name(aquae_supra_firmamentum).
 plural_name(aquae_supra_et_infra_firmamentum).
 plural_name(omnes_aquae).
+plural_name(anima_et_angelus).
 name_gender(terra, f).
 name_gender(aquae_supra_firmamentum, f).
 name_gender(aquae_supra_et_infra_firmamentum, f).
@@ -5531,6 +5607,8 @@ name_gender(spiritus_dei, m).
 name_gender(additio_verbi_fecit, f).
 name_gender(divisio_diei_per_vespere_et_mane, f).
 name_gender(dictio_dies_unus, f).
+name_gender(anima_et_angelus, f).
+name_gender(anima_humana, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
