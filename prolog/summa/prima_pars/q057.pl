@@ -292,7 +292,7 @@ ratio(st(i, 57, 5), obj(2),
         angeli_vident_dei_sapientiam - prop(a, angel, seeing_the_wisdom_of_god) ],
       prop(a, angel, knowing_all_the_mysteries_of_grace)).
 ratio(st(i, 57, 5), obj(3),
-      [ prophetae_per_angelos_instruuntur - if(prop(a, prophetae, knowing_the_mysteries_of_grace_by_revelation), prop(a, angel, knowing_all_the_mysteries_of_grace)),
+      [ si_prophetae_cognoverunt_ergo_angeli_omnia - if(prop(a, prophetae, knowing_the_mysteries_of_grace_by_revelation), prop(a, angel, knowing_all_the_mysteries_of_grace)),
         prophetae_mysteria_cognoverunt - prop(a, prophetae, knowing_the_mysteries_of_grace_by_revelation) ],
       prop(a, angel, knowing_all_the_mysteries_of_grace)).
 ratio(st(i, 57, 5), sed_contra,
@@ -331,13 +331,13 @@ solutio(st(i, 57, 5), 1, distinguo(innotesceret_principibus_in_caelestibus, sens
 %   Ad 2: the blessed angels contemplate the divine wisdom but do not
 %   comprehend it.
 solutio(st(i, 57, 5), 2, distinguo(rationes_mysteriorum_in_divina_sapientia, sensus(si_eam_comprehenderent), sensus(cum_eam_contemplentur_non_comprehendentes))).
-solutio(st(i, 57, 5), 3, nego(prophetae_per_angelos_instruuntur)).
+solutio(st(i, 57, 5), 3, nego(si_prophetae_cognoverunt_ergo_angeli_omnia)).
 
 st_cite(mysterium_incarnationis_excellentius, 'inter omnia mysteria excellentius est mysterium incarnationis Christi; ... ergo Angeli mysteria gratiae cognoscunt', 'the mystery of the Incarnation is the most excellent of all mysteries; ... therefore the angels know mysteries of grace').
 st_cite(innotesceret_principibus_in_caelestibus, 'sed hoc Angeli cognoverunt a principio, dicit enim Augustinus, V super Gen. ad Litt., quod sic fuit hoc mysterium absconditum a saeculis in Deo, ut tamen innotesceret principibus et potestatibus in caelestibus', 'but the angels knew of it from the beginning; for Augustine says (Gen. ad lit. v): This mystery was hidden in God through the ages, yet so that it was known to the princes and powers in heavenly places').
 st_cite(rationes_mysteriorum_in_divina_sapientia, 'rationes omnium mysteriorum gratiae in divina sapientia continentur', 'the reasons of all mysteries of grace are contained in the Divine wisdom').
 st_cite(angeli_vident_dei_sapientiam, 'sed Angeli vident ipsam Dei sapientiam, quae est eius essentia; ergo Angeli mysteria gratiae cognoscunt', 'but the angels behold God\'s wisdom, which is His essence; therefore the angels know the mysteries of grace').
-st_cite(prophetae_per_angelos_instruuntur, 'prophetae per Angelos instruuntur, ut patet per Dionysium, IV cap. Angel. Hier.; ... ergo Angeli mysteria gratiae cognoscunt', 'the prophets are enlightened by the angels, as is clear from Dionysius (Coel. Hier. iv); ... therefore the angels know the mysteries of grace').
+st_cite(si_prophetae_cognoverunt_ergo_angeli_omnia, 'prophetae per Angelos instruuntur, ut patet per Dionysium, IV cap. Angel. Hier.; ... ergo Angeli mysteria gratiae cognoscunt', 'the prophets are enlightened by the angels, as is clear from Dionysius (Coel. Hier. iv); ... therefore the angels know the mysteries of grace').
 st_cite(prophetae_mysteria_cognoverunt, 'sed prophetae mysteria gratiae cognoverunt, dicitur enim Amos III, non faciet dominus verbum, nisi revelaverit secretum ad servos suos, prophetas', 'but the prophets knew mysteries of grace; for it is said (Amos 3:7): For the Lord God doth nothing without revealing His secret to His servants the prophets').
 st_cite(nullus_discit_quod_cognoscit, 'nullus discit illud quod cognoscit; ... ergo Angeli non cognoscunt mysteria gratiae', 'no one learns what he knows already; ... therefore the angels do not know the mysteries of grace').
 st_cite(angeli_quaerunt_et_discunt, 'sed Angeli, etiam supremi, quaerunt de divinis mysteriis gratiae, et ea discunt; dicitur enim VII cap. Cael. Hier., quod sacra Scriptura inducit quasdam caelestes essentias ad ipsum Iesum quaestionem facientes, et addiscentes scientiam divinae eius operationis pro nobis', 'yet even the highest angels seek out and learn mysteries of grace; for it is stated (Coel. Hier. vii) that Sacred Scripture describes some heavenly essences as questioning Jesus, and learning from Him the knowledge of His Divine work for us').
