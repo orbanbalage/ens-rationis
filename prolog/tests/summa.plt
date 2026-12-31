@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_sixty_one_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 261).
+test(all_two_hundred_sixty_four_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 264).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,14 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.53: a blessed angel can move locally; continuously through the
+%   middle, or not, without it; and its movement is in time.
+test(angels_local_movement, [nondet]) :-
+    conclusio(st(i, 53, 1), prop(a, angelus_beatus, able_to_move_locally)),
+    prove_ratio(st(i, 53, 2), respondeo(2), _),
+    conclusio(st(i, 53, 3), prop(a, motus_angeli, in_time)),
+    prove_ratio(st(i, 53, 3), respondeo(2), _).
 
 %   q.52: an angel is in a place by applying its power, in one place
 %   only, and two angels are not in the same place.
