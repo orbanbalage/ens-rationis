@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(sixty_three_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 63).
+test(seventy_three_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 73).
 
-test(three_hundred_twenty_two_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 322).
+test(three_hundred_fifty_one_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 351).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -40,12 +40,20 @@ test(article_pieces, [forall(article(A, _, _, NObj)), nondet]) :-
     A = st(i, Q, N),
     forall(between(1, NObj, K),
            ( text(st(i, Q, N, obj(K)), la, _), text(st(i, Q, N, obj(K)), en, _) )),
-    text(st(i, Q, N, respondeo), la, _),
-    text(st(i, Q, N, respondeo), en, _),
+    (   no_respondeo(A)
+    ->  true
+    ;   text(st(i, Q, N, respondeo), la, _),
+        text(st(i, Q, N, respondeo), en, _)
+    ),
     (   text(st(i, Q, N, ad(all)), la, _)
     ->  true
     ;   forall(between(1, NObj, K), answered(st(i, Q, N), K))
     ).
+
+%   I q.74 a.3, on the words of Scripture for the six days, has neither
+%   sed contra nor respondeo: St Thomas answers the seven objections one
+%   by one.
+no_respondeo(st(i, 74, 3)).
 
 %   One reply may answer two objections: "Et similiter dicendum ad
 %   secundum et tertium" (I q.13 a.10 ad 2).
@@ -91,8 +99,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_twenty_two_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 322).
+test(all_three_hundred_twenty_six_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 326).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +228,15 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.65: corporeal creatures are from God, made for His goodness,
+%   produced immediately by Him; their forms are not poured in by angels.
+test(creation_of_corporeal_creatures, [nondet]) :-
+    prove_ratio(st(i, 65, 1), respondeo, _),
+    prove_ratio(st(i, 65, 2), respondeo, _),
+    prove_ratio(st(i, 65, 3), respondeo, _),
+    prove_ratio(st(i, 65, 4), respondeo, _),
+    prove_ratio(st(i, 65, 4), respondeo(2), _).
 
 %   q.64: the demons keep their natural knowledge, are obstinate in
 %   evil, have sorrow as an act of will, and are punished in hell and in

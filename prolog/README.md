@@ -210,9 +210,9 @@ an angel), so that "Deus non est compositum" is a singular proposition.
 
 ## The Summa Theologiae
 
-The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-64 proved.
+The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-64 proved; and the work of the six days (qq.65-74), whose texts are in, q.65 proved.
 
-- **Texts, I qq.2-64** (322 articles): every piece of every article (prologue,
+- **Texts, I qq.2-74** (351 articles): every piece of every article (prologue,
   objections, sed contra, respondeo, replies) in Latin and English, as
   `text/3` facts with sources.  Latin: the Leonine text (1888) as
   transcribed by Corpus Thomisticum.  English: the Fathers of the English
@@ -223,11 +223,11 @@ The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, ho
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-64** (322 articles: all of *De Deo uno* and of the Trinity, and creation so far: the existence of God, His
+- **Arguments, I qq.2-65** (326 articles: all of *De Deo uno* and of the Trinity, and creation so far: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
   q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
-  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, His justice and mercy, q.21, providence, q.22, predestination, q.23, the book of life, q.24, the power of God, q.25, His beatitude, q.26, the processions in God, q.27, the divine relations, q.28, the divine persons, q.29, their plurality, q.30, what pertains to unity or plurality, q.31, the knowledge of the persons, q.32, the person of the Father, q.33, the Word, q.34, the Image, q.35, the Holy Ghost, q.36, and the name "Love", q.37, the name "Gift", q.38, the persons compared with the essence, q.39, with the relations, q.40, and with the notional acts, q.41, their equality and likeness, q.42, and their missions, q.43, the first cause of all beings, q.44, creation, q.45, the beginning of the duration of creatures, q.46, the distinction of things, q.47, evil, q.48, its cause, q.49, the substance of the angels, q.50, the angels compared with bodies, q.51, with place, q.52, their local movement, q.53, their knowledge, q.54, its medium, q.55, immaterial things, q.56, material things, q.57, the mode of their knowledge, q.58, their will, q.59, their love, q.60, their production, q.61, their grace and glory, q.62, their sin, q.63, and the punishment of the demons, q.64): every
+  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, His justice and mercy, q.21, providence, q.22, predestination, q.23, the book of life, q.24, the power of God, q.25, His beatitude, q.26, the processions in God, q.27, the divine relations, q.28, the divine persons, q.29, their plurality, q.30, what pertains to unity or plurality, q.31, the knowledge of the persons, q.32, the person of the Father, q.33, the Word, q.34, the Image, q.35, the Holy Ghost, q.36, and the name "Love", q.37, the name "Gift", q.38, the persons compared with the essence, q.39, with the relations, q.40, and with the notional acts, q.41, their equality and likeness, q.42, and their missions, q.43, the first cause of all beings, q.44, creation, q.45, the beginning of the duration of creatures, q.46, the distinction of things, q.47, evil, q.48, its cause, q.49, the substance of the angels, q.50, the angels compared with bodies, q.51, with place, q.52, their local movement, q.53, their knowledge, q.54, its medium, q.55, immaterial things, q.56, material things, q.57, the mode of their knowledge, q.58, their will, q.59, their love, q.60, their production, q.61, their grace and glory, q.62, their sin, q.63, and the punishment of the demons, q.64; and of the six days, the creation of corporeal creatures, q.65): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -479,6 +479,13 @@ immutable and one.
   the Leonine labels as "ad tertium" the reply that the good of the species
   outweighs the good of the individual; it is kept as the reply to
   objection 3, on souls.
+- q.65 begins the work of the six days. The texts of I qq.65-74 come from
+  Corpus Thomisticum `sth1065.html`. I qq.71-72 have one article each and
+  no prologue of their own: the Leonine prints the prologue's sentence at
+  the head of the first objection, and the article takes the question's
+  title. I q.74 a.1's two "s. c.", answered by "ad 4-5", are objections
+  4-5, and I q.74 a.3 has neither sed contra nor respondeo: St Thomas
+  answers its seven objections one by one.
 - q.28 a.4's "s. c." argues for *fewer* than four relations and has its
   own reply, so it is objection 5; the article's two conclusions are
   "not more than four" and "not fewer than four".
@@ -512,5 +519,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: everything after I q.64 (later questions need more Corpus Thomisticum
-files, after `sth1050.html`).
+From the Summa: the arguments of I qq.66-74 (their texts are in), and
+everything after I q.74 (later questions need more Corpus Thomisticum
+files, after `sth1065.html`).

@@ -4926,6 +4926,63 @@ st_sense(sensus(quantum_ad_substantiam_separatam_cui_est_connaturale), 'quantum 
 st_sense(sensus(quasi_afficiens_alterando_naturam), 'quasi afficiens alterando naturam', 'as affecting the nature by changing it').
 st_sense(sensus(quasi_afficiens_voluntatem_contristando), 'quasi afficiens voluntatem contristando', 'as affecting the will by saddening it').
 
+%   ---------------------------------------------------------------- I q.65
+
+st_noun(corporeal_creature, 'creatura corporalis', f, 'corporeal creature', a).
+st_noun(corporeal_form, 'forma corporalis', f, 'corporeal form', a).
+st_noun(first_corporeal_form, 'forma corporalis quam corpora in prima productione habuerunt', f, 'corporeal form that bodies had in their first production', a).
+st_noun(generated_corporeal_form, 'forma corporalis rei generatae', f, 'corporeal form of a generated thing', a).
+st_noun(a_finite_effect, 'effectus finitus', m, 'finite effect', a).
+st_noun(a_form_by_participation, 'forma per participationem', f, 'form had by participation', a).
+st_noun(a_form_of_matter_serving_the_angels_at_their_nod, 'forma materiae Angelis ad nutum servientis', f, 'form of a matter that serves the angels at their nod', a).
+st_noun(a_part_of_the_universe, 'pars universi', f, 'part of the universe', a).
+st_adjective(reduced_to_what_is_such_by_its_essence, la('reductus ad id quod est per essentiam', 'reducta ad id quod est per essentiam', 'reductum ad id quod est per essentiam'), 'reduced to what is such by its essence', 'thing reduced to what is such by its essence').
+st_adjective(arranged_by_chance, la('a casu dispositus', 'a casu dispositus', 'a casu dispositus'), 'arranged by chance', 'thing arranged by chance').
+st_adjective(caused_by_a_composite_agent_moved_by_a_spiritual_substance, la('ab agente composito quod a substantia spirituali movetur causatus', 'ab agente composito quod a substantia spirituali movetur causatus', 'ab agente composito quod a substantia spirituali movetur causatus'), 'caused by a composite agent moved by a spiritual substance', 'thing caused by a composite agent moved by a spiritual substance').
+st_adjective(caused_by_the_heavenly_bodies, la('a corporibus caelestibus causatus', 'a corporibus caelestibus causatus', 'a corporibus caelestibus causatus'), 'caused by the heavenly bodies', 'thing caused by the heavenly bodies').
+st_adjective(coming_from_the_forms_that_are_without_matter, la('a formis quae sunt sine materia veniens', 'a formis quae sunt sine materia veniens', 'a formis quae sunt sine materia veniens'), 'such as to come from the forms that are without matter', 'thing coming from the forms that are without matter').
+st_adjective(continuing_for_ever, la('in aeternum perseverans', 'in aeternum perseverans', 'in aeternum perseverans'), 'such as to continue for ever', 'thing continuing for ever').
+st_adjective(created_that_it_might_be, la('creatus ut esset', 'creatus ut esset', 'creatus ut esset'), 'created that it might be', 'thing created that it might be').
+st_adjective(derived_from_spiritual_substances_as_moving_to_forms, la('a substantiis spiritualibus tanquam moventibus ad formas derivatus', 'a substantiis spiritualibus tanquam moventibus ad formas derivatus', 'a substantiis spiritualibus tanquam moventibus ad formas derivatus'), 'derived from spiritual substances as moving to forms', 'thing derived from spiritual substances as moving to forms').
+st_adjective(first_produced_by_creation, la('primo per creationem productus', 'primo per creationem productus', 'primo per creationem productus'), 'first produced by creation', 'thing first produced by creation').
+st_adjective(further_removed_from_god_than_spiritual_creatures, la('magis a Deo distans quam creaturae spirituales', 'magis a Deo distans quam creaturae spirituales', 'magis a Deo distans quam creaturae spirituales'), 'further removed from God than spiritual creatures', 'thing further removed from God than spiritual creatures').
+st_adjective(given_without_any_change_from_potency_to_act, la('absque transmutatione de potentia in actum datus', 'absque transmutatione de potentia in actum datus', 'absque transmutatione de potentia in actum datus'), 'given without any change from potency to act', 'thing given without any change from potency to act').
+st_adjective(good_by_its_nature, la('secundum suam naturam bonus', 'secundum suam naturam bonus', 'secundum suam naturam bonus'), 'good by its nature', 'thing good by its nature').
+st_adjective(having_being_common_to_all_things_however_diverse, la('esse habens quod communiter invenitur in omnibus rebus quantumcumque diversis', 'esse habens quod communiter invenitur in omnibus rebus quantumcumque diversis', 'esse habens quod communiter invenitur in omnibus rebus quantumcumque diversis'), 'such as to have the being common to all things however diverse', 'thing having the being common to all things however diverse').
+st_adjective(having_being_only_as_the_composite_has_being_by_it, la('esse non habens nisi quia compositum per eum esse habet', 'esse non habens nisi quia compositum per eum esse habet', 'esse non habens nisi quia compositum per eum esse habet'), 'such as to have being only as the composite has being by it', 'thing having being only as the composite has being by it').
+st_adjective(having_its_being_from_the_one_principle_of_being, la('esse habens ab uno essendi principio', 'esse habens ab uno essendi principio', 'esse habens ab uno essendi principio'), 'such as to have its being from the one principle of being', 'thing having its being from the one principle of being').
+st_adjective(made_because_it_is_good_that_it_be, la('ideo factus quia bonum est ipsum esse', 'ideo factus quia bonum est ipsum esse', 'ideo factus quia bonum est ipsum esse'), 'made because it is good that it be', 'thing made because it is good that it be').
+st_adjective(made_for_the_goodness_of_god, la('propter Dei bonitatem factus', 'propter Dei bonitatem factus', 'propter Dei bonitatem factus'), 'made for the goodness of God', 'thing made for the goodness of God').
+st_adjective(made_for_the_spiritual_creature, la('propter creaturam spiritualem factus', 'propter creaturam spiritualem factus', 'propter creaturam spiritualem factus'), 'made for the spiritual creature', 'thing made for the spiritual creature').
+st_adjective(made_on_account_of_movements_of_free_choice, la('propter motus liberi arbitrii factus', 'propter motus liberi arbitrii factus', 'propter motus liberi arbitrii factus'), 'made on account of movements of free choice', 'thing made on account of movements of free choice').
+st_adjective(made_to_punish_the_sin_of_spiritual_creatures, la('ad poenam creaturae spiritualis peccantis factus', 'ad poenam creaturae spiritualis peccantis factus', 'ad poenam creaturae spiritualis peccantis factus'), 'made to punish the sin of spiritual creatures', 'thing made to punish the sin of spiritual creatures').
+st_adjective(ordered_by_divine_wisdom_as_lower_to_higher, la('per divinam sapientiam ut inferius ad superius ordinatus', 'per divinam sapientiam ut inferius ad superius ordinatus', 'per divinam sapientiam ut inferius ad superius ordinatus'), 'ordered by divine wisdom as lower to higher', 'thing ordered by divine wisdom as lower to higher').
+st_adjective(ordered_to_god_as_end_by_representing_his_goodness, la('in Deum sicut in finem ordinatus inquantum divinam bonitatem repraesentat', 'in Deum sicut in finem ordinatus inquantum divinam bonitatem repraesentat', 'in Deum sicut in finem ordinatus inquantum divinam bonitatem repraesentat'), 'ordered to God as end by representing His goodness', 'thing ordered to God as end by representing His goodness').
+st_adjective(poured_into_matter_by_the_angels, la('ab Angelis materiae influxus', 'ab Angelis materiae influxus', 'ab Angelis materiae influxus'), 'poured into matter by the angels', 'thing poured into matter by the angels').
+st_adjective(produced_by_god_through_the_medium_of_the_angels, la('a Deo mediantibus Angelis productus', 'a Deo mediantibus Angelis productus', 'a Deo mediantibus Angelis productus'), 'produced by God through the medium of the angels', 'thing produced by God through the medium of the angels').
+st_adjective(produced_immediately_by_god, la('immediate a Deo productus', 'immediate a Deo productus', 'immediate a Deo productus'), 'produced immediately by God', 'thing produced immediately by God').
+st_adjective(produced_with_nothing_presupposed, la('nullo praesupposito productus', 'nullo praesupposito productus', 'nullo praesupposito productus'), 'produced with nothing presupposed', 'thing produced with nothing presupposed').
+st_adjective(producible_by_the_finite_power_of_a_spiritual_creature, la('per finitam virtutem spiritualis creaturae producibilis', 'per finitam virtutem spiritualis creaturae producibilis', 'per finitam virtutem spiritualis creaturae producibilis'), 'producible by the finite power of a spiritual creature', 'thing producible by the finite power of a spiritual creature').
+st_adjective(representing_the_divine_being_and_its_goodness, la('divinum esse et bonitatem eius repraesentans', 'divinum esse et bonitatem eius repraesentans', 'divinum esse et bonitatem eius repraesentans'), 'such as to represent the divine being and its goodness', 'thing representing the divine being and its goodness').
+st_adjective(signified_by_the_heaven_and_earth_god_created_in_the_beginning, la('per caelum et terram quae in principio creavit Deus intellectus', 'per caelum et terram quae in principio creavit Deus intellectus', 'per caelum et terram quae in principio creavit Deus intellectus'), 'signified by the heaven and earth God created in the beginning', 'thing signified by the heaven and earth God created in the beginning').
+st_adjective(the_cause_of_diverse_things_by_his_wisdom, la('diversorum productorum causa per suam sapientiam', 'diversorum productorum causa per suam sapientiam', 'diversorum productorum causa per suam sapientiam'), 'the cause of diverse things by His wisdom', 'cause of diverse things by His wisdom').
+st_adjective(unequal_to_spiritual_creatures, la('spiritualibus inaequalis', 'spiritualibus inaequalis', 'spiritualibus inaequalis'), 'unequal to spiritual creatures', 'thing unequal to spiritual creatures').
+st_adjective(withdrawing_from_god, la('a Deo retrahens', 'a Deo retrahens', 'a Deo retrahens'), 'such as to withdraw from God', 'thing withdrawing from God').
+st_sense(sensus(a_rationibus_in_mente_divina_vel_ab_angelis_per_motum), 'a rationibus rerum in mente divina, vel ab Angelis per motum', 'from the types of things in the divine mind, or from the angels by movement').
+st_sense(sensus(ab_angelis_per_influxum), 'ab Angelis per influxum', 'from the angels by influx').
+st_sense(sensus(ex_culpa_eorum_qui_insipienter_eis_utuntur), 'ex culpa eorum qui insipienter eis utuntur', 'by the fault of those who use them foolishly').
+st_sense(sensus(hoc_modo_ut_nihil_praesupponatur), 'hoc modo ut nihil praesupponatur', 'in such a way that nothing is presupposed').
+st_sense(sensus(in_prima_rerum_institutione), 'in prima rerum institutione', 'in the first institution of things').
+st_sense(sensus(in_retribuendo), 'in retribuendo', 'in retribution').
+st_sense(sensus(influendo), 'influendo', 'by pouring in').
+st_sense(sensus(movendo), 'movendo', 'by moving').
+st_sense(sensus(quantum_est_de_se), 'quantum est de se', 'of themselves').
+st_sense(sensus(secundum_formam_vel_ut_sunt_hominis_praemia), 'secundum formam substantialem, vel secundum quod sunt hominis praemia', 'as to their substantial form, or as they are man\'s rewards').
+st_sense(sensus(secundum_materiam), 'secundum materiam', 'as to matter').
+st_sense(sensus(si_aliquid_praesupponatur), 'si aliquid praesupponatur', 'if something is presupposed').
+st_sense(sensus(ut_diversi_gradus_in_creaturis_constituantur), 'ita quod ex divina sapientia diversi gradus in creaturis constituuntur', 'such that by the divine wisdom diverse grades are constituted in creatures').
+st_sense(sensus(ut_una_creatura_creetur_ab_alia), 'ut una creatura creetur ab alia', 'such that one creature is created by another').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
