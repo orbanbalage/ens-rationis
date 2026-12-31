@@ -23,10 +23,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CT = ROOT / "sources/aquinas/corpusthomisticum"
 ISI = ROOT / "sources/aquinas/summa/FP"
-CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html"]
+CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html",
+            "sth1044.html"]
 
 AD_ALL = [(39, 8)]
-SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2}
+# Misprinted labels on isidore.co: (wrong, right).
+EN_FIXES = {46: [("Objection 1:</i></b>: Further, eternal action", "Objection 10:</i></b> Further, eternal action"),
+           ("Reply to Objection 1:</i></b>: Given the action", "Reply to Objection 10:</i></b> Given the action")]}
+SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2, (48, 5): 1}
 
 ORDINALS = ["primo", "secundo", "tertio", "quarto", "quinto", "sexto",
             "septimo", "octavo", "nono", "decimo", "undecimo",
@@ -125,6 +129,10 @@ def english_question(q, la):
     the Second Objection"); otherwise it continues the piece before.
     """
     s = (ISI / ("FP%03d.html" % q)).read_text(encoding="utf-8")
+    for bad, good in EN_FIXES.get(q, []):
+        if bad not in s:
+            raise SystemExit("q%d: English fix no longer applies: %s" % (q, bad))
+        s = s.replace(bad, good)
     parts = re.split(r'<a name="FPQ%dA(\d+)THEP1"' % q, s)
     head, arts = parts[0], parts[1:]
     out = {}
@@ -162,6 +170,10 @@ def english_question(q, la):
                 # The English label stood one row before its Latin
                 # (I q.19 a.8: an empty Latin cell beside "I answer that").
                 piece = None
+            if piece is None and current is None and text.startswith("[*"):
+                # A translator's note before the first objection (I q.48
+                # a.5: "[*Pain here means penalty ...]") is not St Thomas's.
+                continue
             if piece is None:
                 if current is None:
                     raise SystemExit("unlabelled first row in q%d a%d" % (q, a))
@@ -256,6 +268,12 @@ LATIN_QTITLES = {
     41: "De personis in comparatione ad actus notionales",
     42: "De aequalitate et similitudine divinarum personarum ad invicem",
     43: "De missione divinarum personarum",
+    44: "De processione creaturarum a Deo, et de omnium entium prima causa",
+    45: "De modo emanationis rerum a primo principio",
+    46: "De principio durationis rerum creatarum",
+    47: "De distinctione rerum in communi",
+    48: "De distinctione rerum in speciali",
+    49: "De causa mali",
 }
 
 

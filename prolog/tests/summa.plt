@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(forty_two_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 42).
+test(forty_eight_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 48).
 
-test(two_hundred_twenty_three_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 223).
+test(two_hundred_fifty_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 250).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_twenty_three_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 223).
+test(all_two_hundred_twenty_seven_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 227).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,14 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.44: all things other than God are caused by Him, prime matter
+%   too; God is the first exemplar and the final cause of all things.
+test(first_cause_of_beings, [nondet]) :-
+    conclusio(st(i, 44, 1), prop(a, other_than_god, caused_by_god)),
+    conclusio(st(i, 44, 2), prop(a, materia_prima, created_by_god)),
+    prove_ratio(st(i, 44, 3), respondeo, _),
+    conclusio(st(i, 44, 4), prop(a, god, the_final_cause_of_all_things)).
 
 %   q.43: mission is temporal only, invisibly by sanctifying grace alone;
 %   the Father is not sent; the Holy Ghost is sent visibly; the Son is
