@@ -228,6 +228,7 @@ test(equality_of_persons, [nondet]) :-
     conclusio(st(i, 42, 1), prop(a, tres_personae, equal_to_one_another)),
     conclusio(st(i, 42, 3), prop(a, ordo_naturae, found_in_the_divine_persons)),
     solutio(st(i, 42, 2), 2, distinguo(nullum_aeternum_principium, _, sensus(de_principio_originis))),
+    conclusio(st(i, 42, 5), prop(a, persona_patris, in_the_son)),
     prove_ratio(st(i, 42, 6), respondeo, _).
 
 %   q.41: the Son is begotten by nature, not by will as principle, of

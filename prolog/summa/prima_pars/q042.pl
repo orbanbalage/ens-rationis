@@ -284,6 +284,7 @@ st_cite(eadem_dignitas, 'sicut igitur eadem essentia quae in patre est paternita
 %   a.5  Utrum filius sit in patre, et e converso.
 
 conclusio(st(i, 42, 5), prop(a, filius, in_the_father)).
+conclusio(st(i, 42, 5), prop(a, persona_patris, in_the_son)).
 
 ratio(st(i, 42, 5), obj(1),
       [ octo_modi_essendi_in - prop(a, in_the_father, in_another_by_one_of_the_eight_modes_of_the_philosopher),
@@ -307,6 +308,13 @@ ratio(st(i, 42, 5), respondeo,
       [ filius_est_sua_essentia - prop(a, filius, his_own_essence_which_is_in_the_father),
         in_quo_est_eius_essentia - prop(a, his_own_essence_which_is_in_the_father, in_the_father) ],
       prop(a, filius, in_the_father)).
+%   And conversely: the Father is His essence and communicates it to
+%   the Son; since the Father's essence is in the Son, the Father is in
+%   the Son.
+ratio(st(i, 42, 5), respondeo(2),
+      [ pater_est_sua_essentia - prop(a, persona_patris, his_own_essence_communicated_to_the_son),
+        essentia_patris_in_filio - prop(a, his_own_essence_communicated_to_the_son, in_the_son) ],
+      prop(a, persona_patris, in_the_son)).
 
 %   Ad 1: what is in creatures does not sufficiently represent what is
 %   in God; the nearest mode is being in the originating principle,
@@ -327,7 +335,9 @@ st_cite(nihil_quod_exivit_est_in_eo, 'nihil quod exivit ab aliquo, est in eo', '
 st_cite(opponuntur_relative, 'sed filius et pater opponuntur relative', 'but the Son and the Father are relatively opposed').
 st_cite(unum_oppositorum_non_in_altero, 'unum oppositorum non est in altero', 'one of two opposites cannot be in the other').
 st_cite(ego_in_patre, 'dicitur Ioan. XIV, ego in patre, et pater in me est', 'it is said (Jn. 14:10): I am in the Father, and the Father is in Me').
-st_cite(filius_est_sua_essentia, 'secundum essentiam enim pater est in filio, quia pater est sua essentia, et communicat suam essentiam filio, non per aliquam suam transmutationem; ... et similiter, cum filius sit sua essentia', 'for the Father is in the Son by His essence, forasmuch as the Father is His own essence and communicates His essence to the Son not by any change on His part; ... so likewise, since the Son is His own essence').
+st_cite(filius_est_sua_essentia, 'et similiter, cum filius sit sua essentia', 'so likewise, since the Son is His own essence').
+st_cite(pater_est_sua_essentia, 'secundum essentiam enim pater est in filio, quia pater est sua essentia, et communicat suam essentiam filio, non per aliquam suam transmutationem', 'for the Father is in the Son by His essence, forasmuch as the Father is His own essence and communicates His essence to the Son not by any change on His part').
+st_cite(essentia_patris_in_filio, 'unde sequitur quod, cum essentia patris sit in filio, quod in filio sit pater', 'hence it follows that as the Father\'s essence is in the Son, the Father is in the Son').
 st_cite(in_quo_est_eius_essentia, 'sequitur quod sit in patre, in quo est eius essentia', 'it follows that He is in the Father in whom is His essence').
 
 %   ================================================================
