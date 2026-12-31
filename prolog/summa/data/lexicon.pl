@@ -3839,6 +3839,8 @@ st_sense(sensus(si_principium_temporis_esset_mensura_creationis), 'si principium
 st_sense(sensus(quia_simul_cum_tempore_caelum_et_terra_creata_sunt), 'quia simul cum tempore caelum et terra creata sunt', 'because heaven and earth were created together with time').
 st_sense(sensus(quasi_in_ipso_primo_nunc_sit_tempus), 'quasi in ipso primo nunc sit tempus', 'as if time were in the first now itself').
 st_sense(sensus(quia_ab_eo_incipit_tempus), 'quia ab eo incipit tempus', 'because time begins from it').
+st_sense(sensus(in_causis_efficientibus_per_accidens), 'quod in causis efficientibus per accidens proceditur in infinitum, ut homo generatur ab homine', 'that there is an infinite series of efficient causes accidentally, as man is begotten of man').
+st_sense(sensus(in_causis_efficientibus_per_se), 'quod in causis efficientibus per se proceditur in infinitum, quod improbatur', 'that there is an infinite series of efficient causes per se, which is disproved').
 
 %   ---------------------------------------------------------------- derived
 

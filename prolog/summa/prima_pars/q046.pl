@@ -255,7 +255,9 @@ solutio(st(i, 46, 2), 3, nego(intellectus_a_principio_operatur)).
 solutio(st(i, 46, 2), 4, nego(non_esset_si_mundus_semper)).
 solutio(st(i, 46, 2), 5, nego(aequipararetur_deo)).
 solutio(st(i, 46, 2), 6, nego(infiniti_dies_praecesserunt)).
-solutio(st(i, 46, 2), 7, nego(generatio_in_infinitum)).
+%   Ad 7: an infinite series is impossible in efficient causes per se,
+%   not per accidens; man begets as man, not as the son of another.
+solutio(st(i, 46, 2), 7, distinguo(generatio_in_infinitum, sensus(in_causis_efficientibus_per_accidens), sensus(in_causis_efficientibus_per_se))).
 solutio(st(i, 46, 2), 8, nego(infinitae_animae_actu)).
 
 st_cite(omne_factum_principium, 'omne enim factum habet principium suae durationis; ... ergo demonstrative probari potest quod mundus incoeperit', 'everything that is made has a beginning of its duration; ... therefore it can be demonstratively proved that the world began').
