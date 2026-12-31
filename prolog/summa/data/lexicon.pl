@@ -5259,6 +5259,30 @@ st_sense(sensus(ut_causarum_cooperantium_sicut_agricola), 'ut causarum cooperant
 st_sense(sensus(ut_lux_determinatae_virtutis_ad_determinatos_effectus), 'ut lux determinatae virtutis ad determinatos effectus', 'as light with a definite power to produce determinate effects').
 st_sense(sensus(ut_lux_secundum_communem_lucis_naturam), 'ut lux secundum communem lucis naturam', 'as light in general').
 
+%   ---------------------------------------------------------------- I q.71
+
+st_name(productio_piscium_et_avium, 'productio piscium et avium', 'the production of fishes and birds').
+st_name(productio_avium, 'productio avium', 'the production of birds').
+st_name(productio_piscium, 'productio piscium', 'the production of fishes').
+st_noun(a_production_for_which_the_power_of_water_suffices, 'productio ad quam sufficit virtus aquae', f, 'production for which the power of water suffices', a).
+st_noun(a_production_from_elemental_matter_by_the_word_of_god, 'productio ex materia elementari per verbum Dei', f, 'production from elemental matter by the Word of God', a).
+st_noun(a_production_of_bodies_in_which_earth_predominates, 'productio corporum in quibus magis terra dominatur quam aqua', f, 'production of bodies in which earth predominates over water', a).
+st_noun(a_production_of_things_moving_in_the_air, 'productio eorum quae motum habent in aere', f, 'production of things that move in the air', a).
+st_noun(a_production_of_things_moving_in_the_lower_air, 'productio eorum quae motum habent in inferiori parte aeris', f, 'production of things that move in the lower part of the air', a).
+st_noun(a_production_including_animals_that_walk_on_land, 'productio comprehendens animalia quae pedibus gradiuntur in terra', f, 'production including animals that walk on land', a).
+st_noun(a_production_of_animals_less_perfect_than_land_animals, 'productio animalium imperfectiorum quam animalia terrestria', f, 'production of animals less perfect than land animals', a).
+st_noun(the_adornment_of_the_intermediate_body, 'ornatus medii corporis', m, 'adornment of the intermediate body', the).
+st_adjective(fittingly_said_to_be_brought_forth_by_the_waters, la('convenienter ab aquis productus esse dictus', 'convenienter ab aquis producta esse dicta', 'convenienter ab aquis productum esse dictum'), 'fittingly said to be brought forth by the waters', 'thing fittingly said to be brought forth by the waters').
+st_adjective(fittingly_placed_on_the_fifth_day, la('convenienter quinta die positus', 'convenienter quinta die posita', 'convenienter quinta die positum'), 'fittingly placed on the fifth day', 'thing fittingly placed on the fifth day').
+st_adjective(sufficiently_described_in_scripture, la('sufficienter in Scriptura designatus', 'sufficienter in Scriptura designata', 'sufficienter in Scriptura designatum'), 'sufficiently described in Scripture', 'thing sufficiently described in Scripture').
+st_adjective(described_also_by_the_words_god_created_great_whales, la('etiam per verba, creavit Deus cete grandia, designatus', 'etiam per verba, creavit Deus cete grandia, designata', 'etiam per verba, creavit Deus cete grandia, designatum'), 'described also by the words "God created great whales"', 'thing described also by the words "God created great whales"').
+st_adjective(described_with_mention_of_the_waters_and_the_firmament, la('cum mentione aquarum et firmamenti caeli descriptus', 'cum mentione aquarum et firmamenti caeli descripta', 'cum mentione aquarum et firmamenti caeli descriptum'), 'described with mention of the waters and the firmament of heaven', 'thing described with mention of the waters and the firmament of heaven').
+st_adjective(owed_a_place_after_the_production_of_land_animals, la('post productionem animalium terrestrium ponendus', 'post productionem animalium terrestrium ponenda', 'post productionem animalium terrestrium ponendum'), 'owed a place after the production of land animals', 'thing owed a place after the production of land animals').
+st_sense(sensus(si_corpora_considerentur_secundum_se), 'si corpora avium et piscium considerentur secundum se', 'if their bodies are considered in themselves').
+st_sense(sensus(si_considerentur_secundum_quod_sunt_nata_moveri_talibus_motibus), 'si considerentur secundum quod sunt nata moveri talibus motibus', 'if considered as by nature constituted to move with certain specific motions').
+st_sense(sensus(secundum_propriam_dignitatem), 'secundum propriam dignitatem', 'as to the superiority of the animals themselves').
+st_sense(sensus(secundum_ordinem_corporum_quae_eis_ornantur), 'secundum ordinem corporum quae eis ornantur', 'as to the order of the bodies which they are set to adorn').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -5339,6 +5363,9 @@ name_gender(luna, f).
 name_gender(productio_luminarium, f).
 name_gender(causa_productionis_luminarium, f).
 name_gender(distinctio_temporum, f).
+name_gender(productio_piscium_et_avium, f).
+name_gender(productio_avium, f).
+name_gender(productio_piscium, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
