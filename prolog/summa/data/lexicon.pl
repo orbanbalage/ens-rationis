@@ -5359,6 +5359,76 @@ st_sense(sensus(quantum_ad_multiplicationem_et_conservationem_rerum), 'quantum a
 st_sense(sensus(de_bono_quod_pertinet_ad_primam_naturae_institutionem), 'de bono quod pertinet ad primam naturae institutionem', 'of the good that belongs to the first institution of nature').
 st_sense(sensus(de_benedictione_quae_pertinet_ad_naturae_propagationem), 'de benedictione quae pertinet ad naturae propagationem', 'of the blessing that belongs to the propagation of nature').
 
+%   ---------------------------------------------------------------- I q.74
+
+st_name(enumeratio_septem_dierum, 'enumeratio septem dierum', 'the enumeration of the seven days').
+st_name(opus_creationis, 'opus creationis', 'the work of creation').
+st_name(distinctio_ignis_et_aeris, 'distinctio ignis et aeris', 'the distinction of fire and air').
+st_name(productio_avium_et_hominis, 'productio avium et hominis', 'the production of birds and of man').
+st_name(productio_lucis_et_luminarium, 'productio lucis et luminarium', 'the production of light and of the luminaries').
+st_name(opus_sex_dierum, 'opus sex dierum', 'the work of the six days').
+st_name(descriptio_creationis, 'descriptio creationis caeli et terrae', 'the account of the creation of heaven and earth').
+st_name(descriptio_creationis_et_secundae_diei, 'descriptio operis creationis et operis secundae diei', 'the account of the work of creation and of the work of the second day').
+st_name(spiritus_dei, 'spiritus Dei', 'the Spirit of God').
+st_name(additio_verbi_fecit, 'additio verbi, fecit Deus, post verbum, factum est', 'the addition of "God made" after "it was done"').
+st_name(divisio_diei_per_vespere_et_mane, 'divisio diei per vespere et mane', 'the division of the day by evening and morning').
+st_name(dictio_dies_unus, 'dictio, dies unus', 'the words "one day"').
+st_noun(a_work_as_distinct_from_the_others_as_they_are_from_each_other, 'opus non minus distinctum ab aliis quam illa ab invicem', n, 'work no less distinct from the others than these are from one another', a).
+st_noun(the_distinction_of_elements_nobler_than_earth_and_water, 'distinctio elementorum nobiliorum quam terra et aqua', f, 'distinction of elements nobler than earth and water', the).
+st_noun(a_production_of_animals_differing_from_the_others_as_much_as_they_differ_from_each_other, 'productio animalium quae non minus distant ab aliis quam alia ab invicem', f, 'production of animals differing from the others as much as these differ from each other', a).
+st_noun(the_production_of_an_accident_and_of_its_subject, 'productio accidentis et sui subiecti', f, 'production of an accident and of its subject', the).
+st_noun(a_day_on_which_nothing_was_first_instituted, 'dies in quo nihil primitus est institutum', m, 'day on which nothing was first instituted', a).
+st_noun(an_enumeration_by_which_each_part_of_the_world_is_first_distinguished_and_then_adorned, 'enumeratio per quam singulae partes mundi primo distinguuntur et postmodum ornantur', f, 'enumeration by which each part of the world is first distinguished and then adorned', an).
+st_noun(an_enumeration_answering_to_the_perfection_of_the_number_six, 'enumeratio respondens perfectioni senarii numeri', f, 'enumeration corresponding to the perfection of the number six', an).
+st_noun(a_work_done_in_an_instant_and_not_in_a_day, 'opus in instanti factum et non in die', n, 'work done in an instant and not in a day', a).
+st_noun(a_production_adorning_a_part_adorned_by_others_on_the_same_day, 'productio ornans partem mundi quam alia eodem die ornant', f, 'production adorning a part of the world adorned by others on the same day', a).
+st_noun(a_day_to_which_gods_rest_in_himself_is_attributed, 'dies cui deputatur quod Deus in seipso requiescit', m, 'day to which God\'s rest in Himself is attributed', a).
+st_noun(a_work_done_in_the_one_day_in_which_god_made_heaven_earth_and_every_plant, 'opus factum in uno die quo fecit Deus caelum et terram et omne virgultum agri', n, 'work done in the one day in which God made heaven and earth and every plant of the field', a).
+st_noun(a_work_in_which_god_created_all_things_together, 'opus in quo Deus creavit omnia simul', n, 'work in which God created all things together', a).
+st_noun(a_work_each_part_of_which_was_perfected_in_an_instant, 'opus cuius singulae partes in instanti perfectae sunt', n, 'work each part of which was perfected in an instant', a).
+st_noun(a_work_whose_days_scripture_calls_second_and_third, 'opus cuius dies Scriptura secundum et tertium vocat', n, 'work whose days Scripture calls second and third', a).
+st_noun(a_work_whose_days_are_distinguished_by_the_natural_order_of_the_things_known, 'opus cuius dies distinguuntur secundum naturalem ordinem rerum cognitarum', n, 'work whose days are distinguished by the natural order of the things known', a).
+st_noun(a_work_whose_days_show_a_succession_of_time_and_of_production, 'opus cuius dies ostendunt successionem temporis et productionis rerum', n, 'work whose days signify a succession both in time and in the things produced', a).
+st_noun(a_work_in_which_different_days_serve_different_states_of_the_world, 'opus in quo diversis statibus mundi diversi dies deserviunt', n, 'work in which different days are assigned to the different states of the world', a).
+st_noun(an_account_of_a_work_made_by_the_word_of_god, 'descriptio operis per verbum Dei facti', f, 'account of a work made by the Word of God', an).
+st_noun(an_account_not_naming_the_creation_of_water, 'descriptio quae aquae creationem non commemorat', f, 'account not mentioning the creation of water', an).
+st_noun(an_account_of_works_god_saw_to_be_very_good, 'descriptio operum quae vidit Deus esse valde bona', f, 'account of works God saw to be very good', an).
+st_noun(a_spirit_that_is_god, 'spiritus qui est Deus', m, 'spirit that is God', a).
+st_noun(a_saying_that_god_made_what_was_already_made, 'dictio qua dicitur Deus fecisse quod iam factum est', f, 'saying that God made what was already made', a).
+st_noun(a_division_leaving_out_other_parts_of_the_day, 'divisio quae alias partes diei praetermittit', f, 'division leaving out other parts of the day', a).
+st_noun(a_word_not_answering_to_second_and_third, 'dictio quae secundo et tertio non correspondet', f, 'word not corresponding to second and third', a).
+st_noun(an_account_naming_the_son_as_the_principle_in_which_god_created, 'descriptio in qua filius commemoratur ut principium in quo Deus creavit', f, 'account in which the Son is mentioned as the beginning in which God created', an).
+st_noun(an_account_in_which_no_creature_is_left_out, 'descriptio in qua nulla creatura praetermittitur', f, 'account in which no creature is omitted', an).
+st_noun(an_account_in_which_the_approval_is_answered_by_the_spirit_or_given_with_the_third_day, 'descriptio in qua approbationi respondet spiritus superlatus aquis, vel quae refertur ad tertiam diem', f, 'account in which the approval is answered by the Spirit moving over the waters, or is given with the third day', an).
+st_noun(a_saying_how_the_work_was_done, 'dictio qua subditur quomodo factum fuit', f, 'saying how the work was done', a).
+st_noun(a_naming_of_the_terms_or_beginnings_of_the_day, 'designatio terminorum vel principiorum diei', f, 'naming of the ends or beginnings of the day', a).
+st_noun(a_word_prefiguring_the_measure_of_the_natural_day, 'dictio qua praefigitur mensura diei naturalis', f, 'word by which the measure of a natural day is fixed', a).
+st_adjective(owed_a_day_of_its_own, la('proprio die debitus', 'proprio die debita', 'proprio die debitum'), 'owed a day of its own', 'thing owed a day of its own').
+st_adjective(reckoned_with_the_water_or_with_the_heaven, la('cum aqua vel cum caelo computatus', 'cum aqua vel cum caelo computata', 'cum aqua vel cum caelo computatum'), 'reckoned with the water or with the heaven', 'thing reckoned with the water or with the heaven').
+st_adjective(fittingly_numbered_with_the_others, la('convenienter aliis connumeratus', 'convenienter aliis connumerata', 'convenienter aliis connumeratum'), 'fittingly numbered with the others', 'thing fittingly numbered with the others').
+st_adjective(distinguished_as_first_second_and_third_day_by_some_order, la('aliquo ordine in primum, secundum et tertium diem distinctus', 'aliquo ordine in primum, secundum et tertium diem distincta', 'aliquo ordine in primum, secundum et tertium diem distinctum'), 'distinguished by some order into a first, second and third day', 'thing distinguished by some order into a first, second and third day').
+st_adjective(maker_of_the_seventh_day, la('faciens diem septimum', 'faciens diem septimum', 'faciens diem septimum'), 'the maker of the seventh day', 'maker of the seventh day').
+st_adjective(not_ceasing_on_the_seventh_day_from_the_propagation_of_things, la('die septimo a propagandis rebus non cessans', 'die septimo a propagandis rebus non cessans', 'die septimo a propagandis rebus non cessans'), 'not ceasing on the seventh day from providing for the increase of things', 'thing not ceasing on the seventh day from providing for the increase of things').
+st_adjective(fitting_without_the_words_god_said, la('convenienter sine verbis, dixit Deus, positus', 'convenienter sine verbis, dixit Deus, posita', 'convenienter sine verbis, dixit Deus, positum'), 'fittingly set down without the words "God said"', 'thing fittingly set down without the words "God said"').
+st_adjective(fitting_without_the_words_god_saw_that_it_was_good, la('convenienter sine verbis, vidit Deus quod esset bonum, positus', 'convenienter sine verbis, vidit Deus quod esset bonum, posita', 'convenienter sine verbis, vidit Deus quod esset bonum, positum'), 'fittingly set down without the words "God saw that it was good"', 'thing fittingly set down without the words "God saw that it was good"').
+st_adjective(fittingly_said_to_be_borne_over_the_waters, la('convenienter super aquas ferri dictus', 'convenienter super aquas ferri dicta', 'convenienter super aquas ferri dictum'), 'fittingly said to move over the waters', 'thing fittingly said to move over the waters').
+st_adjective(borne_over_not_in_place_but_by_surpassing_power, la('superlatus non loco sed praeexcellente potentia', 'superlata non loco sed praeexcellente potentia', 'superlatum non loco sed praeexcellente potentia'), 'moving over not in place but by pre-eminent power', 'thing moving over not in place but by pre-eminent power').
+st_adjective(fittingly_used, la('convenienter adhibitus', 'convenienter adhibita', 'convenienter adhibitum'), 'fittingly used', 'thing fittingly used').
+st_sense(sensus(quantum_ad_naturam_lucis_in_aliquo_subiecto), 'quantum ad naturam lucis in aliquo subiecto primo die factam', 'as to the nature of light, existing in a subject, made on the first day').
+st_sense(sensus(quantum_ad_formationem_luminarium_quarto_die), 'quantum ad formationem luminarium quarto die', 'as to the forming of the luminaries on the fourth day').
+st_sense(sensus(quantum_ad_productionem_virgultorum_potentialiter), 'quantum ad productionem virgultorum potentialiter', 'as to the production of the plants potentially').
+st_sense(sensus(quantum_ad_productionem_virgultorum_in_actu), 'quantum ad productionem virgultorum in actu', 'as to the production of the plants actually').
+st_sense(sensus(quantum_ad_rerum_substantiam_quodammodo_informem), 'quantum ad rerum substantiam quodammodo informem', 'as regards their substance in some measure formless').
+st_sense(sensus(quantum_ad_formationem_per_distinctionem_et_ornatum), 'quantum ad formationem quae facta est per distinctionem et ornatum', 'as regards that formation of things which lies in distinction and adornment').
+st_sense(sensus(expresse_sub_proprio_nomine), 'expresse, sub proprio nomine', 'expressly, under its own name').
+st_sense(sensus(sub_nomine_caeli_et_terrae_implicite), 'sub nomine caeli et terrae, implicite', 'implicitly, under the names of heaven and earth').
+st_sense(sensus(ferri_secundum_locum_vel_situm), 'ferri secundum locum vel situm', 'to move in place or occupy place').
+st_sense(sensus(superferri_praeexcellente_potentia), 'superferri praeexcellente potentia', 'to move over by pre-eminent power').
+st_sense(sensus(si_ponantur_ut_partes_diei_enumerandae), 'si ponantur ut partes diei enumerandae', 'if they are set down to enumerate the parts of the day').
+st_sense(sensus(si_ponantur_ut_termini_vel_principia_temporum), 'si ponantur ut termini diei vel principia temporum', 'if they are set down as the ends of the day or the beginnings of times').
+st_sense(sensus(si_solus_ordo_dierum_designaretur), 'si solus ordo dierum designaretur', 'if only the order of the days were denoted').
+st_sense(sensus(si_designetur_mensura_diei_naturalis), 'si designetur mensura diei naturalis', 'if the measure of a natural day is to be fixed').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -5451,6 +5521,16 @@ name_gender(completio_divinorum_operum, f).
 name_gender(expositio_creationis_per_hominem, f).
 name_gender(expositio_requiei_per_hominem, f).
 name_gender(dies_septimus, m).
+name_gender(enumeratio_septem_dierum, f).
+name_gender(distinctio_ignis_et_aeris, f).
+name_gender(productio_avium_et_hominis, f).
+name_gender(productio_lucis_et_luminarium, f).
+name_gender(descriptio_creationis, f).
+name_gender(descriptio_creationis_et_secundae_diei, f).
+name_gender(spiritus_dei, m).
+name_gender(additio_verbi_fecit, f).
+name_gender(divisio_diei_per_vespere_et_mane, f).
+name_gender(dictio_dies_unus, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
