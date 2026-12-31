@@ -134,7 +134,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 572).
+    aggregate_all(count, encoded_article(_), 574).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -346,6 +346,13 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.119: food is changed into true human nature (a.1); the semen is
+%   from the surplus food (a.2).  This ends the Prima Pars.
+test(propagation_of_man_as_to_the_body, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo(1)]),
+           prove_ratio(st(i, 119, A), P, _)),
+    conclusio(st(i, 119, 2), prop(a, semen, produced_from_the_surplus_food)).
+
 %   q.118: the sensitive soul is caused by the power in the semen (a.1);
 %   the intellectual soul is not, but is created (a.2); souls are not
 %   created before their bodies (a.3).
