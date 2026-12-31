@@ -46,6 +46,9 @@ ratio(st(i, 44, 1), respondeo,
       [ omnia_alia_participant_esse - prop(a, other_than_god, participating_being_and_not_being_its_own_being),
         causari_ab_uno_primo_ente - prop(a, participating_being_and_not_being_its_own_being, caused_by_god) ],
       prop(a, other_than_god, caused_by_god)).
+ratio(st(i, 44, 1), ad(2),
+      [ necessaria_habent_causam - prop(a, necessaria_in_rebus, caused_by_god) ],
+      prop(a, necessaria_in_rebus, caused_by_god)).
 %   Ad 3: mathematical things have an agent cause, though they are not
 %   considered by the mathematician in their relation to it.
 ratio(st(i, 44, 1), ad(3),
@@ -56,10 +59,11 @@ ratio(st(i, 44, 1), ad(3),
 %   caused being, but follows from what is of its ratio: from being by
 %   participation it follows that it is caused by another.
 solutio(st(i, 44, 1), 1, distinguo(habitudo_non_de_ratione_entium, sensus(quantum_ad_definitionem_entis_causati), sensus(quantum_ad_ea_quae_sequuntur_ad_ens_per_participationem))).
-%   Ad 2: some necessary things have a cause of their necessity; an
-%   agent cause is required not only because the effect can not be,
-%   but because it would not be if the cause were not.
-solutio(st(i, 44, 1), 2, distinguo(necessarium_non_indiget_causa, sensus(si_causa_agens_requireretur_solum_quia_effectus_potest_non_esse), sensus(cum_requiratur_quia_effectus_non_esset_si_causa_non_esset))).
+%   Ad 2: that what is necessary has no cause is manifestly false;
+%   some necessary things have a cause of their necessity, for an agent
+%   cause is required not only because the effect can not be, but
+%   because it would not be if the cause were not.
+solutio(st(i, 44, 1), 2, nego(necessarium_non_indiget_causa)).
 %   Ad 3: mathematical things are abstract in reason, not in being;
 %   they have an agent cause, but are not considered under that
 %   relation.
@@ -74,6 +78,7 @@ st_cite(in_mathematicis_non, 'sed in mathematicis non fit demonstratio per causa
 st_cite(ex_ipso_omnia, 'dicitur Rom. XI, ex ipso, et per ipsum, et in ipso sunt omnia', 'it is said (Rom. 11:36): Of Him, and by Him, and in Him are all things').
 st_cite(omnia_alia_participant_esse, 'ostensum est autem supra ... quod Deus est ipsum esse per se subsistens; et iterum ostensum est quod esse subsistens non potest esse nisi unum; ... relinquitur ergo quod omnia alia a Deo non sint suum esse, sed participant esse', 'now it has been shown above ... that God is the essentially self-subsisting Being; and also that subsisting being must be one; ... therefore all beings apart from God are not their own being, but are beings by participation').
 st_cite(causari_ab_uno_primo_ente, 'si enim aliquid invenitur in aliquo per participationem, necesse est quod causetur in ipso ab eo cui essentialiter convenit; ... necesse est igitur omnia quae diversificantur secundum diversam participationem essendi, ut sint perfectius vel minus perfecte, causari ab uno primo ente, quod perfectissime est', 'for if anything is found in anything by participation, it must be caused in it by that to which it belongs essentially; ... therefore it must be that all things which are diversified by the diverse participation of being, so as to be more or less perfect, are caused by one First Being, Who possesses being most perfectly').
+st_cite(necessaria_habent_causam, 'hoc manifeste falsum apparet in scientiis demonstrativis, in quibus principia necessaria sunt causae conclusionum necessariarum; et ideo dicit Aristoteles, in V Metaphys., quod sunt quaedam necessaria quae habent causam suae necessitatis', 'this is manifestly false in the demonstrative sciences, where necessary principles are the causes of necessary conclusions; and therefore Aristotle says (Metaph. v, text 6), that there are some necessary things which have a cause of their necessity').
 st_cite(mathematica_habent_causam_agentem, 'licet igitur ea quae sunt mathematica habeant causam agentem, non tamen secundum habitudinem quam habent ad causam agentem, cadunt sub consideratione mathematici', 'although, therefore, mathematical entities have an efficient cause, still, their relation to that cause is not the reason why they are brought under the consideration of the mathematician').
 
 %   ================================================================
@@ -261,6 +266,10 @@ ratio(st(i, 44, 4), ad(3),
       [ omnia_appetunt_deum - prop(a, god, desired_by_all_things) ],
       prop(a, god, desired_by_all_things)).
 
+ratio(st(i, 44, 4), ad(4),
+      [ unum_secundum_rem - prop(a, god, one_principle_in_reality_considered_as_many_in_reason) ],
+      prop(a, god, one_principle_in_reality_considered_as_many_in_reason)).
+
 %   Ad 1: to act from need belongs only to an imperfect agent, apt both
 %   to act and to be acted upon; God acts only for His goodness.
 solutio(st(i, 44, 4), 1, distinguo(agere_propter_finem_indigentis, sensus(de_agente_imperfecto_quod_natum_est_agere_et_pati), sensus(de_primo_agente_qui_est_agens_tantum))).
@@ -271,8 +280,9 @@ solutio(st(i, 44, 4), 2, distinguo(finis_et_agens_non_idem, sensus(de_forma_gene
 solutio(st(i, 44, 4), 3, nego(deum_non_omnia_appetunt)).
 %   Ad 4: the first principle of all things is one in reality; nothing
 %   prevents many things being considered in it in reason, some of
-%   which fall first into our understanding.
-solutio(st(i, 44, 4), 4, distinguo(quod_est_impossibile, sensus(secundum_rem), sensus(secundum_rationem_quae_in_intellectu_nostro_prius_et_posterius_cadunt))).
+%   which fall first into our understanding.  So the consequence holds
+%   of before and after in our understanding, not in God.
+solutio(st(i, 44, 4), 4, distinguo(finalis_prima_causarum, sensus(secundum_rationem_quae_in_intellectu_nostro_prius_et_posterius_cadunt), sensus(secundum_rem))).
 
 st_cite(agere_propter_finem_indigentis, 'agere enim propter finem videtur esse alicuius indigentis fine', 'to act for an end seems to imply need of the end').
 st_cite(deus_nullo_indigens, 'sed Deus nullo est indigens', 'but God needs nothing').
@@ -286,4 +296,5 @@ st_cite(propter_semetipsum, 'dicitur Prov. XVI, universa propter semetipsum oper
 st_cite(intendit_communicare_bonitatem, 'sed primo agenti, qui est agens tantum, non convenit agere propter acquisitionem alicuius finis; sed intendit solum communicare suam perfectionem, quae est eius bonitas; et unaquaeque creatura intendit consequi suam perfectionem, quae est similitudo perfectionis et bonitatis divinae', 'but it does not belong to the First Agent, Who is agent only, to act for the acquisition of some end; He intends only to communicate His perfection, which is His goodness; while every creature intends to acquire its own perfection, which is the likeness of the divine perfection and goodness').
 st_cite(divina_bonitas_finis, 'est autem idem finis agentis et patientis, inquantum huiusmodi, sed aliter et aliter; ... sic ergo divina bonitas est finis rerum omnium', 'now the end of the agent and of the patient considered as such is the same, but in a different way respectively; ... therefore the divine goodness is the end of all things').
 st_cite(omne_agens_propter_finem, 'omne agens agit propter finem, alioquin ex actione agentis non magis sequeretur hoc quam illud, nisi a casu', 'every agent acts for an end: otherwise one thing would not follow more than another from the action of the agent, unless it were by chance').
+st_cite(unum_secundum_rem, 'cum Deus sit causa efficiens, exemplaris et finalis omnium rerum, et materia prima sit ab ipso, sequitur quod primum principium omnium rerum sit unum tantum secundum rem; nihil tamen prohibet in eo considerari multa secundum rationem, quorum quaedam prius cadunt in intellectu nostro quam alia', 'since God is the efficient, the exemplar and the final cause of all things, and since primary matter is from Him, it follows that the first principle of all things is one in reality; but this does not prevent us from mentally considering many things in Him, some of which come into our mind before others').
 st_cite(omnia_appetunt_deum, 'omnia appetunt Deum ut finem, appetendo quodcumque bonum, sive appetitu intelligibili, sive sensibili, sive naturali, qui est sine cognitione', 'all things desire God as their end, when they desire some good thing, whether this desire be intellectual or sensible, or natural, i.e. without knowledge').
