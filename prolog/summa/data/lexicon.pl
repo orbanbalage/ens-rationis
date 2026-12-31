@@ -5318,6 +5318,47 @@ st_sense(sensus(de_generatione_nobiliorum_ex_corruptione_ignobiliorum), 'de gene
 st_sense(sensus(post_peccatum_hominis), 'post peccatum hominis', 'after man sinned').
 st_sense(sensus(ante_peccatum_cum_homo_ordinate_usus_fuisset_rebus_mundi), 'ante peccatum, cum homo ordinate usus fuisset rebus mundi', 'before sin, when man would have used the things of this world conformably to the order designed').
 
+%   ---------------------------------------------------------------- I q.73
+
+st_name(completio_divinorum_operum, 'completio divinorum operum', 'the completion of the Divine works').
+st_name(expositio_creationis_per_hominem, 'expositio qua dicitur Deus creasse, quia fecit hominem creare', 'the explanation that God created in making man create').
+st_name(expositio_requiei_per_hominem, 'expositio qua dicitur Deus requievisse, quia fecit hominem requiescere', 'the explanation that God rested in making man rest').
+st_name(dies_septimus, 'dies septimus', 'the seventh day').
+st_noun(a_completion_at_the_end_of_the_world_or_in_christ, 'completio quae est in fine mundi vel in Christo', f, 'completion at the end of the world or in Christ', a).
+st_noun(a_completion_to_which_entirely_new_things_were_added_afterwards, 'completio cui postea totaliter nova superaddita sunt', f, 'completion to which entirely new things were added afterwards', a).
+st_noun(a_completion_in_which_all_later_works_preexisted_in_some_way, 'completio in qua omnia postea facta aliqualiter praecesserunt', f, 'completion in which all things made afterwards had in a sense gone before', a).
+st_noun(the_completeness_of_the_universe_at_its_first_founding, 'integritas universi in prima rerum institutione', f, 'completeness of the universe at its first founding', the).
+st_noun(a_fitting_explanation, 'conveniens expositio', f, 'fitting explanation', a).
+st_noun(an_explanation_founded_on_our_rest_in_the_fruition_of_god, 'expositio fundata in nostra requie per Dei fruitionem', f, 'explanation founded on our rest in the enjoyment of God', an).
+st_noun(a_time_in_which_some_good_accrues_or_some_evil_is_avoided, 'tempus in quo aliquod bonum evenit vel aliquod malum vitatur', n, 'time in which some good thing happens or some evil is avoided', a).
+st_noun(a_day_on_which_the_divine_goodness_is_communicated, 'dies in quo divina bonitas se communicat', m, 'day on which the Divine goodness communicates itself', a).
+st_noun(a_day_following_works_each_of_which_was_already_blessed, 'dies sequens opera quorum singulis benedictio iam commemorata est', m, 'day following works over each of which a blessing was already pronounced', a).
+st_noun(a_day_of_the_governing_of_creatures, 'dies administrationis creaturae', m, 'day of God\'s providing for His creatures', a).
+st_noun(a_day_of_the_multiplication_of_things, 'dies multiplicationis rerum', m, 'day of the multiplication of things', a).
+st_noun(a_day_of_gods_rest_in_himself, 'dies quo Deus in seipso requievit', m, 'day of God\'s rest in Himself', a).
+st_adjective(fittingly_ascribed_to_the_seventh_day, la('convenienter septimae diei attributus', 'convenienter septimae diei attributa', 'convenienter septimae diei attributum'), 'fittingly ascribed to the seventh day', 'thing fittingly ascribed to the seventh day').
+st_adjective(acting_on_the_seventh_day, la('septima die aliquid operans', 'septima die aliquid operans', 'septima die aliquid operans'), 'acting on the seventh day', 'thing acting on the seventh day').
+st_adjective(governing_his_creatures_and_moving_them_to_their_proper_operation, la('creaturam administrans et ad propriam operationem eam movens', 'creaturam administrans et ad propriam operationem eam movens', 'creaturam administrans et ad propriam operationem eam movens'), 'directing His creatures and moving them to the work proper to them', 'thing directing creatures and moving them to their proper work').
+st_adjective(resting_on_the_seventh_day_from_all_his_work, la('die septimo ab omni opere suo requiescens', 'die septimo ab omni opere suo requiescens', 'die septimo ab omni opere suo requiescens'), 'resting on the seventh day from all work', 'thing resting on the seventh day from all work').
+st_adjective(working_until_now, la('usque modo operans', 'usque modo operans', 'usque modo operans'), 'working until now', 'thing working until now').
+st_adjective(ceasing_from_movement_or_labor, la('a motu vel labore cessans', 'a motu vel labore cessans', 'a motu vel labore cessans'), 'ceasing from movement or labor', 'thing ceasing from movement or labor').
+st_adjective(ceasing_from_founding_new_creatures, la('a novis creaturis condendis cessans', 'a novis creaturis condendis cessans', 'a novis creaturis condendis cessans'), 'ceasing from founding new creatures', 'thing ceasing from founding new creatures').
+st_adjective(resting_in_himself_after_his_works_were_made, la('post opera condita in seipso requiescens', 'post opera condita in seipso requiescens', 'post opera condita in seipso requiescens'), 'resting in Himself after His works were made', 'thing resting in itself after its works were made').
+st_adjective(fittingly_blessed, la('convenienter benedictus', 'convenienter benedicta', 'convenienter benedictum'), 'fittingly blessed', 'thing fittingly blessed').
+st_adjective(fittingly_sanctified, la('convenienter sanctificatus', 'convenienter sanctificata', 'convenienter sanctificatum'), 'fittingly sanctified', 'thing fittingly sanctified').
+st_sense(sensus(de_consummatione_gratiae_et_gloriae), 'de consummatione gratiae et gloriae', 'of the consummation of grace and of glory').
+st_sense(sensus(de_consummatione_naturae), 'de consummatione naturae', 'of the consummation of nature').
+st_sense(sensus(de_opere_novam_creaturam_condendi), 'de opere novam creaturam condendi', 'of the work of making new creatures').
+st_sense(sensus(de_opere_conservandi_et_administrandi_creaturam_conditam), 'de opere conservandi et administrandi creaturam conditam', 'of the work of preserving and providing for the creatures He has made').
+st_sense(sensus(de_requie_proprie_dicta), 'de requie proprie dicta, quae opponitur motui et labori', 'of rest properly so called, opposed to movement and labor').
+st_sense(sensus(de_requie_quae_opponitur_productioni_novarum_rerum_et_desiderio), 'de requie quae opponitur productioni novarum rerum, et desiderio in aliud tendenti', 'of rest opposed to the production of new creatures and to the desire tending to an external object').
+st_sense(sensus(quantum_ad_deum), 'quantum ad Deum', 'as regards God').
+st_sense(sensus(quantum_ad_creaturas_per_multiplicationem_et_quietem_in_deo), 'quantum ad creaturas, quibus aliquid accrescit per multiplicationem et quietem in Deo', 'as regards creatures, to which something is added by their multiplying and resting in God').
+st_sense(sensus(quantum_ad_productionem_rerum_in_primis_causis), 'quantum ad productionem rerum in primis causis', 'as to the production of creatures in their first causes').
+st_sense(sensus(quantum_ad_multiplicationem_et_conservationem_rerum), 'quantum ad multiplicationem et conservationem rerum', 'as to the multiplying and preserving of creatures').
+st_sense(sensus(de_bono_quod_pertinet_ad_primam_naturae_institutionem), 'de bono quod pertinet ad primam naturae institutionem', 'of the good that belongs to the first institution of nature').
+st_sense(sensus(de_benedictione_quae_pertinet_ad_naturae_propagationem), 'de benedictione quae pertinet ad naturae propagationem', 'of the blessing that belongs to the propagation of nature').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -5406,6 +5447,10 @@ name_gender(enumeratio_quadrupedum, f).
 name_gender(factio_hominis, f).
 name_gender(productio_animalium_ex_corruptione_inanimatorum, f).
 name_gender(productio_animalium_venenosorum, f).
+name_gender(completio_divinorum_operum, f).
+name_gender(expositio_creationis_per_hominem, f).
+name_gender(expositio_requiei_per_hominem, f).
+name_gender(dies_septimus, m).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
