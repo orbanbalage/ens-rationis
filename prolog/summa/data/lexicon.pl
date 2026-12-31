@@ -3342,6 +3342,61 @@ st_sense(sensus(cum_personae_non_procedant_ut_ad_finem_sed_naturali_processione)
 st_sense(sensus(secundum_quod_appropriantur_filio), 'secundum quod appropriantur filio', 'as they are appropriated to the Son').
 st_sense(sensus(secundum_propriam_rationem_essentialiter_sumpta), 'secundum propriam rationem, essentialiter sumpta', 'by their own ratio, taken essentially').
 
+%   ---------------------------------------------------------------- I q.40
+
+st_name(relatio_in_divinis, 'relatio in divinis', 'relation in God').
+st_name(relationes_personales, 'relationes personales', 'the personal relations').
+st_name(hypostasis_remota_proprietate_personali, 'hypostasis divina remota per intellectum proprietate personali', 'a divine hypostasis with its personal property abstracted by the intellect').
+st_name(hypostasis_patris_remota_paternitate, 'hypostasis patris remota paternitate', 'the hypostasis of the Father with paternity removed').
+st_name(paternitas_ut_constitutiva_personae, 'paternitas secundum quod est constitutiva personae patris', 'paternity as constituting the person of the Father').
+st_name(paternitas_ut_relatio, 'paternitas secundum quod est relatio', 'paternity considered as a relation').
+st_name(locutio_quia_generat_est_pater, 'haec locutio: quia generat, est pater', 'the proposition "because He begets, He is Father"').
+st_name(filiatio, 'filiatio', 'filiation').
+st_name(generatio_activa, 'generatio activa', 'active generation').
+st_adjective(multiplied_as_the_persons_are_multiplied, la('multiplicatus sicut personae multiplicantur', 'multiplicatus sicut personae multiplicantur', 'multiplicatus sicut personae multiplicantur'), 'multiplied as the persons are multiplied', 'thing multiplied as the persons are multiplied').
+st_adjective(in_a_divine_person, la('in persona divina existens', 'in persona divina existens', 'in persona divina existens'), 'in a divine person', 'thing in a divine person').
+st_adjective(such_that_whatever_is_predicated_of_the_person_is_predicated_of_it, la('de quo praedicatur quidquid de persona praedicatur', 'de quo praedicatur quidquid de persona praedicatur', 'de quo praedicatur quidquid de persona praedicatur'), 'such that whatever is predicated of the person is predicated of it', 'thing of which whatever is said of the person is said').
+st_adjective(that_by_which_a_divine_person_is_what_it_is, la('id quo persona divina est id quod est', 'id quo persona divina est id quod est', 'id quo persona divina est id quod est'), 'that by which a divine person is what it is', 'thing by which a divine person is what it is').
+st_adjective(the_same_in_reality_as_the_divine_essence, la('idem secundum rem quod essentia divina', 'idem secundum rem quod essentia divina', 'idem secundum rem quod essentia divina'), 'the same in reality as the divine essence', 'thing the same in reality as the divine essence').
+st_adjective(distinguishing_and_constituting_the_divine_persons, la('personas divinas distinguentia et constituentia', 'personas divinas distinguentia et constituentia', 'personas divinas distinguentia et constituentia'), 'such as to distinguish and constitute the divine persons', 'thing distinguishing and constituting the divine persons').
+st_adjective(in_the_genus_of_substance, la('in genere substantiae', 'in genere substantiae', 'in genere substantiae'), 'in the genus of substance', 'thing in the genus of substance').
+st_adjective(something_absolute, la('aliquid absolutum', 'aliquid absolutum', 'aliquid absolutum'), 'something absolute', 'absolute thing').
+st_adjective(presupposing_distinction, la('distinctionem praesupponentia', 'distinctionem praesupponentia', 'distinctionem praesupponentia'), 'such as to presuppose distinction', 'thing presupposing distinction').
+st_adjective(that_which_alone_multiplies_the_trinity, la('id quod solum Trinitatem personarum multiplicat', 'id quod solum Trinitatem personarum multiplicat', 'id quod solum Trinitatem personarum multiplicat'), 'that which alone multiplies the Trinity of the persons', 'thing that alone multiplies the Trinity').
+st_adjective(intrinsic_to_the_persons_and_not_common_to_them, la('personis intrinseca et non communia', 'personis intrinseca et non communia', 'personis intrinseca et non communia'), 'intrinsic to the persons and not common to them', 'thing intrinsic to the persons and not common to them').
+st_adjective(the_divine_persons_themselves_as_subsisting, la('ipsae personae divinae subsistentes', 'ipsae personae divinae subsistentes', 'ipsae personae divinae subsistentes'), 'the divine persons themselves as subsisting', 'thing that is the subsisting persons themselves').
+st_adjective(that_which_distinguishes_least, la('id quod minimum distinguit', 'id quod minimum distinguit', 'id quod minimum distinguit'), 'that which distinguishes the least', 'thing that distinguishes the least').
+st_adjective(remaining_in_the_intellect, la('in intellectu remanens', 'in intellectu remanens', 'in intellectu remanens'), 'such as to remain in the intellect', 'thing remaining in the intellect').
+st_adjective(that_to_which_something_is_added, la('id ad quod persona se habet ex additione', 'id ad quod persona se habet ex additione', 'id ad quod persona se habet ex additione'), 'that to which the person is related by way of addition', 'thing to which the person is related by way of addition').
+st_adjective(that_by_which_the_father_is_someone, la('id quo pater est aliquis', 'id quo pater est aliquis', 'id quo pater est aliquis'), 'that by which the Father is someone', 'thing by which the Father is someone').
+st_adjective(someone, la('aliquis', 'aliquis', 'aliquis'), 'someone', 'someone').
+st_adjective(remaining_as_unbegotten, la('ut ingenita remanens', 'ut ingenita remanens', 'ut ingenita remanens'), 'such as to remain as unbegotten', 'thing remaining as unbegotten').
+st_adjective(deprived_of_that_by_which_the_person_has_all_it_has, la('privata eo quo persona habet quidquid habet', 'privata eo quo persona habet quidquid habet', 'privata eo quo persona habet quidquid habet'), 'deprived of that by which the person has all it has', 'thing deprived of that by which the person has all it has').
+st_adjective(a_hypostasis_whose_constituting_relation_is_removed, la('hypostasis cuius relatio constituens removetur', 'hypostasis cuius relatio constituens removetur', 'hypostasis cuius relatio constituens removetur'), 'a hypostasis whose constituting relation is removed', 'hypostasis whose constituting relation is removed').
+st_adjective(the_personal_property_of_a_proceeding_person, la('proprietas personalis personae procedentis', 'proprietas personalis personae procedentis', 'proprietas personalis personae procedentis'), 'a personal property of a proceeding person', 'personal property of a proceeding person').
+st_adjective(understood_before_the_notional_act, la('actui notionali praeintellecta', 'actui notionali praeintellecta', 'actui notionali praeintellecta'), 'understood before the notional act', 'thing understood before the notional act').
+st_adjective(a_relation_founded_on_an_action, la('relatio super actione fundata', 'relatio super actione fundata', 'relatio super actione fundata'), 'a relation founded on an action', 'relation founded on an action').
+st_adjective(understood_after_the_nativity, la('post nativitatem intellecta', 'post nativitatem intellecta', 'post nativitatem intellecta'), 'understood after birth', 'thing understood after birth').
+st_adjective(constituting_the_person_whose_operation_generation_is, la('constituens personam cuius operatio est generatio', 'constituens personam cuius operatio est generatio', 'constituens personam cuius operatio est generatio'), 'such as to constitute the person whose operation generation is', 'thing constituting the person whose operation generation is').
+st_adjective(constituting_the_person_that_acts, la('personam agentem constituens', 'personam agentem constituens', 'personam agentem constituens'), 'such as to constitute the person acting', 'thing constituting the person acting').
+st_adjective(a_relation_as_such_founded_on_the_act, la('relatio, inquantum huiusmodi, super actum fundata', 'relatio, inquantum huiusmodi, super actum fundata', 'relatio, inquantum huiusmodi, super actum fundata'), 'a relation, as such, founded upon the act', 'relation founded as such upon the act').
+st_adjective(proceeding_from_the_person_of_the_father, la('a persona patris progrediens', 'a persona patris progrediens', 'a persona patris progrediens'), 'such as to proceed from the person of the Father', 'thing proceeding from the person of the Father').
+st_adjective(presupposing_the_personal_property_of_the_father, la('proprietatem personalem patris praesupponens', 'proprietatem personalem patris praesupponens', 'proprietatem personalem patris praesupponens'), 'such as to presuppose the personal property of the Father', 'thing presupposing the personal property of the Father').
+st_sense(sensus(de_eo_quod_est_in_alio_ut_res_in_re_alia), 'de eo quod est in alio ut res in re alia', 'of what is in another as one thing in another thing').
+st_sense(sensus(de_eo_quod_est_in_alio_secundum_modum_significandi_sicut_forma_in_supposito), 'de eo quod est in alio, per modum identitatis, secundum modum significandi sicut forma in supposito', 'of what is in another by way of identity, yet in the mode of signifying as a form in its supposit').
+st_sense(sensus(de_his_quae_sunt_idem_re_et_modo_significandi), 'de his quae sunt idem re et modo significandi', 'of things the same in reality and in mode of signifying').
+st_sense(sensus(de_his_quae_sunt_idem_re_sed_diverso_modo_significantur), 'de his quae sunt idem re, sed diverso modo significantur', 'of things the same in reality but signified in different modes').
+st_sense(sensus(de_distinctione_in_esse_in_quo_subsistunt), 'si personae distinguerentur in esse in quo subsistunt, vel in aliquo absoluto', 'if the persons were distinguished in the being in which they subsist, or in something absolute').
+st_sense(sensus(de_distinctione_secundum_id_quod_ad_aliquid_dicuntur), 'cum distinguantur solum secundum id quod ad aliquid dicuntur', 'since they are distinguished only according to what is said relatively').
+st_sense(sensus(quando_relatio_est_accidens), 'quando relatio est accidens', 'when the relation is an accident').
+st_sense(sensus(si_relatio_sit_subsistens), 'si relatio sit subsistens', 'if the relation is subsistent').
+st_sense(sensus(ut_hypostasis_patris_distinguitur_a_creaturis), 'ut hypostasis patris distinguitur a creaturis', 'as the Father''s hypostasis is distinguished from creatures').
+st_sense(sensus(ut_hypostasis_patris_distinguitur_ab_aliis_personis), 'ut hypostasis patris distinguitur ab aliis personis', 'as the Father''s hypostasis is distinguished from the other persons').
+st_sense(sensus(accepto_nomine_patris_secundum_quod_designat_relationem_tantum), 'accepto nomine patris secundum quod designat relationem tantum', 'taking the name "Father" as designating the relation only').
+st_sense(sensus(accepto_nomine_patris_secundum_quod_significat_personam_subsistentem), 'accepto nomine patris secundum quod significat personam subsistentem', 'taking the name "Father" as signifying the subsisting person').
+st_sense(sensus(de_relatione_secundum_quod_est_relatio), 'de relatione secundum quod est relatio', 'of a relation as it is a relation').
+st_sense(sensus(de_relatione_secundum_quod_est_constitutiva_personae), 'de relatione secundum quod est constitutiva personae', 'of a relation as it constitutes the person').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -3368,6 +3423,7 @@ plural_name(appropriationes_doctorum).
 plural_name(attributa_essentialia).
 plural_name(tres_personae).
 plural_name(veritas_liber_vitae_qui_est).
+plural_name(relationes_personales).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
