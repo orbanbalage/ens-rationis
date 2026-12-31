@@ -7057,6 +7057,60 @@ st_sense(sensus(quantum_ad_radicem_caritatis_et_gratiae), 'quantum ad radicem ca
 st_sense(sensus(secundum_opinionem_ponentium_quod_gratiam_non_haberet), 'secundum opinionem ponentium quod gratiam non haberet', 'according to the opinion of those who say that he did not possess grace').
 st_sense(sensus(si_gratiam_habuit), 'si gratiam habuit', 'if he possessed grace').
 
+%   ---------------------------------------------------------------- I q.96
+
+st_name(status_innocentiae, 'status innocentiae', 'the state of innocence').
+st_noun(a_most_orderly_state, 'status decentissimus', m, 'most proper and orderly state', a).
+st_noun(a_state_abounding_in_mutual_love, 'status in quo inter homines abundat dilectio', m, 'state in which there is among men an abundance of love', a).
+st_noun(a_state_in_which_man_worked_by_free_will_and_not_of_necessity, 'status in quo homo non ex necessitate operatur, sed per liberum arbitrium', m, 'state in which man works not of necessity, but of his own free-will', a).
+st_noun(a_state_in_which_men_would_have_been_born_of_others, 'status in quo quidam ex aliis nascuntur', m, 'state in which some are born of others', a).
+st_noun(a_state_in_which_the_body_was_not_wholly_exempt_from_the_laws_of_nature, 'status in quo corpus humanum non est totaliter exemptum a legibus naturae', m, 'state in which the human body is not entirely exempt from the laws of nature', a).
+st_noun(a_state_with_some_inequality_among_men, 'status in quo est aliqua disparitas inter homines', m, 'state in which there is some inequality among men', a).
+st_noun(a_state_without_reward_and_punishment_or_defect_of_nature, 'status in quo nec praemium et poena nec defectus naturae disparitatem causat', m, 'state in which neither reward and punishment nor defect of nature causes inequality', a).
+st_noun(a_state_without_sin, 'status sine delicto', m, 'state without sin', a).
+st_adjective(able_to_be_master_of_men_by_directing_free_men, la('potens homini dominari, dirigendo liberos', 'potens homini dominari, dirigendo liberos', 'potens homini dominari, dirigendo liberos'), 'able to be master of men by directing free men', 'thing able to be master of men by directing free men').
+st_adjective(able_to_change_the_course_of_the_heavenly_bodies, la('potens mutare cursum caelestium corporum', 'potens mutare cursum caelestium corporum', 'potens mutare cursum caelestium corporum'), 'able to change the course of the heavenly bodies', 'thing able to change the course of the heavenly bodies').
+st_adjective(holding_a_mastership_brought_in_as_a_penalty_of_sin, la('habens dominium in poenam peccati introductum', 'habens dominium in poenam peccati introductum', 'habens dominium in poenam peccati introductum'), 'one holding a mastership that came in as a penalty for sin', 'one holding a mastership that came in as a penalty for sin').
+st_adjective(in_need_of_the_animals, la('indigens animalibus', 'indigens animalibus', 'indigens animalibus'), 'in need of the animals', 'thing in need of the animals').
+st_adjective(in_need_of_the_animals_for_experimental_knowledge_of_their_natures, la('indigens animalibus ad experimentalem cognitionem de naturis eorum', 'indigens animalibus ad experimentalem cognitionem de naturis eorum', 'indigens animalibus ad experimentalem cognitionem de naturis eorum'), 'in need of the animals in order to have experimental knowledge of their natures', 'thing in need of the animals in order to have experimental knowledge of their natures').
+st_adjective(leading_a_social_life, la('socialiter vivens', 'socialiter vivens', 'socialiter vivens'), 'one leading a social life', 'one leading a social life').
+st_adjective(master_of_another_man_as_of_a_slave, la('dominans homini ut servo', 'dominans homini ut servo', 'dominans homini ut servo'), 'master of another man as of a slave', 'master of another man as of a slave').
+st_adjective(master_over_every_creature_not_made_to_the_image_of_god, la('dominans omni creaturae quae non est ad imaginem Dei', 'dominans omni creaturae quae non est ad imaginem Dei', 'dominans omni creaturae quae non est ad imaginem Dei'), 'master over every creature not made to God\'s image', 'master over every creature not made to God\'s image').
+st_adjective(master_over_other_things_as_over_what_is_in_himself, la('dominans aliis secundum modum quo dominatur his quae in seipso sunt', 'dominans aliis secundum modum quo dominatur his quae in seipso sunt', 'dominans aliis secundum modum quo dominatur his quae in seipso sunt'), 'master over other things according as he is master of what is within himself', 'master over other things according as he is master of what is within himself').
+st_adjective(master_over_plants_and_inanimate_things, la('dominans plantis et rebus inanimatis', 'dominans plantis et rebus inanimatis', 'dominans plantis et rebus inanimatis'), 'master over plants and inanimate things', 'master over plants and inanimate things').
+st_adjective(master_over_the_angels, la('dominans Angelis', 'dominans Angelis', 'dominans Angelis'), 'master over the angels', 'master over the angels').
+st_adjective(master_over_the_animals, la('dominans animalibus', 'dominans animalibus', 'dominans animalibus'), 'master over the animals', 'master over the animals').
+st_adjective(master_over_the_animals_by_commanding_them, la('dominans animalibus per imperium', 'dominans animalibus per imperium', 'dominans animalibus per imperium'), 'master over the animals by commanding them', 'master over the animals by commanding them').
+st_adjective(of_a_condition_not_more_exalted_than_that_of_the_angels, la('conditionis non dignioris quam conditio Angelorum', 'conditionis non dignioris quam conditio Angelorum', 'conditionis non dignioris quam conditio Angelorum'), 'of a condition not more exalted than that of the angels', 'thing of a condition not more exalted than that of the angels').
+st_adjective(one_lacking_nothing_of_liberty, la('libertate non carens', 'libertate non carens', 'libertate non carens'), 'one lacking nothing of liberty', 'one lacking nothing of liberty').
+st_adjective(one_to_whom_the_animals_were_brought_by_the_ministry_of_angels, la('ad quem ministerio Angelorum animalia sunt adducta', 'ad quem ministerio Angelorum animalia sunt adducta', 'ad quem ministerio Angelorum animalia sunt adducta'), 'one to whom the animals were brought under the direction of the angels', 'one to whom the animals were brought under the direction of the angels').
+st_adjective(one_who_could_surpass_another_in_knowledge_and_justice, la('potens habere super alium supereminentiam scientiae et iustitiae', 'potens habere super alium supereminentiam scientiae et iustitiae', 'potens habere super alium supereminentiam scientiae et iustitiae'), 'one who could surpass another in knowledge and virtue', 'one who could surpass another in knowledge and virtue').
+st_adjective(one_who_rightly_commands_the_animals, la('recte praecipiens animalibus', 'recte praecipiens animalibus', 'recte praecipiens animalibus'), 'one who rightly commands the animals', 'one who rightly commands the animals').
+st_adjective(one_whom_corporeal_matter_obeys_at_his_nod, la('cui materia corporalis ad nutum obedit', 'cui materia corporalis ad nutum obedit', 'cui materia corporalis ad nutum obedit'), 'one whom corporeal matter obeys at his nod', 'one whom corporeal matter obeys at his nod').
+st_adjective(one_whom_nothing_naturally_subject_to_him_disobeyed, la('cui nihil repugnabat quod naturaliter deberet ei esse subiectum', 'cui nihil repugnabat quod naturaliter deberet ei esse subiectum', 'cui nihil repugnabat quod naturaliter deberet ei esse subiectum'), 'one whom nothing disobeyed that was naturally subject to him', 'one whom nothing disobeyed that was naturally subject to him').
+st_adjective(one_whom_the_powers_of_plants_obey_as_obeying_reason, la('cui vires plantarum obediunt sicut rationi', 'cui vires plantarum obediunt sicut rationi', 'cui vires plantarum obediunt sicut rationi'), 'one whom the powers of plants obey as they obey reason', 'one whom the powers of plants obey as they obey reason').
+st_adjective(one_whose_mastership_inflicts_pain_on_the_subject, la('cuius dominium non est sine poena subiecti', 'cuius dominium non est sine poena subiecti', 'cuius dominium non est sine poena subiecti'), 'one whose mastership implies a pain inflicted on the subject', 'one whose mastership implies a pain inflicted on the subject').
+st_adjective(one_whose_subjects_would_include_animals_hostile_to_one_another, la('cui subessent animalia ad invicem discordantia', 'cui subessent animalia ad invicem discordantia', 'cui subessent animalia ad invicem discordantia'), 'one whose subjects would include animals hostile to one another', 'one whose subjects would include animals hostile to one another').
+st_adjective(possessing_a_universal_prudence, la('habens universalem prudentiam', 'habens universalem prudentiam', 'habens universalem prudentiam'), 'one possessing a universal prudence', 'one possessing a universal prudence').
+st_adjective(using_his_mastership_over_the_animals, la('utens dominio super animalia', 'utens dominio super animalia', 'utens dominio super animalia'), 'one making use of his mastership over the animals', 'one making use of his mastership over the animals').
+st_sense(sensus(ad_necessitatem_corporalem), 'ad necessitatem corporalem', 'for bodily need').
+st_sense(sensus(ad_experimentalem_cognitionem_de_naturis_eorum), 'ad experimentalem cognitionem de naturis eorum', 'for experimental knowledge of their natures').
+st_sense(sensus(de_dominio_per_imperium), 'de dominio per imperium', 'of mastership by command').
+st_sense(sensus(de_dominio_utendo_eorum_auxilio_absque_impedimento), 'de dominio quo homo utitur eorum auxilio absque impedimento', 'of the mastership by which man makes use of them without hindrance').
+st_sense(sensus(de_dominio_imperando), 'de dominio imperando', 'of mastership by commanding').
+st_sense(sensus(de_dominio_utendo), 'de dominio utendo', 'of mastership by using').
+st_sense(sensus(de_dominio_per_immutationem), 'de dominio per immutationem', 'of mastership by changing').
+st_sense(sensus(de_dominio_per_usum_absque_impedimento), 'de dominio per usum absque impedimento', 'of mastership by use without hindrance').
+st_sense(sensus(de_disparitate_secundum_differentiam_iustitiae_et_peccati), 'de disparitate quae est secundum differentiam iustitiae et peccati', 'of the inequality between virtue and vice').
+st_sense(sensus(de_omni_disparitate), 'de omni disparitate', 'of every inequality').
+st_sense(sensus(quantum_ad_aequalitatem_mutuae_dilectionis), 'quantum ad aequalitatem mutuae dilectionis', 'as to equality in mutual love').
+st_sense(sensus(quantum_ad_magnitudinem_dilectionis), 'quantum ad magnitudinem dilectionis', 'as to the greatness of love').
+st_sense(sensus(de_dominio_quod_opponitur_servituti), 'de dominio quod opponitur servituti', 'of mastership as opposed to slavery').
+st_sense(sensus(de_dominio_quo_quis_gubernat_et_dirigit_liberos), 'de dominio quo quis gubernat et dirigit liberos', 'of the mastership of one who governs and directs free men').
+st_sense(sensus(de_subiectione_liberi_ad_dirigentem), 'de subiectione liberi ad eum qui dirigit', 'of the subjection of a free man to one who directs him').
+st_sense(sensus(de_subiectione_servi_qui_ordinatur_ad_alium), 'de subiectione servi, qui ordinatur ad alium', 'of the subjection of a slave, who is ordered to another').
+st_sense(sensus(de_subiectione_liberi_qui_dirigitur_ad_proprium_bonum_vel_commune), 'de subiectione liberi, qui dirigitur ad proprium bonum vel ad bonum commune', 'of the subjection of a free man, directed to his own good or the common good').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7251,6 +7305,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(status_innocentiae, m).
 name_gender(homo_post_peccatum, m).
 name_gender(opera_primi_hominis, f).
 name_gender(primus_homo, m).
