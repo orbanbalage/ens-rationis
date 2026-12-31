@@ -4484,6 +4484,54 @@ st_sense(sensus(cum_angeli_ipsi_creaturae_sint), 'cum etiam ipsi Angeli creatura
 st_sense(sensus(de_imperfecto_quod_perfecto_opponitur), 'de imperfecto quod perfecto opponitur', 'of the imperfect that is opposed to the perfect').
 st_sense(sensus(de_imperfecto_quod_perfecto_non_opponitur), 'de imperfecto quod perfecto non opponitur', 'of the imperfect that is not opposed to the perfect').
 
+%   ---------------------------------------------------------------- I q.59
+
+st_name(bonum_et_verum, 'bonum et verum', 'the good and the true').
+st_name(intellectus_et_voluntas, 'intellectus et voluntas', 'intellect and will').
+st_name(liberum_arbitrium, 'liberum arbitrium', 'free choice').
+st_name(voluntas_angeli, 'voluntas Angeli', 'the will of an angel').
+st_adjective(an_inclination_of_the_angel_to_its_good, la('inclinatio Angeli in suum bonum', 'inclinatio Angeli in suum bonum', 'inclinatio Angeli in suum bonum'), 'an inclination of the angel to its good', 'inclination of the angel to its good').
+st_adjective(differing_really, la('realiter differentes', 'realiter differentes', 'realiter differentes'), 'differing really', 'things differing really').
+st_adjective(diversified_by_the_formal_ratio_of_their_objects, la('secundum formalem rationem obiectorum diversificatae', 'secundum formalem rationem obiectorum diversificatae', 'secundum formalem rationem obiectorum diversificatae'), 'diversified by the formal ratio of their objects', 'things diversified by the formal ratio of their objects').
+st_adjective(extending_to_a_good_outside_the_essence_of_the_willer, la('in bonum extra essentiam volentis se extendens', 'in bonum extra essentiam volentis se extendens', 'in bonum extra essentiam volentis se extendens'), 'extending to a good outside the essence of the one willing', 'thing extending to a good outside the essence of the one willing').
+st_adjective(extending_to_the_exterior_thing_by_tending_to_it, la('in rem exteriorem tendendo se extendens', 'in rem exteriorem tendendo se extendens', 'in rem exteriorem tendendo se extendens'), 'extending to the exterior thing by tending to it', 'thing extending to the exterior thing by tending to it').
+st_adjective(having_a_will_undetermined_to_what_is_below_it_without_imperfection, la('voluntatem respectu eorum quae infra ipsum sunt non determinatam sine imperfectione habens', 'voluntatem respectu eorum quae infra ipsum sunt non determinatam sine imperfectione habens', 'voluntatem respectu eorum quae infra ipsum sunt non determinatam sine imperfectione habens'), 'without imperfection in having a will undetermined to what is below it', 'thing without imperfection in having a will undetermined to what is below it').
+st_adjective(having_an_intellect_related_indifferently_to_either_in_natural_intelligibles, la('intellectum ad utrumlibet se habentem in naturalibus intelligibilibus habens', 'intellectum ad utrumlibet se habentem in naturalibus intelligibilibus habens', 'intellectum ad utrumlibet se habentem in naturalibus intelligibilibus habens'), 'having an intellect related indifferently to either in natural intelligibles', 'thing having an intellect related indifferently to either in natural intelligibles').
+st_adjective(having_an_irascible_and_a_concupiscible, la('irascibilem et concupiscibilem habens', 'irascibilem et concupiscibilem habens', 'irascibilem et concupiscibilem habens'), 'having an irascible and a concupiscible appetite', 'thing having an irascible and a concupiscible appetite').
+st_adjective(having_appetite, la('appetitum habens', 'appetitum habens', 'appetitum habens'), 'having appetite', 'thing having appetite').
+st_adjective(having_charity_temperance_hope_and_fortitude, la('caritatem, temperantiam, spem et fortitudinem habens', 'caritatem, temperantiam, spem et fortitudinem habens', 'caritatem, temperantiam, spem et fortitudinem habens'), 'having charity, temperance, hope and fortitude', 'thing having charity, temperance, hope and fortitude').
+st_adjective(having_free_choice_more_excellently_than_men, la('liberum arbitrium excellentius quam homines habens', 'liberum arbitrium excellentius quam homines habens', 'liberum arbitrium excellentius quam homines habens'), 'having free choice more excellently than men', 'thing having free choice more excellently than men').
+st_adjective(having_fury_and_concupiscence, la('furorem et concupiscentiam habens', 'furorem et concupiscentiam habens', 'furorem et concupiscentiam habens'), 'having fury and concupiscence', 'thing having fury and concupiscence').
+st_adjective(having_fury_and_concupiscence_only_metaphorically, la('furorem et concupiscentiam metaphorice tantum habens', 'furorem et concupiscentiam metaphorice tantum habens', 'furorem et concupiscentiam metaphorice tantum habens'), 'having fury and concupiscence only metaphorically', 'thing having fury and concupiscence only metaphorically').
+st_adjective(having_love_joy_anger_hope_and_fear, la('amorem, gaudium, iram, spem et timorem habens', 'amorem, gaudium, iram, spem et timorem habens', 'amorem, gaudium, iram, spem et timorem habens'), 'having love, joy, anger, hope and fear', 'thing having love, joy, anger, hope and fear').
+st_adjective(having_only_an_intellectual_appetite, la('non nisi appetitum intellectivum habens', 'non nisi appetitum intellectivum habens', 'non nisi appetitum intellectivum habens'), 'having only an intellectual appetite', 'thing having only an intellectual appetite').
+st_adjective(having_reason, la('rationem habens', 'rationem habens', 'rationem habens'), 'having reason', 'thing having reason').
+st_adjective(having_some_imperfection, la('aliquam imperfectionem habens', 'aliquam imperfectionem habens', 'aliquam imperfectionem habens'), 'having some imperfection', 'thing having some imperfection').
+st_adjective(having_the_image_of_god_in_its_mind, la('imaginem Dei in mente habens', 'imaginem Dei in mente habens', 'imaginem Dei in mente habens'), 'having the image of God in its mind', 'thing having the image of God in its mind').
+st_adjective(in_the_higher_angels_more_nobly_than_in_the_lower, la('nobiliori modo in superioribus Angelis quam in inferioribus', 'nobiliori modo in superioribus Angelis quam in inferioribus', 'nobiliori modo in superioribus Angelis quam in inferioribus'), 'in the higher angels in a nobler way than in the lower', 'thing in the higher angels in a nobler way than in the lower').
+st_adjective(inquiring_by_counsel, la('consilio inquirens', 'consilio inquirens', 'consilio inquirens'), 'such as to inquire by counsel', 'thing inquiring by counsel').
+st_adjective(knowing_the_universal_ratio_of_good, la('universalem rationem boni cognoscens', 'universalem rationem boni cognoscens', 'universalem rationem boni cognoscens'), 'such as to know the universal ratio of good', 'thing knowing the universal ratio of good').
+st_adjective(movable, la('mobilis', 'mobilis', 'mobilis'), 'movable', 'thing movable').
+st_adjective(natural_to_the_angels, la('Angelis naturale', 'Angelis naturale', 'Angelis naturale'), 'natural to the angels', 'thing natural to the angels').
+st_adjective(of_goods_only, la('bonorum tantum', 'bonorum tantum', 'bonorum tantum'), 'of good things only', 'thing of good things only').
+st_adjective(related_as_common_and_proper, la('sicut commune et proprium se habentes', 'sicut commune et proprium se habentes', 'sicut commune et proprium se habentes'), 'related as common and proper', 'things related as common and proper').
+st_adjective(the_same_as_the_angel_s_intellect, la('idem quod intellectus Angeli', 'idem quod intellectus Angeli', 'idem quod intellectus Angeli'), 'the same as the angel\'s intellect', 'thing the same as the angel\'s intellect').
+st_adjective(the_same_as_the_angel_s_nature, la('idem quod natura Angeli', 'idem quod natura Angeli', 'idem quod natura Angeli'), 'the same as the angel\'s nature', 'thing the same as the angel\'s nature').
+st_sense(sensus(de_electione_per_subitam_acceptionem_veritatis), 'de electione per subitam acceptionem veritatis', 'of choice by the sudden acceptance of truth').
+st_sense(sensus(de_electione_secundum_quod_est_hominis), 'de electione secundum quod est hominis', 'of choice as it is in man').
+st_sense(sensus(de_furore_et_concupiscentia_metaphorice_dictis), 'de furore et concupiscentia metaphorice dictis', 'of fury and concupiscence said metaphorically').
+st_sense(sensus(de_furore_et_concupiscentia_proprie_dictis), 'de furore et concupiscentia proprie dictis', 'of fury and concupiscence properly so called').
+st_sense(sensus(de_inclinatione_in_aliquid_exterius), 'de inclinatione in aliquid exterius', 'of the inclination to something outside').
+st_sense(sensus(de_inclinatione_in_esse_suum), 'de inclinatione in esse suum', 'of the inclination to its own being').
+st_sense(sensus(de_ratione_ut_discurrit_ab_intellectu_distincta), 'de ratione ut discurrit, ab intellectu distincta', 'of reason as discursive, distinct from intellect').
+st_sense(sensus(de_ratione_ut_est_universalium_contra_sensum), 'de ratione ut est universalium, contra sensum qui est particularium', 'of reason as it is of universals, against sense which is of particulars').
+st_sense(sensus(quantum_ad_nomen_sumptum_ab_appetendo_quae_non_habentur), 'quantum ad nomen, sumptum ab appetendo ea quae non habentur', 'as to the name, taken from desiring what is not had').
+st_sense(sensus(quantum_ad_omnia_ad_quae_appetitiva_pars_se_extendit), 'quantum ad omnia ad quae appetitiva pars se extendit', 'as to all that the appetitive part extends to').
+st_sense(sensus(secundum_nobilitatem_modi_sicut_iudicium_intellectus), 'secundum nobilitatem modi, sicut iudicium intellectus', 'as to the nobility of its mode, as the judgment of the intellect').
+st_sense(sensus(secundum_quod_libertas_est_remotio_coactionis), 'secundum quod in libertate consideratur remotio coactionis', 'as liberty is considered as the removal of coercion').
+st_sense(sensus(secundum_quod_nominant_simplicem_voluntatis_actum), 'secundum quod nominant simplicem voluntatis actum', 'as they name a simple act of the will').
+st_sense(sensus(secundum_quod_sunt_passiones), 'secundum quod sunt passiones', 'as they are passions').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -4546,6 +4594,8 @@ plural_name(prophetae).
 plural_name(futura).
 plural_name(angeli_boni).
 plural_name(cognitio_matutina_et_vespertina).
+plural_name(bonum_et_verum).
+plural_name(intellectus_et_voluntas).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
