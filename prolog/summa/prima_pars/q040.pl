@@ -224,6 +224,7 @@ st_cite(paternitate_est_quis, 'paternitate pater non solum est pater, sed est pe
 
 conclusio(st(i, 40, 4), prop(a, paternitas_ut_constitutiva_personae, understood_before_the_notional_act)).
 conclusio(st(i, 40, 4), prop(e, paternitas_ut_relatio, understood_before_the_notional_act)).
+conclusio(st(i, 40, 4), prop(a, filiatio, understood_after_the_nativity)).
 
 ratio(st(i, 40, 4), obj(1),
       [ quia_genuit_semper - prop(a, locutio_quia_generat_est_pater, a_true_locution),
@@ -254,6 +255,13 @@ ratio(st(i, 40, 4), respondeo(2),
       [ ut_est_relatio - prop(a, paternitas_ut_relatio, a_relation_as_such_founded_on_the_act),
         relatio_fundatur_super_actum - prop(e, a_relation_as_such_founded_on_the_act, understood_before_the_notional_act) ],
       prop(e, paternitas_ut_relatio, understood_before_the_notional_act)).
+%   The origins signified passively, as nativity, simply precede the
+%   properties of the proceeding persons, even the personal ones, being
+%   signified as the way to the person constituted by the property.
+ratio(st(i, 40, 4), respondeo(3),
+      [ filiatio_proprietas_procedentis - prop(a, filiatio, the_personal_property_of_a_proceeding_person),
+        origines_passive_praecedunt - prop(a, the_personal_property_of_a_proceeding_person, understood_after_the_nativity) ],
+      prop(a, filiatio, understood_after_the_nativity)).
 %   Ad 3: nativity is the way to the person of the Son, and so precedes
 %   filiation, even as constitutive; but active generation proceeds
 %   from the person of the Father, and so presupposes His personal
@@ -284,5 +292,7 @@ st_cite(ut_constitutiva_personae, 'alio modo, secundum quod est constitutiva per
 st_cite(persona_agens_praeintelligitur, 'et sic oportet quod praeintelligatur relatio actui notionali, sicut persona agens praeintelligitur actioni', 'and thus in the order of intelligence, the relation must be presupposed before the notional act, as the person acting is presupposed to the action').
 st_cite(ut_est_relatio, 'sed proprietas personalis patris potest considerari dupliciter; uno modo, ut est relatio', 'but the personal property of the Father can be considered in two ways: firstly, as a relation').
 st_cite(relatio_fundatur_super_actum, 'et sic iterum, secundum intellectum, praesupponit actum notionalem; quia relatio, inquantum huiusmodi, fundatur super actum', 'and thus again in the order of intelligence it presupposes the notional act, for relation, as such, is founded upon an act').
+st_cite(filiatio_proprietas_procedentis, '(implicitum:) filiatio est proprietas personalis filii, qui procedit nascendo', '(implicit:) filiation is the personal property of the Son, who proceeds by being born').
+st_cite(origines_passive_praecedunt, 'origines enim passive significatae, simpliciter praecedunt, secundum intellectum, proprietates personarum procedentium, etiam personales, quia origo passive significata, significatur ut via ad personam proprietate constitutam', 'for the origins signified passively, as birth and procession, simply precede in the order of intelligence the properties of the proceeding persons, even the personal ones; because the origin passively signified is signified as the way to the person constituted by the property').
 st_cite(generatio_progrediens_a_patre, 'sed generatio activa significatur ut progrediens a persona patris', 'but active generation signifies as proceeding from the person of the Father').
 st_cite(praesupponit_proprietatem_patris, 'et ideo praesupponit proprietatem personalem patris', 'wherefore it presupposes the personal property of the Father').
