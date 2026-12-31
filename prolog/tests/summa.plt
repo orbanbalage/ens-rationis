@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 300).
+test(all_three_hundred_nine_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 309).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,19 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.62: the angels, created in grace, merited beatitude after one act
+%   of charity; the blessed cannot sin nor advance in beatitude.
+test(grace_and_glory_of_the_angels, [nondet]) :-
+    prove_ratio(st(i, 62, 1), respondeo(2), _),
+    prove_ratio(st(i, 62, 2), respondeo, _),
+    conclusio(st(i, 62, 3), prop(a, angel, created_in_sanctifying_grace)),
+    prove_ratio(st(i, 62, 4), respondeo, _),
+    prove_ratio(st(i, 62, 5), respondeo, _),
+    prove_ratio(st(i, 62, 6), respondeo(2), _),
+    prove_ratio(st(i, 62, 7), respondeo, _),
+    conclusio(st(i, 62, 8), prop(e, angelus_beatus, able_to_sin)),
+    prove_ratio(st(i, 62, 9), respondeo, _).
 
 %   q.61: the angels were made by God, not from eternity, not before the
 %   corporeal world, and in the highest body.
