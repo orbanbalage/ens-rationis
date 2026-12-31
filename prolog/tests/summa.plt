@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_twenty_seven_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 227).
+test(all_two_hundred_thirty_five_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 235).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,16 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.45: creation is from nothing, possible to God alone, a relation
+%   in the creature; the subsistent is properly created; it is common
+%   to the Trinity and not mixed in the works of nature.
+test(creation, [nondet]) :-
+    conclusio(st(i, 45, 1), prop(a, creatio, making_something_from_nothing)),
+    conclusio(st(i, 45, 3), prop(a, creatio_passive_accepta, a_relation_to_the_creator_as_principle_of_its_being)),
+    prove_ratio(st(i, 45, 5), respondeo, _),
+    conclusio(st(i, 45, 6), prop(a, actio_creandi, common_to_the_whole_trinity)),
+    conclusio(st(i, 45, 8), prop(e, operatio_naturae, mixed_with_creation)).
 
 %   q.44: all things other than God are caused by Him, prime matter
 %   too; God is the first exemplar and the final cause of all things.
