@@ -127,7 +127,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 461).
+    aggregate_all(count, encoded_article(_), 465).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -339,6 +339,14 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.94: the first man did not see God through His essence (a.1), nor
+%   the angels (a.2), knew all that man is naturally instructed in
+%   (a.3), and could not be deceived in the state of innocence (a.4).
+test(state_of_the_first_mans_intellect, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 2-respondeo(1), 3-respondeo(1), 3-respondeo(2), 4-respondeo(1), 4-respondeo(2)]),
+           prove_ratio(st(i, 94, A), P, _)),
+    conclusio(st(i, 94, 4), prop(e, homo_in_statu_innocentiae, able_to_be_deceived)).
+
 %   q.93: man is to the image of God, though not perfectly (a.1), and
 %   irrational creatures are not (a.2); the image is in the mind (a.6),
 %   chiefly in its acts (a.7), by comparison with God as object (a.8).
