@@ -210,9 +210,9 @@ an angel), so that "Deus non est compositum" is a singular proposition.
 
 ## The Summa Theologiae
 
-The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-64 proved; and the work of the six days (qq.65-74), whose texts are in, all proved; and man (from q.75), whose texts run to q.102, the end of the treatise on the first man, all proved.
+The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-64 proved; and the work of the six days (qq.65-74), whose texts are in, all proved; and man (from q.75), whose texts run to q.102, the end of the treatise on the first man, all proved; and the government of things (qq.103-119), whose texts are in, to the end of the Prima Pars.
 
-- **Texts, I qq.2-102** (489 articles): every piece of every article (prologue,
+- **Texts, I qq.2-119** (574 articles): every piece of every article (prologue,
   objections, sed contra, respondeo, replies) in Latin and English, as
   `text/3` facts with sources.  Latin: the Leonine text (1888) as
   transcribed by Corpus Thomisticum.  English: the Fathers of the English
@@ -494,7 +494,10 @@ immutable and one.
   and I q.76 a.3 arg. 3 (the embryo), translated here (`claude`); the
   Dominican "Objection 3" there is the Leonine arg. 4. The texts of I qq.75-89 come from
   Corpus Thomisticum `sth1075.html`, `sth1077.html` and `sth1084.html`,
-  those of I qq.90-102 from `sth1090.html`. I q.90 a.3 and q.97 a.4 have
+  those of I qq.90-102 from `sth1090.html`, and those of the government
+  of things, I qq.103-119, from `sth1103.html` (isidore.co prints the
+  anchor of I q.114 a.5 as a.4's; I q.103 a.4 answers its last two
+  objections at once, "Ad alia duo"). I q.90 a.3 and q.97 a.4 have
   one closing reply (`ad(all)`); I q.91 a.4 has no respondeo; I q.93 a.5
   answers its first two objections at once ("responsio ad duo prima").
   I q.78 a.1 has three replies for four objections: "Et per hoc
@@ -532,5 +535,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: everything after I q.102 (later questions need more Corpus Thomisticum
-files, after `sth1090.html`).
+From the Summa: the arguments of I qq.103-119 (their texts are in), and
+everything after the Prima Pars (the Secunda Pars needs its own Corpus
+Thomisticum files).
