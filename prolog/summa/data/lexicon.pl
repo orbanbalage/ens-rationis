@@ -5191,6 +5191,74 @@ st_sense(sensus(si_unus_locus_accipiatur_simpliciter), 'si unus locus accipiatur
 st_sense(sensus(si_unus_locus_sit_unus_terminus_vel_seorsum_a_terra), 'si unus locus sit unus terminus, scilicet mare, vel seorsum a terra sicca', 'if one place is one goal, the sea, or apart from the dry land').
 st_sense(sensus(ut_homini_in_poenam_germinantium), 'ut homini in poenam germinantium', 'as springing up in punishment of man').
 
+%   ---------------------------------------------------------------- I q.70
+
+st_name(luna, 'luna', 'the moon').
+st_name(productio_luminarium, 'productio luminarium', 'the production of the lights').
+st_name(causa_productionis_luminarium, 'causa productionis luminarium', 'the cause assigned for the production of the lights').
+st_name(distinctio_temporum, 'distinctio temporum et dierum', 'the distinction of seasons and days').
+st_noun(a_cause_of_life, 'causa vitae', f, 'cause of life', a).
+st_noun(a_cause_of_what_takes_place_here, 'causa eorum quae hic aguntur', f, 'cause of what takes place upon the earth', a).
+st_noun(a_formation_by_the_conferring_of_a_determinate_power, 'formatio per collationem determinatae virtutis', f, 'formation by the conferring of a determinate power', a).
+st_noun(a_giving_of_substantial_forms_to_matter_existing_before, 'datio formarum substantialium materiae prius existenti', f, 'giving of substantial forms to a matter existing before', a).
+st_noun(a_setting_of_the_stars_in_the_higher_firmament, 'positio siderum in firmamento quantum ad superiorem partem', f, 'setting of the stars in the higher firmament', a).
+st_noun(adornment_of_the_lower_bodies, 'ornamentum inferiorum corporum', n, 'adornment of the lower bodies', an).
+st_noun(a_sign_of_bodily_changes_not_of_what_depends_on_free_will, 'signum corporalium transmutationum, non eorum quae dependent ex libero arbitrio', n, 'sign of changes effected in corporeal creatures, not of those depending on the free-will', a).
+st_noun(light_of_heaven, 'luminare caeli', n, 'light of heaven', a).
+st_noun(the_adornment_of_the_heaven, 'ornatus caeli', m, 'adornment of the heaven', the).
+st_noun(the_production_of_light, 'productio lucis', f, 'production of light', the).
+st_noun(the_production_of_the_causes_of_plants, 'productio causarum plantarum', f, 'production of the causes of plants', the).
+st_noun(the_production_of_things_moving_in_the_heaven, 'productio rerum quae habent motum in caelo', f, 'production of things having movement in the heaven', the).
+st_noun(the_usefulness_of_the_lights_to_men, 'utilitas luminarium ad homines', f, 'usefulness of the lights to men', the).
+st_noun(one_of_the_two_great_lights, 'ex duobus magnis luminaribus unum', n, 'one of the two great lights', none).
+st_noun(one_of_the_two_greatest_lights, 'ex duobus maximis luminaribus unum', n, 'one of the two greatest lights', none).
+st_noun(a_light_whose_effect_is_more_felt_in_this_lower_world, 'luminare cuius effectus magis sentitur in istis inferioribus', n, 'light whose influence is more felt in this lower world', a).
+st_adjective(agreeing_with_the_other_adornments_by_its_proper_movement, la('cum aliis quae ad ornatum pertinent secundum proprium motum conveniens', 'cum aliis quae ad ornatum pertinent secundum proprium motum conveniens', 'cum aliis quae ad ornatum pertinent secundum proprium motum conveniens'), 'in agreement by its proper movement with the other things that belong to adornment', 'thing agreeing by its proper movement with the other adornments').
+st_adjective(animate_as_plants_and_animals, la('animatus eo modo quo plantae et animalia', 'animata eo modo quo plantae et animalia', 'animatum eo modo quo plantae et animalia'), 'animate in the way plants and animals are', 'thing animate in the way plants and animals are').
+st_adjective(begun_on_the_first_day, la('a primo die incoeptus', 'a primo die incoepta', 'a primo die incoeptum'), 'begun on the first day', 'thing begun on the first day').
+st_adjective(belonging_to_the_first_of_movables, la('ad primum mobile pertinens', 'ad primum mobile pertinens', 'ad primum mobile pertinens'), 'of the first of movables', 'thing belonging to the first of movables').
+st_adjective(described_with_the_firmament_made_on_the_second_day, la('simul cum firmamento secunda die facto descriptus', 'simul cum firmamento secunda die facto descripta', 'simul cum firmamento secunda die facto descriptum'), 'described together with the firmament made on the second day', 'thing described together with the firmament made on the second day').
+st_adjective(described_with_the_formation_of_the_body_it_is_fixed_in, la('simul cum formatione corporis cui inhaeret descriptus', 'simul cum formatione corporis cui inhaeret descripta', 'simul cum formatione corporis cui inhaeret descriptum'), 'described together with the formation of the body it is fixed in', 'thing described together with the formation of the body it is fixed in').
+st_adjective(fittingly_described, la('convenienter descriptus', 'convenienter descripta', 'convenienter descriptum'), 'fittingly described', 'thing fittingly described').
+st_adjective(fittingly_placed_on_the_fourth_day, la('convenienter quarta die positus', 'convenienter quarta die posita', 'convenienter quarta die positum'), 'fittingly placed on the fourth day', 'thing fittingly placed on the fourth day').
+st_adjective(having_a_nobler_form_than_plants_and_animals, la('nobiliorem formam habens quam plantae et animalia', 'nobiliorem formam habens quam plantae et animalia', 'nobiliorem formam habens quam plantae et animalia'), 'of a nobler form than plants and animals', 'thing having a nobler form than plants and animals').
+st_adjective(having_a_soul_united_to_it_for_operations_exercised_through_the_body, la('animam habens sibi unitam propter operationes quae mediante corpore exercentur', 'animam habens sibi unitam propter operationes quae mediante corpore exercentur', 'animam habens sibi unitam propter operationes quae mediante corpore exercentur'), 'such as to have a soul united to it for operations exercised through the body', 'thing having a soul united to it for operations exercised through the body').
+st_adjective(made_for_seasons_days_and_years, la('in tempora et dies et annos factus', 'in tempora et dies et annos facta', 'in tempora et dies et annos factum'), 'made for seasons, and days, and years', 'thing made for seasons, and days, and years').
+st_adjective(made_for_signs, la('in signa factus', 'in signa facta', 'in signa factum'), 'made for signs', 'thing made for signs').
+st_adjective(made_full, la('plenus factus', 'plena facta', 'plenum factum'), 'made full', 'thing made full').
+st_adjective(made_new, la('primus factus', 'prima facta', 'primum factum'), 'made new', 'thing made new').
+st_adjective(made_to_give_light_upon_the_earth, la('factus ut illuminet terram', 'facta ut illuminet terram', 'factum ut illuminet terram'), 'made to give light upon the earth', 'thing made to give light upon the earth').
+st_adjective(made_to_rule_the_night, la('factus ut praesit nocti', 'facta ut praesit nocti', 'factum ut praesit nocti'), 'made to rule the night', 'thing made to rule the night').
+st_adjective(moved_by_a_living_substance, la('a substantia vivente motus', 'a substantia vivente mota', 'a substantia vivente motum'), 'moved by a living substance', 'thing moved by a living substance').
+st_adjective(moved_by_an_apprehending_substance, la('ab aliqua substantia apprehendente motus', 'ab aliqua substantia apprehendente mota', 'ab aliqua substantia apprehendente motum'), 'moved by an apprehending substance', 'thing moved by an apprehending substance').
+st_adjective(moved_by_an_intrinsic_principle, la('a principio intrinseco motus', 'a principio intrinseco mota', 'a principio intrinseco motum'), 'moved by an intrinsic principle', 'thing moved by an intrinsic principle').
+st_adjective(moved_without_resting_in_an_end_attained, la('ita motus ut habito fine non quiescat', 'ita mota ut habito fine non quiescat', 'ita motum ut habito fine non quiescat'), 'so moved as not to rest in an end attained', 'thing so moved as not to rest in an end attained').
+st_adjective(naturally_moved, la('naturaliter motus', 'naturaliter mota', 'naturaliter motum'), 'naturally moved', 'thing naturally moved').
+st_adjective(nobler_than_the_bodies_of_plants_and_animals, la('nobilior quam corpora plantarum et animalium', 'nobilior quam corpora plantarum et animalium', 'nobilius quam corpora plantarum et animalium'), 'nobler than the bodies of plants and animals', 'thing nobler than the bodies of plants and animals').
+st_adjective(nobler_than_the_earth, la('melior quam terra', 'melior quam terra', 'melius quam terra'), 'nobler than the earth', 'thing nobler than the earth').
+st_adjective(of_service_to_men_as_regards_sight, la('hominibus utilis quantum ad visum', 'hominibus utilis quantum ad visum', 'hominibus utile quantum ad visum'), 'of service to men as regards sight', 'thing of service to men as regards sight').
+st_adjective(of_service_to_men_as_regards_the_changes_of_the_seasons, la('hominibus utilis quantum ad vicissitudines temporum', 'hominibus utilis quantum ad vicissitudines temporum', 'hominibus utile quantum ad vicissitudines temporum'), 'of service to men as regards the changes of the seasons', 'thing of service to men as regards the changes of the seasons').
+st_adjective(of_service_to_men_as_signs_of_the_weather, la('hominibus utilis quantum ad significationem pluviosi temporis vel sereni', 'hominibus utilis quantum ad significationem pluviosi temporis vel sereni', 'hominibus utile quantum ad significationem pluviosi temporis vel sereni'), 'of service to men as signs of fair or foul weather', 'thing of service to men as signs of fair or foul weather').
+st_adjective(owed_a_place_before_the_production_of_plants, la('ante productionem plantarum ponendus', 'ante productionem plantarum ponenda', 'ante productionem plantarum ponendum'), 'owed a place before the production of plants', 'thing owed a place before the production of plants').
+st_adjective(owed_to_the_first_day, la('primae diei debitus', 'primae diei debita', 'primae diei debitum'), 'owed to the first day', 'thing owed to the first day').
+st_adjective(to_be_feared_as_a_sign, la('ut signum timendus', 'ut signum timenda', 'ut signum timendum'), 'to be feared as a sign', 'thing to be feared as a sign').
+st_sense(sensus(de_causa_instrumentali_quae_agit_in_virtute_principalis_agentis), 'de causa instrumentali, quae agit in virtute principalis agentis', 'of an instrumental cause, acting in virtue of the principal agent').
+st_sense(sensus(de_communi_distinctione_per_diem_et_noctem), 'de communi distinctione temporis per diem et noctem', 'of the general division of time into day and night').
+st_sense(sensus(de_composito_ex_motore_et_mobili_secundum_contactum_virtutis), 'de composito ex motore et mobili secundum contactum virtutis', 'of what is composed of mover and moved by contact of power').
+st_sense(sensus(de_composito_ex_motore_et_mobili_sicut_ex_forma_et_materia), 'de composito ex motore et mobili sicut ex forma et materia', 'of what is composed of mover and moved as of form and matter').
+st_sense(sensus(de_principio_activo), 'de principio activo', 'of the active principle').
+st_sense(sensus(de_principio_passivo), 'de principio passivo', 'of the passive principle').
+st_sense(sensus(de_specialibus_distinctionibus_dierum_et_temporum_et_annorum), 'de specialibus distinctionibus dierum et temporum et annorum', 'of the particular distinctions of days and seasons and years').
+st_sense(sensus(quantum_ad_rationem_formae), 'quantum ad rationem formae', 'with regard to the nature of form').
+st_sense(sensus(secundum_efficaciam_et_virtutem), 'secundum efficaciam et virtutem', 'as to influence and power').
+st_sense(sensus(secundum_quantitatem), 'secundum quantitatem', 'as to dimensions').
+st_sense(sensus(secundum_quod_in_se_consideratur), 'secundum quod in se consideratur', 'considered in itself').
+st_sense(sensus(secundum_quod_ordinatur_ad_integritatem_universi), 'secundum quod ordinatur ad integritatem universi', 'as ordained to the good of the universe').
+st_sense(sensus(ut_causarum_a_quibus_plantae_primordialem_originem_habent), 'ut causarum a quibus plantae primordialem originem habent', 'as causes from which the plants originate primarily').
+st_sense(sensus(ut_causarum_cooperantium_sicut_agricola), 'ut causarum cooperantium, sicut agricola', 'as causes cooperating, as the husbandman cooperates').
+st_sense(sensus(ut_lux_determinatae_virtutis_ad_determinatos_effectus), 'ut lux determinatae virtutis ad determinatos effectus', 'as light with a definite power to produce determinate effects').
+st_sense(sensus(ut_lux_secundum_communem_lucis_naturam), 'ut lux secundum communem lucis naturam', 'as light in general').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -5267,6 +5335,10 @@ name_gender(congregatio_aquarum, f).
 name_gender(productio_plantarum, f).
 name_gender(productio_mineralium, f).
 name_gender(productio_spinarum_et_tribulorum, f).
+name_gender(luna, f).
+name_gender(productio_luminarium, f).
+name_gender(causa_productionis_luminarium, f).
+name_gender(distinctio_temporum, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
