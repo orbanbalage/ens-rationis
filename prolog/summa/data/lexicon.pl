@@ -7811,6 +7811,83 @@ st_sense(sensus(secundo_modo_assistendi), 'secundo modo assistendi, quo soli sup
 st_sense(sensus(qui_nihil_immediate_videt_in_claritate_divinae_essentiae), 'de eo qui nihil immediate videt in claritate divinae essentiae', 'of one who sees nothing immediately in the glory of the Divine Essence').
 st_sense(sensus(qui_plura_per_superiorem_percipit), 'de eo qui aliqua immediate videt, sed plura per superiorem percipit', 'of one who sees some things immediately, but receives more through a superior').
 
+%   ---------------------------------------------------------------- I q.113
+
+st_name(christus, 'Christus', 'Christ').
+st_name(angelus_custos_babylonis, 'Angelus custos Babylonis', 'the angel guardian of Babylon').
+st_name(princeps_regni_persarum, 'princeps regni Persarum', 'the prince of the kingdom of the Persians').
+st_noun(angelus_custos, 'Angelus custos', m, 'angel guardian', an).
+st_noun(angelus_custos_regni, 'Angelus regno in custodiam deputatus', m, 'angel appointed to the guardianship of a kingdom', an).
+st_noun(angelus_immediate_illuminans_hominem, 'Angelus immediate illuminans hominem', m, 'angel who enlightens a man immediately', an).
+st_noun(angelus_ordinis_angelorum, 'Angelus ordinis Angelorum', m, 'angel of the order of Angels', an).
+st_noun(angelus_supereminens, 'Angelus supereminens', m, 'highest angel', a).
+st_noun(custodia_hominis, 'custodia unius hominis', f, 'guarding of one man', a).
+st_noun(homo_nondum_baptizatus, 'homo nondum baptizatus', m, 'man not yet baptized', a).
+st_noun(homo_praescitus, 'homo praescitus ad damnationem', m, 'man foreknown to damnation', a).
+st_noun(homo_viator, 'homo viator', m, 'man while a wayfarer', a).
+st_noun(puer_in_utero, 'puer in materno utero existens', m, 'child in the mother\'s womb', a).
+st_noun(puer_mox_natus, 'puer mox natus', m, 'child as soon as it is born', a).
+st_adjective(a_greater_office_than_the_guarding_of_another_man, la('maius officium quam custodire alium hominem', 'maius officium quam custodire alium hominem', 'maius officium quam custodire alium hominem'), 'a greater office than to guard another man', 'a greater office than to guard another man').
+st_adjective(able_to_guard_itself, la('potens custodire seipsum', 'potens custodire seipsum', 'potens custodire seipsum'), 'able to guard himself', 'one able to guard himself').
+st_adjective(able_to_guard_many_men, la('potens multos homines custodire', 'potens multos homines custodire', 'potens multos homines custodire'), 'able to guard many men', 'one able to guard many men').
+st_adjective(always_assailing_us, la('semper nos impugnans', 'semper nos impugnans', 'semper nos impugnans'), 'ever assailing us', 'one ever assailing us').
+st_adjective(brought_to_judgment_for_the_sins_of_men, la('tractus in iudicium pro peccatis hominum', 'tracta in iudicium pro peccatis hominum', 'tractum in iudicium pro peccatis hominum'), 'brought to judgment for the sins of men', 'one brought to judgment for the sins of men').
+st_adjective(deputed_to_work_miracles, la('deputatus ad miracula facienda', 'deputata ad miracula facienda', 'deputatum ad miracula facienda'), 'deputed to work miracles', 'one deputed to work miracles').
+st_adjective(enlightened_by_way_of_teaching, la('illuminatus per modum doctrinae', 'illuminata per modum doctrinae', 'illuminatum per modum doctrinae'), 'enlightened by way of instruction', 'one enlightened by way of instruction').
+st_adjective(executing_divine_providence_over_men, la('exequens divinam providentiam circa homines', 'exequens divinam providentiam circa homines', 'exequens divinam providentiam circa homines'), 'executing Divine providence in regard to men', 'one executing Divine providence in regard to men').
+st_adjective(favouring_injustice, la('fovens iniustitiam', 'fovens iniustitiam', 'fovens iniustitiam'), 'a compounder of wrong', 'one a compounder of wrong').
+st_adjective(forsaking_the_man_in_his_charge, la('derelinquens hominem cuius custodiae deputatur', 'derelinquens hominem cuius custodiae deputatur', 'derelinquens hominem cuius custodiae deputatur'), 'forsaking the man whom he is appointed to guard', 'one forsaking the man whom he is appointed to guard').
+st_adjective(forsaking_those_in_his_charge, la('derelinquens eos quos custodit', 'derelinquens eos quos custodit', 'derelinquens eos quos custodit'), 'forsaking those whom he guards', 'one forsaking those whom he guards').
+st_adjective(grieving_over_the_ills_of_men, la('dolens de malis hominum', 'dolens de malis hominum', 'dolens de malis hominum'), 'grieving for the ills of men', 'one grieving for the ills of men').
+st_adjective(guarded_by_god, la('custoditus a Deo', 'custodita a Deo', 'custoditum a Deo'), 'guarded by God', 'one guarded by God').
+st_adjective(guarded_by_the_angels, la('custoditus ab Angelis', 'custodita ab Angelis', 'custoditum ab Angelis'), 'guarded by the angels', 'one guarded by the angels').
+st_adjective(guarding_men_immediately, la('immediate custodiens homines', 'immediate custodiens homines', 'immediate custodiens homines'), 'immediately keeping men', 'one immediately keeping men').
+st_adjective(having_a_guardian_angel, la('habens Angelum custodem', 'habens Angelum custodem', 'habens Angelum custodem'), 'one having an angel guardian', 'one having an angel guardian').
+st_adjective(having_a_guardian_angel_from_his_birth, la('habens Angelum custodem a nativitate', 'habens Angelum custodem a nativitate', 'habens Angelum custodem a nativitate'), 'one having an angel guardian from his birth', 'one having an angel guardian from his birth').
+st_adjective(having_a_universal_guardianship, la('habens custodiam universalem', 'habens custodiam universalem', 'habens custodiam universalem'), 'one having a universal guardianship', 'one having a universal guardianship').
+st_adjective(having_a_will_contrary_to_another_angel, la('habens voluntatem contrariam voluntati alterius Angeli', 'habens voluntatem contrariam voluntati alterius Angeli', 'habens voluntatem contrariam voluntati alterius Angeli'), 'one having a will opposed to that of another angel', 'one having a will opposed to that of another angel').
+st_adjective(having_an_angel_of_his_own_as_guardian, la('habens singularem Angelum ad custodiam deputatum', 'habens singularem Angelum ad custodiam deputatum', 'habens singularem Angelum ad custodiam deputatum'), 'one having an angel of his own appointed to guard him', 'one having an angel of his own appointed to guard him').
+st_adjective(having_another_angel_between_itself_and_men, la('habens aliquem Angelum medium inter se et homines', 'habens aliquem Angelum medium inter se et homines', 'habens aliquem Angelum medium inter se et homines'), 'one having some angel as a medium between himself and men', 'one having some angel as a medium between himself and men').
+st_adjective(having_perfect_charity_and_just_authority, la('habens perfectam caritatem et iustam praelationem', 'habens perfectam caritatem et iustam praelationem', 'habens perfectam caritatem et iustam praelationem'), 'one having perfect charity and just authority', 'one having perfect charity and just authority').
+st_adjective(having_the_guardianship_of_individual_men, la('habens particularem custodiam super singulos homines', 'habens particularem custodiam super singulos homines', 'habens particularem custodiam super singulos homines'), 'one having guardianship of individual men', 'one having guardianship of individual men').
+st_adjective(incorruptible_in_its_own_proper_form, la('incorruptibilis quantum ad propriam formam', 'incorruptibilis quantum ad propriam formam', 'incorruptibilis quantum ad propriam formam'), 'incorruptible in its own proper form', 'thing incorruptible in its own proper form').
+st_adjective(lacking_perfect_happiness, la('carens perfecta felicitate', 'carens perfecta felicitate', 'carens perfecta felicitate'), 'lacking perfect happiness', 'one lacking perfect happiness').
+st_adjective(leaving_the_man_in_some_particular, la('dimittens hominem ad aliquid', 'dimittens hominem ad aliquid', 'dimittens hominem ad aliquid'), 'leaving the man in some particular', 'one leaving the man in some particular').
+st_adjective(led_by_the_angels_to_eternal_life, la('manuductus per Angelos ad vitam aeternam', 'manuducta per Angelos ad vitam aeternam', 'manuductum per Angelos ad vitam aeternam'), 'guided by the angels to eternal life', 'one guided by the angels to eternal life').
+st_adjective(of_the_lowest_order_of_angels, la('de infimo ordine Angelorum', 'de infimo ordine Angelorum', 'de infimo ordine Angelorum'), 'of the lowest order of the angels', 'one of the lowest order of the angels').
+st_adjective(one_whose_loss_is_imputed_to_the_negligence_of_the_angels, la('talis ut eius perditio negligentiae Angelorum imputetur', 'talis ut eius perditio negligentiae Angelorum imputetur', 'talis ut eius perditio negligentiae Angelorum imputetur'), 'such that his loss is imputed to the negligence of the angels', 'one such that his loss is imputed to the negligence of the angels').
+st_adjective(opposed_to_concord, la('opposito concordiae modo se habens', 'opposito concordiae modo se habens', 'opposito concordiae modo se habens'), 'opposed to peace', 'thing opposed to peace').
+st_adjective(procuring_what_concerns_the_salvation_of_one_man_only, la('procurans ea quae ad unius hominis tantum salutem pertinent', 'procurans ea quae ad unius hominis tantum salutem pertinent', 'procurans ea quae ad unius hominis tantum salutem pertinent'), 'procuring what concerns the salvation of only one man', 'one procuring what concerns the salvation of only one man').
+st_adjective(receiving_a_rational_nature_at_birth, la('accipiens naturam rationalem nascendo', 'accipiens naturam rationalem nascendo', 'accipiens naturam rationalem nascendo'), 'receiving a rational nature at birth', 'one receiving a rational nature at birth').
+st_adjective(receiving_the_inheritance_of_salvation, la('capiens haereditatem salutis', 'capiens haereditatem salutis', 'capiens haereditatem salutis'), 'receiving the inheritance of salvation', 'one receiving the inheritance of salvation').
+st_adjective(rejoicing_in_the_fulfilment_of_the_order_of_divine_providence, la('gaudens de impletione ordinis divinae providentiae', 'gaudens de impletione ordinis divinae providentiae', 'gaudens de impletione ordinis divinae providentiae'), 'rejoicing in the fulfilment of the ordering of Divine Providence', 'one rejoicing in the fulfilment of the ordering of Divine Providence').
+st_adjective(rejoicing_over_a_sinner_doing_penance, la('gaudens de peccatore poenitentiam agente', 'gaudens de peccatore poenitentiam agente', 'gaudens de peccatore poenitentiam agente'), 'rejoicing over a sinner doing penance', 'one rejoicing over a sinner doing penance').
+st_adjective(said_to_resist_another_angel, la('resistens alteri Angelo', 'resistens alteri Angelo', 'resistens alteri Angelo'), 'resisting another angel', 'one resisting another angel').
+st_adjective(sometimes_away_from_the_man_in_place, la('aliquando loco absens ab homine custodito', 'aliquando loco absens ab homine custodito', 'aliquando loco absens ab homine custodito'), 'sometimes absent in place from the man he guards', 'one sometimes absent in place from the man he guards').
+st_adjective(suffering_something_against_its_will, la('patiens aliquid contra suam voluntatem', 'patiens aliquid contra suam voluntatem', 'patiens aliquid contra suam voluntatem'), 'suffering something against his will', 'one suffering something against his will').
+st_adjective(variable_in_knowledge_and_affection_about_things_to_be_done, la('variabilis cognitione et affectu in rebus agendis', 'variabilis cognitione et affectu in rebus agendis', 'variabilis cognitione et affectu in rebus agendis'), 'variable in knowledge and affection as regards things to be done', 'one variable in knowledge and affection as regards things to be done').
+st_adjective(walking_on_an_unsafe_road, la('ambulans per viam non tutam', 'ambulans per viam non tutam', 'ambulans per viam non tutam'), 'passing by an unsafe road', 'one passing by an unsafe road').
+st_adjective(weeping, la('flens', 'flens', 'flens'), 'weeping', 'one weeping').
+st_adjective(guarding_less_principally_than_god, la('minus principaliter custodiens quam Deus', 'minus principaliter custodiens quam Deus', 'minus principaliter custodiens quam Deus'), 'guarding less principally than God', 'one guarding less principally than God').
+st_sense(sensus(aliqualiter), 'aliqualiter', 'to a certain degree').
+st_sense(sensus(sufficienter), 'sufficienter', 'in a sufficient degree').
+st_sense(sensus(de_supremis_in_ordine_infimo), 'de supremis in ordine infimo Angelorum', 'of the highest in the lowest order of angels').
+st_sense(sensus(de_supremis_ordinibus), 'de supremis ordinibus Angelorum', 'of the highest orders of angels').
+st_sense(sensus(ratione_passibilitatis_corporis), 'ratione passibilitatis corporis, secundum quam erat viator', 'in regard to His passible body, in which He was a wayfarer').
+st_sense(sensus(tanquam_homo_custodia_indigens), 'tanquam homo custodia Angeli indigens', 'as a man needing to be guarded by an angel').
+st_sense(sensus(derelinquendo_ad_aliquid_permittendo_defectum), 'derelinquendo ad aliquid, permittendo hominem pati aliquem defectum poenae vel culpae', 'forsaking in so far as man is allowed to suffer some defect of punishment or of fault').
+st_sense(sensus(derelinquendo_totaliter_a_providentia), 'derelinquendo totaliter, subtrahendo a providentia', 'forsaking entirely, by withdrawal from providence').
+st_sense(sensus(metaphorice_vel_de_nuntiis_et_praedicatoribus), 'vel de nuntiis et praedicatoribus, vel metaphorice de Angelis beatis', 'either of messengers and preachers, or metaphorically of the blessed angels').
+st_sense(sensus(proprie_de_angelis_beatis), 'proprie de Angelis beatis', 'properly of the blessed angels').
+st_sense(sensus(quasi_testes), 'quasi testes', 'as witnesses').
+st_sense(sensus(quasi_rei), 'quasi rei', 'as guilty').
+st_sense(sensus(pugna_per_contrarias_voluntates), 'de pugna per contrarias voluntates', 'of strife by opposed wills').
+st_sense(sensus(resistentia_per_consultationem_de_contrariis_meritis), 'de resistentia per consultationem divinae voluntatis de contrariis meritis', 'of resistance by consulting the Divine will on contrary merits').
+st_sense(sensus(pugna_per_contrarias_voluntates_2), 'de pugna per contrarias voluntates', 'of strife by opposed wills').
+st_sense(sensus(resistentia_per_consultationem_de_contrariis_meritis_2), 'de resistentia per consultationem divinae voluntatis de contrariis meritis', 'of resistance by consulting the Divine will on contrary merits').
+st_sense(sensus(pugna_per_contrarias_voluntates_3), 'de pugna per contrarias voluntates', 'of strife by opposed wills').
+st_sense(sensus(resistentia_per_consultationem_de_contrariis_meritis_3), 'de resistentia per consultationem divinae voluntatis de contrariis meritis', 'of resistance by consulting the Divine will on contrary merits').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -8005,6 +8082,9 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(christus, m).
+name_gender(angelus_custos_babylonis, m).
+name_gender(princeps_regni_persarum, m).
 name_gender(angelus_qui_purgavit_labia_prophetae, m).
 name_gender(raphael, m).
 name_gender(numerus_ministrantium, m).
