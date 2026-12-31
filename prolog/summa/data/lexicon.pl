@@ -4120,8 +4120,6 @@ st_adjective(fashioning_organs_to_signify_their_spiritual_powers, la('organa for
 st_sense(sensus(corpore_ad_aliquid_assumpto), 'corpore ad aliquid assumpto', 'of a body assumed for some purpose').
 st_sense(sensus(corpore_naturaliter_unito), 'corpore naturaliter unito', 'of a body naturally united').
 st_sense(sensus(metaphorice_propter_similitudinem_rationis), 'metaphorice, propter similitudinem rationis', 'metaphorically, on account of the likeness to the rational nature').
-st_sense(sensus(de_vivificare_effective), 'de vivificare effective, quod simpliciter perfectionis est', 'of giving life effectively, which is a perfection simply').
-st_sense(sensus(de_vivificare_formaliter), 'de vivificare formaliter, quod est substantiae quae est pars alicuius naturae', 'of giving life formally, which belongs to a substance that is part of some nature').
 st_sense(sensus(si_assumerent_propter_seipsos), 'si corpora assumerent propter seipsos', 'if they assumed bodies for themselves').
 st_sense(sensus(cum_assumant_propter_nos), 'cum corpora assumant propter nos', 'since they assume bodies on our account').
 st_sense(sensus(neque_ut_formae_neque_solum_ut_motori), 'neque ut formae, neque solum ut motori', 'neither as to a form, nor merely as to a mover').
