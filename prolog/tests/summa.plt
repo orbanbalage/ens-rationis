@@ -106,6 +106,7 @@ test(pieces_the_dominican_fathers_leave_out, [nondet]) :-
 not_dominican(st(i, 76, 3, obj(3)), claude).
 not_dominican(st(i, 80, 2, ad(3)), supplied(isidore_co)).
 not_dominican(st(i, 89, 3, sed_contra), supplied(isidore_co)).
+not_dominican(st(i, 117, 2, sed_contra), claude).
 
 test(latin_is_leonine_text, [nondet]) :-
     text(st(i, 2, 3, respondeo), la, T),
@@ -133,7 +134,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 565).
+    aggregate_all(count, encoded_article(_), 569).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +346,14 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.117: one man can teach another (a.1); men do not enlighten the
+%   angels (a.2); the soul cannot change corporeal matter by its natural
+%   power (a.3); the separated soul cannot move bodies (a.4).
+test(action_of_man, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo(1), 3-respondeo(1), 4-respondeo]),
+           prove_ratio(st(i, 117, A), P, _)),
+    conclusio(st(i, 117, 4), prop(e, anima_separata_a_corpore, moving_a_body_by_its_natural_power)).
+
 %   q.116: fate is something, as the ordering of providence (a.1); it is
 %   in the created causes (a.2); as subject to providence it is
 %   unchangeable (a.3); not all things are subject to it (a.4).

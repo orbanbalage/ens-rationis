@@ -8056,6 +8056,45 @@ st_sense(sensus(de_immobilitate_necessitatis_conditionatae), 'de immobilitate ne
 st_sense(sensus(de_his_quae_fiunt_mediantibus_causis_secundis), 'de his quae a Deo fiunt mediantibus causis secundis', 'of what God does by means of second causes').
 st_sense(sensus(de_his_quae_immediate_a_deo_fiunt), 'de his quae immediate a Deo fiunt', 'of what God does immediately').
 
+%   ---------------------------------------------------------------- I q.117
+
+st_name(scientia, 'scientia', 'knowledge').
+st_name(anima_pueri_a_simone_interfecti, 'anima pueri a Simone interfecti', 'the soul of the child slain by Simon').
+st_noun(anima_nullum_corpus_vivificans, 'anima quae nullum corpus vivificat', f, 'soul that quickens no body', a).
+st_noun(apostolus, 'apostolus', m, 'apostle', an).
+st_noun(demonstrans, 'qui demonstrat', m, 'demonstrator', a).
+st_noun(intellectus_humanus, 'intellectus humanus', m, 'human intellect', a).
+st_noun(magister, 'magister', m, 'master', a).
+st_noun(qualitas_activa, 'qualitas activa', f, 'active quality', an).
+st_noun(substantia_spiritualis, 'substantia spiritualis', f, 'spiritual substance', a).
+st_adjective(able_to_teach_another_causing_knowledge_in_him, la('potens alium docere, causando in eo scientiam', 'potens alium docere, causando in eo scientiam', 'potens alium docere, causando in eo scientiam'), 'able to teach another, causing knowledge in him', 'one able to teach another, causing knowledge in him').
+st_adjective(able_to_make_the_thoughts_of_his_heart_known_to_angels, la('potens cogitationes sui cordis Angelis manifestare', 'potens cogitationes sui cordis Angelis manifestare', 'potens cogitationes sui cordis Angelis manifestare'), 'able to make the thoughts of his heart known to angels', 'one able to make the thoughts of his heart known to angels').
+st_adjective(bewitching_others_by_a_single_look, la('solo aspectu alios inficiens', 'solo aspectu alios inficiens', 'solo aspectu alios inficiens'), 'bewitching others by a single look', 'one bewitching others by a single look').
+st_adjective(causing_the_intelligible_light_or_species_in_another, la('causans in alio lumen intelligibile vel species intelligibiles', 'causans in alio lumen intelligibile vel species intelligibiles', 'causans in alio lumen intelligibile vel species intelligibiles'), 'causing the intelligible light or the intelligible species in another', 'thing causing the intelligible light or the intelligible species in another').
+st_adjective(changed_by_the_apprehension_of_the_human_soul, la('immutatus per apprehensionem animae humanae', 'immutata per apprehensionem animae humanae', 'immutatum per apprehensionem animae humanae'), 'changed by the apprehension of the human soul', 'thing changed by the apprehension of the human soul').
+st_adjective(changing_corporeal_matter_by_its_natural_power, la('sua virtute naturali materiam corporalem immutans', 'sua virtute naturali materiam corporalem immutans', 'sua virtute naturali materiam corporalem immutans'), 'able by its natural power to change corporeal matter', 'thing able by its natural power to change corporeal matter').
+st_adjective(composed_of_matter_and_form_or_god, la('aut ex materia et forma compositus aut Deus', 'aut ex materia et forma composita aut Deus', 'aut ex materia et forma compositum aut Deus'), 'either composed of matter and form or God', 'thing either composed of matter and form or God').
+st_adjective(doing_nothing_but_proposing_signs_to_the_disciple, la('nihil agens ad discipulum nisi quod proponit ei quaedam signa', 'nihil agens ad discipulum nisi quod proponit ei quaedam signa', 'nihil agens ad discipulum nisi quod proponit ei quaedam signa'), 'doing nothing in regard to the disciple save to propose signs to him', 'one doing nothing in regard to the disciple save to propose signs to him').
+st_adjective(enlightening_angels_concerning_divine_things, la('Angelos de rebus divinis illuminans', 'Angelos de rebus divinis illuminans', 'Angelos de rebus divinis illuminans'), 'enlightening angels concerning Divine things', 'one enlightening angels concerning Divine things').
+st_adjective(higher_than_an_angel, la('aliquo Angelo superior', 'aliquo Angelo superior', 'aliquo Angelo superius'), 'higher than an angel', 'one higher than an angel').
+st_adjective(instructed_immediately_by_god_concerning_divine_things, la('immediate de divinis a Deo instructus', 'immediate de divinis a Deo instructa', 'immediate de divinis a Deo instructum'), 'instructed immediately by God concerning Divine things', 'one instructed immediately by God concerning Divine things').
+st_adjective(making_his_hearer_know, la('auditorem scientem faciens', 'auditorem scientem faciens', 'auditorem scientem faciens'), 'causing his hearer to know', 'one causing his hearer to know').
+st_adjective(moving_a_body_by_its_natural_power, la('sua naturali virtute aliquod corpus movens', 'sua naturali virtute aliquod corpus movens', 'sua naturali virtute aliquod corpus movens'), 'able by its natural power to move a body', 'thing able by its natural power to move a body').
+st_adjective(of_a_higher_grade_than_another_human_intellect, la('superioris gradus quam alius intellectus humanus', 'superioris gradus quam alius intellectus humanus', 'superioris gradus quam alius intellectus humanus'), 'of a higher grade than another human intellect', 'thing of a higher grade than another human intellect').
+st_adjective(strengthening_another_intellect_by_an_active_power_of_a_higher_nature, la('intellectum alterius virtute activa quasi superioris naturae confortans', 'intellectum alterius virtute activa quasi superioris naturae confortans', 'intellectum alterius virtute activa quasi superioris naturae confortans'), 'strengthening another intellect by an active power as of a higher nature', 'thing strengthening another intellect by an active power as of a higher nature').
+st_adjective(working_magical_wonders_for_simon_magus, la('magicas operationes Simoni mago efficiens', 'magicas operationes Simoni mago efficiens', 'magicas operationes Simoni mago efficiens'), 'working magical wonders for Simon Magus', 'thing working magical wonders for Simon Magus').
+st_adjective(working_miracles_by_power, la('miracula ex potestate faciens', 'miracula ex potestate faciens', 'miracula ex potestate faciens'), 'working miracles by power', 'one working miracles by power').
+st_sense(sensus(magister_ut_principalis_causa_scientiae), 'de magistro ut principali causa scientiae', 'of a master as the principal cause of knowledge').
+st_sense(sensus(magister_ut_exterius_ministerium_adhibens), 'de magistro qui solummodo exterius ministerium adhibet', 'of a master who only brings exterior help').
+st_sense(sensus(quia_mysteria_per_apostolos_impleta_angelis_apparuerunt), 'inquantum, dum per apostolos impleta sunt mysteria, Angelis aliqua apparuerunt quae ante erant eis occulta', 'inasmuch as, when the mysteries were fulfilled by the apostles, some things became apparent to the angels which were hidden from them before').
+st_sense(sensus(per_illuminationem_hominum), 'ut homines Angelos de divinis illuminent', 'as if men enlightened the angels concerning Divine things').
+st_sense(sensus(inquantum_humanitas_verbi_loquebatur), 'inquantum humanitas verbi loquebatur', 'according as the Word spoke in His human nature').
+st_sense(sensus(secundum_divinitatem_verbi), 'secundum divinitatem verbi', 'according to the Divinity of the Word').
+st_sense(sensus(maiores_virtute), 'virtute', 'virtually').
+st_sense(sensus(maiores_actu), 'actu', 'actually').
+st_sense(sensus(si_potestas_sit_naturae), 'de potestate naturae', 'of the power of nature').
+st_sense(sensus(si_potestas_sit_gratiae), 'de potestate gratiae', 'of the power of grace').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -8250,6 +8289,8 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(scientia, f).
+name_gender(anima_pueri_a_simone_interfecti, f).
 name_gender(voluntas_vel_potestas_dei, f).
 name_gender(materia_corporalis, f).
 name_gender(antichristus, m).

@@ -60,7 +60,12 @@ OWN_EN = {(76, 3, "obj(3)"): "Further, the Philosopher says (De Gener. Animal. i
           "the essence of the sensitive and of the intellectual soul were the same; for "
           "it is an animal by its sensitive soul, and a man by its intellectual soul. "
           "Therefore in man there is not one essence of the sensitive and the "
-          "intellectual soul."}
+          "intellectual soul.",
+          # I q.117 a.2 s.c.: the Benziger text (isidore.co, CCEL) prints the
+          # first lines of the respondeo here in place of the sed contra.
+          (117, 2, "sed_contra"): "Dionysius says (Div. Nom. iv) "
+          "that all the Divine enlightenments are borne to men through the angels. "
+          "Therefore the angels are not instructed by men concerning Divine things."}
 MOVE_EN = {(76, 3, "obj(3)"): "obj(4)"}
 
 ORDINALS = ["primo", "secundo", "tertio", "quarto", "quinto", "sexto",

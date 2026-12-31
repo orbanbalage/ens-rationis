@@ -34,15 +34,17 @@ test(every_thesis_has_a_passage_of_st_thomas, [forall(between(1, 24, N))]) :-
     once(( about(P, thesis(N)), source(P, la, Ref), functor(Ref, aquinas, _) )).
 
 %   Published, or supplied by isidore.co where the Dominican translation
-%   leaves a piece out; one piece no English edition here has (I q.76
-%   a.3 arg. 3) is translated by Claude.
+%   leaves a piece out; two pieces no English edition here has right
+%   (I q.76 a.3 arg. 3; I q.117 a.2 s.c., misprinted in Benziger) are
+%   translated by Claude.
 test(st_thomas_in_english_is_published) :-
     forall(( text(P, en, _), source(P, en, Ref), functor(Ref, aquinas, _) ),
            (   translator(P, en, published(_))
            ->  true
            ;   translator(P, en, supplied(_))
            ->  true
-           ;   P == st(i, 76, 3, obj(3)), translator(P, en, claude)
+           ;   memberchk(P, [st(i, 76, 3, obj(3)), st(i, 117, 2, sed_contra)]),
+               translator(P, en, claude)
            )).
 
 test(thirteen_effata) :-

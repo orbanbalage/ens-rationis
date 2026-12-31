@@ -158,9 +158,9 @@ text(st(i, 117, 2, sed_contra), la,
      "Sed contra est quod Dionysius dicit, IV cap. de Div. Nom., quod omnes divinae illuminationes perferuntur ad homines mediantibus Angelis. Non ergo Angeli instruuntur per homines de divinis.").
 source(st(i, 117, 2, sed_contra), la, aquinas(summa_theologiae, part(1), q(117), a(2), sed_contra)).
 text(st(i, 117, 2, sed_contra), en,
-     "Dionysius says (Div. Nom. iv) that every Divine enlightenment to the superior angels, by making their thoughts known to them; but concerning Divine things superior angels are never enlightened by inferior angels.").
+     "Dionysius says (Div. Nom. iv) that all the Divine enlightenments are borne to men through the angels. Therefore the angels are not instructed by men concerning Divine things.").
 source(st(i, 117, 2, sed_contra), en, aquinas(summa_theologiae, part(1), q(117), a(2), sed_contra)).
-translator(st(i, 117, 2, sed_contra), en, published(dominican_fathers_1920)).
+translator(st(i, 117, 2, sed_contra), en, claude).
 about(st(i, 117, 2, sed_contra), st(i, 117, 2)).
 
 text(st(i, 117, 2, respondeo), la,
