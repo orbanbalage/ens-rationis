@@ -127,7 +127,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 481).
+    aggregate_all(count, encoded_article(_), 483).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -339,6 +339,13 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.100: children in innocence would have been born with original
+%   righteousness (a.1), but not confirmed in it (a.2).
+test(condition_of_the_offspring_as_to_righteousness, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 2-respondeo(1), 2-respondeo(2)]),
+           prove_ratio(st(i, 100, A), P, _)),
+    conclusio(st(i, 100, 2), prop(e, puer_in_statu_innocentiae, born_confirmed_in_righteousness)).
+
 %   q.99: children in innocence would have had strength only for the
 %   acts of infancy (a.1), and both sexes would have been begotten (a.2).
 test(condition_of_the_offspring_as_to_the_body, [nondet]) :-
