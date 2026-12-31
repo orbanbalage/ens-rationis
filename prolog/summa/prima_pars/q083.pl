@@ -249,7 +249,7 @@ ratio(st(i, 83, 4), obj(1),
       prop(a, liberum_arbitrium, a_power_other_than_the_will)).
 ratio(st(i, 83, 4), obj(2),
       [ electio_est_aliud_a_voluntate - prop(a, liberum_arbitrium, having_an_act_distinct_from_the_act_of_willing),
-        potentiae_cognoscuntur_per_actus - prop(a, having_an_act_distinct_from_the_act_of_willing, a_power_other_than_the_will) ],
+        quod_habet_alium_actum_est_alia_potentia - prop(a, having_an_act_distinct_from_the_act_of_willing, a_power_other_than_the_will) ],
       prop(a, liberum_arbitrium, a_power_other_than_the_will)).
 ratio(st(i, 83, 4), obj(3),
       [ sicut_ex_parte_intellectus_ita_ex_parte_appetitus - if(prop(a, intellectus_agens_et_possibilis, two_powers), prop(a, liberum_arbitrium, a_power_other_than_the_will)),
@@ -282,15 +282,16 @@ ratio(st(i, 83, 4), ad(3),
 %   Ad 1: boulesis is distinguished from thelesis on account of a
 %   difference not of powers but of acts.
 solutio(st(i, 83, 4), 1, distinguo(aliud_est_thelesis_aliud_bulesis, sensus(propter_differentiam_actuum), sensus(propter_diversitatem_potentiarum))).
-%   Ad 2.
-solutio(st(i, 83, 4), 2, nego(potentiae_cognoscuntur_per_actus)).
+%   Ad 2: St Thomas grants that powers are known by their acts, and
+%   denies the step from distinct acts to distinct powers.
+solutio(st(i, 83, 4), 2, nego(quod_habet_alium_actum_est_alia_potentia)).
 %   Ad 3.
 solutio(st(i, 83, 4), 3, nego(sicut_ex_parte_intellectus_ita_ex_parte_appetitus)).
 
 st_cite(aliud_est_thelesis_aliud_bulesis, 'dicit enim Damascenus, in libro II, quod aliud est thelesis, aliud vero bulesis, thelesis autem est voluntas; bulesis autem videtur arbitrium liberum', 'for Damascene says (De Fide Orth. ii, 22) that thelesis is one thing and boulesis another. But thelesis is the will, while boulesis seems to be the free-will').
 st_cite(quod_distinguitur_ut_bulesis_alia_potentia, '(implicitum:) quod distinguitur a voluntate sicut bulesis a thelesi, est alia potentia a voluntate', '(implicit:) what is distinct from the will as boulesis from thelesis is a power distinct from the will').
 st_cite(electio_est_aliud_a_voluntate, 'sed electio, quae est actus liberi arbitrii, est aliud a voluntate, ut dicitur in III Ethic., quia voluntas est de fine, electio autem de iis quae sunt ad finem', 'but choice, which is the act of free-will, is distinct from the act of willing, because "the act of the will regards the end, whereas choice regards the means to the end" (Ethic. iii, 2)').
-st_cite(potentiae_cognoscuntur_per_actus, 'potentiae cognoscuntur per actus', 'powers are known by their acts').
+st_cite(quod_habet_alium_actum_est_alia_potentia, 'potentiae cognoscuntur per actus ... (implicitum:) ergo quod habet actum alium ab ipso velle, est alia potentia a voluntate', 'powers are known by their acts ... (implicit:) therefore what has an act distinct from the act of willing is a power distinct from the will').
 st_cite(sicut_ex_parte_intellectus_ita_ex_parte_appetitus, 'voluntas est appetitus intellectivus ... ergo etiam ex parte appetitus intellectivi debet esse alia potentia praeter voluntatem. Et haec non videtur esse nisi liberum arbitrium', 'the will is the intellectual appetite ... therefore, also on the part of the intellectual appetite, there must be another power besides the will. And this, seemingly, can only be free-will').
 st_cite(ex_parte_intellectus_duae_potentiae, 'sed ex parte intellectus sunt duae potentiae, scilicet agens et possibilis', 'but in the intellect there are two powers, the active and the passive').
 st_cite(liberum_arbitrium_nihil_aliud_quam_voluntas, 'Damascenus dicit, in III libro, quod liberum arbitrium nihil aliud est quam voluntas', 'Damascene says (De Fide Orth. iii, 14) free-will is nothing else than the will').
