@@ -36,7 +36,7 @@ ratio(st(i, 95, 1), obj(4),
       prop(e, primus_homo, created_in_grace)).
 ratio(st(i, 95, 1), obj(5),
       [ requiritur_consensus_ex_parte_recipientis - prop(a, created_in_grace, consenting_to_grace_in_the_first_instant_of_his_creation),
-        consensus_in_gratiam_esse_non_potest_nisi_prius_existentis - prop(e, primus_homo, consenting_to_grace_in_the_first_instant_of_his_creation) ],
+        non_potuit_consentire_gratiae_in_primo_instanti - prop(e, primus_homo, consenting_to_grace_in_the_first_instant_of_his_creation) ],
       prop(e, primus_homo, created_in_grace)).
 ratio(st(i, 95, 1), obj(6),
       [ in_homine_gratia_praecessit_gloriam - prop(a, primus_homo, having_grace_before_glory),
@@ -77,7 +77,11 @@ solutio(st(i, 95, 1), 1, distinguo(factus_est_primus_adam_in_animam_viventem, se
 solutio(st(i, 95, 1), 2, distinguo(adam_non_habuit_spiritum_sanctum, sensus(sicut_nunc_est_in_fidelibus_qui_statim_post_mortem_admittuntur), sensus(aliquo_modo_sicut_in_aliis_iustis))).
 solutio(st(i, 95, 1), 3, nego(primo_condidit_hominem_in_sola_naturali_arbitrii_libertate)).
 solutio(st(i, 95, 1), 4, distinguo(datum_est_auxilium_per_quod_stare_poterat_sed_non_proficere, sensus(ex_creatione_naturae), sensus(ex_superadditione_gratiae))).
-solutio(st(i, 95, 1), 5, nego(consensus_in_gratiam_esse_non_potest_nisi_prius_existentis)).
+%   Ad 5 grants that consent presupposes an existing subject, and denies
+%   only that it must come after the first instant: the will's motion is
+%   not continuous.  So what is denied is the step to "not in the first
+%   instant", named for it.
+solutio(st(i, 95, 1), 5, nego(non_potuit_consentire_gratiae_in_primo_instanti)).
 solutio(st(i, 95, 1), 6, nego(multo_magis_natura_praecessit_gratiam)).
 
 st_cite(factus_est_primus_adam_in_animam_viventem, 'apostolus enim, I Cor. XV, distinguens Adam a Christo, dicit, factus est primus Adam in animam viventem; novissimus autem in spiritum vivificantem', 'for the Apostle, distinguishing between Adam and Christ, says (1 Cor. 15:45): "The first Adam was made into a living soul; the last Adam into a quickening spirit."').
@@ -89,7 +93,7 @@ st_cite(primo_condidit_hominem_in_sola_naturali_arbitrii_libertate, 'primo ergo 
 st_cite(datum_est_auxilium_per_quod_stare_poterat_sed_non_proficere, 'Magister dicit, in XXIV distinctione libri II Sent., quod homini in creatione datum est auxilium per quod stare poterat, sed non poterat proficere', 'the Master says (Sent. ii, D, xxiv): "When man was created he was given sufficient help to stand, but not sufficient to advance."').
 st_cite(quicumque_habet_gratiam_potest_proficere_per_meritum, 'quicumque autem habet gratiam, potest proficere per meritum', 'but whoever has grace can advance by merit').
 st_cite(requiritur_consensus_ex_parte_recipientis, 'ad hoc quod aliquis accipiat gratiam, requiritur consensus ex parte recipientis', 'the reception of grace requires the consent of the recipient').
-st_cite(consensus_in_gratiam_esse_non_potest_nisi_prius_existentis, 'sed consensus in gratiam esse non potest nisi prius existentis. Ergo homo non accepit gratiam in primo instanti suae creationis', 'but consent presupposes existence. Therefore man did not receive grace in the first moment of his creation').
+st_cite(non_potuit_consentire_gratiae_in_primo_instanti, 'sed consensus in gratiam esse non potest nisi prius existentis. Ergo homo non accepit gratiam in primo instanti suae creationis', 'but consent presupposes existence. Therefore man did not receive grace in the first moment of his creation').
 st_cite(in_homine_gratia_praecessit_gloriam, 'sed in homine gratia praecessit gloriam', 'but in man grace precedes glory').
 st_cite(multo_magis_natura_praecessit_gratiam, 'natura plus distat a gratia quam gratia a gloria ... Ergo multo magis natura praecessit gratiam', 'nature is more distant from grace than grace is from glory ... Therefore much more did nature precede grace').
 st_cite(angelus_est_creatus_in_gratia, 'sed Angelus est creatus in gratia, dicit enim Augustinus, XII de Civ. Dei, quod Deus simul erat in eis condens naturam et largiens gratiam', 'but the angels were created in grace, for Augustine says (De Civ. Dei xii, 9): "God at the same time fashioned their nature and endowed them with grace."').
