@@ -4195,6 +4195,59 @@ st_sense(sensus(de_motu_existentis_in_actu_propter_indigentiam_alterius), 'de mo
 st_sense(sensus(si_velocitas_esset_secundum_quantitatem_virtutis), 'si velocitas motus Angeli esset secundum quantitatem suae virtutis', 'if the speed of the angel\'s movement were according to the quantity of its power').
 st_sense(sensus(cum_velocitas_sit_secundum_determinationem_voluntatis), 'cum velocitas motus Angeli sit secundum determinationem suae voluntatis', 'since the speed of the angel\'s movement is according to the determination of its will').
 
+%   ---------------------------------------------------------------- I q.54
+
+st_name(intelligere_angeli, 'intelligere Angeli', 'the angel\'s act of understanding').
+st_name(intellectus_agens, 'intellectus agens', 'the active intellect').
+st_name(intellectus_et_intellectum_angeli, 'intellectus et intellectum in Angelo', 'the intellect and the thing understood in an angel').
+st_name(forma_angeli, 'forma qua Angelus est', 'the form whereby the angel exists').
+st_name(daemones, 'Daemones', 'the demons').
+st_adjective(whose_action_is_its_substance, la('cuius actio est sua substantia', 'cuius actio est sua substantia', 'cuius actio est sua substantia'), 'such that its action is its substance', 'thing whose action is its substance').
+st_adjective(the_essence_of_the_angel, la('essentia Angeli', 'essentia Angeli', 'essentia Angeli'), 'the essence of the angel', 'essence of the angel').
+st_adjective(the_life_of_the_angel, la('vita Angeli', 'vita Angeli', 'vita Angeli'), 'the life of the angel', 'life of the angel').
+st_adjective(the_same, la('idem', 'idem', 'idem'), 'the same', 'thing the same').
+st_adjective(whose_being_is_its_substance, la('cuius esse est sua substantia', 'cuius esse est sua substantia', 'cuius esse est sua substantia'), 'such that its being is its substance', 'thing whose being is its substance').
+st_adjective(really_a_middle_between_the_intellect_and_the_thing_understood, la('realiter medium inter intellectum et rem intellectam', 'realiter medium inter intellectum et rem intellectam', 'realiter medium inter intellectum et rem intellectam'), 'really a medium between the intellect and the thing understood', 'thing really a medium between intellect and thing understood').
+st_adjective(the_being_of_the_angel, la('esse Angeli', 'esse Angeli', 'esse Angeli'), 'the existence of the angel', 'existence of the angel').
+st_adjective(a_kind_of_living_of_the_angel, la('quoddam vivere Angeli', 'quoddam vivere Angeli', 'quoddam vivere Angeli'), 'a kind of living of the angel', 'kind of living of the angel').
+st_adjective(the_principle_both_of_its_being_and_of_its_understanding, la('principium essendi et intelligendi secundum eandem rationem', 'principium essendi et intelligendi secundum eandem rationem', 'principium essendi et intelligendi secundum eandem rationem'), 'the principle of its existing and of its understanding under the same aspect', 'principle of existing and understanding under the same aspect').
+st_adjective(a_movement_of_the_angel, la('motus Angeli', 'motus Angeli', 'motus Angeli'), 'a movement of the angel', 'movement of the angel').
+st_adjective(having_infinity_of_its_very_nature, la('de sui ratione infinitatem habens', 'de sui ratione infinitatem habens', 'de sui ratione infinitatem habens'), 'having infinity of its very nature', 'thing having infinity of its very nature').
+st_adjective(whose_essence_is_its_intellective_power, la('cuius essentia est sua potentia intellectiva', 'cuius essentia est sua potentia intellectiva', 'cuius essentia est sua potentia intellectiva'), 'such that its essence is its intellective power', 'thing whose essence is its intellective power').
+st_adjective(called_intellect_and_mind, la('intellectus et mens dictus', 'intellectus et mens dictus', 'intellectus et mens dictus'), 'called intellect and mind', 'thing called intellect and mind').
+st_adjective(the_subject_of_an_accident, la('subiectum accidentis', 'subiectum accidentis', 'subiectum accidentis'), 'the subject of an accident', 'subject of an accident').
+st_adjective(a_simple_form, la('forma simplex', 'forma simplex', 'forma simplex'), 'a simple form', 'simple form').
+st_adjective(its_own_potency, la('sua potentia', 'sua potentia', 'sua potentia'), 'its own potency', 'thing that is its own potency').
+st_adjective(divided_into_substance_power_and_operation, la('in substantiam, virtutem et operationem divisus', 'in substantiam, virtutem et operationem divisus', 'in substantiam, virtutem et operationem divisus'), 'divided into substance, power, and operation', 'thing divided into substance, power, and operation').
+st_adjective(whose_understanding_is_its_being, la('cuius intelligere est suum esse', 'cuius intelligere est suum esse', 'cuius intelligere est suum esse'), 'such that its act of understanding is its existence', 'thing whose act of understanding is its existence').
+st_adjective(in_potency_to_substantial_being, la('in potentia ad esse substantiale', 'in potentia ad esse substantiale', 'in potentia ad esse substantiale'), 'in potency to substantial being', 'thing in potency to substantial being').
+st_adjective(having_an_active_and_a_possible_intellect, la('intellectum agentem et possibilem habens', 'intellectum agentem et possibilem habens', 'intellectum agentem et possibilem habens'), 'having an active and a passive intellect', 'thing having an active and a passive intellect').
+st_adjective(receiving_illumination_and_illuminating, la('illuminationem recipiens et illuminans', 'illuminationem recipiens et illuminans', 'illuminationem recipiens et illuminans'), 'such as to receive enlightenment and to enlighten', 'thing receiving enlightenment and enlightening').
+st_adjective(related_to_phantasms, la('ad phantasmata comparatus', 'ad phantasmata comparatus', 'ad phantasmata comparatus'), 'related to the phantasms', 'thing related to the phantasms').
+st_adjective(understanding_in_potency_or_having_objects_intelligible_in_potency, la('quandoque intelligens in potentia tantum, vel intelligibilia habens in potentia', 'quandoque intelligens in potentia tantum, vel intelligibilia habens in potentia', 'quandoque intelligens in potentia tantum, vel intelligibilia habens in potentia'), 'such as sometimes to understand only in potency, or to have objects intelligible only in potency', 'thing understanding in potency or having objects intelligible in potency').
+st_adjective(having_sensitive_powers, la('vires sensitivas habens', 'vires sensitivas habens', 'vires sensitivas habens'), 'having sensitive powers', 'thing having sensitive powers').
+st_adjective(having_a_life_that_understands_and_senses, la('vitam habens quae intelligit et sentit', 'vitam habens quae intelligit et sentit', 'vitam habens quae intelligit et sentit'), 'having a life which understands and feels', 'thing having a life which understands and feels').
+st_adjective(knowing_many_things_by_experience, la('multa per experientiam noscens', 'multa per experientiam noscens', 'multa per experientiam noscens'), 'such as to learn many things by experience', 'thing learning many things by experience').
+st_adjective(having_an_imaginative_power, la('vim imaginativam habens', 'vim imaginativam habens', 'vim imaginativam habens'), 'having an imaginative power', 'thing having an imaginative power').
+st_sense(sensus(praedicatione_per_concomitantiam), 'praedicatione per concomitantiam', 'by a predication of concomitance').
+st_sense(sensus(praedicatione_per_essentiam), 'praedicatione per essentiam', 'by an essential predication').
+st_sense(sensus(secundum_quod_vita_pro_essentia_ponitur), 'secundum quod vita quandoque pro essentia ponitur', 'as life is sometimes put for essence').
+st_sense(sensus(secundum_quod_vita_significat_actum_vivendi_in_abstracto), 'secundum quod vita se habet ad vivere sicut cursus ad currere', 'as life is to living as a course to running, the act in the abstract').
+st_sense(sensus(secundum_quod_vivere_sumitur_pro_ipso_esse_viventis), 'secundum quod vivere sumitur pro ipso esse viventis', 'as to live is taken for the very being of the living').
+st_sense(sensus(secundum_quod_vivere_sumitur_pro_operatione_vitae), 'secundum quod vivere sumitur pro operatione vitae', 'as to live is taken for a vital operation').
+st_sense(sensus(eadem_forma_sed_non_secundum_eandem_rationem), 'eadem forma, sed non secundum eandem rationem', 'the same form, but not under the same aspect').
+st_sense(sensus(eadem_forma_secundum_eandem_rationem), 'eadem forma secundum eandem rationem', 'the same form under the same aspect').
+st_sense(sensus(de_forma_simplici_quae_est_actus_purus), 'de forma simplici quae est actus purus', 'of a simple form which is pure act').
+st_sense(sensus(de_forma_simplici_quae_non_est_suum_esse), 'de forma simplici quae non est suum esse, sed comparatur ad ipsum ut potentia ad actum', 'of a simple form which is not its own being, but is compared to it as potency to act').
+st_sense(sensus(in_natura_in_qua_contingit_generari_vel_fieri), 'in omni natura in qua contingit esse generari vel fieri', 'in every nature in which there is generation or becoming').
+st_sense(sensus(in_natura_in_qua_scientia_non_generatur_sed_naturaliter_adest), 'in natura in qua scientia non generatur, sed naturaliter adest', 'in a nature in which knowledge is not generated, but is present naturally').
+st_sense(sensus(de_illuminatione_intelligibilium_in_potentia_per_abstractionem), 'de illuminatione intelligibilium in potentia, per abstractionem', 'of enlightening things intelligible in potency, by abstraction').
+st_sense(sensus(de_illuminatione_alterius_intelligentis), 'de illuminatione alterius intelligentis', 'of enlightening another who understands').
+st_sense(sensus(per_similitudinem_certae_apprehensionis_intellectus), 'per similitudinem, secundum certam apprehensionem intellectus', 'by a likeness, according to the certain apprehension of the intellect').
+st_sense(sensus(per_similitudinem_cognitorum), 'per similitudinem cognitorum', 'by likeness of the things known').
+st_sense(sensus(per_similitudinem_virtutis_cognoscitivae), 'per similitudinem virtutis cognoscitivae', 'by likeness of the knowing power').
+st_sense(sensus(ex_eo_quod_habent_falsam_practicam_existimationem_de_vero_bono), 'ex eo quod habent falsam practicam existimationem de vero bono', 'from their having a false practical estimate of the true good').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -4248,6 +4301,8 @@ plural_name(plures_angeli).
 plural_name(angelus_et_corpus).
 plural_name(anima_et_daemon).
 plural_name(duae_animae).
+plural_name(intellectus_et_intellectum_angeli).
+plural_name(daemones).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
