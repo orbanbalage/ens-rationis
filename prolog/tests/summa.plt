@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_seventy_two_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 272).
+test(all_two_hundred_seventy_five_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 275).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,15 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.56: an angel knows itself, another angel, and God by its natural
+%   principles.
+test(angels_knowledge_of_immaterial_things, [nondet]) :-
+    conclusio(st(i, 56, 1), prop(a, angel, knowing_itself)),
+    prove_ratio(st(i, 56, 1), respondeo(2), _),
+    conclusio(st(i, 56, 2), prop(a, angel, knowing_another_angel)),
+    conclusio(st(i, 56, 3), prop(a, angel, able_to_know_god_by_its_natural_principles)),
+    prove_ratio(st(i, 56, 3), respondeo, _).
 
 %   q.55: an angel does not know all by its essence, its species are
 %   connatural, and the higher angels have more universal species.
