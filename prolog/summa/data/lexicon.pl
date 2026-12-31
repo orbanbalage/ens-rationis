@@ -2016,7 +2016,7 @@ st_adjective(having_a_will_that_determines_itself, la('voluntatem seipsam determ
 st_adjective(having_an_end, la('aliquem finem habens', 'aliquem finem habens', 'aliquem finem habens'), 'having an end', 'thing having an end').
 st_adjective(having_an_intellect, la('intellectum habens', 'intellectum habens', 'intellectum habens'), 'having an intellect', 'thing having an intellect').
 st_adjective(having_determinate_being, la('esse determinatum habens', 'esse determinatum habens', 'esse determinatum habens'), 'having a determinate being', 'thing having a determinate being').
-st_adjective(having_free_choice, la('liberum arbitrium habens', 'liberum arbitrium habens', 'liberum arbitrium habens'), 'having free choice', 'thing having free choice').
+st_adjective(having_free_choice, la('liberum arbitrium habens', 'liberum arbitrium habens', 'liberum arbitrium habens'), 'one who has free choice', 'one who has free choice').
 st_adjective(having_necessity_from_something_prior, la('necessitatem ex priori habens', 'necessitatem ex priori habens', 'necessitatem ex priori habens'), 'having necessity from something prior', 'thing having necessity from something prior').
 st_adjective(having_something_greater_than_itself, la('aliquid se maius habens', 'aliquid se maius habens', 'aliquid se maius habens'), 'having something greater than itself', 'thing having something greater than itself').
 st_adjective(having_will, la('voluntatem habens', 'voluntatem habens', 'voluntatem habens'), 'having will', 'thing having will').
@@ -6157,6 +6157,59 @@ st_sense(sensus(prout_irascibilis_et_concupiscibilis_sunt_diversae_potentiae), '
 st_sense(sensus(de_voluntate_quae_dicitur_irascibilis_et_concupiscibilis_ordine_naturae), 'de voluntate quae dicitur irascibilis et concupiscibilis, ordine naturae', 'of the will so called, by priority of nature').
 st_sense(sensus(de_partibus_appetitus_sensitivi), 'de partibus appetitus sensitivi', 'of the parts of the sensitive appetite').
 
+%   ---------------------------------------------------------------- I q.83
+
+st_name(intellectus_agens_et_possibilis, 'intellectus agens et possibilis', 'the active and the passive intellect').
+st_noun(a_power, 'potentia', f, 'power', a).
+st_noun(a_habit, 'habitus', m, 'habit', a).
+st_noun(a_free_judgment, 'liberum iudicium', n, 'free judgment', a).
+st_noun(a_faculty_of_the_will_and_reason, 'facultas voluntatis et rationis', f, 'faculty of the will and reason', a).
+st_adjective(doing_what_he_wills, la('faciens quod vult', 'faciens quod vult', 'faciens quod vult'), 'one who does what he wills', 'one who does what he wills').
+st_adjective(having_it_in_his_power_to_will_or_not_to_will, la('cuius est velle et non velle, operari et non operari', 'cuius est velle et non velle, operari et non operari', 'cuius est velle et non velle, operari et non operari'), 'one who has in his power to will or not to will and to do or not to do', 'one who has in his power to will or not to will and to do or not to do').
+st_adjective(master_of_his_own_actions, la('dominus suorum actuum', 'domina suorum actuum', 'quod est dominus suorum actuum'), 'master of his own actions', 'master of his own actions').
+st_adjective(to_whom_the_end_seems_according_as_he_is, la('cui talis finis videtur qualis ipse est', 'cui talis finis videtur qualis ipse est', 'cui talis finis videtur qualis ipse est'), 'one to whom the end seems such as he himself is', 'one to whom the end seems such as he himself is').
+st_adjective(following_by_nature_whatever_end_he_follows, la('sequens a natura quemcumque finem sequitur', 'sequens a natura quemcumque finem sequitur', 'sequens a natura quemcumque finem sequitur'), 'one who follows by nature whatever end he follows', 'one who follows by nature whatever end he follows').
+st_adjective(left_in_the_hand_of_his_own_counsel, la('relictus in manu consilii sui', 'relicta in manu consilii sui', 'relictum in manu consilii sui'), 'left in the hand of his own counsel', 'one left in the hand of his own counsel').
+st_adjective(acting_from_a_judgment_that_comes_from_a_comparison_in_the_reason, la('agens iudicio quod est ex collatione quadam rationis', 'agens iudicio quod est ex collatione quadam rationis', 'agens iudicio quod est ex collatione quadam rationis'), 'one who acts from a judgment that comes from a comparison in the reason', 'one who acts from a judgment that comes from a comparison in the reason').
+st_adjective(judging_particular_operations_without_being_determined_to_one, la('iudicans de particularibus operabilibus absque determinatione ad unum', 'iudicans de particularibus operabilibus absque determinatione ad unum', 'iudicans de particularibus operabilibus absque determinatione ad unum'), 'one who judges of particular operations without being determinate to one', 'one who judges of particular operations without being determinate to one').
+st_adjective(given_counsels_commands_rewards_and_punishments_not_in_vain, la('cui non frustra dantur consilia praecepta praemia et poenae', 'cui non frustra dantur consilia praecepta praemia et poenae', 'cui non frustra dantur consilia praecepta praemia et poenae'), 'one to whom counsels and commands and rewards and punishments are not given in vain', 'one to whom counsels and commands and rewards and punishments are not given in vain').
+st_adjective(forfeited_through_sin, la('ablatus per peccatum', 'ablata per peccatum', 'ablatum per peccatum'), 'forfeited through sin', 'thing forfeited through sin').
+st_adjective(the_subject_of_a_habit, la('subiectum habitus', 'subiectum habitus', 'quod est subiectum habitus'), 'the subject of a habit', 'subject of a habit').
+st_adjective(regarding_what_comes_under_free_choice, la('respiciens ea quae subsunt libero arbitrio', 'respiciens ea quae subsunt libero arbitrio', 'respiciens ea quae subsunt libero arbitrio'), 'a thing regarding what comes under free-will', 'thing regarding what comes under free-will').
+st_adjective(indifferent_to_good_and_evil_choice, la('indifferenter se habens ad bene eligendum vel male', 'indifferenter se habens ad bene eligendum vel male', 'indifferenter se habens ad bene eligendum vel male'), 'indifferent to good and evil choice', 'thing indifferent to good and evil choice').
+st_adjective(accompanying_the_rational_nature, la('comitans rationale', 'comitans rationale', 'comitans rationale'), 'a thing accompanying the rational nature', 'thing accompanying the rational nature').
+st_adjective(so_called_as_a_free_judgment, la('dictus quasi liberum iudicium', 'dicta quasi liberum iudicium', 'dictum quasi liberum iudicium'), 'so called as though it were a free judgment', 'thing so called as though it were a free judgment').
+st_adjective(whose_principal_act_is_choice, la('ad quem praecipue pertinet electio', 'ad quam praecipue pertinet electio', 'ad quod praecipue pertinet electio'), 'that whose principal function is to choose', 'thing whose principal function is to choose').
+st_adjective(that_by_which_we_choose, la('secundum quem eligimus', 'secundum quam eligimus', 'secundum quod eligimus'), 'that by which we choose', 'thing by which we choose').
+st_adjective(whose_proper_act_is_choice, la('cuius proprius actus est electio', 'cuius proprius actus est electio', 'cuius proprius actus est electio'), 'that whose proper act is choice', 'thing whose proper act is choice').
+st_adjective(having_an_act_whose_object_is_the_useful_good, la('habens actum cuius obiectum est bonum utile', 'habens actum cuius obiectum est bonum utile', 'habens actum cuius obiectum est bonum utile'), 'a thing having an act whose object is the useful good', 'thing having an act whose object is the useful good').
+st_adjective(comparing_only_as_moved_by_the_power_that_compares, la('habens collationis similitudinem inquantum a vi cognitiva conferente movetur', 'habens collationis similitudinem inquantum a vi cognitiva conferente movetur', 'habens collationis similitudinem inquantum a vi cognitiva conferente movetur'), 'a thing having some likeness of comparison as moved by the cognitive power that compares', 'thing having some likeness of comparison as moved by the cognitive power that compares').
+st_adjective(distinct_from_the_will_as_boulesis_from_thelesis, la('distinctus a voluntate sicut bulesis a thelesi', 'distincta a voluntate sicut bulesis a thelesi', 'distinctum a voluntate sicut bulesis a thelesi'), 'distinct from the will as boulesis from thelesis', 'thing distinct from the will as boulesis from thelesis').
+st_adjective(having_an_act_distinct_from_the_act_of_willing, la('habens actum alium ab ipso velle', 'habens actum alium ab ipso velle', 'habens actum alium ab ipso velle'), 'a thing having an act distinct from the act of willing', 'thing having an act distinct from the act of willing').
+st_adjective(related_to_the_will_as_reason_to_the_intellect, la('se habens ad voluntatem sicut ratio ad intellectum', 'se habens ad voluntatem sicut ratio ad intellectum', 'se habens ad voluntatem sicut ratio ad intellectum'), 'related to the will as reason is to the intellect', 'thing related to the will as reason is to the intellect').
+st_adjective(moved_by_the_intellect_as_by_its_mover, la('motus ab intellectu ut a movente', 'mota ab intellectu ut a movente', 'motum ab intellectu ut a movente'), 'moved by the intellect as by its mover', 'thing moved by the intellect as by its mover').
+st_adjective(needing_an_active_and_a_passive_power_of_its_own, la('indigens in se potentia agente et possibili', 'indigens in se potentia agente et possibili', 'indigens in se potentia agente et possibili'), 'a thing needing in itself an active and a passive power', 'thing needing in itself an active and a passive power').
+st_sense(sensus(quantum_ad_non_concupiscere_contra_rationem), 'quantum ad non concupiscere contra rationem', 'as to not desiring against reason').
+st_sense(sensus(quantum_ad_electionem_voluntatis), 'quantum ad electionem voluntatis', 'as to the choice of the will').
+st_sense(sensus(nisi_moveatur_et_iuvetur_a_deo), 'nisi moveatur et iuvetur a Deo', 'unless he be moved and helped by God').
+st_sense(sensus(quasi_homo_non_velit_et_non_currat_libero_arbitrio), 'quasi homo non velit et non currat libero arbitrio', 'as though man does not wish or run of his free-will').
+st_sense(sensus(si_non_sit_causa_sui_motus), 'si non sit causa sui motus', 'if it is not the cause of its own movement').
+st_sense(sensus(quasi_requiratur_quod_sit_prima_causa_sui), 'quasi requiratur quod sit prima causa sui', 'as though it must be the first cause of itself').
+st_sense(sensus(quantum_ad_executiones_electionum), 'quantum ad executiones electionum', 'in the execution of his choices').
+st_sense(sensus(quantum_ad_ipsas_electiones), 'quantum ad ipsas electiones', 'as to the choices themselves').
+st_sense(sensus(quantum_ad_ultimum_finem_ex_qualitate_naturali_partis_intellectivae), 'quantum ad ultimum finem ex qualitate naturali partis intellectivae', 'as to the last end, by a natural quality of the intellectual part').
+st_sense(sensus(quantum_ad_inclinationes_quae_subiacent_iudicio_rationis), 'quantum ad inclinationes quae subiacent iudicio rationis', 'as to inclinations subject to the judgment of reason').
+st_sense(sensus(secundum_quod_potentia_nominatur_nomine_actus), 'secundum quod potentia nominatur nomine actus', 'as a power is named from its act').
+st_sense(sensus(secundum_quod_liberum_arbitrium_nominaret_actum), 'secundum quod liberum arbitrium nominaret actum', 'as though free-will denominated an act').
+st_sense(sensus(secundum_quod_habitus_significat_habitudinem_quandam_ad_actum), 'secundum quod habitus significat habitudinem quandam ad actum', 'as habit signifies a certain relation to an act').
+st_sense(sensus(secundum_quod_habitus_dividitur_contra_potentiam), 'secundum quod habitus dividitur contra potentiam', 'as habit is divided against power').
+st_sense(sensus(quantum_ad_libertatem_quae_est_a_culpa_et_a_miseria), 'quantum ad libertatem quae est a culpa et a miseria', 'as regards freedom from fault and unhappiness').
+st_sense(sensus(quantum_ad_libertatem_naturalem_quae_est_a_coactione), 'quantum ad libertatem naturalem quae est a coactione', 'as to natural liberty, which is freedom from coercion').
+st_sense(sensus(de_iudicio_quod_est_sententia_rationis), 'de iudicio quod est sententia rationis', 'of the judgment which is the sentence of reason').
+st_sense(sensus(de_iudicio_quod_est_acceptatio_appetitus), 'de iudicio quod est acceptatio appetitus', 'of the judgment which is the acceptance of the appetite').
+st_sense(sensus(propter_differentiam_actuum), 'propter differentiam actuum', 'on account of a difference of acts').
+st_sense(sensus(propter_diversitatem_potentiarum), 'propter diversitatem potentiarum', 'on account of a diversity of powers').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -6245,6 +6298,7 @@ plural_name(habentia_cognitionem).
 plural_name(appetitus_sensitivus_et_intellectivus).
 plural_name(vis_motiva_consequens_intellectum_et_sensum).
 plural_name(irascibilis_et_concupiscibilis).
+plural_name(intellectus_agens_et_possibilis).
 name_gender(terra, f).
 name_gender(aquae_supra_firmamentum, f).
 name_gender(aquae_supra_et_infra_firmamentum, f).
@@ -6333,6 +6387,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(intellectus_agens_et_possibilis, m).
 name_gender(voluntas, f).
 name_gender(intellectus, m).
 name_gender(appetitus_sensitivus, m).

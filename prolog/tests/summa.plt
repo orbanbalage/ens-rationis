@@ -119,8 +119,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_four_hundred_one_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 401).
+test(all_four_hundred_five_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 405).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -329,6 +329,13 @@ test(the_will, [nondet]) :-
     forall(member(A-P, [1-respondeo(2), 2-respondeo(1), 3-respondeo(1), 4-respondeo(1), 5-respondeo]),
            prove_ratio(st(i, 82, A), P, _)),
     conclusio(st(i, 82, 3), prop(a, intellectus, simply_higher_than_the_will)).
+
+%   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
+%   an appetitive power (a.3), and not a power other than the will (a.4).
+test(free_choice, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo(2), 3-respondeo(1), 4-respondeo]),
+           prove_ratio(st(i, 83, A), P, _)),
+    conclusio(st(i, 83, 4), prop(e, liberum_arbitrium, a_power_other_than_the_will)).
 
 %   q.74: the seven days are sufficiently enumerated, are distinguished
 %   by some order on either reading, and the words of Scripture for them
