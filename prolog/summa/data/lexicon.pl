@@ -6039,6 +6039,43 @@ st_sense(sensus(supra_modum_communem_in_habentibus_cognitionem), 'supra modum co
 st_sense(sensus(quantum_ad_res_extra_animam_in_quas_fertur), 'quantum ad res extra animam in quas fertur', 'as to the things outside the soul to which it tends').
 st_sense(sensus(quantum_ad_rationem_secundum_quam_fertur), 'quantum ad rationem secundum quam fertur', 'as to the aspect under which it tends to them').
 
+%   ---------------------------------------------------------------- I q.81
+
+st_name(sensualitas, 'sensualitas', 'sensuality').
+st_name(irascibilis_et_concupiscibilis, 'irascibilis et concupiscibilis', 'the irascible and concupiscible').
+st_noun(an_appetitive_power, 'vis appetitiva', f, 'appetitive power', an).
+st_noun(a_cognitive_power, 'vis cognitiva', f, 'cognitive power', a).
+st_adjective(comprising_the_bodily_senses, la('comprehendens sub se corporis sensus', 'comprehendens sub se corporis sensus', 'comprehendens sub se corporis sensus'), 'a thing comprising the bodily senses', 'thing comprising the bodily senses').
+st_adjective(divided_against_the_higher_and_lower_reason, la('divisus contra rationem superiorem et inferiorem', 'divisa contra rationem superiorem et inferiorem', 'divisum contra rationem superiorem et inferiorem'), 'divided against the higher and lower reason', 'thing divided against the higher and lower reason').
+st_adjective(signified_by_the_serpent, la('significatus per serpentem', 'significata per serpentem', 'significatum per serpentem'), 'signified by the serpent', 'thing signified by the serpent').
+st_adjective(named_from_the_sensual_movement, la('nominatus a sensuali motu', 'nominata a sensuali motu', 'nominatum a sensuali motu'), 'named from the sensual movement', 'thing named from the sensual movement').
+st_adjective(regarding_the_two_sides_of_one_contrariety, la('respiciens duo contraria unius contrarietatis', 'respicientes duo contraria unius contrarietatis', 'respiciens duo contraria unius contrarietatis'), 'concerned with the two sides of one contrariety', 'pair of powers concerned with the two sides of one contrariety').
+st_adjective(regarding_only_what_is_suitable_according_to_sense, la('respiciens tantum convenientia secundum sensum', 'respicientes tantum convenientia secundum sensum', 'respiciens tantum convenientia secundum sensum'), 'concerned only with what is suitable according to the senses', 'pair of powers concerned only with what is suitable according to the senses').
+st_adjective(both_the_seat_of_hatred, la('in quo est odium', 'in quibus utrisque est odium', 'in quo est odium'), 'both the seat of hatred', 'pair of which both are the seat of hatred').
+st_adjective(the_inclinations_to_seek_the_suitable_and_to_resist_what_attacks_it, la('inclinatio ad prosequendum convenientia et ad resistendum impugnantibus', 'inclinationes ad prosequendum convenientia et ad resistendum impugnantibus', 'quod est inclinatio ad prosequendum convenientia et ad resistendum impugnantibus'), 'the inclinations to seek the suitable and to resist what attacks it', 'pair of inclinations to seek the suitable and to resist what attacks it').
+st_adjective(inclinations_sometimes_going_against_each_other, la('inclinatio quae interdum alteri repugnat', 'inclinationes quae interdum sibi invicem repugnant', 'quod est inclinatio quae interdum alteri repugnat'), 'inclinations that sometimes go against each other', 'pair of inclinations that sometimes go against each other').
+st_adjective(such_that_one_regards_both_contraries_and_the_other_resists_the_unsuitable, la('ita se habens ut una sit convenientis et inconvenientis, altera ad resistendum inconvenienti', 'ita se habentes ut una sit convenientis et inconvenientis, altera ad resistendum inconvenienti', 'ita se habens ut una sit convenientis et inconvenientis, altera ad resistendum inconvenienti'), 'such that one regards both the suitable and the unsuitable and the other resists the unsuitable that attacks', 'pair such that one regards both the suitable and the unsuitable and the other resists the unsuitable that attacks').
+st_adjective(including_a_power_that_desires_what_is_useful_for_defence, la('includens vim appetentem id quod est utile animali ad suam defensionem', 'includentes vim appetentem id quod est utile animali ad suam defensionem', 'includens vim appetentem id quod est utile animali ad suam defensionem'), 'inclusive of a power that desires what is useful to the animal for its defence', 'pair of powers inclusive of one that desires what is useful to the animal for its defence').
+st_adjective(obeying_reason, la('obedientes rationi', 'obedientes rationi', 'obediens rationi'), 'obedient to reason', 'thing obedient to reason').
+st_adjective(subject_to_the_will_in_execution, la('subiectus voluntati quantum ad executionem', 'subiectae voluntati quantum ad executionem', 'subiectum voluntati quantum ad executionem'), 'subject to the will in execution', 'thing subject to the will in execution').
+st_adjective(parts_of_sensuality, la('pars sensualitatis', 'partes sensualitatis', 'quod est pars sensualitatis'), 'parts of sensuality', 'part of sensuality').
+st_adjective(resisting_reason, la('repugnans rationi', 'repugnantes rationi', 'repugnans rationi'), 'resistant to reason', 'thing resistant to reason').
+st_adjective(moved_by_the_particular_reason_directed_by_the_universal_reason, la('motus a ratione particulari quae dirigitur secundum rationem universalem', 'motae a ratione particulari quae dirigitur secundum rationem universalem', 'motum a ratione particulari quae dirigitur secundum rationem universalem'), 'moved by the particular reason directed by the universal reason', 'thing moved by the particular reason directed by the universal reason').
+st_adjective(awaiting_the_command_of_the_will, la('expectans imperium voluntatis', 'expectantes imperium voluntatis', 'expectans imperium voluntatis'), 'made to await the command of the will', 'thing made to await the command of the will').
+st_adjective(interior_powers, la('vis interior', 'vires interiores', 'quod est vis interior'), 'interior powers', 'interior power').
+st_adjective(requiring_exterior_things_not_in_the_power_of_reason, la('indigens exterioribus rebus quarum praesentia non est in potestate rationis', 'indigentes exterioribus rebus quarum praesentia non est in potestate rationis', 'indigens exterioribus rebus quarum praesentia non est in potestate rationis'), 'dependent on exterior things whose presence is not in the power of reason', 'thing dependent on exterior things whose presence is not in the power of reason').
+st_sense(sensus(quasi_praeambuli), 'quasi praeambuli', 'as a preamble').
+st_sense(sensus(quasi_corporis_sensus_sub_sensualitate_comprehendantur), 'quasi corporis sensus sub sensualitate comprehendantur', 'as though the bodily senses were included in sensuality').
+st_sense(sensus(si_dividantur_ut_species_unius_generis), 'si dividantur ut species unius generis', 'if they are divided as species of one genus').
+st_sense(sensus(inquantum_communicant_in_actu_motionis), 'inquantum communicant in actu motionis', 'inasmuch as they have in common the act of movement').
+st_sense(sensus(quantum_ad_hoc_quod_serpens_ostendit_et_proposuit_peccatum), 'quantum ad hoc quod serpens ostendit et proposuit peccatum', 'as to the serpent\'s showing and proposing sin').
+st_sense(sensus(quantum_ad_hoc_quod_inclinavit_in_effectum_peccati), 'quantum ad hoc quod inclinavit in effectum peccati', 'as to its inciting to the commission of sin').
+st_sense(sensus(ratione_impugnationis_quae_ex_odio_causatur), 'ratione impugnationis quae ex odio causatur', 'by reason of the strife which arises from hatred').
+st_sense(sensus(quantum_ad_id_quod_est_proprium_sensualitati_ex_parte_sensitivae_partis), 'quantum ad id quod est proprium sensualitati ex parte sensitivae partis', 'in what is proper to sensuality on the part of the sensitive part').
+st_sense(sensus(quantum_ad_actum_ad_quem_inducuntur_ex_ratione), 'quantum ad actum ad quem inducuntur ex ratione', 'as to the act to which they are led by reason').
+st_sense(sensus(de_principatu_despotico), 'de principatu despotico', 'of despotic rule').
+st_sense(sensus(de_principatu_politico_et_regali), 'de principatu politico et regali', 'of politic and royal rule').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -6126,6 +6163,7 @@ plural_name(aestimativa_et_imaginativa).
 plural_name(habentia_cognitionem).
 plural_name(appetitus_sensitivus_et_intellectivus).
 plural_name(vis_motiva_consequens_intellectum_et_sensum).
+plural_name(irascibilis_et_concupiscibilis).
 name_gender(terra, f).
 name_gender(aquae_supra_firmamentum, f).
 name_gender(aquae_supra_et_infra_firmamentum, f).
@@ -6214,6 +6252,8 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(sensualitas, f).
+name_gender(irascibilis_et_concupiscibilis, f).
 name_gender(anima_humana, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).

@@ -119,8 +119,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_ninety_three_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 393).
+test(all_three_hundred_ninety_six_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 396).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -313,6 +313,13 @@ test(the_appetitive_powers_in_general, [nondet]) :-
     prove_ratio(st(i, 80, 1), respondeo(2), _),
     prove_ratio(st(i, 80, 2), respondeo, _),
     conclusio(st(i, 80, 2), prop(a, appetitus_sensitivus_et_intellectivus, two_powers)).
+
+%   q.81: sensuality is only appetitive (a.1); the irascible and
+%   concupiscible are two powers (a.2) and obey reason (a.3).
+test(sensuality, [nondet]) :-
+    forall(member(A-P, [1-respondeo(2), 2-respondeo(1), 2-respondeo(2), 3-respondeo(1), 3-respondeo(2)]),
+           prove_ratio(st(i, 81, A), P, _)),
+    conclusio(st(i, 81, 3), prop(a, irascibilis_et_concupiscibilis, obeying_reason)).
 
 %   q.74: the seven days are sufficiently enumerated, are distinguished
 %   by some order on either reading, and the words of Scripture for them
