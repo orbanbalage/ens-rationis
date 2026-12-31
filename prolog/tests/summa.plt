@@ -127,7 +127,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 444).
+    aggregate_all(count, encoded_article(_), 448).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -339,6 +339,15 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.91: the first man's body was made of the slime of the earth (a.1),
+%   immediately by God (a.2), and aptly disposed (a.3); a.4 has no
+%   respondeo, its replies answering one by one.
+test(production_of_the_first_mans_body, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo, 3-respondeo, 4-ad(1)]),
+           prove_ratio(st(i, 91, A), P, _)),
+    conclusio(st(i, 91, 2), prop(a, corpus_primi_hominis, produced_immediately_by_god)),
+    \+ conclusio(st(i, 91, 4), _).
+
 test(production_of_the_first_mans_soul, [nondet]) :-
     forall(member(A-P, [1-respondeo, 2-respondeo(2), 3-respondeo(1), 4-respondeo(1)]),
            prove_ratio(st(i, 90, A), P, _)),
