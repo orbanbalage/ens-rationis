@@ -4031,6 +4031,70 @@ st_sense(sensus(quantum_ad_primam_causam_communem), 'quantum ad primam causam co
 st_sense(sensus(de_bono_cui_adiungitur_potentia), 'de bono cui adiungitur potentia', 'of the good which has some potentiality').
 st_sense(sensus(de_summo_bono_quod_est_actus_purus), 'de summo bono, quod est actus purus', 'of the supreme good, who is pure act').
 
+%   ---------------------------------------------------------------- I q.50
+
+st_name(angeli, 'Angeli', 'the angels').
+st_name(anima_humana, 'anima humana', 'the human soul').
+st_adjective(incorporeal_only_as_regards_us, la('incorporeus quantum ad nos tantum', 'incorporeus quantum ad nos tantum', 'incorporeus quantum ad nos tantum'), 'incorporeal only as regards us', 'thing incorporeal only as regards us').
+st_adjective(always_mobile, la('semper mobilis', 'semper mobilis', 'semper mobilis'), 'ever movable', 'ever movable thing').
+st_adjective(circumscribed_by_limits, la('certis limitibus circumscriptus', 'certis limitibus circumscriptus', 'certis limitibus circumscriptus'), 'limited within certain bounds', 'thing limited within certain bounds').
+st_adjective(an_intellectual_creature, la('creatura intellectualis', 'creatura intellectualis', 'creatura intellectualis'), 'an intellectual creature', 'intellectual creature').
+st_adjective(composed_of_matter_and_form, la('ex materia et forma compositus', 'ex materia et forma compositus', 'ex materia et forma compositus'), 'composed of matter and form', 'thing composed of matter and form').
+st_adjective(a_form_without_matter, la('forma tantum, sine materia', 'forma tantum, sine materia', 'forma tantum, sine materia'), 'a form only, without matter', 'form without matter').
+st_adjective(receiving_and_being_a_subject, la('recipiens et substans', 'recipiens et substans', 'recipiens et substans'), 'such as to receive and to substand', 'thing that receives and substands').
+st_adjective(an_intellectual_substance, la('substantia intellectualis', 'substantia intellectualis', 'substantia intellectualis'), 'an intellectual substance', 'intellectual substance').
+st_adjective(in_a_multitude_exceeding_all_material_multitude, la('in multitudine maxima, omnem materialem multitudinem excedentes', 'in multitudine maxima, omnem materialem multitudinem excedentes', 'in multitudine maxima, omnem materialem multitudinem excedentes'), 'in a multitude exceeding all material multitude', 'things in a multitude exceeding all material multitude').
+st_adjective(divided_as_a_continuum, la('secundum divisionem continui multiplicati', 'secundum divisionem continui multiplicati', 'secundum divisionem continui multiplicati'), 'multiplied by the division of a continuum', 'things multiplied by division of a continuum').
+st_adjective(nearest_to_god_among_creatures, la('inter naturas creatas Deo propinquiores', 'inter naturas creatas Deo propinquiores', 'inter naturas creatas Deo propinquiores'), 'nearest to God among created natures', 'things nearest to God among created natures').
+st_adjective(no_more_than_the_movements_of_the_heavenly_bodies, la('non plures quam motus corporum caelestium', 'non plures quam motus corporum caelestium', 'non plures quam motus corporum caelestium'), 'no more in number than the movements of the heavenly bodies', 'things no more than the heavenly movements').
+st_adjective(multiplied_only_as_the_heavenly_bodies_require, la('non nisi secundum exigentiam corporum caelestium multiplicati', 'non nisi secundum exigentiam corporum caelestium multiplicati', 'non nisi secundum exigentiam corporum caelestium multiplicati'), 'multiplied only as the heavenly bodies require', 'things multiplied only as the heavenly bodies require').
+st_adjective(more_perfect_creatures_whose_excess_is_by_multitude, la('creaturae perfectiores, quarum excessus attenditur secundum multitudinem', 'creaturae perfectiores, quarum excessus attenditur secundum multitudinem', 'creaturae perfectiores, quarum excessus attenditur secundum multitudinem'), 'more perfect creatures, whose excess is by multitude', 'more perfect creatures whose excess is by multitude').
+st_adjective(numbered_by_the_distinction_of_forms, la('numerati ex distinctione formarum', 'numerati ex distinctione formarum', 'numerati ex distinctione formarum'), 'numbered by the distinction of forms', 'things numbered by distinction of forms').
+st_adjective(of_one_species_with_another_angel, la('eiusdem speciei cum alio Angelo', 'eiusdem speciei cum alio Angelo', 'eiusdem speciei cum alio Angelo'), 'of one species with another angel', 'thing of one species with another angel').
+st_adjective(agreeing_with_others_in_what_is_noblest, la('conveniens cum aliis in eo quod est nobilissimum', 'conveniens cum aliis in eo quod est nobilissimum', 'conveniens cum aliis in eo quod est nobilissimum'), 'such as to agree with others in what is noblest in them', 'thing agreeing with others in what is noblest').
+st_adjective(differing_from_the_others_only_by_more_and_less, la('ab aliis non differens nisi secundum magis et minus', 'ab aliis non differens nisi secundum magis et minus', 'ab aliis non differens nisi secundum magis et minus'), 'such as to differ from the others only by more and less', 'thing differing from others only by more and less').
+st_adjective(of_one_species_with_another_soul, la('eiusdem speciei cum alia anima', 'eiusdem speciei cum alia anima', 'eiusdem speciei cum alia anima'), 'of one species with every other soul', 'thing of one species with another soul').
+st_adjective(to_be_multiplied_the_more_as_more_perfect_in_nature, la('tanto magis multiplicandus quanto perfectior in natura', 'tanto magis multiplicandus quanto perfectior in natura', 'tanto magis multiplicandus quanto perfectior in natura'), 'such as ought to be multiplied the more as it is more perfect in nature', 'thing to be multiplied the more as more perfect').
+st_adjective(first_middle_or_last_even_in_one_order, la('primus vel medius vel ultimus etiam in uno ordine', 'primus vel medius vel ultimus etiam in uno ordine', 'primus vel medius vel ultimus etiam in uno ordine'), 'first, middle or last, even within one order', 'thing first, middle or last within one order').
+st_adjective(distinguished_materially_from_another_angel, la('materialiter ab alio Angelo distinctus', 'materialiter ab alio Angelo distinctus', 'materialiter ab alio Angelo distinctus'), 'distinguished materially from another angel', 'thing distinguished materially from another angel').
+st_adjective(multiplied_in_species_rather_than_in_individuals, la('secundum species magis quam secundum individua multiplicatus', 'secundum species magis quam secundum individua multiplicatus', 'secundum species magis quam secundum individua multiplicatus'), 'such as to be multiplied in species rather than in individuals of one species', 'thing multiplied in species rather than individuals').
+st_adjective(immortal_by_nature, la('natura immortalis', 'natura immortalis', 'natura immortalis'), 'immortal by nature', 'thing immortal by nature').
+st_adjective(dissoluble_by_nature, la('natura dissolubilis', 'natura dissolubilis', 'natura dissolubilis'), 'dissoluble by nature', 'thing dissoluble by nature').
+st_adjective(able_to_be_brought_to_nothing, la('in nihilum redigi potens', 'in nihilum redigi potens', 'in nihilum redigi potens'), 'such as can be brought to nothing', 'thing that can be brought to nothing').
+st_sense(sensus(quia_medium_deo_comparatum_videtur_corporeum), 'quia medium, Deo comparatum, videtur corporeum', 'in that a medium, compared with God, seems corporeal').
+st_sense(sensus(quasi_in_eo_sit_aliquid_de_natura_corporea), 'quasi in eo sit aliquid de natura corporea', 'as if there were in it anything of corporeal nature').
+st_sense(sensus(prout_intelligere_et_velle_motus_dicuntur), 'prout intelligere et velle motus quidam dicuntur', 'as understanding and willing are called movements').
+st_sense(sensus(de_motu_quo_movetur_corpus), 'de motu quo movetur corpus', 'of the movement by which a body is moved').
+st_sense(sensus(terminis_localibus), 'terminis localibus', 'by local limits').
+st_sense(sensus(terminis_essentialibus), 'terminis essentialibus', 'by essential limits').
+st_sense(sensus(in_rebus_materialibus_ubi_aliud_determinat_et_aliud_determinatur), 'in rebus materialibus, ubi aliud est quod determinat et aliud quod determinatur', 'in material things, where one thing determines and another is determined').
+st_sense(sensus(in_rebus_immaterialibus), 'in rebus immaterialibus', 'in immaterial things').
+st_sense(sensus(si_idem_esset_modus_quo_recipit_intellectus_et_materia), 'si idem esset modus quo recipit intellectus, et quo recipit materia', 'if the receptive mode of the intellect and of matter were the same').
+st_sense(sensus(cum_intellectus_recipiat_formam_secundum_rationem_formae), 'cum intellectus recipiat formam secundum ipsam rationem formae', 'since the intellect receives the form according to the very nature of a form').
+st_sense(sensus(secundum_quid_quia_forma_non_recipitur_in_alio), 'secundum quid, inquantum forma non recipitur in alio', 'relatively, in that the form is not received in anything else').
+st_sense(sensus(simpliciter_secundum_esse), 'simpliciter, secundum esse', 'simply, as to being').
+st_sense(sensus(de_numero_qui_est_quantitas_discreta), 'de numero qui est quantitas discreta, causatus ex divisione continui', 'of number as discrete quantity, caused by division of a continuum').
+st_sense(sensus(de_multitudine_quae_est_de_transcendentibus), 'de multitudine quae est de transcendentibus, causata ex distinctione formarum', 'of multitude as a transcendental, caused by distinction of forms').
+st_sense(sensus(quantum_ad_multitudinem_in_sui_compositione), 'quantum ad multitudinem in sui compositione', 'as to multitude in its composition').
+st_sense(sensus(quantum_ad_paucitatem_individuorum), 'quantum ad hoc quod in paucis salvetur', 'as to being preserved in few').
+st_sense(sensus(si_substantiae_separatae_essent_propter_corporales), 'si substantiae separatae essent propter substantias corporales', 'if the separate substances were for the sake of corporeal substances').
+st_sense(sensus(cum_finis_sit_nobilior_his_quae_sunt_ad_finem), 'cum finis sit nobilior his quae sunt ad finem', 'since the end is nobler than the means').
+st_sense(sensus(secundum_opinionem_ponentium_materiam_causam_distinctionis), 'secundum opinionem ponentium materiam causam distinctionis rerum', 'according to the opinion of those who held matter the cause of distinction').
+st_sense(sensus(secundum_divinam_sapientiam_ordines_excogitantem), 'secundum divinam sapientiam, diversos ordines immaterialium substantiarum excogitantem', 'according to the divine wisdom, devising the diverse orders of immaterial substances').
+st_sense(sensus(si_differentia_esset_nobilior_sicut_alia_natura), 'si differentia esset nobilior genere sicut alia et alia natura', 'if the difference were nobler than the genus as one nature than another').
+st_sense(sensus(cum_differentia_sit_nobilior_sicut_determinatum_indeterminato), 'cum differentia sit nobilior genere sicut determinatum indeterminato', 'since the difference is nobler as the determined than the undetermined').
+st_sense(sensus(secundum_quod_causantur_ex_intensione_et_remissione_unius_formae), 'secundum quod causantur ex intensione et remissione unius formae', 'as caused by the intensity or remissness of one form').
+st_sense(sensus(secundum_quod_causantur_ex_formis_diversorum_graduum), 'secundum quod causantur ex formis diversorum graduum', 'as caused by forms of diverse degrees').
+st_sense(sensus(si_angeli_multiplicarentur_sicut_animae_secundum_individua), 'si Angeli multiplicarentur sicut animae, secundum individua in una specie', 'if the angels were multiplied as souls are, in individuals of one species').
+st_sense(sensus(cum_in_angelis_melius_sit_multiplicari_species), 'cum in Angelis multo melius sit quod multiplicentur species', 'since in the angels it is much better that the species be multiplied').
+st_sense(sensus(secundum_numerum), 'secundum numerum', 'by number').
+st_sense(sensus(de_immortalitate_perfecta_quae_includit_omnimodam_immutabilitatem), 'de immortalitate perfecta, quae includit omnimodam immutabilitatem', 'of perfect immortality, which includes complete immutability').
+st_sense(sensus(de_incorruptibilitate_substantiae), 'de incorruptibilitate substantiae', 'of the incorruptibility of the substance').
+st_sense(sensus(de_corporibus_caelestibus_quae_plato_per_deos_intelligit), 'de corporibus caelestibus, quae Plato per deos intelligit', 'of the heavenly bodies, which Plato means by gods').
+st_sense(sensus(de_angelis), 'de Angelis', 'of the angels').
+st_sense(sensus(si_in_seipso_haberet_principium_corruptionis), 'si in seipso haberet aliquod principium corruptionis', 'if it had in itself some principle of corruption').
+st_sense(sensus(per_hoc_quod_deus_possit_subtrahere_conservationem), 'per hoc quod Deus possit illud in non esse redigere, subtrahendo suam conservationem', 'because God could reduce it to non-existence by withdrawing His preservation').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -4079,6 +4143,7 @@ plural_name(bonum_et_malum).
 plural_name(malum_et_peius).
 plural_name(res_malae_apud_nos).
 plural_name(causae_mali).
+plural_name(angeli).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).

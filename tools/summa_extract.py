@@ -24,9 +24,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CT = ROOT / "sources/aquinas/corpusthomisticum"
 ISI = ROOT / "sources/aquinas/summa/FP"
 CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html",
-            "sth1044.html"]
+            "sth1044.html", "sth1050.html"]
 
-AD_ALL = [(39, 8)]
+AD_ALL = [(39, 8), (52, 2), (54, 5), (58, 5)]
 # Misprinted labels on isidore.co: (wrong, right).
 EN_FIXES = {46: [("Objection 1:</i></b>: Further, eternal action", "Objection 10:</i></b> Further, eternal action"),
            ("Reply to Objection 1:</i></b>: Given the action", "Reply to Objection 10:</i></b> Given the action")]}
@@ -277,6 +277,21 @@ LATIN_QTITLES = {
     47: "De distinctione rerum in communi",
     48: "De distinctione rerum in speciali",
     49: "De causa mali",
+    50: "De substantia angelorum absolute",
+    51: "De comparatione angelorum ad corpora",
+    52: "De comparatione angelorum ad loca",
+    53: "De motu locali angelorum",
+    54: "De cognitione angelorum",
+    55: "De medio cognitionis angelicae",
+    56: "De cognitione angelorum ex parte rerum immaterialium",
+    57: "De cognitione angelorum ex parte rerum materialium",
+    58: "De modo cognitionis angelicae",
+    59: "De voluntate angelorum",
+    60: "De amore seu dilectione angelorum",
+    61: "De productione angelorum in esse naturae",
+    62: "De perfectione angelorum in esse gratiae et gloriae",
+    63: "De malitia angelorum quantum ad culpam",
+    64: "De poena daemonum",
 }
 
 
