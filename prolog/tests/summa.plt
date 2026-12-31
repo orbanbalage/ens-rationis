@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 513).
+    aggregate_all(count, encoded_article(_), 518).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,15 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.107: one angel speaks to another (a.1); the lower to the higher,
+%   though not every speech is an illumination (a.2); an angel speaks to
+%   God (a.3); local distance does nothing in it (a.4); one angel can
+%   perceive another's speech without the rest (a.5).
+test(speech_of_the_angels, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo(1), 2-respondeo(2), 3-respondeo(1), 4-respondeo, 5-respondeo(1)]),
+           prove_ratio(st(i, 107, A), P, _)),
+    conclusio(st(i, 107, 4), prop(e, locutio_angeli, affected_by_local_distance)).
+
 %   q.106: a higher angel enlightens a lower one (a.1); no angel can change
 %   another's will (a.2); the lower never enlighten the higher (a.3); the
 %   higher impart to the lower all they receive from God (a.4).
