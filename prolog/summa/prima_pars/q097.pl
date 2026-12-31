@@ -225,6 +225,10 @@ st_cite(cibus_assumptus_erat_passibilis, 'unde ex hoc non potest concludi quod c
 conclusio(st(i, 97, 4), prop(a, lignum_vitae, a_cause_of_immortality_by_warding_off_corruption)).
 conclusio(st(i, 97, 4), prop(e, lignum_vitae, a_cause_of_immortality_absolutely)).
 
+%   Objection 1 concludes without qualification that the tree "could
+%   not give incorruptibility or immortality"; the closing reply says
+%   the argument proves only "not absolutely", so its axiom is granted
+%   of absolute causality and denied of warding off corruption.
 ratio(st(i, 97, 4), obj(1),
       [ lignum_vitae_erat_corruptibile - prop(a, lignum_vitae, corruptible),
         nihil_potest_agere_ultra_suam_speciem - prop(e, corruptible, a_cause_of_immortality_by_warding_off_corruption) ],
