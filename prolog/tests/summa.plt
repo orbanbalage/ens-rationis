@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_eighteen_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 318).
+test(all_three_hundred_twenty_two_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 322).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,16 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.64: the demons keep their natural knowledge, are obstinate in
+%   evil, have sorrow as an act of will, and are punished in hell and in
+%   the dark atmosphere.
+test(punishment_of_the_demons, [nondet]) :-
+    prove_ratio(st(i, 64, 1), respondeo, _),
+    prove_ratio(st(i, 64, 2), respondeo, _),
+    prove_ratio(st(i, 64, 2), respondeo(2), _),
+    prove_ratio(st(i, 64, 3), respondeo, _),
+    prove_ratio(st(i, 64, 4), respondeo, _).
 
 %   q.63: an angel can sin by its nature; the first sin was pride; the
 %   devil desired to be as God by likeness, was not evil in his first
