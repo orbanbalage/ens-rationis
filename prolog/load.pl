@@ -253,6 +253,7 @@
 :- ensure_loaded(kb(summa/prima_pars/q099)).
 :- ensure_loaded(kb(summa/prima_pars/q100)).
 :- ensure_loaded(kb(summa/prima_pars/q101)).
+:- ensure_loaded(kb(summa/prima_pars/q102)).
 
 % The Summa: reasoning.
 :- use_module(kb(summa/argue)).
