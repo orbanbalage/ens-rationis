@@ -119,8 +119,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_seventy_eight_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 378).
+test(all_three_hundred_ninety_one_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 391).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -293,6 +293,19 @@ test(the_specific_powers_of_the_soul, [nondet]) :-
                         2-respondeo(2), 3-respondeo, 4-respondeo(1), 4-respondeo(5)]),
            prove_ratio(st(i, 78, A), P, _)),
     conclusio(st(i, 78, 4), prop(e, vis_quinta_avicennae, distinct_from_the_imagination)).
+
+%   q.79: the intellect is a passive power of the soul (aa.1-2); the
+%   active intellect is something of each soul (aa.3-5); memory is in the
+%   intellect and no other power (aa.6-7); reason, higher and lower
+%   reason, intelligence, speculative and practical intellect are one
+%   power (aa.8-11); synderesis is a natural habit and conscience an act
+%   (aa.12-13).
+test(the_intellectual_powers, [nondet]) :-
+    forall(member(A-P, [1-respondeo(2), 2-respondeo(2), 3-respondeo, 4-respondeo(2), 5-respondeo,
+                        6-respondeo(1), 7-respondeo(2), 8-respondeo, 9-respondeo, 10-respondeo,
+                        11-respondeo, 12-respondeo(1), 13-respondeo(3)]),
+           prove_ratio(st(i, 79, A), P, _)),
+    conclusio(st(i, 79, 13), prop(e, conscientia, power_of_the_soul)).
 
 %   q.74: the seven days are sufficiently enumerated, are distinguished
 %   by some order on either reading, and the words of Scripture for them
