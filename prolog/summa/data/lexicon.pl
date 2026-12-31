@@ -7656,6 +7656,46 @@ st_sense(sensus(tantum_ad_salutem_adducendos), 'tantum ad homines ad salutem add
 st_sense(sensus(secundum_legem_communem), 'secundum legem communem', 'according to the common law').
 st_sense(sensus(ex_speciali_dispensatione), 'ex quadam speciali dispensatione', 'by a certain special dispensation').
 
+%   ---------------------------------------------------------------- I q.109
+
+st_name(multitudo_daemonum, 'multitudo Daemonum', 'the multitude of the demons').
+st_noun(angelus_bonus, 'Angelus bonus', m, 'good angel', a).
+st_noun(daemon_superior, 'daemon superior', m, 'superior demon', a).
+st_noun(angelus_bonus_inferior_ordine_naturae, 'Angelus bonus inferior ordine naturae', m, 'good angel inferior in the natural order', a).
+st_noun(a_multitude_whose_natures_are_ordered_under_one_another, 'multitudo cuius naturae sub invicem ordinatae sunt', f, 'multitude whose natures are ordered under one another', a).
+st_adjective(able_to_make_its_concept_known_to_another_by_speech, la('potens alteri suum conceptum per modum locutionis intimare', 'potens alteri suum conceptum per modum locutionis intimare', 'potens alteri suum conceptum per modum locutionis intimare'), 'able to make its concept known to another by way of speech', 'thing able to make its concept known to another by way of speech').
+st_adjective(able_to_manifest_truth_to_another, la('potens alteri veritatem manifestare', 'potens alteri veritatem manifestare', 'potens alteri veritatem manifestare'), 'able to manifest truth to another', 'thing able to manifest truth to another').
+st_adjective(abounding_more_in_natural_light, la('magis abundans in participatione luminis naturalis', 'magis abundans in participatione luminis naturalis', 'magis abundans in participatione luminis naturalis'), 'abounding more in the participation of natural light', 'thing abounding more in the participation of natural light').
+st_adjective(according_to_an_order_of_justice, la('secundum aliquem ordinem iustitiae', 'secundum aliquem ordinem iustitiae', 'secundum aliquem ordinem iustitiae'), 'according to some order of justice', 'thing according to some order of justice').
+st_adjective(called_by_the_names_of_seraphim_thrones_or_dominations, la('dictus nomine Seraphim vel thronorum vel dominationum', 'dicta nomine Seraphim vel thronorum vel dominationum', 'dictum nomine Seraphim vel thronorum vel dominationum'), 'called "Seraphim," or "Thrones," or "Dominations"', 'thing called "Seraphim," or "Thrones," or "Dominations"').
+st_adjective(cleansing_another, la('purgans alium', 'purgans alium', 'purgans alium'), 'cleansing another', 'thing cleansing another').
+st_adjective(enlightening_an_inferior_demon, la('illuminans inferiorem daemonem', 'illuminans inferiorem daemonem', 'illuminans inferiorem daemonem'), 'enlightening an inferior demon', 'thing enlightening an inferior demon').
+st_adjective(enlightening_the_demons, la('illuminans Daemones', 'illuminans Daemones', 'illuminans Daemones'), 'enlightening the demons', 'thing enlightening the demons').
+st_adjective(fallen_from_the_orders_it_had_in_imperfect_grace, la('cadens ab ordinibus quos in gratia imperfecta habuit', 'cadens ab ordinibus quos in gratia imperfecta habuit', 'cadens ab ordinibus quos in gratia imperfecta habuit'), 'fallen from the orders it had in imperfect grace', 'thing fallen from the orders it had in imperfect grace').
+st_adjective(having_a_precedence_belonging_to_nature_or_to_fault_or_punishment, la('habens praelationem quae ad naturam vel ad culpam vel poenam pertinet', 'habens praelationem quae ad naturam vel ad culpam vel poenam pertinet', 'habens praelationem quae ad naturam vel ad culpam vel poenam pertinet'), 'having a precedence belonging to nature, or to sin or punishment', 'thing having a precedence belonging to nature, or to sin or punishment').
+st_adjective(having_concord, la('habens concordiam', 'habens concordiam', 'habens concordiam'), 'having concord', 'thing having concord').
+st_adjective(having_precedence_within_it, la('habens in se praelationem', 'habens in se praelationem', 'habens in se praelationem'), 'having precedence within it', 'thing having precedence within it').
+st_adjective(in_an_angelic_order_as_to_glory, la('in ordine angelico quantum ad perfectionem gloriae', 'in ordine angelico quantum ad perfectionem gloriae', 'in ordine angelico quantum ad perfectionem gloriae'), 'in an angelic order as regards the perfection of glory', 'thing in an angelic order as regards the perfection of glory').
+st_adjective(in_an_angelic_order_as_to_nature, la('in ordine angelico quantum ad id quod est naturae', 'in ordine angelico quantum ad id quod est naturae', 'in ordine angelico quantum ad id quod est naturae'), 'in an angelic order as regards nature', 'thing in an angelic order as regards nature').
+st_adjective(keeping_its_natural_gifts, la('data naturalia non amittens', 'data naturalia non amittens', 'data naturalia non amittens'), 'keeping its natural gifts', 'thing keeping its natural gifts').
+st_adjective(nearer_to_god_than_the_demons, la('propinquior Deo quam Daemones', 'propinquior Deo quam Daemones', 'propinquius Deo quam Daemones'), 'nearer to God than the demons', 'thing nearer to God than the demons').
+st_adjective(negligent_of_evil_done_by_subjects, la('negligens circa ea quae per subditos male fiunt', 'negligens circa ea quae per subditos male fiunt', 'negligens circa ea quae per subditos male fiunt'), 'negligent of the evil deeds of subjects', 'thing negligent of the evil deeds of subjects').
+st_adjective(ordering_another_to_god, la('ordinans alium ad Deum', 'ordinans alium ad Deum', 'ordinans alium ad Deum'), 'ordering another to God', 'thing ordering another to God').
+st_adjective(pertaining_to_good, la('ad rationem boni pertinens', 'ad rationem boni pertinens', 'ad rationem boni pertinens'), 'belonging to good', 'thing belonging to good').
+st_adjective(presiding_over_the_demons, la('praesidens Daemonibus', 'praesidens Daemonibus', 'praesidens Daemonibus'), 'presiding over the demons', 'thing presiding over the demons').
+st_adjective(superior_to_them_in_the_order_of_nature, la('superior eis ordine naturae', 'superior eis ordine naturae', 'superior eis ordine naturae'), 'superior to them in the natural order', 'thing superior to them in the natural order').
+st_adjective(under_a_sacred_principality, la('sub sacro principatu contentus', 'sub sacro principatu contenta', 'sub sacro principatu contentum'), 'under a holy principality', 'thing under a holy principality').
+st_sense(sensus(quantum_ad_voluntatem_malam), 'quantum ad voluntatem malam', 'as regards their evil will').
+st_sense(sensus(quantum_ad_naturam_bonam), 'quantum ad naturam bonam, quia malum non potest inveniri sine bono', 'as regards their good nature, since evil cannot exist without good').
+st_sense(sensus(ex_parte_voluntatis_daemonum), 'ex parte voluntatis Daemonum, qui abutuntur sua natura ad malum', 'on the part of the demons\' will, who abuse their nature for evil').
+st_sense(sensus(ex_parte_dei_ordinantis), 'ex parte Dei ordinantis, qui utitur Daemonibus propter seipsum', 'on the part of God Who orders them, using the demons for Himself').
+st_sense(sensus(quantum_ad_iustitiam_ipsorum_daemonum), 'quantum ad iustitiam ipsorum Daemonum', 'as regards the justice of the demons themselves').
+st_sense(sensus(quantum_ad_iustitiam_dei_cuncta_ordinantis), 'quantum ad iustitiam Dei cuncta ordinantis', 'as regards the justice of God ordering all things').
+st_sense(sensus(concordia_ex_amicitia), 'concordia ex amicitia', 'concord from mutual friendship').
+st_sense(sensus(concordia_ex_communi_nequitia), 'concordia ex communi nequitia, qua homines odiunt', 'concord from their common wickedness, whereby they hate men').
+st_sense(sensus(ex_parte_daemonum_revelationes_in_deum_non_ordinantium), 'ex parte Daemonum, qui revelationes in Deum non ordinant', 'on the part of the demons, who do not direct the revelations to God').
+st_sense(sensus(ex_parte_angelorum_revelantium), 'ex parte Angelorum revelantium, qui eas ordinant ad Deum', 'on the part of the revealing angels, who direct them to God').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7850,6 +7890,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(multitudo_daemonum, f).
 name_gender(nominatio_ordinum_angelorum, f).
 name_gender(assignatio_ordinum_secundum_dionysium, f).
 name_gender(assignatio_ordinum_secundum_gregorium, f).
