@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_nine_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 209).
+test(all_two_hundred_fifteen_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 215).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,16 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.42: the persons are equal; the Son is coeternal, equal in
+%   greatness and in power, and in the Father; there is an order of
+%   nature by origin without priority.
+test(equality_of_persons, [nondet]) :-
+    conclusio(st(i, 42, 1), prop(a, tres_personae, equal_to_one_another)),
+    conclusio(st(i, 42, 3), prop(a, ordo_naturae, found_in_the_divine_persons)),
+    solutio(st(i, 42, 2), 2, distinguo(nullum_aeternum_principium, _, sensus(de_principio_originis))),
+    conclusio(st(i, 42, 5), prop(a, persona_patris, in_the_son)),
+    prove_ratio(st(i, 42, 6), respondeo, _).
 
 %   q.41: the Son is begotten by nature, not by will as principle, of
 %   the Father's substance; the power of begetting signifies the divine
