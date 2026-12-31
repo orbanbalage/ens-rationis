@@ -3986,6 +3986,51 @@ st_sense(sensus(perfectiori_bono_agentis_quod_est_ordo_actionis), 'perfectiori b
 st_sense(sensus(si_culpa_privaret_tantum_ordine_ad_finem), 'si culpa privaret tantum ordine ad finem, poena vero fine', 'if fault deprived only of the order to the end, and pain of the end').
 st_sense(sensus(cum_utrumque_privetur_et_per_culpam_et_per_poenam), 'cum utrumque privetur aliquo modo et per culpam et per poenam', 'since both may be lost in some way both by fault and by pain').
 
+%   ---------------------------------------------------------------- I q.49
+
+st_name(malum_culpae, 'malum culpae', 'the evil of fault').
+st_name(malum_poenae, 'malum poenae', 'the evil of pain').
+st_name(summum_malum, 'summum malum', 'a supreme evil').
+st_name(summum_bonum, 'summum bonum', 'the supreme good').
+st_name(malum_et_peius, 'malum et peius', 'evil and worse').
+st_name(res_malae_apud_nos, 'res quae sunt malae apud nos', 'the things which are evil among us').
+st_name(causae_mali, 'causae mali', 'the causes of evil').
+st_adjective(caused_by_good, la('a bono causatum', 'a bono causatum', 'a bono causatum'), 'caused by good', 'thing caused by good').
+st_adjective(having_a_cause_per_se, la('causam per se habens', 'causam per se habens', 'causam per se habens'), 'such as to have a direct cause', 'thing having a direct cause').
+st_adjective(from_a_deficient_cause, la('a causa deficiente procedens', 'a causa deficiente procedens', 'a causa deficiente procedens'), 'such as to proceed from a deficient cause', 'thing proceeding from a deficient cause').
+st_adjective(having_a_cause, la('causam habens', 'causam habens', 'causam habens'), 'such as to have a cause', 'thing having a cause').
+st_adjective(having_a_cause_drawing_a_thing_out_of_its_due_disposition, la('causam habens trahentem rem extra suam dispositionem', 'causam habens trahentem rem extra suam dispositionem', 'causam habens trahentem rem extra suam dispositionem'), 'such as to have a cause drawing the thing out of its due disposition', 'thing having a cause drawing it out of its due disposition').
+st_adjective(caused_per_accidens_by_a_good_other_than_its_contrary, la('per accidens causatum a bono alio quam sibi contrario', 'per accidens causatum a bono alio quam sibi contrario', 'per accidens causatum a bono alio quam sibi contrario'), 'caused accidentally by a good other than its contrary', 'thing caused accidentally by a good other than its contrary').
+st_adjective(reduced_to_god_as_its_cause, la('in Deum sicut in causam reductum', 'in Deum sicut in causam reductum', 'in Deum sicut in causam reductum'), 'reduced to God as to its cause', 'thing reduced to God as to its cause').
+st_adjective(the_cause_of_the_safety_of_all_things, la('causa salutis omnium rerum', 'causa salutis omnium rerum', 'causa salutis omnium rerum'), 'the cause of the safety of all things', 'cause of the safety of all things').
+st_adjective(caused_by_a_defect_of_the_agent, la('ex defectu agentis causatum', 'ex defectu agentis causatum', 'ex defectu agentis causatum'), 'caused by a defect of the agent', 'thing caused by a defect of the agent').
+st_adjective(required_by_the_order_of_justice_in_the_universe, la('ab ordine iustitiae in universo requisitum', 'ab ordine iustitiae in universo requisitum', 'ab ordine iustitiae in universo requisitum'), 'required by the order of justice, which belongs to the order of the universe', 'thing required by the order of justice in the universe').
+st_adjective(failing_to_do_what_is_necessary_for_safety, la('deficiens ab agendo quod est necessarium ad salutem', 'deficiens ab agendo quod est necessarium ad salutem', 'deficiens ab agendo quod est necessarium ad salutem'), 'one who fails in doing what is necessary for the safety of all', 'one failing to do what safety requires').
+st_adjective(existing_as_first_cause_of_every_evil, la('existens ut primum principium omnis mali', 'existens ut primum principium omnis mali', 'existens ut primum principium omnis mali'), 'something existing as the first cause of every evil', 'thing existing as first cause of every evil').
+st_adjective(existing_as_cause_of_every_good, la('in rerum natura existens ut causa omnis boni', 'in rerum natura existens ut causa omnis boni', 'in rerum natura existens ut causa omnis boni'), 'in nature, as the cause of every good', 'thing in nature as cause of every good').
+st_adjective(said_by_access_to_a_supreme_term, la('per accessum ad summum dicta', 'per accessum ad summum dicta', 'per accessum ad summum dicta'), 'so called in relation to a supreme term', 'things so called in relation to a supreme term').
+st_adjective(evil_by_participation, la('malae per participationem', 'malae per participationem', 'malae per participationem'), 'evil by participation', 'things evil by participation').
+st_adjective(the_cause_of_every_being, la('causa omnis entis', 'causa omnis entis', 'causa omnis entis'), 'the cause of every being', 'cause of every being').
+st_adjective(reduced_to_one_first_common_cause, la('ad unam primam causam communem reducta', 'ad unam primam causam communem reducta', 'ad unam primam causam communem reducta'), 'reduced to one first common cause', 'things reduced to one first common cause').
+st_adjective(having_a_privation_opposed_to_it, la('privationem sibi oppositam habens', 'privationem sibi oppositam habens', 'privationem sibi oppositam habens'), 'such as to have a privation opposed to it', 'thing having a privation opposed to it').
+st_adjective(reduced_to_some_good_cause, la('in aliquam causam bonam reductae', 'in aliquam causam bonam reductae', 'in aliquam causam bonam reductae'), 'reduced to some good cause', 'things reduced to some good cause').
+st_sense(sensus(de_voluntate_bona_quae_non_producit_actum_moralem_malum), 'de voluntate bona, ex qua non producitur actus moralis malus', 'of a good will, which does not produce a morally bad act').
+st_sense(sensus(de_creatura_rationali_quae_bona_est), 'de creatura rationali, quae bona est, a qua causatur motus malae voluntatis', 'of the rational creature, which is good and causes the movement of an evil will').
+st_sense(sensus(de_malo_quod_est_bono_contrarium), 'de malo quod est ipsi bono contrarium', 'of the evil contrary to that good').
+st_sense(sensus(de_quodam_alio_malo_per_accidens), 'de quodam alio malo, quod per accidens causatur', 'of some other evil, caused accidentally').
+st_sense(sensus(si_ipse_defectus_esset_culpa_vel_malum_per_se), 'si ipse defectus causae esset culpa vel malum per se', 'if the defect of the cause were itself fault or evil per se').
+st_sense(sensus(cum_esse_deficiens_accidat_bono_cui_per_se_competit_agere), 'cum esse deficiens accidat bono, cui per se competit agere', 'since being deficient befalls a good, to which acting belongs of itself').
+st_sense(sensus(causam_per_se), 'causam per se', 'a direct cause').
+st_sense(sensus(causam_per_accidens), 'causam per accidens', 'an accidental cause').
+st_sense(sensus(de_malo_poenae), 'de malo poenae', 'of the evil of penalty').
+st_sense(sensus(de_malo_culpae), 'de malo culpae', 'of the evil of fault').
+st_sense(sensus(quantum_ad_id_quod_habet_entitatis_et_perfectionis), 'quantum ad id quod habet entitatis et perfectionis', 'as regards what it has of being and perfection').
+st_sense(sensus(quantum_ad_id_quod_habet_de_defectu), 'quantum ad id quod habet de defectu', 'as regards what it has of defect').
+st_sense(sensus(quantum_ad_causas_particulares), 'quantum ad causas particulares', 'as to particular causes').
+st_sense(sensus(quantum_ad_primam_causam_communem), 'quantum ad primam causam communem', 'as to the first common cause').
+st_sense(sensus(de_bono_cui_adiungitur_potentia), 'de bono cui adiungitur potentia', 'of the good which has some potentiality').
+st_sense(sensus(de_summo_bono_quod_est_actus_purus), 'de summo bono, quod est actus purus', 'of the supreme good, who is pure act').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -4031,6 +4076,9 @@ plural_name(proprietates_creaturae).
 plural_name(ea_quae_sunt_a_natura).
 plural_name(artes_et_habitationes).
 plural_name(bonum_et_malum).
+plural_name(malum_et_peius).
+plural_name(res_malae_apud_nos).
+plural_name(causae_mali).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
