@@ -7526,6 +7526,39 @@ st_sense(sensus(quantum_ad_plura_scita), 'quantum ad plura scita', 'as regards m
 st_sense(sensus(non_ita_plene_sicut_superioribus), 'non ita plene cognitum sicut superioribus', 'not known as fully as by the superior angels').
 st_sense(sensus(penitus_ignotum), 'penitus ignotum', 'entirely unknown').
 
+%   ---------------------------------------------------------------- I q.107
+
+st_name(clamor_seraphim, 'clamor Seraphim', 'the cry of the Seraphim').
+st_noun(locutio_angeli, 'locutio Angeli', f, 'speech of an angel', a).
+st_noun(locutio_dei_ad_angelos, 'locutio Dei ad Angelos', f, 'speech of God to the angels', a).
+st_noun(illuminatio_angeli, 'illuminatio unius Angeli ab altero', f, 'enlightenment of one angel by another', an).
+st_noun(locutio_ad_unum_ordinata, 'locutio ad unum solum per voluntatem ordinata', f, 'speech directed by the will to one alone', a).
+st_noun(a_cry, 'clamor', m, 'cry', a).
+st_noun(an_operation_of_an_angel, 'operatio Angeli', f, 'operation of an angel', an).
+st_noun(an_intellectual_operation_wholly_abstracted_from_place_and_time, 'operatio intellectualis omnino abstracta a loco et tempore', f, 'intellectual operation wholly abstracted from place and time', an).
+st_noun(an_illumination, 'illuminatio', f, 'enlightenment', an).
+st_noun(a_rule_of_truth, 'regula veritatis', f, 'rule of truth', a).
+st_adjective(able_to_order_its_concept_by_its_will_to_be_known_by_another, la('potens conceptum suum per voluntatem ordinare ad manifestandum alteri', 'potens conceptum suum per voluntatem ordinare ad manifestandum alteri', 'potens conceptum suum per voluntatem ordinare ad manifestandum alteri'), 'able to order its concept by its will to be made known to another', 'thing able to order its concept by its will to be made known to another').
+st_adjective(able_to_rouse_another_to_attend, la('potens excitare alium ad attendendum', 'potens excitare alium ad attendendum', 'potens excitare alium ad attendendum'), 'able to incite another to listen', 'thing able to incite another to listen').
+st_adjective(able_to_speak_to_a_higher_angel, la('potens loqui Angelo superiori', 'potens loqui Angelo superiori', 'potens loqui Angelo superiori'), 'able to speak to a superior angel', 'thing able to speak to a superior angel').
+st_adjective(able_to_speak_to_another_angel, la('potens loqui alteri Angelo', 'potens loqui alteri Angelo', 'potens loqui alteri Angelo'), 'able to speak to another angel', 'thing able to speak to another angel').
+st_adjective(affected_by_local_distance, la('impeditus a distantia locali', 'impedita a distantia locali', 'impeditum a distantia locali'), 'hindered by local distance', 'thing hindered by local distance').
+st_adjective(always_speaking_to_god, la('semper loquens Deo', 'semper loquens Deo', 'semper loquens Deo'), 'ever speaking to God', 'thing ever speaking to God').
+st_adjective(first_and_highest_in_the_order_of_its_own_will, la('primus et supremus in ordine propriae voluntatis', 'prima et suprema in ordine propriae voluntatis', 'primum et supremum in ordine propriae voluntatis'), 'first and supreme in the order of its own will', 'thing first and supreme in the order of its own will').
+st_adjective(knowable_by_the_power_of_understanding_common_to_all_angels, la('cognoscibilis virtute intelligendi omnibus Angelis communi', 'cognoscibilis virtute intelligendi omnibus Angelis communi', 'cognoscibile virtute intelligendi omnibus Angelis communi'), 'knowable by the intellectual power that all the angels have in common', 'thing knowable by the intellectual power that all the angels have in common').
+st_adjective(made_because_of_the_distance_of_the_hearer, la('factus propter distantiam audientis', 'facta propter distantiam audientis', 'factum propter distantiam audientis'), 'made on account of the distance of the hearer', 'thing made on account of the distance of the hearer').
+st_adjective(making_something_known_to_god, la('manifestans aliquid Deo', 'manifestans aliquid Deo', 'manifestans aliquid Deo'), 'making something known to God', 'thing making something known to God').
+st_adjective(one_whose_mind_is_hidden_from_the_other, la('cuius mens ab altero absconditur', 'cuius mens ab altero absconditur', 'cuius mens ab altero absconditur'), 'one whose mind is hidden from another', 'one whose mind is hidden from another').
+st_adjective(ordering_its_concept_to_god_to_receive_something_from_him, la('ordinans conceptum suum ad Deum ut ab eo aliquid accipiat', 'ordinans conceptum suum ad Deum ut ab eo aliquid accipiat', 'ordinans conceptum suum ad Deum ut ab eo aliquid accipiat'), 'ordering its concept to God to receive something from Him', 'thing ordering its concept to God to receive something from Him').
+st_adjective(perceived_by_all_the_angels, la('perceptus ab omnibus Angelis', 'percepta ab omnibus Angelis', 'perceptum ab omnibus Angelis'), 'perceived by all the angels', 'thing perceived by all the angels').
+st_adjective(speaking_to_god, la('loquens Deo', 'loquens Deo', 'loquens Deo'), 'speaking to God', 'thing speaking to God').
+st_adjective(unaffected_by_local_distance, la('talis ut in eo nihil operetur localis distantia', 'talis ut in ea nihil operetur localis distantia', 'tale ut in eo nihil operetur localis distantia'), 'such that local distance has no effect in it', 'thing in which local distance has no effect').
+st_adjective(using_a_sensible_sign, la('utens aliquo signo sensibili', 'utens aliquo signo sensibili', 'utens aliquo signo sensibili'), 'using some sensible sign', 'thing using some sensible sign').
+st_sense(sensus(quantum_ad_obstaculum_grossitiei_corporis), 'quantum ad obstaculum quod est ex grossitie corporis', 'as to the obstacle of the grossness of the body').
+st_sense(sensus(quantum_ad_obstaculum_voluntatis_quae_conceptum_retinere_potest), 'quantum ad obstaculum voluntatis, quae conceptum mentis retinere potest', 'as to the obstacle of the will, which can retain the mental concept').
+st_sense(sensus(clamor_significans_magnitudinem_rei_vel_affectus), 'clamor significans magnitudinem rei quae dicebatur vel affectus', 'a cry signifying the magnitude of what is said or of the affection').
+st_sense(sensus(clamor_vocis_corporeae), 'clamor vocis corporeae propter distantiam loci', 'a cry of bodily voice raised by reason of local distance').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7720,6 +7753,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(clamor_seraphim, m).
 name_gender(ordo_spiritualium_substantiarum, m).
 name_gender(ordo_iustitiae, m).
 name_gender(scientia_apostolorum, f).
