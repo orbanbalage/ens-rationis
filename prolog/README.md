@@ -486,7 +486,11 @@ immutable and one.
   title. I q.74 a.1's two "s. c.", answered by "ad 4-5", are objections
   4-5, and I q.74 a.3 has neither sed contra nor respondeo: St Thomas
   answers its seven objections one by one.
-- q.75 begins the treatise on man. The texts of I qq.75-89 come from
+- q.75 begins the treatise on man. Three pieces are not in the Dominican
+  translation: I q.80 a.2 ad 3 and the second argument of I q.89 a.3's sed
+  contra, whose English is isidore.co's supplement (`supplied(isidore_co)`),
+  and I q.76 a.3 arg. 3 (the embryo), translated here (`claude`); the
+  Dominican "Objection 3" there is the Leonine arg. 4. The texts of I qq.75-89 come from
   Corpus Thomisticum `sth1075.html`, `sth1077.html` and `sth1084.html`.
   I q.78 a.1 has three replies for four objections: "Et per hoc
   solvuntur duo prima obiecta" answers the first two.
