@@ -3397,6 +3397,87 @@ st_sense(sensus(accepto_nomine_patris_secundum_quod_significat_personam_subsiste
 st_sense(sensus(de_relatione_secundum_quod_est_relatio), 'de relatione secundum quod est relatio', 'of a relation as it is a relation').
 st_sense(sensus(de_relatione_secundum_quod_est_constitutiva_personae), 'de relatione secundum quod est constitutiva personae', 'of a relation as it constitutes the person').
 
+%   ---------------------------------------------------------------- I q.41
+
+st_name(actus_notionales, 'actus notionales', 'the notional acts').
+st_name(locutio_filius_potest_generare_filium, 'haec locutio: filius potest generare filium', 'the proposition "the Son can beget a son"').
+st_name(locutio_pater_vel_non_permanet_vel_est_filius, 'haec locutio: pater vel non permanet genito filio, vel est filius', 'the proposition "the Father either does not remain once the Son is begotten, or is the Son"').
+st_name(locutio_possunt_esse_plures_filii_in_divinis, 'haec locutio: possunt esse plures filii in divinis', 'the proposition "there can be several Sons in God"').
+st_name(locutio_sunt_plures_personae_quam_tres, 'haec locutio: sunt plures personae quam tres in divinis', 'the proposition "there are more than three persons in God"').
+st_name(potentia_generandi, 'potentia generandi', 'the power of begetting').
+st_name(potentia_generandi_et_spirandi, 'potentia generandi et spirandi', 'the power of begetting and of spirating').
+st_name(praepositio_de_in_generatione_filii, 'haec praepositio de, cum filius dicitur natus de patre', 'the preposition "of" in "the Son is born of the Father"').
+st_adjective(a_power_regarding_actions_by_which_something_proceeds_distinct_from_god, la('potentia respectu actionum quibus aliquid procedit a Deo distinctum', 'potentia respectu actionum quibus aliquid procedit a Deo distinctum', 'potentia respectu actionum quibus aliquid procedit a Deo distinctum'), 'a power regarding actions by which something proceeds distinct from God', 'power regarding actions by which something proceeds distinct from God').
+st_adjective(a_power_regarding_the_possible, la('potentia ad possibile', 'potentia ad possibile', 'potentia ad possibile'), 'a power regarding the possible', 'power regarding the possible').
+st_adjective(a_power_regarding_understanding_and_willing, la('potentia per comparationem ad intelligere et velle', 'potentia per comparationem ad intelligere et velle', 'potentia per comparationem ad intelligere et velle'), 'a power in respect of understanding and willing', 'power in respect of understanding and willing').
+st_adjective(begotten_by_nature, la('natura genitus', 'natura genitus', 'natura genitus'), 'begotten by nature', 'one begotten by nature').
+st_adjective(begotten_by_the_father_of_his_own_nature, la('a patre de sua natura genitus', 'a patre de sua natura genitus', 'a patre de sua natura genitus'), 'begotten by the Father of His own nature', 'one begotten by the Father of His own nature').
+st_adjective(begotten_by_the_will_as_principle, la('voluntate ut principio genitus', 'voluntate ut principio genitus', 'voluntate ut principio genitus'), 'begotten by will as by a principle', 'one begotten by will as by a principle').
+st_adjective(begotten_not_by_natural_necessity, la('non naturali necessitate genitus', 'non naturali necessitate genitus', 'non naturali necessitate genitus'), 'begotten not by natural necessity', 'one begotten not by natural necessity').
+st_adjective(begotten_of_necessity, la('necessitate genitus', 'necessitate genitus', 'necessitate genitus'), 'begotten of necessity', 'one begotten of necessity').
+st_adjective(begotten_of_the_essence_communicated_to_him_and_subsisting_in_him, la('genitus de essentia patris sibi communicata et in eo subsistente', 'genitus de essentia patris sibi communicata et in eo subsistente', 'genitus de essentia patris sibi communicata et in eo subsistente'), 'begotten of the Father''s essence as communicated to Him and subsisting in Him', 'one begotten of the essence communicated to Him').
+st_adjective(begotten_of_the_substance_of_the_father, la('de substantia patris genitus', 'de substantia patris genitus', 'de substantia patris genitus'), 'begotten of the substance of the Father', 'one begotten of the substance of the Father').
+st_adjective(bringing_a_passion_with_them, la('ex se passionem inferentes', 'ex se passionem inferentes', 'ex se passionem inferentes'), 'such as of themselves to cause a passion', 'thing of itself causing a passion').
+st_adjective(called_a_creature_in_scripture, la('in Scripturis creatura dictus', 'in Scripturis creatura dictus', 'in Scripturis creatura dictus'), 'called a creature in the Scriptures', 'one called a creature in the Scriptures').
+st_adjective(designating_the_order_of_origin_of_the_persons, la('ordinem originis in personis designantes', 'ordinem originis in personis designantes', 'ordinem originis in personis designantes'), 'such as to designate the order of origin in the persons', 'thing designating the order of origin in the persons').
+st_adjective(either_a_passive_power_or_an_active_power_regarding_something_made, la('vel potentia passiva vel potentia activa respectu facti', 'vel potentia passiva vel potentia activa respectu facti', 'vel potentia passiva vel potentia activa respectu facti'), 'either a passive power or an active power regarding something made', 'power either passive or active regarding something made').
+st_adjective(having_the_power_of_begetting, la('potentiam generandi habens', 'potentiam generandi habens', 'potentiam generandi habens'), 'one having the power of begetting', 'one having the power of begetting').
+st_adjective(implying_that_the_father_does_not_remain_or_is_the_son, la('importans quod pater vel non permaneat vel sit filius', 'importans quod pater vel non permaneat vel sit filius', 'importans quod pater vel non permaneat vel sit filius'), 'such as to imply that the Father does not remain or is the Son', 'word implying that the Father does not remain or is the Son').
+st_adjective(in_the_category_of_action, la('in genere actionis', 'in genere actionis', 'in genere actionis'), 'in the genus of action', 'thing in the genus of action').
+st_adjective(made_from_nothing, la('ex nihilo factus', 'ex nihilo factus', 'ex nihilo factus'), 'made from nothing', 'thing made from nothing').
+st_adjective(more_powerful_to_beget_than_a_created_father, la('potentior ad generandum quam pater creatus', 'potentior ad generandum quam pater creatus', 'potentior ad generandum quam pater creatus'), 'more powerful to beget than a created father', 'one more powerful to beget than a created father').
+st_adjective(not_other_than_the_essence_of_the_father, la('non aliud ab essentia patris', 'non aliud ab essentia patris', 'non aliud ab essentia patris'), 'not another thing from the essence of the Father', 'thing not other than the essence of the Father').
+st_adjective(proceeding_as_a_word, la('per modum verbi procedens', 'per modum verbi procedens', 'per modum verbi procedens'), 'one proceeding as a word', 'one proceeding as a word').
+st_adjective(proceeding_as_love, la('ut amor procedens', 'ut amor procedens', 'ut amor procedens'), 'one proceeding as love', 'one proceeding as love').
+st_adjective(proceeding_as_the_love_by_which_god_loves_himself, la('ut amor procedens quo Deus amat seipsum', 'ut amor procedens quo Deus amat seipsum', 'ut amor procedens quo Deus amat seipsum'), 'one proceeding as the love by which God loves Himself', 'one proceeding as the love by which God loves Himself').
+st_adjective(proceeding_by_will_and_not_by_nature, la('voluntate et non natura procedens', 'voluntate et non natura procedens', 'voluntate et non natura procedens'), 'one proceeding by will and not by nature', 'one proceeding by will and not by nature').
+st_adjective(required_by_the_omnipotence_of_the_father, la('ab omnipotentia patris requisita', 'ab omnipotentia patris requisita', 'ab omnipotentia patris requisita'), 'required by the omnipotence of the Father', 'thing required by the omnipotence of the Father').
+st_adjective(requiring_several_filiations_multiplied_by_matter, la('requirens plures filiationes per materiam multiplicatas', 'requirens plures filiationes per materiam multiplicatas', 'requirens plures filiationes per materiam multiplicatas'), 'such as to require several filiations multiplied by matter', 'proposition requiring several filiations multiplied by matter').
+st_adjective(said_of_god_as_the_will_to_beget_is, la('dicta de Deo sicut voluntas generandi', 'dicta de Deo sicut voluntas generandi', 'dicta de Deo sicut voluntas generandi'), 'said of God as the will to beget is said', 'thing said of God as the will to beget is').
+st_adjective(signified_by_essential_names_or_by_names_of_persons_and_properties, la('per essentialia attributa vel per nomina personarum et proprietatum significati', 'per essentialia attributa vel per nomina personarum et proprietatum significati', 'per essentialia attributa vel per nomina personarum et proprietatum significati'), 'signified by the essential attributes or by the names of the persons and properties', 'thing signified by essential names or by names of persons and properties').
+st_adjective(signifying_a_consubstantial_generating_principle, la('principium generans consubstantiale significans', 'principium generans consubstantiale significans', 'principium generans consubstantiale significans'), 'a word signifying a consubstantial generating principle', 'word signifying a consubstantial generating principle').
+st_adjective(signifying_a_principle, la('principium significans', 'principium significans', 'principium significans'), 'a name signifying a principle', 'name signifying a principle').
+st_adjective(signifying_the_divine_nature_directly_and_the_relation_obliquely, la('in recto naturam divinam, in obliquo relationem significans', 'in recto naturam divinam, in obliquo relationem significans', 'in recto naturam divinam, in obliquo relationem significans'), 'a name signifying the divine nature directly and the relation indirectly', 'name signifying the divine nature directly and the relation indirectly').
+st_adjective(signifying_the_relation_and_not_the_essence, la('relationem et non essentiam significans', 'relationem et non essentiam significans', 'relationem et non essentiam significans'), 'a name signifying the relation and not the essence', 'name signifying the relation and not the essence').
+st_adjective(such_as_the_generation_proper_to_the_father, la('sicut generatio quae est proprium patris', 'sicut generatio quae est proprium patris', 'sicut generatio quae est proprium patris'), 'such as the generation which is proper to the Father', 'act such as the generation proper to the Father').
+st_adjective(that_by_which_the_begetter_begets, la('id quo generans generat', 'id quo generans generat', 'id quo generans generat'), 'that by which the begetter begets', 'thing by which the begetter begets').
+st_adjective(the_principle_of_acts_posited_in_god, la('principium actuum qui in divinis ponuntur', 'principium actuum qui in divinis ponuntur', 'principium actuum qui in divinis ponuntur'), 'the principle of acts posited in God', 'principle of acts posited in God').
+st_adjective(the_same_as_generation, la('idem quod generatio', 'idem quod generatio', 'idem quod generatio'), 'the same as generation', 'thing the same as generation').
+st_adjective(the_son_of_the_fathers_love, la('filius dilectionis patris', 'filius dilectionis patris', 'filius dilectionis patris'), 'the Son of the Father''s love', 'son of the Father''s love').
+st_adjective(the_true_son_of_god, la('verus Dei filius', 'verus Dei filius', 'verus Dei filius'), 'the true Son of God', 'true Son of God').
+st_adjective(to_be_attributed_to_the_persons, la('personis attribuendi', 'personis attribuendi', 'personis attribuendi'), 'to be attributed to the persons', 'thing to be attributed to the persons').
+st_adjective(unable_to_be_otherwise_than_he_is, la('non potens aliter esse quam est', 'non potens aliter esse quam est', 'non potens aliter esse quam est'), 'unable to be otherwise than He is', 'one unable to be otherwise than He is').
+st_adjective(to_be_admitted_in_god, la('in divinis ponenda', 'in divinis ponenda', 'in divinis ponenda'), 'to be admitted in God', 'thing to be admitted in God').
+st_sense(sensus(idem_re), 'idem re', 'the same in reality').
+st_sense(sensus(de_actionibus_quae_designant_processum_creaturarum_a_deo), 'de actionibus quae designant processum creaturarum a Deo', 'of the actions which designate the procession of creatures from God').
+st_sense(sensus(de_actionibus_quae_designant_processionem_personae_a_persona), 'de actionibus quae designant processionem personae a persona', 'of the actions which designate the procession of person from person').
+st_sense(sensus(secundum_quod_actio_importat_originem_motus), 'secundum quod actio importat originem motus', 'as action imports the origin of motion').
+st_sense(sensus(secundum_quod_actio_importat_solum_ordinem_originis), 'secundum quod actio, remoto motu, importat solum ordinem originis', 'as action, motion being removed, imports only the order of origin').
+st_sense(sensus(ut_excludatur_necessitas_naturae_contra_voluntatem), 'ut excludatur necessitas naturae contra voluntatem', 'as excluding a natural necessity against the will').
+st_sense(sensus(ut_excludatur_natura_ut_principium), 'ut excludatur natura ut principium generationis', 'as excluding nature as the principle of the generation').
+st_sense(sensus(inquantum_est_a_deo_superabundanter_dilectus), 'inquantum est a Deo superabundanter dilectus', 'as superabundantly loved by God').
+st_sense(sensus(quasi_dilectio_sit_principium_generationis_filii), 'quasi dilectio sit principium generationis filii', 'as if love were the principle of the Son''s generation').
+st_sense(sensus(de_amore_quo_voluntas_se_habet_ad_alia_a_se), 'de amore quo voluntas Dei se habet ad alia a se', 'of the love by which God''s will regards other things than Himself').
+st_sense(sensus(de_amore_quo_deus_naturaliter_amat_seipsum), 'de amore quo Deus naturaliter amat seipsum', 'of the love by which God naturally loves Himself').
+st_sense(sensus(de_conceptionibus_quae_non_sunt_primorum_naturaliter_intellectorum), 'de conceptionibus quae non sunt primorum quae naturaliter intelliguntur', 'of conceptions that are not of the first things naturally understood').
+st_sense(sensus(de_conceptione_qua_deus_naturaliter_intelligit_seipsum), 'de conceptione qua Deus naturaliter intelligit seipsum', 'of the conception by which God naturally understands Himself').
+st_sense(sensus(de_necessitate_per_aliud_coactionis_vel_finis), 'de necessitate per aliud, coactionis vel finis', 'of necessity from another, of coercion or of an end').
+st_sense(sensus(de_necessitate_per_se), 'de necessitate per se, qua aliquid non potest non esse', 'of necessity of itself, by which a thing cannot not be').
+st_sense(sensus(cum_nihil_additur_respectu_cuius_salvetur_distinctio), 'cum nihil additur respectu cuius salvetur distinctio', 'when nothing is added in respect of which distinction is saved').
+st_sense(sensus(cum_additur_aliquid_respectu_cuius_salvetur_distinctio), 'cum additur aliquid, ut patris, respectu cuius salvetur distinctio', 'when something is added, as "of the Father", in respect of which distinction is saved').
+st_sense(sensus(de_sapientia_creata_vel_de_natura_assumpta), 'de sapientia creata, vel de natura creata assumpta a filio', 'of created wisdom, or of the created nature assumed by the Son').
+st_sense(sensus(de_sapientia_genita_secundum_se), 'de sapientia genita secundum se', 'of the begotten Wisdom in itself').
+st_sense(sensus(de_possibili_secundum_quod_necessario_opponitur), 'de possibili secundum quod necessario opponitur', 'of the possible as opposed to the necessary').
+st_sense(sensus(de_possibili_secundum_quod_continetur_sub_necessario), 'de possibili secundum quod continetur sub necessario', 'of the possible as contained under the necessary').
+st_sense(sensus(ut_id_quod_est_principium_quo_agens_agit), 'ut id quod est principium, sicut id quo agens agit', 'as that which is the principle, as that by which the agent acts').
+st_sense(sensus(ut_ipsa_relatio_principii), 'ut ipsa relatio principii', 'as the relation of principle itself').
+st_sense(sensus(quantum_ad_notionem_quae_connotatur), 'quantum ad notionem quae connotatur', 'as to the notion connoted').
+st_sense(sensus(quantum_ad_essentiam_quae_significatur), 'quantum ad essentiam quae significatur', 'as to the essence signified').
+st_sense(sensus(si_generandi_sit_gerundivum_verbi_passivi_vel_impersonalis), 'si generandi sit gerundivum verbi passivi vel impersonalis', 'if "of begetting" is the gerund of the passive or impersonal verb').
+st_sense(sensus(si_generandi_sit_gerundivum_verbi_activi), 'si generandi sit gerundivum verbi activi', 'if "of begetting" is the gerund of the active verb').
+st_sense(sensus(quantum_ad_hoc_quod_non_generare_non_est_ex_impotentia_filii), 'quantum ad hoc quod non generare non est ex impotentia filii', 'as meaning that His not begetting is not from the Son''s impotence').
+st_sense(sensus(quantum_ad_hoc_quod_filius_posset_generare_filium), 'quantum ad hoc quod filius posset generare filium', 'as meaning that the Son could beget a son').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -3424,6 +3505,7 @@ plural_name(attributa_essentialia).
 plural_name(tres_personae).
 plural_name(veritas_liber_vitae_qui_est).
 plural_name(relationes_personales).
+plural_name(actus_notionales).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
