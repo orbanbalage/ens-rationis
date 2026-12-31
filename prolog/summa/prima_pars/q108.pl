@@ -37,7 +37,7 @@ ratio(st(i, 108, 1), obj(2),
 %   Obj 3: hierarchy is found among men and angels, and all men are of
 %   one hierarchy.
 ratio(st(i, 108, 1), obj(3),
-      [ sacer_principatus_invenitur_in_hominibus_et_angelis - if(prop(a, homines, of_one_hierarchy), prop(a, angeli, of_one_hierarchy)),
+      [ ergo_etiam_omnes_angeli_sunt_unius_hierarchiae - if(prop(a, homines, of_one_hierarchy), prop(a, angeli, of_one_hierarchy)),
         omnes_homines_sunt_unius_hierarchiae - prop(a, homines, of_one_hierarchy) ],
       prop(a, angeli, of_one_hierarchy)).
 ratio(st(i, 108, 1), sed_contra,
@@ -68,13 +68,15 @@ solutio(st(i, 108, 1), 1, distinguo(optima_dispositio_est_multitudinis_secundum_
 %   distinction of hierarchies; as to the types of created things, there
 %   is.
 solutio(st(i, 108, 1), 2, distinguo(omnes_angeli_conveniunt_in_uno_ordine_ad_deum, sensus(quantum_ad_cognitionem_ipsius_dei), sensus(quantum_ad_rationes_rerum_creatarum))).
-solutio(st(i, 108, 1), 3, nego(sacer_principatus_invenitur_in_hominibus_et_angelis)).
+%   Ad 3: the principality is granted of both; the parity fails, for all
+%   men are of one species and the angels are not.
+solutio(st(i, 108, 1), 3, nego(ergo_etiam_omnes_angeli_sunt_unius_hierarchiae)).
 
 st_cite(optima_dispositio_est_multitudinis_secundum_quod_continetur_sub_uno_principatu, 'sed optima dispositio est multitudinis secundum quod continetur sub uno principatu ... Cum ergo hierarchia nihil sit aliud quam sacer principatus', 'but the best ordering of a multitude is for it to be governed by one authority ... Therefore as a hierarchy is nothing but a sacred principality').
 st_cite(angeli_cum_sint_supremi_inter_creaturas_sunt_optime_dispositi, 'cum enim Angeli sint supremi inter creaturas, oportet dicere quod sint optime dispositi', 'for since the angels are supreme among creatures, it is evident that they are ordered for the best').
 st_cite(hierarchia_est_ordo_scientia_et_actio, 'Dionysius dicit, in III cap. Cael. Hier., quod hierarchia est ordo, scientia et actio', 'Dionysius says (Coel. Hier. iii) that "hierarchy is order, knowledge, and action."').
 st_cite(omnes_angeli_conveniunt_in_uno_ordine_ad_deum, 'sed omnes Angeli conveniunt in uno ordine ad Deum, quem cognoscunt, et a quo in suis actionibus regulantur', 'but all the angels agree in one order towards God, Whom they know, and by Whom in their actions they are ruled').
-st_cite(sacer_principatus_invenitur_in_hominibus_et_angelis, 'sacer principatus, qui dicitur hierarchia, invenitur in hominibus et Angelis', 'the sacred principality called hierarchy is to be found among men and angels').
+st_cite(ergo_etiam_omnes_angeli_sunt_unius_hierarchiae, 'sacer principatus, qui dicitur hierarchia, invenitur in hominibus et Angelis ... Ergo etiam omnes Angeli sunt unius hierarchiae', 'the sacred principality called hierarchy is to be found among men and angels ... Therefore likewise all the angels are of one hierarchy').
 st_cite(omnes_homines_sunt_unius_hierarchiae, 'sed omnes homines sunt unius hierarchiae', 'but all men are of one hierarchy').
 st_cite(dionysius_distinguit_tres_hierarchias_angelorum, 'Dionysius, VI cap. Cael. Hier., distinguit tres hierarchias Angelorum', 'Dionysius (Coel. Hier. vi) distinguishes three hierarchies of angels').
 st_cite(quae_non_possunt_secundum_eundem_modum_gubernari_ad_diversos_principatus_pertinent, 'quae vero non possunt secundum eundem modum gubernari a principe, ad diversos principatus pertinent', 'and those that cannot be governed in the same way by a prince belong to different principalities').
