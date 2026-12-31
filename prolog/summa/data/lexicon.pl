@@ -3183,6 +3183,30 @@ st_sense(sensus(de_amore_in_deo_qui_est_subsistens), 'de amore in Deo, in quo nu
 st_sense(sensus(de_amante_ut_a_quo_procedit_amor), 'de amante ut a quo procedit amor', 'of a lover as that from which love proceeds').
 st_sense(sensus(de_amante_essentialiter_ut_amor_procedens), 'de amante essentialiter, ut amor procedens', 'of one who loves essentially, as the Love proceeding').
 
+%   ---------------------------------------------------------------- I q.38
+
+st_name(nomen_doni, 'hoc nomen donum', 'the name "Gift"').
+st_adjective(implying_a_distinction_in_god, la('distinctionem in divinis importans', 'distinctionem in divinis importans', 'distinctionem in divinis importans'), 'a name importing a distinction in God', 'name importing a distinction in God').
+st_adjective(said_of_the_divine_essence, la('de essentia divina dictus', 'de essentia divina dictus', 'de essentia divina dictus'), 'a name said of the divine essence', 'name said of the divine essence').
+st_adjective(implying_subjection, la('subiectionem importans', 'subiectionem importans', 'subiectionem importans'), 'a name implying subjection', 'name implying subjection').
+st_adjective(naming_nothing_else_than_the_holy_ghost, la('nihil aliud quam spiritum sanctum nominans', 'nihil aliud quam spiritum sanctum nominans', 'nihil aliud quam spiritum sanctum nominans'), 'a name naming nothing else than the Holy Ghost', 'name naming nothing else than the Holy Ghost').
+st_adjective(implying_an_aptitude_to_be_given_by_one_whose_it_is_by_origin, la('aptitudinem importans ut detur ab eo cuius est per originem', 'aptitudinem importans ut detur ab eo cuius est per originem', 'aptitudinem importans ut detur ab eo cuius est per originem'), 'a name importing an aptitude to be given by one to whom it belongs by origin', 'name importing an aptitude to be given by one to whom it belongs by origin').
+st_adjective(given_to_us, la('nobis datus', 'nobis datus', 'nobis datus'), 'given to us', 'one given to us').
+st_adjective(signifying_a_property_of_the_holy_ghost, la('proprietatem aliquam spiritus sancti significans', 'proprietatem aliquam spiritus sancti significans', 'proprietatem aliquam spiritus sancti significans'), 'a name signifying a property of the Holy Ghost', 'name signifying a property of the Holy Ghost').
+st_adjective(signifying_proceeding_from_the_father_and_the_son, la('a patre et filio procedere significans', 'a patre et filio procedere significans', 'a patre et filio procedere significans'), 'a name signifying proceeding from the Father and the Son', 'name signifying proceeding from the Father and the Son').
+st_adjective(signifying_love_as_the_first_gift, la('amorem ut primum donum significans', 'amorem ut primum donum significans', 'amorem ut primum donum significans'), 'a name signifying love as the first gift', 'name signifying love as the first gift').
+st_adjective(properly_called_gift_as_proceeding_as_love_though_the_son_is_also_given, la('proprie donum dictus, quia ut amor procedit, licet etiam filius detur', 'proprie donum dictus, quia ut amor procedit, licet etiam filius detur', 'proprie donum dictus, quia ut amor procedit, licet etiam filius detur'), 'properly called Gift, as proceeding as love, although the Son, too, is given', 'one properly called Gift').
+st_sense(sensus(prout_donum_est_dantis_per_modum_identitatis), 'prout donum est dantis per modum identitatis', 'as the gift is the giver''s by way of identity').
+st_sense(sensus(prout_donum_est_dantis_per_originem_tantum), 'prout donum est dantis per originem tantum', 'as the gift is the giver''s by origin only').
+st_sense(sensus(prout_donum_dicitur_per_modum_identitatis), 'primo modo, prout donum est dantis per modum identitatis', 'in the first way, as the gift is the giver''s by way of identity').
+st_sense(sensus(prout_donum_dicitur_dantis_per_originem), 'tertio modo, prout donum dicitur dantis per originem', 'in the third way, as the gift is said to be the giver''s by origin').
+st_sense(sensus(prout_donum_est_alicuius_ut_possessio_vel_servus), 'prout donum est alicuius ut possessio vel servus', 'as a gift is someone''s as a possession or a servant').
+st_sense(sensus(secundum_quod_donum_est_nomen_personale_quod_originem_tantum_importat), 'secundum quod donum est nomen personale, quod originem tantum importat', 'as gift is a personal name, which imports origin only').
+st_sense(sensus(quantum_ad_dationem_in_actu), 'quantum ad dationem in actu', 'as to actual giving').
+st_sense(sensus(quantum_ad_aptitudinem_ut_possit_dari), 'quantum ad aptitudinem ut possit dari', 'as to the aptitude to be given').
+st_sense(sensus(antequam_detur_cum_donum_non_importet_dationem_in_actu), 'antequam detur, cum donum non importet dationem in actu', 'before it is given, as gift does not imply actual giving').
+st_sense(sensus(postquam_iam_datum_est), 'postquam iam datum est', 'after it has been given').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
