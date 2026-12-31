@@ -7418,6 +7418,72 @@ st_sense(sensus(per_continuationem_actionis_qua_deus_dat_esse), 'per continuatio
 st_sense(sensus(per_se_causa_tendendi_in_non_esse), 'per se', 'directly').
 st_sense(sensus(per_accidens_subtrahendo_suam_actionem), 'per accidens, subtrahendo scilicet suam actionem a rebus', 'indirectly, by withdrawing His action from things').
 
+%   ---------------------------------------------------------------- I q.105
+
+st_name(ordo_iustitiae, 'ordo iustitiae', 'the order of justice').
+st_name(scientia_apostolorum, 'scientia apostolorum', 'the knowledge of the Apostles').
+st_noun(agens_creatum, 'agens creatum', n, 'created agent', a).
+st_noun(creatio_vel_iustificatio_impii, 'creatio vel iustificatio impii', f, 'creation or justification of the ungodly', a).
+st_noun(miraculum_quantum_ad_substantiam_facti, 'miraculum quod excedit facultatem naturae quantum ad substantiam facti', n, 'miracle surpassing the power of nature in the substance of the deed', a).
+st_noun(sanatio_aegrorum, 'sanatio aegrorum quae fit praeter naturae ordinem', f, 'healing of the sick done outside the order of nature', a).
+st_noun(voluntas_creata, 'voluntas creata', f, 'created will', a).
+st_adjective(a_cause_to_which_the_order_of_secondary_causes_is_subject, la('causa cui ordo secundarum causarum subiicitur', 'causa cui ordo secundarum causarum subiicitur', 'causa cui ordo secundarum causarum subiicitur'), 'a cause to which the order of secondary causes is subject', 'cause to which the order of secondary causes is subject').
+st_adjective(a_form_existing_in_matter, la('forma in materia existens', 'forma in materia existens', 'forma in materia existens'), 'a form in matter', 'form in matter').
+st_adjective(a_miracle, la('miraculum', 'miraculum', 'miraculum'), 'a miracle', 'miracle').
+st_adjective(a_particular_cause, la('causa particularis', 'causa particularis', 'causa particularis'), 'a particular cause', 'particular cause').
+st_adjective(able_to_act_against_the_order_of_things_as_it_depends_on_the_first_cause, la('potens facere contra ordinem rerum prout dependet a prima causa', 'potens facere contra ordinem rerum prout dependet a prima causa', 'potens facere contra ordinem rerum prout dependet a prima causa'), 'able to do something against the order of things as it depends on the first cause', 'thing able to do something against the order of things as it depends on the first cause').
+st_adjective(able_to_act_outside_the_order_of_justice, la('potens facere aliquid praeter ordinem iustitiae', 'potens facere aliquid praeter ordinem iustitiae', 'potens facere aliquid praeter ordinem iustitiae'), 'able to do something outside the order of justice', 'thing able to do something outside the order of justice').
+st_adjective(able_to_act_outside_the_order_of_secondary_causes, la('potens facere aliquid praeter ordinem secundarum causarum', 'potens facere aliquid praeter ordinem secundarum causarum', 'potens facere aliquid praeter ordinem secundarum causarum'), 'able to do something outside the order of secondary causes', 'thing able to do something outside the order of secondary causes').
+st_adjective(able_to_imprint_a_determinate_form_on_matter, la('potens determinate hanc vel illam formam materiae imprimere', 'potens determinate hanc vel illam formam materiae imprimere', 'potens determinate hanc vel illam formam materiae imprimere'), 'able to imprint determinately this or that form on matter', 'thing able to imprint determinately this or that form on matter').
+st_adjective(able_to_move_any_body_immediately, la('potens movere immediate quodcumque corpus', 'potens movere immediate quodcumque corpus', 'potens movere immediate quodcumque corpus'), 'able to move any body immediately', 'thing able to move any body immediately').
+st_adjective(able_to_move_matter_to_form_immediately, la('potens immediate movere materiam ad formam', 'potens immediate movere materiam ad formam', 'potens immediate movere materiam ad formam'), 'able to move matter immediately to form', 'thing able to move matter immediately to form').
+st_adjective(able_to_produce_determinate_effects_by_himself, la('potens determinatos effectus producere per seipsum', 'potens determinatos effectus producere per seipsum', 'potens determinatos effectus producere per seipsum'), 'able to produce certain effects by itself', 'thing able to produce certain effects by itself').
+st_adjective(acting_against_nature, la('faciens aliquid contra naturam', 'faciens aliquid contra naturam', 'faciens aliquid contra naturam'), 'doing something against nature', 'thing doing something against nature').
+st_adjective(acting_by_the_power_of_god, la('agens in virtute ipsius Dei', 'agens in virtute ipsius Dei', 'agens in virtute ipsius Dei'), 'acting in virtue of God Himself', 'thing acting in virtue of God Himself').
+st_adjective(an_active_power_containing_matter_under_its_power, la('potentia activa quae materiam sub sua potestate continet', 'potentia activa quae materiam sub sua potestate continet', 'potentia activa quae materiam sub sua potestate continet'), 'an active power extending over matter', 'active power extending over matter').
+st_adjective(an_order_by_relation_to_the_first_cause, la('ordo secundum relationem ad causam primam', 'ordo secundum relationem ad causam primam', 'ordo secundum relationem ad causam primam'), 'an order arising by relation to the First Cause', 'order arising by relation to the First Cause').
+st_adjective(arduous_and_unusual_above_the_faculty_of_nature_and_the_hope_of_the_wonderer, la('arduus et insolitus supra facultatem naturae et spem admirantis', 'ardua et insolita supra facultatem naturae et spem admirantis', 'arduum et insolitum supra facultatem naturae et spem admirantis'), 'difficult and unusual, surpassing the faculty of nature and the hope of the one who wonders', 'thing difficult and unusual, surpassing the faculty of nature and the hope of the one who wonders').
+st_adjective(done_by_god_outside_the_order_of_nature, la('a Deo factus praeter ordinem naturae', 'a Deo facta praeter ordinem naturae', 'a Deo factum praeter ordinem naturae'), 'done by God outside the order of nature', 'thing done by God outside the order of nature').
+st_adjective(done_by_the_infinite_power_of_god, la('potentia Dei infinita factus', 'potentia Dei infinita facta', 'potentia Dei infinita factum'), 'done by the infinite power of God', 'thing done by the infinite power of God').
+st_adjective(done_by_the_power_of_god, la('potentia Dei factus', 'potentia Dei facta', 'potentia Dei factum'), 'done by the power of God', 'thing done by the power of God').
+st_adjective(existing_for_the_sake_of_its_operation, la('existens propter suam operationem', 'existens propter suam operationem', 'existens propter suam operationem'), 'existing for the sake of its operation', 'thing existing for the sake of its operation').
+st_adjective(forced, la('coactus', 'coacta', 'coactum'), 'forced', 'thing forced').
+st_adjective(greater_than_another_miracle, la('maior alio miraculo', 'maior alio miraculo', 'maius alio miraculo'), 'greater than another miracle', 'thing greater than another miracle').
+st_adjective(having_a_cause_hidden_simply_and_from_all, la('habens causam simpliciter et omnibus occultam', 'habens causam simpliciter et omnibus occultam', 'habens causam simpliciter et omnibus occultam'), 'having a cause absolutely hidden from all', 'thing having a cause absolutely hidden from all').
+st_adjective(having_an_infinite_power, la('habens potentiam infinitam', 'habens potentiam infinitam', 'habens potentiam infinitam'), 'having an infinite power', 'thing having an infinite power').
+st_adjective(having_in_itself_a_sufficient_principle_of_its_motion, la('habens in se principium sufficiens sui motus', 'habens in se principium sufficiens sui motus', 'habens in se principium sufficiens sui motus'), 'having in itself a sufficient principle of its movement', 'thing having in itself a sufficient principle of its movement').
+st_adjective(having_its_own_operation, la('habens propriam operationem', 'habens propriam operationem', 'habens propriam operationem'), 'having its proper operation', 'thing having its proper operation').
+st_adjective(inclined_to_the_universal_good, la('in bonum universale inclinatus', 'in bonum universale inclinata', 'in bonum universale inclinatum'), 'inclined towards the universal good', 'thing inclined towards the universal good').
+st_adjective(manifest_to_the_senses, la('sensui manifestus', 'sensui manifesta', 'sensui manifestum'), 'manifest to the senses', 'thing manifest to the senses').
+st_adjective(moved_by_god, la('a Deo motus', 'a Deo mota', 'a Deo motum'), 'moved by God', 'thing moved by God').
+st_adjective(moved_of_itself, la('ex se motus', 'ex se mota', 'ex se motum'), 'moved from within', 'thing moved from within').
+st_adjective(moved_sufficiently_as_by_its_object_by_god_alone, la('a solo Deo sufficienter ut ab obiecto motus', 'a solo Deo sufficienter ut ab obiecto mota', 'a solo Deo sufficienter ut ab obiecto motum'), 'moved sufficiently, as by its object, by God alone', 'thing moved sufficiently, as by its object, by God alone').
+st_adjective(moving_only_as_desired_and_apprehended_by_what_it_moves, la('movens solum sicut desideratum et apprehensum ab eo quod movetur', 'movens solum sicut desideratum et apprehensum ab eo quod movetur', 'movens solum sicut desideratum et apprehensum ab eo quod movetur'), 'moving only as desired and apprehended by what it moves', 'thing moving only as desired and apprehended by what it moves').
+st_adjective(one_in_whose_operation_god_works, la('in cuius operatione Deus operatur', 'in cuius operatione Deus operatur', 'in cuius operatione Deus operatur'), 'one in whose operation God works', 'one in whose operation God works').
+st_adjective(one_of_whose_operation_god_is_the_cause_as_its_end, la('cuius operationis Deus est causa ut finis', 'cuius operationis Deus est causa ut finis', 'cuius operationis Deus est causa ut finis'), 'one of whose operation God is the cause as its end', 'one of whose operation God is the cause as its end').
+st_adjective(one_to_which_god_is_intelligible, la('cui Deus est intelligibilis', 'cui Deus est intelligibilis', 'cui Deus est intelligibilis'), 'one to which God is intelligible', 'one to which God is intelligible').
+st_adjective(one_whose_action_is_from_that_in_which_it_is, la('cuius actio est ab eo in quo est', 'cuius actio est ab eo in quo est', 'cuius actio est ab eo in quo est'), 'one whose action is from that in which it is', 'one whose action is from that in which it is').
+st_adjective(one_whose_form_god_gives_and_keeps_in_being, la('cui Deus formam dat et eam tenet in esse', 'cui Deus formam dat et eam tenet in esse', 'cui Deus formam dat et eam tenet in esse'), 'one whose form God gives and preserves in being', 'one whose form God gives and preserves in being').
+st_adjective(one_whose_object_is_the_universal_good, la('cuius obiectum est bonum universale', 'cuius obiectum est bonum universale', 'cuius obiectum est bonum universale'), 'one whose object is the universal good', 'one whose object is the universal good').
+st_adjective(one_whose_operation_god_causes_only_by_giving_it_its_power_when_he_makes_it, la('cuius operationem Deus causat solum dando ei virtutem operandi quando ipsum facit', 'cuius operationem Deus causat solum dando ei virtutem operandi quando ipsum facit', 'cuius operationem Deus causat solum dando ei virtutem operandi quando ipsum facit'), 'one whose operation God causes only by giving it the power of operating when He makes it', 'one whose operation God causes only by giving it the power of operating when He makes it').
+st_adjective(one_whose_own_operation_would_be_superfluous, la('cuius propria operatio superflua esset', 'cuius propria operatio superflua esset', 'cuius propria operatio superflua esset'), 'one whose own operation would be superfluous', 'one whose own operation would be superfluous').
+st_adjective(one_whose_works_are_not_imputed_for_merit_or_demerit, la('cuius opera non imputantur ad meritum vel demeritum', 'cuius opera non imputantur ad meritum vel demeritum', 'cuius opera non imputantur ad meritum vel demeritum'), 'one whose voluntary actions are not imputed for reward or blame', 'one whose voluntary actions are not imputed for reward or blame').
+st_adjective(operating_for_some_good, la('operans propter aliquod bonum', 'operans propter aliquod bonum', 'operans propter aliquod bonum'), 'operating for the sake of some good', 'thing operating for the sake of some good').
+st_adjective(receiving_from_god_the_power_of_understanding, la('recipiens a Deo virtutem intelligendi', 'recipiens a Deo virtutem intelligendi', 'recipiens a Deo virtutem intelligendi'), 'receiving from God the power of understanding', 'thing receiving from God the power of understanding').
+st_adjective(receiving_intelligible_species_from_god, la('recipiens a Deo species intelligibiles', 'recipiens a Deo species intelligibiles', 'recipiens a Deo species intelligibiles'), 'receiving the intelligible species from God', 'thing receiving the intelligible species from God').
+st_adjective(taught_by_god, la('a Deo doctus', 'a Deo docta', 'a Deo doctum'), 'taught by God', 'thing taught by God').
+st_adjective(touching_the_body_it_moves, la('tangens corpus quod movet', 'tangens corpus quod movet', 'tangens corpus quod movet'), 'touching the body it moves', 'thing touching the body it moves').
+st_sense(sensus(tactu_corporali_vel_ut_tangatur), 'tactu corporali, vel ut ipse tangatur', 'by corporeal contact, or so that God Himself be touched').
+st_sense(sensus(tactu_virtuali_tangendo_movendo_creaturas), 'tactu virtuali, quo tangit movendo creaturas', 'by virtual contact, whereby He touches creatures by moving them').
+st_sense(sensus(sicut_a_causa_secunda), 'sicut a causa secunda', 'as from a secondary cause').
+st_sense(sensus(ita_quod_non_sit_a_deo_sicut_a_causa_prima), 'ita quod non sit a Deo sicut a causa prima', 'so as not to be from God as from its first cause').
+st_sense(sensus(principium_sufficiens_secundarium_a_primo_dependens), 'principium sufficiens, secundarium tamen, et a primo principio dependens', 'a sufficient principle, but secondary, and depending upon the First Principle').
+st_sense(sensus(principium_a_nullo_dependens), 'principium a nullo alio dependens', 'a principle depending on no other').
+st_sense(sensus(arduum_propter_dignitatem_rei_insolitum_quia_raro_eveniat), 'arduum propter dignitatem rei in qua fit, insolitum quia raro eveniat, supra spem gratiae', 'arduous by the excellence of the thing wherein it is done, unusual because it seldom happens, beyond the hope of grace').
+st_sense(sensus(arduum_quia_excedit_facultatem_naturae_insolitum_quia_praeter_naturalem_consuetudinem), 'arduum quia excedit facultatem naturae, insolitum quia est praeter naturalem consuetudinem, supra spem naturae', 'arduous because it surpasses the faculty of nature, unusual because it is outside the usual natural course, beyond the hope of nature').
+st_sense(sensus(secundum_se), 'secundum se', 'in itself').
+st_sense(sensus(in_effectibus_suis), 'in effectibus suis', 'in its effects').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7612,6 +7678,8 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(ordo_iustitiae, m).
+name_gender(scientia_apostolorum, f).
 name_gender(finis_gubernationis_mundi, m).
 name_gender(gubernatio_mundi, f).
 name_gender(mundus, m).

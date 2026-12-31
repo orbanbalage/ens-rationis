@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 501).
+    aggregate_all(count, encoded_article(_), 509).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,18 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.105: God can move matter to form (a.1) and any body (a.2)
+%   immediately; He moves the created intellect (a.3) and will (a.4); He
+%   works in every agent, which keeps its own operation (a.5); He can act
+%   outside the order of secondary causes (a.6); what He does outside the
+%   order of nature is a miracle (a.7), and one miracle is greater than
+%   another (a.8).
+test(change_of_creatures_by_god, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo, 3-respondeo(1), 3-respondeo(2), 4-respondeo(2),
+                        5-respondeo(1), 5-respondeo(3), 6-respondeo(1), 7-respondeo, 8-respondeo(1)]),
+           prove_ratio(st(i, 105, A), P, _)),
+    conclusio(st(i, 105, 5), prop(a, agens_creatum, having_its_own_operation)).
+
 %   q.104: creatures need to be kept in being by God (a.1), some through
 %   intermediate causes (a.2); God can reduce them to nothing (a.3), but
 %   nothing is reduced to nothing (a.4).
