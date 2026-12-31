@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_ninety_one_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 191).
+test(all_one_hundred_ninety_nine_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 199).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,15 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.39: essence and person are the same in reality; "God begot God"
+%   is true and "essence begets essence" false, by their modes of
+%   signifying.
+test(persons_and_essence, [nondet]) :-
+    conclusio(st(i, 39, 1), prop(a, essentia_divina, the_same_in_reality_as_a_divine_person)),
+    conclusio(st(i, 39, 4), prop(a, locutio_deus_genuit_deum, a_true_locution)),
+    conclusio(st(i, 39, 5), prop(e, locutio_essentia_generat_essentiam, a_true_locution)),
+    prove_ratio(st(i, 39, 5), respondeo(2), _).
 
 %   q.38: "Gift" is a personal name, and, taken personally, the Holy
 %   Ghost's proper name, as He proceeds as Love, the first gift.
