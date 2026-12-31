@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 518).
+    aggregate_all(count, encoded_article(_), 526).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,17 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.108: the angels are not one hierarchy on the part of the multitude
+%   (a.1); each hierarchy has several orders (a.2); in an order, as we
+%   know them, are many angels (a.3); the orders are by nature as well as
+%   grace (a.4); they are fittingly named (a.5) and ranked (a.6); they
+%   remain after the Judgment (a.7); men are taken up into them (a.8).
+test(hierarchies_and_orders_of_the_angels, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo(1), 3-respondeo(1), 4-respondeo(1), 5-respondeo,
+                        6-respondeo(1), 6-respondeo(2), 7-respondeo(1), 8-respondeo(1)]),
+           prove_ratio(st(i, 108, A), P, _)),
+    conclusio(st(i, 108, 1), prop(e, angeli, of_one_hierarchy)).
+
 %   q.107: one angel speaks to another (a.1); the lower to the higher,
 %   though not every speech is an illumination (a.2); an angel speaks to
 %   God (a.3); local distance does nothing in it (a.4); one angel can

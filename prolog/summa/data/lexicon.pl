@@ -7559,6 +7559,103 @@ st_sense(sensus(quantum_ad_obstaculum_voluntatis_quae_conceptum_retinere_potest)
 st_sense(sensus(clamor_significans_magnitudinem_rei_vel_affectus), 'clamor significans magnitudinem rei quae dicebatur vel affectus', 'a cry signifying the magnitude of what is said or of the affection').
 st_sense(sensus(clamor_vocis_corporeae), 'clamor vocis corporeae propter distantiam loci', 'a cry of bodily voice raised by reason of local distance').
 
+%   ---------------------------------------------------------------- I q.108
+
+st_name(nominatio_ordinum_angelorum, 'nominatio ordinum Angelorum', 'the naming of the angelic orders').
+st_name(assignatio_ordinum_secundum_dionysium, 'assignatio ordinum quam Dionysius ponit', 'the placing of the orders according to Dionysius').
+st_name(assignatio_ordinum_secundum_gregorium, 'assignatio ordinum quam Gregorius ponit', 'the placing of the orders according to Gregory').
+st_name(distinctio_ordinum_in_angelis, 'distinctio ordinum in Angelis', 'the distinction of orders among the angels').
+st_name(principatus_et_potestas, 'principatus et potestas', 'principality and power').
+st_noun(hierarchia_angelica, 'hierarchia angelica', f, 'angelic hierarchy', an).
+st_noun(ordo_angelicus, 'ordo angelicus', m, 'angelic order', an).
+st_noun(ordo_angelorum_in_communi_distinctus, 'ordo Angelorum in communi distinctus', m, 'order of angels distinguished in a general way', an).
+st_noun(executio_officii_angelici, 'executio officii angelici', f, 'execution of an angelic office', an).
+st_noun(anima_hominis_mali, 'anima hominis mali', f, 'soul of a wicked man', a).
+st_noun(multitudo_optime_disposita, 'multitudo optime disposita', f, 'multitude ordered for the best', a).
+st_noun(multitudo_conveniens_in_uno_ordine_ad_deum, 'multitudo conveniens in uno ordine ad Deum', f, 'multitude agreeing in one order towards God', a).
+st_noun(multitudo_non_uno_modo_gubernationem_principis_recipiens, 'multitudo quae non uno modo gubernationem principis recipere potest', f, 'multitude that cannot receive the government of the prince in one way', a).
+st_noun(multitudo_ordinata_sub_principis_gubernatione, 'multitudo ordinata sub principis gubernatione', f, 'multitude ordered under the rule of a prince', a).
+st_noun(multitudo_sub_uno_deo_principe, 'multitudo sub uno Deo principe', f, 'multitude under the one God as Prince', a).
+st_noun(ordo_attentus_per_respectum_ad_finem_angelorum, 'ordo per respectum ad finem Angelorum attentus', m, 'order derived from the end of the angels', an).
+st_noun(a_distinction_of_grades_by_grace_and_nature, 'distinctio graduum secundum differentiam gratiae et naturae', f, 'distinction of grades according to the difference of grace and nature', a).
+st_noun(a_naming_from_the_property_of_each_order, 'nominatio a proprietate cuiusque ordinis', f, 'naming from the property of each order', a).
+st_noun(a_naming_of_particular_orders_from_common_gifts, 'nominatio specialium ordinum a donis communibus', f, 'naming of particular orders from common gifts', a).
+st_noun(a_naming_of_three_orders_by_names_belonging_to_government, 'nominatio trium ordinum nominibus ad gubernationem pertinentibus', f, 'naming of three orders by names belonging to government', a).
+st_noun(a_naming_that_appropriates_common_names_to_some, 'nominatio quae nomina communia aliquibus appropriat', f, 'naming that appropriates common names to some', a).
+st_noun(a_naming_that_calls_another_order_than_the_principalities_angel_princes, 'nominatio quae alium ordinem quam principatus principes Angelos vocat', f, 'naming that calls an order other than the Principalities angel princes', a).
+st_noun(a_naming_that_distinguishes_the_thrones_from_the_cherubim_and_seraphim, 'nominatio quae ordinem thronorum ab ordine Cherubim et Seraphim distinguit', f, 'naming that distinguishes the order of Thrones from the Cherubim and Seraphim', a).
+st_noun(a_naming_that_gives_creatures_what_is_proper_to_god, 'nominatio quae creaturis attribuit quod est proprium Dei', f, 'naming that gives to creatures what is proper to God', a).
+st_noun(a_ranking_of_the_orders_named_from_conversion_to_god_above_those_named_from_prelacy, 'assignatio quae ordines a conversione ad Deum nominatos supra nominatos a praelatione ponit', f, 'placing of the orders named from their relation to God above those named from prelacy', a).
+st_noun(a_ranking_of_the_principalities_immediately_above_the_archangels, 'assignatio quae principatus immediate supra Archangelos collocat', f, 'placing of the Principalities immediately above the Archangels', a).
+st_noun(a_ranking_of_the_seraphim_above_the_cherubim, 'assignatio quae Seraphim supra Cherubim ponit', f, 'placing of the Seraphim above the Cherubim', a).
+st_noun(a_ranking_of_the_thrones_below_the_cherubim_and_seraphim, 'assignatio quae thronos infra Cherubim et Seraphim ponit', f, 'placing of the Thrones below the Cherubim and Seraphim', a).
+st_noun(an_order_disposed_according_to_those_on_whom_the_divine_ministries_are_exercised, 'dispositio ordinum secundum eos in quos divina ministeria exercentur', f, 'disposition of the orders according to those in which the Divine ministrations are effected', a).
+st_noun(an_order_in_which_the_highest_of_the_lower_is_akin_to_the_lowest_of_the_higher, 'dispositio ordinum in qua summum inferioris affinitatem habet cum ultimo superioris', f, 'disposition of the orders in which the highest of the lower has affinity with the lowest of the higher', a).
+st_noun(an_order_like_those_of_the_ecclesiastical_hierarchy, 'ordo similis ordinibus ecclesiasticae hierarchiae', m, 'order like those of the ecclesiastical hierarchy', an).
+st_adjective(of_one_hierarchy, la('unius hierarchiae', 'unius hierarchiae', 'unius hierarchiae'), 'of one hierarchy', 'thing of one hierarchy').
+st_adjective(of_one_principality_on_the_part_of_the_prince, la('unius principatus ex parte principis', 'unius principatus ex parte principis', 'unius principatus ex parte principis'), 'of one principality on the part of the prince', 'thing of one principality on the part of the prince').
+st_adjective(containing_several_orders, la('plures ordines continens', 'plures ordines continens', 'plures ordines continens'), 'containing several orders', 'thing containing several orders').
+st_adjective(many_hierarchies, la('multae hierarchiae', 'multae hierarchiae', 'multae hierarchiae'), 'many hierarchies', 'thing that is many hierarchies').
+st_adjective(having_diverse_spiritual_gifts, la('habens diversa dona spiritualia', 'habens diversa dona spiritualia', 'habens diversa dona spiritualia'), 'having different spiritual gifts', 'thing having different spiritual gifts').
+st_adjective(having_orders_distinguished_by_cleansing_enlightening_and_perfecting, la('habens ordines distinctos secundum purgare, illuminare et perficere', 'habens ordines distinctos secundum purgare, illuminare et perficere', 'habens ordines distinctos secundum purgare, illuminare et perficere'), 'having orders distinguished by cleansing, enlightening, and perfecting', 'thing having orders distinguished by cleansing, enlightening, and perfecting').
+st_adjective(having_its_orders_reduced_to_three, la('habens ordines ad tria reductos', 'habens ordines ad tria reductos', 'habens ordines ad tria reductos'), 'having its orders reduced to three', 'thing having its orders reduced to three').
+st_adjective(containing_many_angels, la('plures Angelos continens', 'plures Angelos continens', 'plures Angelos continens'), 'containing many angels', 'thing containing many angels').
+st_adjective(containing_equal_angels, la('Angelos aequales continens', 'Angelos aequales continens', 'Angelos aequales continens'), 'containing equal angels', 'thing containing equal angels').
+st_adjective(containing_many_angels_for_an_office_one_could_fulfil, la('plures Angelos continens ad officium quod unus sufficienter implere posset', 'plures Angelos continens ad officium quod unus sufficienter implere posset', 'plures Angelos continens ad officium quod unus sufficienter implere posset'), 'containing many angels for an office that one could sufficiently fulfil', 'thing containing many angels for an office that one could sufficiently fulfil').
+st_adjective(containing_angels_more_akin_among_themselves_than_to_others, la('Angelos continens magis inter se convenientes quam cum aliis', 'Angelos continens magis inter se convenientes quam cum aliis', 'Angelos continens magis inter se convenientes quam cum aliis'), 'containing angels more akin among themselves than to others', 'thing containing angels more akin among themselves than to others').
+st_adjective(distinguished_by_fewer_differences, la('distinctus per pauciora', 'distincta per pauciora', 'distinctum per pauciora'), 'distinguished by fewer points', 'thing distinguished by fewer points').
+st_adjective(having_its_own_office_and_order, la('habens proprium officium et proprium ordinem', 'habens proprium officium et proprium ordinem', 'habens proprium officium et proprium ordinem'), 'having his own office and his own order', 'thing having his own office and his own order').
+st_adjective(made_according_to_sanctity_and_deiformity, la('factus secundum sanctitatem et deiformitatem', 'facta secundum sanctitatem et deiformitatem', 'factum secundum sanctitatem et deiformitatem'), 'made according to sanctity and resemblance to God', 'thing made according to sanctity and resemblance to God').
+st_adjective(made_according_to_charity, la('factus secundum caritatem', 'facta secundum caritatem', 'factum secundum caritatem'), 'made according to charity', 'thing made according to charity').
+st_adjective(made_also_according_to_natural_gifts, la('factus etiam secundum dona naturalia', 'facta etiam secundum dona naturalia', 'factum etiam secundum dona naturalia'), 'made also according to gifts of nature', 'thing made also according to gifts of nature').
+st_adjective(made_completively_according_to_gifts_of_grace, la('factus completive secundum dona gratuita', 'facta completive secundum dona gratuita', 'factum completive secundum dona gratuita'), 'made adequately according to gifts of grace', 'thing made adequately according to gifts of grace').
+st_adjective(remaining_after_the_day_of_judgment, la('manens post diem iudicii', 'manens post diem iudicii', 'manens post diem iudicii'), 'remaining after the Day of Judgment', 'thing remaining after the Day of Judgment').
+st_adjective(ordered_to_cleansing_enlightening_and_perfecting, la('ordinatus ad purgandum, illuminandum et perficiendum', 'ordinata ad purgandum, illuminandum et perficiendum', 'ordinatum ad purgandum, illuminandum et perficiendum'), 'ordered to cleansing, enlightening, and perfecting', 'thing ordered to cleansing, enlightening, and perfecting').
+st_adjective(ordered_to_leading_men_to_salvation, la('ordinatus ad homines ad salutem adducendos', 'ordinata ad homines ad salutem adducendos', 'ordinatum ad homines ad salutem adducendos'), 'ordered to leading men to salvation', 'thing ordered to leading men to salvation').
+st_adjective(ceasing_as_to_leading_others_to_the_end, la('cessans quantum ad alios ad finem perducendos', 'cessans quantum ad alios ad finem perducendos', 'cessans quantum ad alios ad finem perducendos'), 'coming to an end as regards leading others to the end', 'thing coming to an end as regards leading others to the end').
+st_adjective(able_to_be_taken_up_into_the_orders_of_the_angels, la('potens ad ordines Angelorum assumi', 'potens ad ordines Angelorum assumi', 'potens ad ordines Angelorum assumi'), 'able to be taken up into the orders of the angels', 'thing able to be taken up into the orders of the angels').
+st_adjective(able_to_be_transferred_to_a_higher_order, la('potens transferri ad ordinem superiorem', 'potens transferri ad ordinem superiorem', 'potens transferri ad ordinem superiorem'), 'able to be transferred to a higher order', 'thing able to be transferred to a higher order').
+st_adjective(exercising_the_offices_of_the_angelic_orders, la('exercens officia ordinum angelicorum', 'exercens officia ordinum angelicorum', 'exercens officia ordinum angelicorum'), 'exercising the offices of the angelic orders', 'thing exercising the offices of the angelic orders').
+st_adjective(changed_into_a_demon, la('conversus in daemonem', 'conversa in daemonem', 'conversum in daemonem'), 'changed into a demon', 'thing changed into a demon').
+st_adjective(able_by_grace_to_merit_glory_equal_to_the_angels, la('potens per gratiam mereri gloriam qua Angelis aequetur', 'potens per gratiam mereri gloriam qua Angelis aequetur', 'potens per gratiam mereri gloriam qua Angelis aequetur'), 'able by grace to merit glory equal to the angels', 'thing able by grace to merit glory equal to the angels').
+st_adjective(able_to_be_raised_to_the_natural_grade_of_the_angels, la('potens assumi ad gradum naturalem Angelorum', 'potens assumi ad gradum naturalem Angelorum', 'potens assumi ad gradum naturalem Angelorum'), 'able to be assumed into the natural grade of the angels', 'thing able to be assumed into the natural grade of the angels').
+st_adjective(able_to_ascend_to_the_angelic_grade_of_grace, la('potens ad gradum gratuitum Angelorum conscendere', 'potens ad gradum gratuitum Angelorum conscendere', 'potens ad gradum gratuitum Angelorum conscendere'), 'able to ascend to the angelic grade of grace', 'thing able to ascend to the angelic grade of grace').
+st_adjective(transferred_to_the_penalty_of_the_demons, la('translatus ad poenam daemonum', 'translata ad poenam daemonum', 'translatum ad poenam daemonum'), 'transferred to the penalty of the demons', 'thing transferred to the penalty of the demons').
+st_sense(sensus(de_principatu_ex_parte_principis), 'de principatu ex parte principis', 'of principality on the part of the ruler').
+st_sense(sensus(de_principatu_ex_parte_multitudinis), 'de principatu ex parte multitudinis ordinatae sub principe', 'of principality on the part of the multitude ordered under the prince').
+st_sense(sensus(quantum_ad_cognitionem_ipsius_dei), 'quantum ad cognitionem ipsius Dei, quem omnes per essentiam vident', 'as regards knowing God Himself, Whom all see in His essence').
+st_sense(sensus(quantum_ad_rationes_rerum_creatarum), 'quantum ad rationes rerum creatarum', 'as regards the types of created things').
+st_sense(sensus(ordo_ut_ordinatio_comprehendens_diversos_gradus), 'ordo ut ipsa ordinatio comprehendens sub se diversos gradus', 'order as the ordering comprehending in itself different grades').
+st_sense(sensus(ordo_ut_gradus_unus), 'ordo ut gradus unus', 'order as one grade').
+st_sense(sensus(quantum_ad_communem_possessionem), 'quantum ad hoc quod omnia possidentur communiter', 'as regards all things being possessed in common').
+st_sense(sensus(quantum_ad_excellentiam_habendi), 'quantum ad hoc quod quaedam excellentius habentur a quibusdam quam ab aliis', 'as regards some things being held more excellently by some than by others').
+st_sense(sensus(simpliciter_loquendo), 'simpliciter loquendo', 'absolutely speaking').
+st_sense(sensus(quantum_ad_communem_similitudinem_secundum_quam_constituuntur_in_uno_ordine), 'quantum ad communem similitudinem secundum quam constituuntur in uno ordine', 'as to the common similitude whereby they are placed in one order').
+st_sense(sensus(secundum_propinquitatem_naturae), 'secundum propinquitatem naturae', 'in propinquity of nature').
+st_sense(sensus(secundum_idoneitatem_ad_similia_officia), 'secundum idoneitatem ad similia officia', 'in fitness for similar offices').
+st_sense(sensus(completive_secundum_dona_gratuita), 'completive secundum dona gratuita', 'adequately by the gifts of grace').
+st_sense(sensus(dispositive_secundum_dona_naturalia), 'dispositive secundum dona naturalia', 'dispositively by natural gifts').
+st_sense(sensus(caritas_ut_donum_gratiae_completivum), 'caritas ut donum gratiae ordines complens', 'charity as the gift of grace that completes the orders').
+st_sense(sensus(caritas_data_secundum_capacitatem_naturalium), 'caritas data Angelis secundum capacitatem naturalium', 'charity as given to the angels according to the capacity of their natural gifts').
+st_sense(sensus(quantum_ad_rationem_ordinis_in_communi), 'quantum ad rationem ordinis in communi', 'as to the nature of an order in general').
+st_sense(sensus(quantum_ad_dona_gratuita_secundum_capacitatem_naturalium_data), 'quantum ad dona gratuita secundum capacitatem naturalium data, quod non est in hominibus', 'as to gifts of grace given according to the capacity of natural gifts, which is not the case with men').
+st_sense(sensus(nomina_communia_secundum_aliam_significationem_propria), 'nomina communia quae secundum aliam significationem propria sunt', 'common names that in another meaning are proper').
+st_sense(sensus(nomina_communia_secundum_communem_significationem_appropriata), 'nomina secundum communem significationem aliquibus appropriata', 'names appropriated to some in their common meaning').
+st_sense(sensus(dominium_per_excessum_singulariter_in_deo), 'dominium quod singulariter per excessum in Deo est', 'dominion as it is in God in a special manner, by way of excess').
+st_sense(sensus(dominium_per_participationem), 'dominium per participationem', 'dominion by participation').
+st_sense(sensus(diversimode_ad_gubernationem_pertinentia), 'nomina diversimode ad gubernationem pertinentia', 'names belonging to government in different ways').
+st_sense(sensus(eodem_modo_ad_gubernationem_pertinentia), 'nomina eodem modo ad gubernationem pertinentia', 'names belonging to government in the same way').
+st_sense(sensus(principes_simpliciter), 'principes simpliciter', 'princes absolutely').
+st_sense(sensus(principes_respectu_angelorum), 'principes respectu Angelorum', 'princes as regards the Angels').
+st_sense(sensus(a_donis_communibus), 'a donis communibus omnibus Angelis', 'from gifts common to all the angels').
+st_sense(sensus(a_donis_communibus_secundum_communem_mensuram), 'a donis communibus secundum communem mensuram, non secundum excessum', 'from common gifts in their common measure, not from their excess').
+st_sense(sensus(principatus_ut_gregorius_nomen_exponit), 'principatus ut Gregorius nomen exponit, qui bonis spiritibus praesunt', 'the Principalities as Gregory expounds the name, presiding over good spirits').
+st_sense(sensus(principatus_ut_dionysius_nomen_exponit), 'principatus ut Dionysius nomen exponit', 'the Principalities as Dionysius expounds the name').
+st_sense(sensus(inter_alia_ad_salutem_adducendos), 'inter alia ad homines ad salutem adducendos', 'among other things to leading men to salvation').
+st_sense(sensus(tantum_ad_salutem_adducendos), 'tantum ad homines ad salutem adducendos', 'only to leading men to salvation').
+st_sense(sensus(secundum_legem_communem), 'secundum legem communem', 'according to the common law').
+st_sense(sensus(ex_speciali_dispensatione), 'ex quadam speciali dispensatione', 'by a certain special dispensation').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7753,6 +7850,11 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(nominatio_ordinum_angelorum, f).
+name_gender(assignatio_ordinum_secundum_dionysium, f).
+name_gender(assignatio_ordinum_secundum_gregorium, f).
+name_gender(distinctio_ordinum_in_angelis, f).
+name_gender(principatus_et_potestas, m).
 name_gender(clamor_seraphim, m).
 name_gender(ordo_spiritualium_substantiarum, m).
 name_gender(ordo_iustitiae, m).
