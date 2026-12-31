@@ -4095,6 +4095,47 @@ st_sense(sensus(de_angelis), 'de Angelis', 'of the angels').
 st_sense(sensus(si_in_seipso_haberet_principium_corruptionis), 'si in seipso haberet aliquod principium corruptionis', 'if it had in itself some principle of corruption').
 st_sense(sensus(per_hoc_quod_deus_possit_subtrahere_conservationem), 'per hoc quod Deus possit illud in non esse redigere, subtrahendo suam conservationem', 'because God could reduce it to non-existence by withdrawing His preservation').
 
+%   ---------------------------------------------------------------- I q.51
+
+st_adjective(having_a_body_naturally_united_to_it, la('corpus naturaliter sibi unitum habens', 'corpus naturaliter sibi unitum habens', 'corpus naturaliter sibi unitum habens'), 'such as to have a body naturally united to it', 'thing having a body naturally united to it').
+st_adjective(needing_a_corporeal_substance, la('corporeo solatio indigens', 'corporeo solatio indigens', 'corporeo solatio indigens'), 'in need of corporeal substance', 'thing in need of corporeal substance').
+st_adjective(a_rational_animal, la('animal rationale', 'animal rationale', 'animal rationale'), 'a rational animal', 'rational animal').
+st_adjective(living_more_perfectly_than_souls, la('perfectius vivens quam animae', 'perfectius vivens quam animae', 'perfectius vivens quam animae'), 'such as to live more perfectly than souls', 'thing living more perfectly than souls').
+st_adjective(a_perfect_intellectual_substance_not_needing_the_senses, la('substantia perfecte intellectualis, non indigens acquirere scientiam a sensibilibus', 'substantia perfecte intellectualis, non indigens acquirere scientiam a sensibilibus', 'substantia perfecte intellectualis, non indigens acquirere scientiam a sensibilibus'), 'a perfectly intellectual substance, not needing to acquire knowledge from sensible things', 'perfectly intellectual substance not needing the senses').
+st_adjective(sometimes_assuming_bodies, la('interdum corpora assumentes', 'interdum corpora assumentes', 'interdum corpora assumentes'), 'such as sometimes to assume bodies', 'things that sometimes assume bodies').
+st_adjective(doing_anything_superfluous, la('aliquid superfluum facientes', 'aliquid superfluum facientes', 'aliquid superfluum facientes'), 'such as to do anything superfluous', 'things doing anything superfluous').
+st_adjective(uniting_a_body_to_themselves, la('corpus sibi unientes', 'corpus sibi unientes', 'corpus sibi unientes'), 'such as to unite a body to themselves', 'things uniting a body to themselves').
+st_adjective(assuming_bodies_from_some_element, la('corpora ex aliquo elemento assumentes', 'corpora ex aliquo elemento assumentes', 'corpora ex aliquo elemento assumentes'), 'such as to assume bodies from some element', 'things assuming bodies from some element').
+st_adjective(appearing_so_as_to_be_seen_by_all_in_bodily_vision, la('apparentes ut ab omnibus videantur corporea visione', 'apparentes ut ab omnibus videantur corporea visione', 'apparentes ut ab omnibus videantur corporea visione'), 'such as to appear so as to be seen by all, in bodily vision', 'things appearing so as to be seen by all in bodily vision').
+st_adjective(exercising_vital_functions_in_assumed_bodies, la('opera vitae in corporibus assumptis exercentes, quantum ad id quod est proprium viventium', 'opera vitae in corporibus assumptis exercentes, quantum ad id quod est proprium viventium', 'opera vitae in corporibus assumptis exercentes, quantum ad id quod est proprium viventium'), 'such as to exercise, in assumed bodies, the functions of life as to what is proper to the living', 'things exercising vital functions in assumed bodies').
+st_adjective(using_pretence, la('fictione utentes', 'fictione utentes', 'fictione utentes'), 'such as to use pretence', 'things using pretence').
+st_adjective(fashioning_organs_in_vain, la('frustra organa formantes', 'frustra organa formantes', 'frustra organa formantes'), 'such as to fashion organs in vain', 'things fashioning organs in vain').
+st_adjective(moving_hither_and_thither_in_assumed_bodies, la('motu processivo in corporibus assumptis moti', 'motu processivo in corporibus assumptis moti', 'motu processivo in corporibus assumptis moti'), 'such as to move hither and thither in assumed bodies', 'things moving hither and thither in assumed bodies').
+st_adjective(speaking_in_assumed_bodies, la('in corporibus assumptis loquentes', 'in corporibus assumptis loquentes', 'in corporibus assumptis loquentes'), 'such as to speak in assumed bodies', 'things speaking in assumed bodies').
+st_adjective(eating_in_assumed_bodies, la('in corporibus assumptis comedentes', 'in corporibus assumptis comedentes', 'in corporibus assumptis comedentes'), 'such as to eat in assumed bodies', 'things eating in assumed bodies').
+st_adjective(begetting_men_in_assumed_bodies, la('in corporibus assumptis homines generantes', 'in corporibus assumptis homines generantes', 'in corporibus assumptis homines generantes'), 'such as to beget men in assumed bodies', 'things begetting men in assumed bodies').
+st_adjective(not_giving_life_to_the_bodies_they_assume, la('corpora assumpta non vivificantes', 'corpora assumpta non vivificantes', 'corpora assumpta non vivificantes'), 'such as not to give life to the bodies they assume', 'things not giving life to the bodies they assume').
+st_adjective(assuming_bodies_to_signify_their_spiritual_properties, la('corpora assumentes ut spirituales proprietates designentur', 'corpora assumentes ut spirituales proprietates designentur', 'corpora assumentes ut spirituales proprietates designentur'), 'such as to assume bodies that their spiritual properties may be signified', 'things assuming bodies to signify their spiritual properties').
+st_adjective(fashioning_organs_to_signify_their_spiritual_powers, la('organa formantes ut virtutes spirituales designentur', 'organa formantes ut virtutes spirituales designentur', 'organa formantes ut virtutes spirituales designentur'), 'such as to fashion organs that their spiritual powers may be signified', 'things fashioning organs to signify spiritual powers').
+st_sense(sensus(corpore_ad_aliquid_assumpto), 'corpore ad aliquid assumpto', 'of a body assumed for some purpose').
+st_sense(sensus(corpore_naturaliter_unito), 'corpore naturaliter unito', 'of a body naturally united').
+st_sense(sensus(metaphorice_propter_similitudinem_rationis), 'metaphorice, propter similitudinem rationis', 'metaphorically, on account of the likeness to the rational nature').
+st_sense(sensus(si_assumerent_propter_seipsos), 'si corpora assumerent propter seipsos', 'if they assumed bodies for themselves').
+st_sense(sensus(cum_assumant_propter_nos), 'cum corpora assumant propter nos', 'since they assume bodies on our account').
+st_sense(sensus(neque_ut_formae_neque_solum_ut_motori), 'neque ut formae, neque solum ut motori', 'neither as to a form, nor merely as to a mover').
+st_sense(sensus(ut_motori_repraesentato_per_corpus_assumptum), 'ut motori repraesentato per corpus mobile assumptum', 'as to a mover represented by the assumed movable body').
+st_sense(sensus(de_aere_in_sua_raritate_manente), 'de aere in sua raritate manente', 'of air remaining in its rarity').
+st_sense(sensus(de_aere_condensato_virtute_divina), 'de aere condensato virtute divina', 'of air condensed by the divine power').
+st_sense(sensus(si_assumerentur_ad_adstruendum_quod_sint_homines_viventes), 'si corpora assumerentur ad adstruendum quod sint homines viventes', 'if the bodies were assumed to maintain that they are living men').
+st_sense(sensus(cum_assumantur_ut_spirituales_proprietates_designentur), 'cum assumantur ut spirituales proprietates Angelorum designentur', 'since they are assumed that the spiritual properties of the angels may be signified').
+st_sense(sensus(si_organa_formarentur_ut_per_ea_sentiatur), 'si organa formarentur ut per ea sentiatur', 'if the organs were fashioned for sensation through them').
+st_sense(sensus(cum_formentur_ut_virtutes_spirituales_designentur), 'cum formentur ut virtutes spirituales Angelorum designentur', 'since they are fashioned that the spiritual powers of the angels may be made manifest').
+st_sense(sensus(de_motu_a_motore_coniuncto), 'de motu qui est a motore coniuncto', 'of movement coming from a united mover').
+st_sense(sensus(de_motu_quo_moventur_corpora_assumpta), 'de motu quo moventur corpora assumpta ab Angelis', 'of the movement by which bodies assumed by angels are moved').
+st_sense(sensus(formando_sonos_in_aere_similes_vocibus_humanis), 'formando sonos in aere similes vocibus humanis', 'by fashioning sounds in the air like human voices').
+st_sense(sensus(comestione_figurativa_spiritualis_comestionis), 'comestione figurativa spiritualis comestionis', 'by an eating figurative of spiritual eating').
+st_sense(sensus(vera_comestione), 'vera comestione', 'by true eating').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
