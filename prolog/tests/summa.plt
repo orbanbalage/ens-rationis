@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_forty_one_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 241).
+test(all_two_hundred_forty_seven_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 247).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,18 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.48: evil is no nature but the absence of good, found in things,
+%   its subject is good, it cannot wholly consume good; evil in
+%   voluntary things is pain or fault, and fault is the greater evil.
+test(evil, [nondet]) :-
+    conclusio(st(i, 48, 1), prop(e, malum, a_nature)),
+    prove_ratio(st(i, 48, 1), respondeo, _),
+    conclusio(st(i, 48, 3), prop(a, malum, in_good_as_in_its_subject)),
+    conclusio(st(i, 48, 4), prop(e, malum, wholly_consuming_good)),
+    prove_ratio(st(i, 48, 5), respondeo, _),
+    conclusio(st(i, 48, 6), prop(a, culpa, having_more_of_evil_than_pain)),
+    prove_ratio(st(i, 48, 6), respondeo(2), _).
 
 %   q.47: the multitude of things is from the intention of God, their
 %   inequality from His wisdom, and the world is one by unity of order.
