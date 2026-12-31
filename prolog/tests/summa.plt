@@ -119,8 +119,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_four_hundred_twenty_one_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 421).
+test(all_four_hundred_twenty_five_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 425).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -332,6 +332,11 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+test(what_the_intellect_knows_in_material_things, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo(1), 3-respondeo(1), 4-respondeo(2)]),
+           prove_ratio(st(i, 86, A), P, _)),
+    conclusio(st(i, 86, 1), prop(a, intellectus_noster, knowing_material_singulars_indirectly_by_reflection)).
+
 test(mode_and_order_of_understanding, [nondet]) :-
     forall(member(A-P, [1-respondeo, 2-respondeo(3), 3-respondeo(1), 4-respondeo(1),
                         5-respondeo, 6-respondeo(1), 7-respondeo(2), 8-respondeo(3)]),
