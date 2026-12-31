@@ -121,15 +121,18 @@ ratio(st(i, 38, 2), ad(2),
       [ proprietas_originis - prop(a, nomen_doni, signifying_a_property_of_the_holy_ghost) ],
       prop(a, nomen_doni, signifying_a_property_of_the_holy_ghost)).
 
-solutio(st(i, 38, 2), 1, nego(donum_convenit_filio)).
+%   Ad 1: the Son too is given, as the Holy Ghost too is like the
+%   Father; but as the Son is properly Image, so the Holy Ghost, as
+%   proceeding as love, is properly Gift.
+solutio(st(i, 38, 2), 1, distinguo(donum_convenit_filio, sensus(si_donum_diceretur_tantum_ex_eo_quod_datur), sensus(cum_proprie_dicatur_donum_qui_procedit_ut_amor))).
 solutio(st(i, 38, 2), 2, nego(donum_non_significat_proprietatem)).
 %   Ad 3: before it is given, a gift is the giver's only; after, it is
 %   the receiver's; as "gift" does not imply actual giving, it is not
 %   "man's gift" but God's; once given, it is man's.
 solutio(st(i, 38, 2), 3, distinguo(non_donum_hominis, sensus(antequam_detur_cum_donum_non_importet_dationem_in_actu), sensus(postquam_iam_datum_est))).
 
-st_cite(filius_datus_est_nobis, 'donum enim dicitur ex eo quod datur; sed, sicut dicitur Isa. IX, filius datus est nobis', 'gift is so called from being given; but, as is said (Isa. 9:16): a Son is given to us').
-st_cite(donum_convenit_filio, 'ergo esse donum convenit filio, sicut spiritui sancto', 'therefore to be Gift belongs to the Son, as well as to the Holy Ghost').
+st_cite(filius_datus_est_nobis, 'sed, sicut dicitur Isa. IX, filius datus est nobis', 'but, as is said (Isa. 9:16): a Son is given to us').
+st_cite(donum_convenit_filio, 'donum enim dicitur ex eo quod datur; ... ergo esse donum convenit filio, sicut spiritui sancto', 'gift is so called from being given; ... therefore to be Gift belongs to the Son, as well as to the Holy Ghost').
 st_cite(proprium_significat_proprietatem, 'omne nomen proprium alicuius personae significat aliquam eius proprietatem', 'every proper name of a person signifies a property').
 st_cite(donum_non_significat_proprietatem, 'sed hoc nomen donum non significat proprietatem aliquam spiritus sancti; ergo donum non est proprium nomen spiritus sancti', 'but this word gift does not signify a property of the Holy Ghost; therefore gift is not a proper name of the Holy Ghost').
 st_cite(spiritus_alicuius_hominis, 'spiritus sanctus potest dici spiritus alicuius hominis, ut supra dictum est; ergo donum non est proprium nomen spiritus sancti', 'the Holy Ghost can be called the spirit of a man, as above stated; therefore gift is not a proper name of the Holy Ghost').

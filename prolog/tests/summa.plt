@@ -226,7 +226,7 @@ test(love_proper_to_holy_ghost, [nondet]) :-
 test(gift_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 38, 1), prop(a, nomen_doni, a_personal_name_in_god)),
     conclusio(st(i, 38, 2), prop(a, nomen_doni, the_proper_name_of_the_holy_ghost)),
-    solutio(st(i, 38, 2), 1, nego(donum_convenit_filio)).
+    solutio(st(i, 38, 2), 1, distinguo(donum_convenit_filio, _, _)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.

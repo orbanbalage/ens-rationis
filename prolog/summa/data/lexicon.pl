@@ -3205,6 +3205,8 @@ st_sense(sensus(secundum_quod_donum_est_nomen_personale_quod_originem_tantum_imp
 st_sense(sensus(quantum_ad_dationem_in_actu), 'quantum ad dationem in actu', 'as to actual giving').
 st_sense(sensus(quantum_ad_aptitudinem_ut_possit_dari), 'quantum ad aptitudinem ut possit dari', 'as to the aptitude to be given').
 st_sense(sensus(antequam_detur_cum_donum_non_importet_dationem_in_actu), 'antequam detur, cum donum non importet dationem in actu', 'before it is given, as gift does not imply actual giving').
+st_sense(sensus(si_donum_diceretur_tantum_ex_eo_quod_datur), 'si donum diceretur tantum ex eo quod datur', 'if gift were so called only from being given').
+st_sense(sensus(cum_proprie_dicatur_donum_qui_procedit_ut_amor), 'cum proprie dicatur donum qui a patre procedit ut amor', 'since He is properly called Gift who proceeds from the Father as love').
 st_sense(sensus(postquam_iam_datum_est), 'postquam iam datum est', 'after it has been given').
 
 %   ---------------------------------------------------------------- derived
