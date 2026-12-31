@@ -3700,6 +3700,93 @@ st_sense(sensus(de_forma_generati_secundum_se), 'de forma generati secundum se',
 st_sense(sensus(de_forma_generati_inquantum_est_similitudo_formae_generantis), 'de forma generati inquantum est similitudo formae generantis', 'of the form of the thing generated as a likeness of the generator''s form').
 st_sense(sensus(secundum_rationem_quae_in_intellectu_nostro_prius_et_posterius_cadunt), 'secundum rationem, quorum quaedam prius cadunt in intellectu nostro quam alia', 'in reason, some of which fall into our understanding before others').
 
+%   ---------------------------------------------------------------- I q.45
+
+st_name(factio_ex_nihilo, 'factio alicuius ex nihilo', 'the making of something from nothing').
+st_name(creatio_passive_accepta, 'creatio passive accepta', 'creation taken passively').
+st_name(creatio_active_accepta, 'creatio active accepta', 'creation taken actively').
+st_name(res_creata, 'res creata', 'the thing created').
+st_name(res_compositae_subsistentes, 'res compositae subsistentes, ut caelum et terra', 'subsisting composite things, as heaven and earth').
+st_name(esse_rei_creatae, 'esse rei creatae', 'the being of a created thing').
+st_name(substantiae_immateriales, 'substantiae immateriales creatae', 'created immaterial substances').
+st_name(creaturae_facientes_ex_contrario, 'creaturae quae aliquid ex contrario faciunt', 'the creatures that make something from its contrary').
+st_name(actio_creandi, 'creare', 'to create').
+st_name(proprietates_creaturae, 'proprietates creaturae', 'the properties of a creature').
+st_name(operatio_naturae, 'operatio naturae et artis', 'the operation of nature and art').
+st_name(generatio_animalium_ex_putrefactione, 'generatio animalium ex putrefactione', 'the generation of animals through putrefaction').
+st_name(ea_quae_sunt_a_natura, 'ea quae sunt a natura', 'nature''s productions').
+st_adjective(making_something_from_nothing, la('aliquid ex nihilo faciens', 'aliquid ex nihilo faciens', 'aliquid ex nihilo faciens'), 'a making of something from nothing', 'making of something from nothing').
+st_adjective(from_being_to_being, la('ex ente in ens', 'ex ente in ens', 'ex ente in ens'), 'from being to being', 'thing from being to being').
+st_adjective(constituting_something_from_what_already_was, la('ex eo quod iam erat aliquid constituens', 'ex eo quod iam erat aliquid constituens', 'ex eo quod iam erat aliquid constituens'), 'a constituting of something from what was already', 'constituting of something from what was already').
+st_adjective(the_noblest_and_first_of_all_actions, la('nobilissima et prima inter omnes actiones', 'nobilissima et prima inter omnes actiones', 'nobilissima et prima inter omnes actiones'), 'the most noble action, and first among all actions', 'most noble and first of all actions').
+st_adjective(having_nothing_as_its_material_cause, la('nihil ut causam materialem habens', 'nihil ut causam materialem habens', 'nihil ut causam materialem habens'), 'such as to have nothing as its material cause', 'thing having nothing as its material cause').
+st_adjective(the_emanation_of_all_being_from_the_universal_cause, la('emanatio totius entis a causa universali', 'emanatio totius entis a causa universali', 'emanatio totius entis a causa universali'), 'the emanation of all being from the universal cause', 'emanation of all being from the universal cause').
+st_adjective(possible_to_god, la('Deo possibilis', 'Deo possibilis', 'Deo possibilis'), 'possible to God', 'thing possible to God').
+st_adjective(contrary_to_a_first_principle, la('contra aliquod primum principium', 'contra aliquod primum principium', 'contra aliquod primum principium'), 'contrary to a first principle', 'thing contrary to a first principle').
+st_adjective(a_change_from_no_subject, la('mutatio ex nullo subiecto', 'mutatio ex nullo subiecto', 'mutatio ex nullo subiecto'), 'a change from no subject', 'change from no subject').
+st_adjective(a_becoming_that_precedes_its_having_become, la('fieri quod praecedit factum esse', 'fieri quod praecedit factum esse', 'fieri quod praecedit factum esse'), 'a becoming that precedes its having been made', 'becoming that precedes its having been made').
+st_adjective(a_crossing_of_an_infinite_distance, la('pertransitio infinitae distantiae', 'pertransitio infinitae distantiae', 'pertransitio infinitae distantiae'), 'a crossing of an infinite distance', 'crossing of an infinite distance').
+st_adjective(required_if_god_is_the_universal_cause_of_all_being, la('necessaria si Deus est causa universalis totius esse', 'necessaria si Deus est causa universalis totius esse', 'necessaria si Deus est causa universalis totius esse'), 'required if God is the universal cause of all being', 'thing required if God is the universal cause of all being').
+st_adjective(something_in_the_creature, la('aliquid in creatura', 'aliquid in creatura', 'aliquid in creatura'), 'something in the creature', 'thing in the creature').
+st_adjective(a_relation_to_the_creator_as_principle_of_its_being, la('relatio quaedam ad creatorem ut ad principium sui esse', 'relatio quaedam ad creatorem ut ad principium sui esse', 'relatio quaedam ad creatorem ut ad principium sui esse'), 'a certain relation to the Creator as to the principle of its being', 'relation to the Creator as to the principle of its being').
+st_adjective(something_in_the_creator, la('aliquid in creatore', 'aliquid in creatore', 'aliquid in creatore'), 'something in the Creator', 'thing in the Creator').
+st_adjective(a_medium_between_creator_and_creature, la('medium inter creatorem et creaturam', 'medium inter creatorem et creaturam', 'medium inter creatorem et creaturam'), 'a medium between the Creator and the creature', 'medium between the Creator and the creature').
+st_adjective(both_subject_and_term_of_creation, la('subiectum creationis et terminus', 'subiectum creationis et terminus', 'subiectum creationis et terminus'), 'both the subject and the term of creation', 'thing both subject and term of creation').
+st_adjective(a_making_according_to_the_whole_substance, la('factio secundum totam substantiam', 'factio secundum totam substantiam', 'factio secundum totam substantiam'), 'a making according to the whole substance', 'making according to the whole substance').
+st_adjective(what_remains_of_action_and_passion_without_motion, la('id quod remanet ab actione et passione subtracto motu', 'id quod remanet ab actione et passione subtracto motu', 'id quod remanet ab actione et passione subtracto motu'), 'what remains of action and passion when motion is removed', 'thing that remains of action and passion without motion').
+st_adjective(a_real_relation_of_the_creature_to_god, la('relatio realis creaturae ad Deum', 'relatio realis creaturae ad Deum', 'relatio realis creaturae ad Deum'), 'a real relation of the creature to God', 'real relation of the creature to God').
+st_adjective(properly_created, la('proprie creatum', 'proprie creatum', 'proprie creatum'), 'properly created', 'thing properly created').
+st_adjective(subsisting, la('subsistens', 'subsistens', 'subsistens'), 'subsisting', 'thing subsisting').
+st_adjective(from_nothing, la('ex nihilo', 'ex nihilo', 'ex nihilo'), 'from nothing', 'thing from nothing').
+st_adjective(presupposed_in_natural_generation, la('in generatione naturali suppositum', 'in generatione naturali suppositum', 'in generatione naturali suppositum'), 'presupposed in natural generation', 'thing presupposed in natural generation').
+st_adjective(having_being_properly, la('cui proprie convenit esse', 'cui proprie convenit esse', 'cui proprie convenit esse'), 'that to which being properly belongs', 'thing to which being properly belongs').
+st_adjective(only_from_creation, la('non nisi ex creatione existens', 'non nisi ex creatione existens', 'non nisi ex creatione existens'), 'existing only by creation', 'thing existing only by creation').
+st_adjective(able_to_create, la('potens creare', 'potens creare', 'potens creare'), 'able to create', 'thing able to create').
+st_adjective(having_finite_power, la('virtutem finitam habens', 'virtutem finitam habens', 'virtutem finitam habens'), 'possessed of a finite power', 'thing possessed of a finite power').
+st_adjective(producing_being_absolutely, la('esse absolute producens', 'esse absolute producens', 'esse absolute producens'), 'such as to produce being absolutely', 'thing producing being absolutely').
+st_adjective(common_to_the_whole_trinity, la('commune toti Trinitati', 'commune toti Trinitati', 'commune toti Trinitati'), 'common to the whole Trinity', 'thing common to the whole Trinity').
+st_adjective(proper_to_a_person, la('proprium alicuius personae', 'proprium alicuius personae', 'proprium alicuius personae'), 'proper to some one person', 'thing proper to some one person').
+st_adjective(caused_by_the_processions_of_the_divine_persons, la('a processionibus divinarum personarum causatum', 'a processionibus divinarum personarum causatum', 'a processionibus divinarum personarum causatum'), 'caused by the processions of the divine persons', 'thing caused by the processions of the divine persons').
+st_adjective(attributed_differently_to_the_divine_persons, la('diversimode divinis personis attributum', 'diversimode divinis personis attributum', 'diversimode divinis personis attributum'), 'attributed diversely to the divine persons', 'thing attributed diversely to the divine persons').
+st_adjective(reduced_to_one_essential_attribute_more_than_another, la('ad unum attributum essentiale magis quam ad aliud reductum', 'ad unum attributum essentiale magis quam ad aliud reductum', 'ad unum attributum essentiale magis quam ad aliud reductum'), 'reduced to one essential attribute more than to another', 'thing reduced to one essential attribute more than to another').
+st_adjective(belonging_to_god_by_his_essence, la('Deo conveniens secundum suum esse, quod est eius essentia', 'Deo conveniens secundum suum esse, quod est eius essentia', 'Deo conveniens secundum suum esse, quod est eius essentia'), 'belonging to God according to His being, that is, His essence', 'thing belonging to God by His essence').
+st_adjective(bearing_a_trace_of_the_trinity, la('vestigium Trinitatis habens', 'vestigium Trinitatis habens', 'vestigium Trinitatis habens'), 'bearing a trace of the Trinity', 'thing bearing a trace of the Trinity').
+st_adjective(such_that_the_trinity_can_be_traced_from_it, la('ex quo Trinitas investigari potest', 'ex quo Trinitas investigari potest', 'ex quo Trinitas investigari potest'), 'such that the Trinity can be traced from it', 'thing from which the Trinity can be traced').
+st_adjective(bearing_traces_of_the_trinity_to_infinity, la('vestigia Trinitatis in infinitum habentes', 'vestigia Trinitatis in infinitum habentes', 'vestigia Trinitatis in infinitum habentes'), 'such as to bear traces of the Trinity, each in each, to infinity', 'things bearing traces of the Trinity to infinity').
+st_adjective(caused_in_some_way_by_the_processions_of_the_persons, la('a processionibus personarum aliquo modo causatum', 'a processionibus personarum aliquo modo causatum', 'a processionibus personarum aliquo modo causatum'), 'caused in some way by the processions of the persons', 'thing caused in some way by the processions of the persons').
+st_adjective(having_substance_form_and_order_reducible_to_the_divine_persons, la('substantiam, formam et ordinem habens in divinas personas reducenda', 'substantiam, formam et ordinem habens in divinas personas reducenda', 'substantiam, formam et ordinem habens in divinas personas reducenda'), 'a thing having substance, form and order, to be reduced to the divine persons as to their cause', 'thing having substance, form and order reducible to the divine persons').
+st_adjective(mixed_with_creation, la('creationi admixta', 'creationi admixta', 'creationi admixta'), 'mixed with the work of creation', 'thing mixed with the work of creation').
+st_adjective(producing_a_form_not_from_anything, la('formam non ex aliquo producens', 'formam non ex aliquo producens', 'formam non ex aliquo producens'), 'producing a form not from anything', 'thing producing a form not from anything').
+st_adjective(producing_a_substantial_form, la('formam substantialem producens', 'formam substantialem producens', 'formam substantialem producens'), 'productive of a substantial form', 'thing productive of a substantial form').
+st_adjective(not_from_a_like_agent, la('non ab aliquo sibi simili', 'non ab aliquo sibi simili', 'non ab aliquo sibi simili'), 'not from a thing like to it', 'thing not from a thing like to it').
+st_adjective(called_creatures, la('creaturae dicta', 'creaturae dicta', 'creaturae dicta'), 'called creatures', 'things called creatures').
+st_adjective(making_properly_a_composite_from_matter, la('compositum ex materia proprie faciens', 'compositum ex materia proprie faciens', 'compositum ex materia proprie faciens'), 'properly making the composite, from matter', 'thing properly making the composite from matter').
+st_sense(sensus(secundum_quod_creari_dicuntur_ea_quae_in_melius_reformantur), 'secundum quod creari dicuntur ea quae in melius reformantur', 'as things reformed for the better are said to be created').
+st_sense(sensus(de_creatione_ut_est_emanatio_totius_esse), 'de creatione ut est emanatio totius esse', 'of creation as the emanation of all being').
+st_sense(sensus(si_dignitas_actionis_ex_termino_a_quo_consideraretur), 'si dignitas actionis ex termino a quo consideraretur', 'if the dignity of an action were taken from its term whence').
+st_sense(sensus(cum_mutationes_dignitatem_accipiant_a_termino_ad_quem), 'cum mutationes speciem et dignitatem accipiant a termino ad quem', 'since changes take their species and dignity from the term whither').
+st_sense(sensus(de_emanatione_effectuum_particularium_a_causis_particularibus), 'de emanatione effectuum particularium a causis particularibus', 'of the emanation of particular effects from particular causes').
+st_sense(sensus(de_prima_emanatione_ab_universali_rerum_principio), 'de prima emanatione ab universali rerum principio', 'of the first emanation from the universal principle of things').
+st_sense(sensus(secundum_modum_intelligendi_et_significandi_tantum), 'secundum modum intelligendi et significandi tantum', 'only according to our mode of understanding and signifying').
+st_sense(sensus(secundum_rem_qua_nihil_idem_aliter_se_habet_nunc_et_prius), 'secundum rem, qua nihil idem aliter se habet nunc et prius', 'in reality, where nothing the same is otherwise now and before').
+st_sense(sensus(secundum_quod_creatio_significatur_ut_mutatio), 'secundum quod creatio significatur ut mutatio', 'as creation is signified as a change').
+st_sense(sensus(secundum_quod_creatio_passive_accepta_est_in_creatura), 'secundum quod creatio passive accepta est in creatura, et est creatura', 'as creation taken passively is in the creature, and is a creature').
+st_sense(sensus(secundum_diversa_ut_significatur_mutatio_et_ut_vere_est_relatio), 'secundum diversa, ut significatur mutatio et ut vere est relatio', 'in different respects, as creation is signified as a change and as it truly is a relation').
+st_sense(sensus(ut_importat_propriam_rationem_obiecti_creationis), 'ut ly esse importat propriam rationem obiecti creationis', 'as "being" there imports the proper ratio of the object of creation').
+st_sense(sensus(ut_importat_subiectum_creatum), 'ut ly esse importat subiectum creatum', 'as "being" there imports the created subject').
+st_sense(sensus(quasi_ex_principiis_praeexistentibus), 'quasi ex principiis praeexistentibus', 'as if from pre-existing principles').
+st_sense(sensus(ut_compositum_simul_cum_omnibus_suis_principiis_in_esse_producitur), 'ut compositum simul cum omnibus suis principiis in esse producitur', 'as the composite is brought into being together with all its principles').
+st_sense(sensus(si_processiones_causarent_praeter_attributa_essentialia), 'si processiones causarent praeter attributa essentialia', 'if the processions caused apart from the essential attributes').
+st_sense(sensus(inquantum_processiones_includunt_essentialia_attributa_scientiam_et_voluntatem), 'inquantum processiones includunt essentialia attributa, quae sunt scientia et voluntas', 'as the processions include the essential attributes, knowledge and will').
+st_sense(sensus(quantum_ad_ordinem_quo_virtus_creandi_communis_personis_convenit), 'quantum ad ordinem quo virtus creandi, communis tribus personis, eis convenit', 'as to the order in which the power of creating, common to the three persons, belongs to them').
+st_sense(sensus(quasi_virtus_creandi_non_sit_communis_tribus_personis), 'quasi virtus creandi non sit communis tribus personis', 'as if the power of creating were not common to the three persons').
+st_sense(sensus(per_rationem_naturalem_ut_trinitas_demonstretur), 'per rationem naturalem, ut Trinitas demonstretur', 'by natural reason, so that the Trinity is demonstrated').
+st_sense(sensus(secundum_appropriata_per_quae_ex_creaturis_in_trinitatem_veniri_potest), 'secundum appropriata, per quae ex creaturis in Trinitatem veniri potest', 'by appropriated things, through which one can come from creatures to the Trinity').
+st_sense(sensus(per_accidens_compositis_factis), 'per accidens, compositis factis', 'per accidens, when the composites are made').
+st_sense(sensus(quasi_formae_ipsae_per_se_fiant), 'quasi formae ipsae per se fiant', 'as if the forms themselves were made per se').
+st_sense(sensus(si_nullum_agens_naturale_sufficeret), 'si nullum agens naturale sufficeret', 'if no natural agent sufficed').
+st_sense(sensus(cum_sufficiat_agens_universale_quod_est_virtus_caelestis), 'cum sufficiat agens universale, quod est virtus caelestis', 'since the universal agent, the heavenly power, suffices').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -3738,6 +3825,11 @@ plural_name(entia_intellecta_sine_habitudine_ad_causam).
 plural_name(necessaria_in_rebus).
 plural_name(mathematica).
 plural_name(exemplaria_prima_rerum).
+plural_name(res_compositae_subsistentes).
+plural_name(substantiae_immateriales).
+plural_name(creaturae_facientes_ex_contrario).
+plural_name(proprietates_creaturae).
+plural_name(ea_quae_sunt_a_natura).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
