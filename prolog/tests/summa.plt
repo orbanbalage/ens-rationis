@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 550).
+    aggregate_all(count, encoded_article(_), 555).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,15 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.114: the demons assail men (a.1); tempting is the devil's proper
+%   office (a.2); not every sin is from his instigation (a.3); they work
+%   wonders but not true miracles (a.4); the demon overcome is kept for a
+%   time from assailing the same man (a.5).
+test(assaults_of_the_demons, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo, 3-respondeo(1), 4-respondeo(1), 5-respondeo(1)]),
+           prove_ratio(st(i, 114, A), P, _)),
+    conclusio(st(i, 114, 4), prop(e, demon, able_to_work_miracles)).
+
 %   q.113: men are guarded by the angels (a.1), each by his own (a.2), of
 %   the lowest order (a.3), every wayfarer (a.4), from birth (a.5); the
 %   guardian never forsakes him (a.6) nor grieves (a.7); the angels resist

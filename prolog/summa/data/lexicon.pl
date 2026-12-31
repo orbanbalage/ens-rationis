@@ -7888,6 +7888,58 @@ st_sense(sensus(resistentia_per_consultationem_de_contrariis_meritis_2), 'de res
 st_sense(sensus(pugna_per_contrarias_voluntates_3), 'de pugna per contrarias voluntates', 'of strife by opposed wills').
 st_sense(sensus(resistentia_per_consultationem_de_contrariis_meritis_3), 'de resistentia per consultationem divinae voluntatis de contrariis meritis', 'of resistance by consulting the Divine will on contrary merits').
 
+%   ---------------------------------------------------------------- I q.114
+
+st_name(antichristus, 'Antichristus', 'Antichrist').
+st_noun(impugnatio_carnis_et_mundi, 'impugnatio carnis et mundi', f, 'assault of the flesh and of the world', an).
+st_noun(impugnatio_daemonum, 'impugnatio daemonum', f, 'assault of the demons', an).
+st_noun(daemon_puniens, 'daemon ad puniendum missus', m, 'demon sent to punish', a).
+st_noun(daemon_superatus, 'daemon ab homine superatus', m, 'demon overcome by a man', a).
+st_noun(peccatum_hominis, 'peccatum hominis', n, 'sin of man', a).
+st_noun(peccatum_ex_libero_arbitrio, 'peccatum ex libertate arbitrii et carnis corruptione proveniens', n, 'sin due to free-will and the corruption of the flesh', a).
+st_noun(bonum_quod_facimus, 'bonum quod facimus', n, 'good that we do', a).
+st_noun(miraculum_verum, 'verum miraculum', n, 'true miracle', a).
+st_noun(opus_magorum, 'opus magorum', n, 'work of the magicians', a).
+st_adjective(able_to_act_outside_the_order_of_all_created_nature, la('potens agere praeter ordinem totius naturae creatae', 'potens agere praeter ordinem totius naturae creatae', 'potens agere praeter ordinem totius naturae creatae'), 'able to act outside the order of the whole created nature', 'one able to act outside the order of the whole created nature').
+st_adjective(able_to_fall_into_sin_of_his_own_accord, la('potens in peccatum ex seipso labi', 'potens in peccatum ex seipso labi', 'potens in peccatum ex seipso labi'), 'able to fall into sin of his own accord', 'one able to fall into sin of his own accord').
+st_adjective(able_to_transmute_matter_from_form_to_form_by_its_own_power, la('potens propria virtute transmutare materiam de forma in formam', 'potens propria virtute transmutare materiam de forma in formam', 'potens propria virtute transmutare materiam de forma in formam'), 'able by its own power to transmute matter from one form to another', 'one able by its own power to transmute matter from one form to another').
+st_adjective(able_to_work_wonders_beyond_human_power, la('potens facere mira quae virtutem humanam excedunt', 'potens facere mira quae virtutem humanam excedunt', 'potens facere mira quae virtutem humanam excedunt'), 'able to do wonderful things that surpass the power of man', 'one able to do wonderful things that surpass the power of man').
+st_adjective(afraid_of_persisting_for_fear_of_frequent_defeat, la('timens ne frequentius vincatur', 'timens ne frequentius vincatur', 'timens ne frequentius vincatur'), 'afraid of persisting lest he should suffer more frequent defeat', 'one afraid of persisting lest he should suffer more frequent defeat').
+st_adjective(always_tempting_in_order_to_hurt, la('semper tentans ut noceat', 'semper tentans ut noceat', 'semper tentans ut noceat'), 'always tempting in order to hurt', 'one always tempting in order to hurt').
+st_adjective(arising_from_the_proneness_to_sin_that_followed_the_first_sin, la('ex pronitate ad peccatum proveniens quae ex peccato primi hominis consecuta est', 'ex pronitate ad peccatum proveniens quae ex peccato primi hominis consecuta est', 'ex pronitate ad peccatum proveniens quae ex peccato primi hominis consecuta est'), 'arising from the proneness to sin that followed the sin of the first man', 'thing arising from the proneness to sin that followed the sin of the first man').
+st_adjective(assailing_men, la('impugnans homines', 'impugnans homines', 'impugnans homines'), 'assailing men', 'one assailing men').
+st_adjective(caused_indirectly_by_the_devil, la('causatus a diabolo indirecte', 'causata a diabolo indirecte', 'causatum a diabolo indirecte'), 'caused indirectly by the devil', 'thing caused indirectly by the devil').
+st_adjective(done_for_a_different_end_and_by_a_different_right, la('factus ad alium finem et alio iure', 'facta ad alium finem et alio iure', 'factum ad alium finem et alio iure'), 'done for a different end and by a different right', 'thing done for a different end and by a different right').
+st_adjective(driven_off_by_god_on_account_of_our_weakness, la('repulsus a Deo propter nostram infirmitatem', 'repulsa a Deo propter nostram infirmitatem', 'repulsum a Deo propter nostram infirmitatem'), 'driven off by God on account of our weakness', 'one driven off by God on account of our weakness').
+st_adjective(due_to_the_instigation_of_the_devil, la('ex instigatione diaboli proveniens', 'ex instigatione diaboli proveniens', 'ex instigatione diaboli proveniens'), 'due to the instigation of the devil', 'thing due to the instigation of the devil').
+st_adjective(due_to_the_suggestion_of_the_good_angels, la('ex suggestione bonorum Angelorum procedens', 'ex suggestione bonorum Angelorum procedens', 'ex suggestione bonorum Angelorum procedens'), 'due to the suggestion of the good angels', 'thing due to the suggestion of the good angels').
+st_adjective(efficacious_for_confirming_the_faith, la('efficax ad fidem confirmandam', 'efficax ad fidem confirmandam', 'efficax ad fidem confirmandam'), 'efficacious for confirming the faith', 'thing efficacious for confirming the faith').
+st_adjective(fighting_men_on_unequal_terms, la('ex inaequali pugnans cum hominibus', 'ex inaequali pugnans cum hominibus', 'ex inaequali pugnans cum hominibus'), 'fighting men on unequal terms', 'one fighting men on unequal terms').
+st_adjective(having_tempting_as_his_proper_office, la('habens tentare pro proprio officio', 'habens tentare pro proprio officio', 'habens tentare pro proprio officio'), 'having tempting as his proper office', 'one having tempting as his proper office').
+st_adjective(ignorant_of_something_about_men, la('ignorans aliquid quod circa homines agitur', 'ignorans aliquid quod circa homines agitur', 'ignorans aliquid quod circa homines agitur'), 'ignorant of something that happens among men', 'one ignorant of something that happens among men').
+st_adjective(kept_for_a_time_from_assailing_the_same_man, la('ad tempus prohibitus ne eundem hominem impugnet', 'ad tempus prohibita ne eundem hominem impugnet', 'ad tempus prohibitum ne eundem hominem impugnet'), 'kept for a time from assailing the same man', 'one kept for a time from assailing the same man').
+st_adjective(leading_believers_into_falsehood, la('inducens fideles ad falsitatem', 'inducens fideles ad falsitatem', 'inducens fideles ad falsitatem'), 'leading believers into falsehood', 'thing leading believers into falsehood').
+st_adjective(making_the_sinner_a_child_of_the_devil, la('faciens peccatorem filium diaboli', 'faciens peccatorem filium diaboli', 'faciens peccatorem filium diaboli'), 'making the sinner a child of the devil', 'thing making the sinner a child of the devil').
+st_adjective(ordered_by_god_to_good, la('ordinatus a Deo ad bonum', 'ordinata a Deo ad bonum', 'ordinatum a Deo ad bonum'), 'ordered by God to good', 'thing ordered by God to good').
+st_adjective(punished_so_as_to_be_incited_to_a_sharper_attack, la('punitus ita ut ad acrius impugnandum incitetur', 'punita ita ut ad acrius impugnandum incitetur', 'punitum ita ut ad acrius impugnandum incitetur'), 'punished so as to be incited to a sharper attack', 'one punished so as to be incited to a sharper attack').
+st_adjective(sent_by_god, la('missus a Deo', 'missa a Deo', 'missum a Deo'), 'sent by God', 'one sent by God').
+st_adjective(sometimes_producing_something_real, la('aliquando aliquid verum faciens', 'aliquando aliquid verum faciens', 'aliquando aliquid verum faciens'), 'sometimes producing something real', 'one sometimes producing something real').
+st_adjective(striving_through_envy_to_hinder_the_progress_of_men, la('ex invidia nitens impedire profectum hominum', 'ex invidia nitens impedire profectum hominum', 'ex invidia nitens impedire profectum hominum'), 'striving through envy to hinder the progress of men', 'one striving through envy to hinder the progress of men').
+st_adjective(sufficient_for_the_exercise_of_men, la('sufficiens ad exercitium hominum', 'sufficiens ad exercitium hominum', 'sufficiens ad exercitium hominum'), 'sufficient for the exercise of men', 'thing sufficient for the exercise of men').
+st_adjective(tempting, la('tentans', 'tentans', 'tentans'), 'tempting', 'one tempting').
+st_adjective(tempting_only_so_that_it_may_be_known, la('tentans solum ut sciatur', 'tentans solum ut sciatur', 'tentans solum ut sciatur'), 'tempting only so that it may be known', 'one tempting only so that it may be known').
+st_adjective(using_the_flesh_and_the_world_to_assail_men, la('utens carne et mundo ad impugnandum homines', 'utens carne et mundo ad impugnandum homines', 'utens carne et mundo ad impugnandum homines'), 'using the flesh and the world to assail men', 'one using the flesh and the world to assail men').
+st_adjective(working_lying_wonders, la('faciens signa et prodigia mendacia', 'faciens signa et prodigia mendacia', 'faciens signa et prodigia mendacia'), 'working lying signs and wonders', 'one working lying signs and wonders').
+st_sense(sensus(instigando_ad_peccatum), 'instigando ad peccatum, quod est diaboli', 'by instigating to sin, which is from the devil').
+st_sense(sensus(puniendo), 'puniendo, sicut a Deo mittuntur', 'by punishing, as sent by God').
+st_sense(sensus(ea_quae_exterius_aguntur), 'quantum ad ea quae exterius aguntur', 'as regards what is done outwardly').
+st_sense(sensus(interiorem_hominis_conditionem), 'quantum ad interiorem hominis conditionem', 'as regards the inward condition of man').
+st_sense(sensus(indirecte), 'indirecte et occasionaliter', 'indirectly and occasionally').
+st_sense(sensus(post_aliquod_tempus), 'post aliquod tempus', 'after some time').
+st_sense(sensus(statim_post_victoriam), 'statim post victoriam', 'immediately after the victory').
+st_sense(sensus(de_poena_quae_ad_impugnandum_relinquit), 'de poena qua daemon superatus ad impugnandum relinquitur', 'of the punishment by which the overcome demon is left to assail').
+st_sense(sensus(de_repulsione_propter_divinam_clementiam), 'de repulsione qua propter divinam clementiam ad tempus repellitur', 'of the driving off by which he is for a time repelled through the divine clemency').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -8082,6 +8134,8 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(antichristus, m).
+name_gender(diabolus, m).
 name_gender(christus, m).
 name_gender(angelus_custos_babylonis, m).
 name_gender(princeps_regni_persarum, m).
