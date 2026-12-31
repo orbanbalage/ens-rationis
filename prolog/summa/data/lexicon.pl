@@ -6322,6 +6322,114 @@ st_sense(sensus(sicut_per_causam_proximam), 'sicut per causam proximam', 'as by 
 st_sense(sensus(sicut_per_causam_remotam), 'sicut per causam remotam', 'as by a remote cause').
 st_sense(sensus(sicut_subiectum_datur_ut_informetur_in_visione_imaginaria), 'sicut subiectum datur ut informetur, in visione imaginaria', 'as a subject is given to be informed, in imaginary vision').
 
+%   ---------------------------------------------------------------- I q.85
+
+st_name(cognitio_singularium, 'cognitio singularium', 'the knowledge of the singular').
+st_name(contradictoriae, 'contradictoriae', 'contradictories').
+st_name(indivisibile_continuum, 'indivisibile sicut continuum', 'the indivisible as the continuous').
+st_name(indivisibile_omnino, 'indivisibile omnino (ut punctus et unitas)', 'the altogether indivisible (as a point and unity)').
+st_name(indivisibile_secundum_speciem, 'indivisibile secundum speciem (ut ratio hominis)', 'the indivisible in species (as the notion of man)').
+st_name(magis_universalia, 'magis universalia', 'the more universal').
+st_name(phantasmata, 'phantasmata', 'the phantasms').
+st_name(scientiae, 'scientiae', 'the sciences').
+st_name(unus_homo, 'unus homo', 'one man').
+st_name(visus, 'visus', 'sight').
+st_name(voces, 'voces', 'words').
+st_adjective(understanding_material_things_by_abstracting_from_the_phantasms, la('intelligens res materiales abstrahendo a phantasmatibus', 'intelligens res materiales abstrahendo a phantasmatibus', 'intelligens res materiales abstrahendo a phantasmatibus'), 'a thing understanding material things by abstraction from the phantasms', 'thing understanding material things by abstraction from the phantasms').
+st_adjective(understanding_a_thing_otherwise_than_it_is, la('intelligens rem aliter quam sit', 'intelligens rem aliter quam sit', 'intelligens rem aliter quam sit'), 'a thing understanding an object otherwise than as it really is', 'thing understanding an object otherwise than as it really is').
+st_adjective(false_in_understanding, la('falsus', 'falsa', 'falsum'), 'false', 'thing that is false').
+st_adjective(having_matter_in_their_definition, la('habens materiam in sua definitione', 'habentes materiam in sua definitione', 'habens materiam in sua definitione'), 'things which include matter in their definition', 'thing which includes matter in its definition').
+st_adjective(seeing_by_abstracting_species_from_colours, la('videns per abstractionem specierum a coloribus', 'videns per abstractionem specierum a coloribus', 'videns per abstractionem specierum a coloribus'), 'a power seeing by abstraction of species from color', 'power seeing by abstraction of species from color').
+st_adjective(abstracting_the_intelligible_species_from_the_phantasms, la('abstrahens species intelligibiles a phantasmatibus', 'abstrahens species intelligibiles a phantasmatibus', 'abstrahens species intelligibiles a phantasmatibus'), 'a thing abstracting the intelligible species from the phantasm', 'thing abstracting the intelligible species from the phantasm').
+st_adjective(understanding_the_species_in_the_phantasms, la('intelligens species in phantasmatibus', 'intelligens species in phantasmatibus', 'intelligens species in phantasmatibus'), 'a thing understanding the species in the phantasm', 'thing understanding the species in the phantasm').
+st_adjective(understanding_things_in_proportion_as_they_are_separable_from_matter, la('intelligens res sicut sunt separabiles a materia', 'intelligens res sicut sunt separabiles a materia', 'intelligens res sicut sunt separabiles a materia'), 'a thing understanding things in proportion as they are separate from matter', 'thing understanding things in proportion as they are separate from matter').
+st_adjective(knowing_a_form_existing_in_individual_matter_but_not_as_in_such_matter, la('cognoscens formam in materia individuali existentem, non prout est in tali materia', 'cognoscens formam in materia individuali existentem, non prout est in tali materia', 'cognoscens formam in materia individuali existentem, non prout est in tali materia'), 'a thing knowing a form existing individually in corporeal matter, but not as existing in such matter', 'thing knowing a form existing individually in corporeal matter, but not as existing in such matter').
+st_adjective(abstracting_the_species_from_individual_not_from_common_sensible_matter, la('abstrahens speciem a materia sensibili individuali, non a communi', 'abstrahens speciem a materia sensibili individuali, non a communi', 'abstrahens speciem a materia sensibili individuali, non a communi'), 'a thing abstracting the species from individual sensible matter, not from common sensible matter', 'thing abstracting the species from individual sensible matter, not from common sensible matter').
+st_adjective(able_of_themselves_to_impress_on_the_possible_intellect, la('potens sua virtute imprimere in intellectum possibilem', 'potentia sua virtute imprimere in intellectum possibilem', 'potens sua virtute imprimere in intellectum possibilem'), 'able of themselves to make an impression on the passive intellect', 'thing able of itself to make an impression on the passive intellect').
+st_adjective(having_the_same_mode_of_existence_as_the_human_intellect, la('habens eundem modum existendi quem habet intellectus humanus', 'habentia eundem modum existendi quem habet intellectus humanus', 'habens eundem modum existendi quem habet intellectus humanus'), 'things having the same mode of existence as the human intellect', 'thing having the same mode of existence as the human intellect').
+st_adjective(enabling_us_to_consider_the_specific_natures_without_individual_conditions, la('faciens nos accipere in consideratione naturas specierum sine individualibus conditionibus', 'faciens nos accipere in consideratione naturas specierum sine individualibus conditionibus', 'faciens nos accipere in consideratione naturas specierum sine individualibus conditionibus'), 'a thing by whose power we take into our consideration the specific nature without the conditions of individuality', 'thing by whose power we take into our consideration the specific nature without the conditions of individuality').
+st_adjective(that_which_is_primarily_understood, la('id quod primo intelligitur', 'id quod primo intelligitur', 'id quod primo intelligitur'), 'that which is primarily understood', 'thing that is primarily understood').
+st_adjective(that_by_which_the_intellect_understands, la('id quo intellectus intelligit', 'id quo intellectus intelligit', 'id quo intellectus intelligit'), 'that by which the intellect understands', 'thing by which the intellect understands').
+st_adjective(what_alone_of_the_thing_understood_is_in_the_intellect, la('id solum de re intellecta quod est in intellectu', 'id solum de re intellecta quod est in intellectu', 'id solum de re intellecta quod est in intellectu'), 'that which alone of the thing understood is in the intellect', 'thing that alone of the thing understood is in the intellect').
+st_adjective(containing_what_is_actually_understood, la('continens aliquid intellectum in actu', 'continentes aliquid intellectum in actu', 'continens aliquid intellectum in actu'), 'things containing anything actually understood', 'thing containing anything actually understood').
+st_adjective(what_words_signify, la('id quod voces significant', 'id quod voces significant', 'id quod voces significant'), 'what words signify', 'thing that words signify').
+st_adjective(that_which_is_sensed, la('id quod sentitur', 'id quod sentitur', 'id quod sentitur'), 'that which is perceived', 'thing that is perceived').
+st_adjective(about_things_outside_the_soul, la('de rebus quae sunt extra animam', 'de rebus quae sunt extra animam', 'de rebus quae sunt extra animam'), 'concerned with objects outside the soul', 'thing concerned with objects outside the soul').
+st_adjective(true_at_once, la('simul verus', 'simul verae', 'simul verum'), 'true simultaneously', 'thing true simultaneously').
+st_adjective(the_likeness_of_the_thing_understood, la('similitudo rei intellectae', 'similitudines rei intellectae', 'quod est similitudo rei intellectae'), 'likenesses of the thing understood', 'thing that is a likeness of the thing understood').
+st_adjective(formed_by_the_intellect_for_itself_to_judge_of_external_things, la('formatus ab intellectu sibi ad iudicandum de rebus exterioribus', 'formatae ab intellectu sibi ad iudicandum de rebus exterioribus', 'formatum ab intellectu sibi ad iudicandum de rebus exterioribus'), 'formed by the intellect for itself for the purpose of judging of external things', 'thing formed by the intellect for itself for the purpose of judging of external things').
+st_adjective(known_first_by_us, la('prius notus quoad nos', 'prius nota quoad nos', 'prius notum quoad nos'), 'known first by us', 'thing known first by us').
+st_adjective(prior_by_nature, la('prior secundum naturam', 'priora secundum naturam', 'prius secundum naturam'), 'first by nature', 'thing first by nature').
+st_adjective(simpler_than_what_they_are_compared_with, la('simplicior', 'simpliciora', 'simplicius'), 'more simple', 'thing more simple').
+st_adjective(parts_of_the_definition_of_the_less_universal, la('pars definitionis minus universalis', 'partes definitionis minus universalium', 'quod est pars definitionis minus universalis'), 'parts of the definition of the less universal', 'thing that is part of the definition of the less universal').
+st_adjective(principles, la('principium', 'quaedam principia', 'quod est principium'), 'principles', 'thing that is a principle').
+st_adjective(known_by_the_incomplete_act_of_the_intellect, la('cognitus per actum incompletum intellectus', 'cognita per actum incompletum intellectus', 'cognitum per actum incompletum intellectus'), 'known by the incomplete act of the intellect', 'thing known by the incomplete act of the intellect').
+st_adjective(proper_to_sense, la('proprius sensui', 'propria sensui', 'proprium sensui'), 'proper to sense', 'thing proper to sense').
+st_adjective(prior_as_regards_us_to_the_knowledge_of_universals, la('prior quoad nos quam universalium cognitio', 'prior quoad nos quam universalium cognitio', 'prius quoad nos quam universalium cognitio'), 'prior, as regards us, to the knowledge of the universal', 'thing prior, as regards us, to the knowledge of the universal').
+st_adjective(understanding_at_once_whatever_it_understands_under_one_species, la('simul intelligens quaecumque sub una specie intelligit', 'simul intelligens quaecumque sub una specie intelligit', 'simul intelligens quaecumque sub una specie intelligit'), 'a thing understanding at the same time whatever it understands under one species', 'thing understanding at the same time whatever it understands under one species').
+st_adjective(above_time, la('supra tempus', 'supra tempus', 'quod est supra tempus'), 'above time', 'thing above time').
+st_adjective(forms_not_opposed_to_each_other, la('non oppositus alteri', 'formae non oppositae', 'non oppositum alteri'), 'forms not opposed to each other', 'form not opposed to another').
+st_adjective(able_to_be_at_once_in_act_in_the_same_subject, la('potens simul eidem actu inesse', 'potentes simul eidem actu inesse', 'potens simul eidem actu inesse'), 'able to be actually in the same subject at the same time', 'thing able to be actually in the same subject at the same time').
+st_adjective(understanding_a_whole_at_once, la('simul intelligens aliquod totum', 'simul intelligens aliquod totum', 'simul intelligens aliquod totum'), 'a thing understanding a whole at the same time', 'thing understanding a whole at the same time').
+st_adjective(knowing_the_difference_and_comparison_of_one_thing_with_another, la('cognoscens differentiam et comparationem unius ad alterum', 'cognoscens differentiam et comparationem unius ad alterum', 'cognoscens differentiam et comparationem unius ad alterum'), 'a thing knowing the difference and comparison between one thing and another', 'thing knowing the difference and comparison between one thing and another').
+st_adjective(perfectible_at_once_by_only_one_form_of_one_genus, la('perfectibilis simul una tantum forma unius generis', 'perfectibilis simul una tantum forma unius generis', 'perfectibile simul una tantum forma unius generis'), 'perfectible at the same time by only one form of one genus', 'thing perfectible at the same time by only one form of one genus').
+st_adjective(acting_after_the_mode_of_the_form_that_is_the_principle_of_its_action, la('agens secundum modum formae quae est actionis principium', 'agens secundum modum formae quae est actionis principium', 'agens secundum modum formae quae est actionis principium'), 'a thing acting after the mode of the form which is the principle of its action', 'thing acting after the mode of the form which is the principle of its action').
+st_adjective(involving_time, la('id cui adiungitur tempus', 'id cui adiungitur tempus', 'id cui adiungitur tempus'), 'a thing implying time', 'thing implying time').
+st_adjective(having_composition_and_division_in_themselves, la('habens in se compositionem et divisionem', 'habentes in se compositionem et divisionem', 'habens in se compositionem et divisionem'), 'things having composition and division in themselves', 'thing having composition and division in itself').
+st_adjective(not_grasping_perfect_knowledge_of_a_thing_in_its_first_apprehension, la('non statim in prima apprehensione capiens perfectam rei cognitionem', 'non statim in prima apprehensione capiens perfectam rei cognitionem', 'non statim in prima apprehensione capiens perfectam rei cognitionem'), 'a thing not acquiring perfect knowledge of a thing by the first act of apprehension', 'thing not acquiring perfect knowledge of a thing by the first act of apprehension').
+st_adjective(able_to_be_false, la('potens esse falsus', 'potens esse falsa', 'potens esse falsum'), 'able to be false', 'thing able to be false').
+st_adjective(able_to_err_about_what_surrounds_the_essence_of_a_thing, la('potens falli circa ea quae circumstant rei essentiam', 'potens falli circa ea quae circumstant rei essentiam', 'potens falli circa ea quae circumstant rei essentiam'), 'able to go astray as regards the surroundings of the essence of a thing', 'thing able to go astray as regards the surroundings of the essence of a thing').
+st_adjective(having_opinion_and_reasoning, la('id ad quod pertinent opinio et ratiocinatio', 'id ad quod pertinent opinio et ratiocinatio', 'id ad quod pertinent opinio et ratiocinatio'), 'a thing to which opinion and reasoning belong', 'thing to which opinion and reasoning belong').
+st_adjective(the_seat_of_sin, la('id in quo est peccatum', 'id in quo est peccatum', 'id in quo est peccatum'), 'a thing in which sin is', 'thing in which sin is').
+st_adjective(ordered_per_se_to_the_quiddity_of_a_thing_as_to_its_proper_object, la('per se ordinatus ad quidditatem rei sicut ad proprium obiectum', 'per se ordinata ad quidditatem rei sicut ad proprium obiectum', 'per se ordinatum ad quidditatem rei sicut ad proprium obiectum'), 'per se directed to the quiddity of a thing as to its proper object', 'thing per se directed to the quiddity of a thing as to its proper object').
+st_adjective(ordering_one_thing_to_another_by_composing_dividing_or_reasoning, la('ordinans unum ad aliud componendo vel dividendo vel ratiocinando', 'ordinans unum ad aliud componendo vel dividendo vel ratiocinando', 'ordinans unum ad aliud componendo vel dividendo vel ratiocinando'), 'a thing referring one thing to another by composition, division or reasoning', 'thing referring one thing to another by composition, division or reasoning').
+st_adjective(able_to_understand_the_same_thing_better_than_another, la('potens eandem rem melius intelligere quam alius', 'potens eandem rem melius intelligere quam alius', 'potens eandem rem melius intelligere quam alius'), 'able to understand the same thing better than another', 'one able to understand the same thing better than another').
+st_adjective(understanding_the_same_thing_more_than_another_on_the_part_of_the_thing_understood, la('intelligens eandem rem magis quam alius ex parte rei intellectae', 'intelligens eandem rem magis quam alius ex parte rei intellectae', 'intelligens eandem rem magis quam alius ex parte rei intellectae'), 'one understanding the same thing more than another as regards the thing understood', 'one understanding the same thing more than another as regards the thing understood').
+st_adjective(having_more_truth_than_another, la('habens plus veritatis quam alius', 'habens plus veritatis quam alius', 'habens plus veritatis quam alius'), 'one having more truth than another', 'one having more truth than another').
+st_adjective(of_a_different_species_from_another_man, la('alterius speciei quam alius homo', 'alterius speciei quam alius homo', 'alterius speciei quam alius homo'), 'of a different species from another man', 'one of a different species from another man').
+st_adjective(deceived_about_what_he_understands, la('deceptus circa id quod intelligit', 'decepta circa id quod intelligit', 'deceptum circa id quod intelligit'), 'deceived about what he understands', 'one deceived about what he understands').
+st_adjective(having_a_greater_power_of_understanding_than_another, la('habens animam maioris virtutis in intelligendo', 'habens animam maioris virtutis in intelligendo', 'habens animam maioris virtutis in intelligendo'), 'one having a soul of greater power of understanding', 'one having a soul of greater power of understanding').
+st_adjective(having_the_imaginative_cogitative_and_memorative_powers_better_disposed, la('habens virtutem imaginativam et cogitativam et memorativam melius dispositam', 'habens virtutem imaginativam et cogitativam et memorativam melius dispositam', 'habens virtutem imaginativam et cogitativam et memorativam melius dispositam'), 'one in whom the imaginative, cogitative, and memorative powers are of better disposition', 'one in whom the imaginative, cogitative, and memorative powers are of better disposition').
+st_adjective(differing_in_form_from_another_only_by_the_disposition_of_matter, la('differens forma ab alio ex sola dispositione materiae', 'differens forma ab alio ex sola dispositione materiae', 'differens forma ab alio ex sola dispositione materiae'), 'a thing differing in form from another only by the disposition of matter', 'thing differing in form from another only by the disposition of matter').
+st_adjective(differing_from_another_only_in_number, la('differens ab alio solum secundum numerum', 'differens ab alio solum secundum numerum', 'differens ab alio solum secundum numerum'), 'a thing differing from another only numerically', 'thing differing from another only numerically').
+st_adjective(known_by_us_before_the_divisible, la('prius cognitus a nobis quam divisibile', 'prius cognita a nobis quam divisibile', 'prius cognitum a nobis quam divisibile'), 'known by us before the divisible', 'thing known by us before the divisible').
+st_adjective(known_by_us_before_its_division, la('prius intellectus a nobis quam eius divisio', 'prius intellecta a nobis quam eius divisio', 'prius intellectum a nobis quam eius divisio'), 'known by us before its division', 'thing known by us before its division').
+st_adjective(principles_and_elements_of_the_divisible, la('principium et elementum divisibilium', 'principium et elementum divisibilium', 'principium et elementum divisibilium'), 'a principle and element of divisible things', 'thing that is a principle and element of divisible things').
+st_adjective(placed_in_the_definition_of_the_divisible, la('positus in definitione divisibilis', 'posita in definitione divisibilis', 'positum in definitione divisibilis'), 'placed in the definition of the divisible', 'thing placed in the definition of the divisible').
+st_adjective(more_like_to_the_intellect_than_the_divisible, la('magis similis intellectui quam divisibile', 'magis similis intellectui quam divisibile', 'magis simile intellectui quam divisibile'), 'more like to the intellect than is the divisible', 'thing more like to the intellect than is the divisible').
+st_adjective(shown_as_a_privation, la('monstratus sicut privatio', 'monstrata sicut privatio', 'monstratum sicut privatio'), 'expressed as a privation', 'thing expressed as a privation').
+st_adjective(known_by_confused_knowledge, la('cognitus cognitione confusa', 'cognita cognitione confusa', 'cognitum cognitione confusa'), 'known by confused knowledge', 'thing known by confused knowledge').
+st_adjective(understood_by_the_intellect_of_itself_as_its_proper_object, la('intellectus ab intellectu secundum se sicut proprium obiectum', 'intellecta ab intellectu secundum se sicut proprium obiectum', 'intellectum ab intellectu secundum se sicut proprium obiectum'), 'understood by the intellect of itself, as being its proper object', 'thing understood by the intellect of itself, as being its proper object').
+st_adjective(known_through_the_privation_of_the_divisible, la('cognitus per privationem divisibilis', 'cognita per privationem divisibilis', 'cognitum per privationem divisibilis'), 'known through the privation of divisibility', 'thing known through the privation of divisibility').
+st_adjective(having_a_certain_opposition_to_the_corporeal_thing, la('habens quandam oppositionem ad rem corporalem', 'habens quandam oppositionem ad rem corporalem', 'habens quandam oppositionem ad rem corporalem'), 'a thing having a certain opposition to a corporeal being', 'thing having a certain opposition to a corporeal being').
+st_sense(sensus(absolute_considerata), 'absolute considerata', 'absolutely considered').
+st_sense(sensus(cognitione_distincta_per_suam_cuiusque_speciem), 'cognitione distincta, secundum quod quaelibet cognoscitur per suam speciem', 'known distinctly, each by its own species').
+st_sense(sensus(ex_ea_parte_qua_se_ad_phantasmata_convertit), 'ex ea parte qua se ad phantasmata convertit', 'forasmuch as it turns to the phantasms').
+st_sense(sensus(ex_parte_ipsius_intelligentis), 'ex parte intelligentis', 'on the part of him who understands').
+st_sense(sensus(ex_parte_rei_intellectae), 'ex parte rei intellectae', 'as regards the thing understood').
+st_sense(sensus(in_absoluta_consideratione_quidditatis_rei), 'in absoluta consideratione quidditatis rei', 'in the absolute consideration of the quiddity of a thing').
+st_sense(sensus(in_accipiendo_scientiam), 'in accipiendo scientiam', 'in the acquisition of knowledge').
+st_sense(sensus(in_applicatione_ad_appetibile), 'in applicatione ad appetibile', 'in the practical judgment of the appetible object').
+st_sense(sensus(in_complemento_scientiae), 'in complemento scientiae', 'in perfect knowledge').
+st_sense(sensus(inquantum_abstrahit_a_phantasmatibus), 'inquantum abstrahit a phantasmatibus', 'inasmuch as it abstracts from the phantasms').
+st_sense(sensus(per_modum_ipsius_rei_intellectae), 'per modum ipsius rei intellectae', 'as the thing understood itself').
+st_sense(sensus(per_modum_multorum_per_diversas_species), 'per modum multorum, per diversas species', 'as many, by diverse species').
+st_sense(sensus(per_modum_similitudinis_rei_intellectae), 'per modum similitudinis rei intellectae', 'by the likeness of the thing understood').
+st_sense(sensus(quantum_ad_hoc_ipsum_quod_est_intelligi), 'quantum ad hoc ipsum quod est intelligi vel abstrahi', 'as to the fact that it is understood or abstracted').
+st_sense(sensus(quantum_ad_ipsam_naturam_cui_accidit_intelligi), 'quantum ad ipsam naturam cui accidit intelligi', 'as to the nature itself to which it occurs to be understood').
+st_sense(sensus(secundum_compositionem_et_divisionem), 'secundum compositionem et divisionem', 'in regard to composition and division').
+st_sense(sensus(secundum_ordinem_perfectionis_sive_intentionis_naturae), 'secundum ordinem perfectionis, sive intentionis naturae', 'in the order of perfection or of the intention of nature').
+st_sense(sensus(secundum_quod_sunt_partes_definitionis), 'secundum quod sunt partes definitionis', 'as parts of the definition').
+st_sense(sensus(secundum_viam_generationis_et_temporis), 'secundum viam generationis et temporis', 'by way of generation and time').
+st_sense(sensus(si_ly_aliter_accipiatur_ex_parte_intelligentis), 'si ly aliter accipiatur ex parte intelligentis', 'if "otherwise" is taken on the part of the one who understands').
+st_sense(sensus(si_ly_aliter_referatur_ad_rem_intellectam), 'si ly aliter referatur ad rem intellectam', 'if "otherwise" refers to the thing understood').
+st_sense(sensus(sub_quadam_confusione_per_unam_formam_totius), 'sub quadam confusione, per unam formam totius', 'in a confused way, through the one form of the whole').
+st_sense(sensus(sub_ratione_ipsius_comparationis_vel_differentiae), 'sub ratione ipsius comparationis vel differentiae', 'in relation to their difference or comparison').
+st_sense(sensus(supra_tempus_quod_est_numerus_motus_corporalium), 'supra tempus quod est numerus motus corporalium rerum', 'above the time which is the measure of the movement of corporeal things').
+st_sense(sensus(supra_vicissitudinem_intelligibilium_operationum), 'supra vicissitudinem intelligibilium operationum', 'above the vicissitude of intelligible operations').
+st_sense(sensus(ut_pars_rationis_minus_communis), 'ut pars rationis minus communis', 'as part of the idea of the less common').
+st_sense(sensus(ut_totum_in_quo_minus_commune_continetur_in_potentia), 'ut totum, in quo minus commune continetur in potentia', 'as the whole, in which the less common is potentially contained').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -6415,6 +6523,11 @@ plural_name(species_intelligibiles_nostri_intellectus).
 plural_name(species_sensibiles).
 plural_name(res_materiales).
 plural_name(acta_dormientis_contra_mores).
+plural_name(contradictoriae).
+plural_name(magis_universalia).
+plural_name(phantasmata).
+plural_name(scientiae).
+plural_name(voces).
 name_gender(terra, f).
 name_gender(aquae_supra_firmamentum, f).
 name_gender(aquae_supra_et_infra_firmamentum, f).
@@ -6503,6 +6616,14 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(cognitio_singularium, f).
+name_gender(contradictoriae, f).
+name_gender(magis_universalia, f).
+name_gender(phantasmata, f).
+name_gender(scientiae, f).
+name_gender(unus_homo, m).
+name_gender(visus, m).
+name_gender(voces, f).
 name_gender(sensus_animae, m).
 name_gender(scientia_naturalis, f).
 name_gender(species_intelligibiles_nostri_intellectus, f).
