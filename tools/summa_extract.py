@@ -25,7 +25,8 @@ CT = ROOT / "sources/aquinas/corpusthomisticum"
 ISI = ROOT / "sources/aquinas/summa/FP"
 CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html",
             "sth1044.html", "sth1050.html", "sth1065.html",
-            "sth1075.html", "sth1077.html", "sth1084.html", "sth1090.html"]
+            "sth1075.html", "sth1077.html", "sth1084.html", "sth1090.html",
+            "sth1103.html"]
 
 # Questions of one article (I qq.71-72): no prologue and no article
 # title of their own.  The Leonine prints the prologue's sentence at the
@@ -42,7 +43,10 @@ EN_FIXES = {46: [("Objection 1:</i></b>: Further, eternal action", "Objection 10
                  ("holds the intellect to be the higher power than the intellect.",
                   "holds the intellect to be the highest power of the soul.")],
             # q.90 a.1 arg. 3: "quaecumque sunt, et nullo modo differunt".
-            90: [("things that exist and do differ are the same", "things that exist and do not differ are the same")]}
+            90: [("things that exist and do differ are the same", "things that exist and do not differ are the same")],
+            # q.114: the anchor of a.5 is printed as a.4's again.
+            114: [('every creature is subject."<br>\n  </table>\n  <hr>\n  <a name="FPQ114A4THEP1"',
+                   'every creature is subject."<br>\n  </table>\n  <hr>\n  <a name="FPQ114A5THEP1"')]}
 SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2, (48, 5): 1, (74, 1): 2}
 # Pieces the Dominican translation leaves out.  isidore.co supplies its
 # own English for them, marked "[missing in Benziger]"; those are kept
@@ -410,6 +414,23 @@ LATIN_QTITLES = {
     100: "De conditione prolis generandae quantum ad iustitiam",
     101: "De conditione prolis generandae quantum ad scientiam",
     102: "De loco hominis, qui est Paradisus",
+    103: "De gubernatione rerum in communi",
+    104: "De effectibus divinae gubernationis in speciali",
+    105: "De mutatione creaturarum a Deo",
+    106: "Quomodo una creatura moveat aliam",
+    107: "De locutionibus Angelorum",
+    108: "De ordinatione Angelorum secundum hierarchias et ordines",
+    109: "De ordinatione malorum Angelorum",
+    110: "De praesidentia Angelorum super creaturam corporalem",
+    111: "De actione Angelorum in homines",
+    112: "De missione Angelorum",
+    113: "De custodia bonorum Angelorum",
+    114: "De impugnatione Daemonum",
+    115: "De actione corporalis creaturae",
+    116: "De fato",
+    117: "De his quae pertinent ad actionem hominis",
+    118: "De traductione hominis ex homine quantum ad animam",
+    119: "De propagatione hominis quantum ad corpus",
 }
 
 

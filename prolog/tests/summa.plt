@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(one_hundred_one_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 101).
+test(one_hundred_eighteen_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 118).
 
-test(four_hundred_eighty_nine_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 489).
+test(five_hundred_seventy_four_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 574).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -75,6 +75,12 @@ answered(st(i, Q, N), 2) :-
 answered(st(i, Q, N), 2) :-
     text(st(i, Q, N, ad(1)), la, T),
     sub_string(T, _, _, _, "responsio ad duo prima").
+%   ... or "Ad alia duo patet responsio" (I q.103 a.4 ad 2) answers the
+%   objection after it too.
+answered(st(i, Q, N), K) :-
+    K > 2, J is K - 1,
+    text(st(i, Q, N, ad(J)), la, T),
+    sub_string(T, _, _, _, "Ad alia duo").
 
 
 test(latin_titles_from_the_prologue, [nondet]) :-
