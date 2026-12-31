@@ -4936,6 +4936,7 @@ st_noun(a_finite_effect, 'effectus finitus', m, 'finite effect', a).
 st_noun(a_form_by_participation, 'forma per participationem', f, 'form had by participation', a).
 st_noun(a_form_of_matter_serving_the_angels_at_their_nod, 'forma materiae Angelis ad nutum servientis', f, 'form of a matter that serves the angels at their nod', a).
 st_noun(a_part_of_the_universe, 'pars universi', f, 'part of the universe', a).
+st_adjective(reduced_to_what_is_such_by_its_essence, la('reductus ad id quod est per essentiam', 'reducta ad id quod est per essentiam', 'reductum ad id quod est per essentiam'), 'reduced to what is such by its essence', 'thing reduced to what is such by its essence').
 st_adjective(arranged_by_chance, la('a casu dispositus', 'a casu dispositus', 'a casu dispositus'), 'arranged by chance', 'thing arranged by chance').
 st_adjective(caused_by_a_composite_agent_moved_by_a_spiritual_substance, la('ab agente composito quod a substantia spirituali movetur causatus', 'ab agente composito quod a substantia spirituali movetur causatus', 'ab agente composito quod a substantia spirituali movetur causatus'), 'caused by a composite agent moved by a spiritual substance', 'thing caused by a composite agent moved by a spiritual substance').
 st_adjective(caused_by_the_heavenly_bodies, la('a corporibus caelestibus causatus', 'a corporibus caelestibus causatus', 'a corporibus caelestibus causatus'), 'caused by the heavenly bodies', 'thing caused by the heavenly bodies').

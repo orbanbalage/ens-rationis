@@ -228,7 +228,8 @@ ratio(st(i, 65, 4), obj(1),
       prop(a, corporeal_form, poured_into_matter_by_the_angels)).
 ratio(st(i, 65, 4), obj(2),
       [ creaturae_corporales_participant_formas - prop(a, corporeal_form, a_form_by_participation),
-        per_participationem_ad_per_essentiam - prop(a, a_form_by_participation, poured_into_matter_by_the_angels) ],
+        per_participationem_ad_per_essentiam - prop(a, a_form_by_participation, reduced_to_what_is_such_by_its_essence),
+        formae_participatae_a_substantiis_spiritualibus - if(prop(a, a_form_by_participation, reduced_to_what_is_such_by_its_essence), prop(a, a_form_by_participation, poured_into_matter_by_the_angels)) ],
       prop(a, corporeal_form, poured_into_matter_by_the_angels)).
 ratio(st(i, 65, 4), obj(3),
       [ multo_magis_a_spiritualibus_substantiis - if(prop(a, corporeal_form, caused_by_the_heavenly_bodies), prop(a, corporeal_form, poured_into_matter_by_the_angels)),
@@ -272,7 +273,10 @@ ratio(st(i, 65, 4), ad(2),
 %   mind; or, if the angels, forms come from them by movement, not by
 %   influx.
 solutio(st(i, 65, 4), 1, distinguo(a_formis_sine_materia_veniunt_formae_in_materia, sensus(a_rationibus_in_mente_divina_vel_ab_angelis_per_motum), sensus(ab_angelis_per_influxum))).
-solutio(st(i, 65, 4), 2, nego(per_participationem_ad_per_essentiam)).
+%   St Thomas grants the axiom (participated forms are reduced to the
+%   intelligible forms of the angels, or to the divine types) and denies
+%   that this is to be poured in by self-subsisting forms.
+solutio(st(i, 65, 4), 2, nego(formae_participatae_a_substantiis_spiritualibus)).
 %   Ad 3: the heavenly bodies cause forms here below by moving, not by
 %   pouring them in.
 solutio(st(i, 65, 4), 3, distinguo(corpora_caelestia_causant_formas, sensus(movendo), sensus(influendo))).
@@ -280,7 +284,8 @@ solutio(st(i, 65, 4), 3, distinguo(corpora_caelestia_causant_formas, sensus(move
 st_cite(a_formis_sine_materia_veniunt_formae_in_materia, 'dicit enim Boetius, in libro de Trin., quod a formis quae sunt sine materia, veniunt formae quae sunt in materia; ... formae autem quae sunt in materia, sunt formae corporum', 'for Boethius says (De Trin. i): From forms that are without matter come the forms that are in matter; ... and forms that are in matter are the forms of bodies').
 st_cite(formae_sine_materia_substantiae_spirituales, 'formae autem quae sunt sine materia, sunt substantiae spirituales; ... ergo formae corporum sunt a spiritualibus substantiis', 'but forms that are without matter are spiritual substances; ... therefore, the forms of bodies are from spiritual substances').
 st_cite(creaturae_corporales_participant_formas, 'creaturae autem corporales participant formas', 'whereas corporeal creatures have forms by participation').
-st_cite(per_participationem_ad_per_essentiam, 'omne quod est per participationem, reducitur ad id quod est per essentiam; sed spirituales substantiae per suam essentiam sunt formae; ... ergo formae corporalium rerum sunt a spiritualibus substantiis derivatae', 'all that is such by participation is reduced to that which is such by its essence; but spiritual substances are forms essentially; ... therefore the forms of corporeal things are derived from spiritual substances').
+st_cite(per_participationem_ad_per_essentiam, 'omne quod est per participationem, reducitur ad id quod est per essentiam', 'all that is such by participation is reduced to that which is such by its essence').
+st_cite(formae_participatae_a_substantiis_spiritualibus, 'sed spirituales substantiae per suam essentiam sunt formae', 'but spiritual substances are forms essentially').
 st_cite(multo_magis_a_spiritualibus_substantiis, 'spirituales substantiae magis habent virtutem causandi quam corpora caelestia; ... ergo multo magis a spiritualibus substantiis formae quae sunt in materia, derivantur', 'spiritual substances have more power of causation than the heavenly bodies; ... much more, therefore, are material forms derived from spiritual substances').
 st_cite(corpora_caelestia_causant_formas, 'sed corpora caelestia causant formas in istis inferioribus, unde dicuntur esse generationis et corruptionis causa', 'but the heavenly bodies give form to things here below, for which reason they are said to cause generation and corruption').
 st_cite(a_quo_speciem_recipit_ei_ad_nutum_servit, 'illi autem ad nutum dicitur servire corporalis materia, a quo speciem recipit', 'but corporeal matter may be said thus to serve that from which it receives its form').
