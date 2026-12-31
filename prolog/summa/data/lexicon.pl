@@ -7162,6 +7162,33 @@ st_sense(sensus(quantum_ad_immortalitatem_simpliciter), 'quantum ad immortalitat
 st_sense(sensus(si_cibus_immortalem_simpliciter_faceret), 'si cibus immortalem simpliciter faceret', 'if the food made one immortal absolutely').
 st_sense(sensus(si_corruptionem_impediret_ad_determinatum_tempus), 'si corruptionem impediret usque ad determinatum tempus', 'if it warded off corruption for a definite time').
 
+%   ---------------------------------------------------------------- I q.98
+
+st_adjective(begetting_by_coition, la('generans per coitum', 'generans per coitum', 'generans per coitum'), 'one begetting by coition', 'one begetting by coition').
+st_adjective(begetting_offspring_for_the_multiplication_of_the_human_race, la('generans ad multiplicationem humani generis', 'generans ad multiplicationem humani generis', 'generans ad multiplicationem humani generis'), 'one begetting offspring for the multiplication of the human race', 'one begetting offspring for the multiplication of the human race').
+st_adjective(commanded_to_increase_and_multiply, la('cui praeceptum est crescere et multiplicari', 'cui praeceptum est crescere et multiplicari', 'cui praeceptum est crescere et multiplicari'), 'one commanded to increase and multiply', 'one commanded to increase and multiply').
+st_adjective(having_a_body_naturally_corruptible, la('habens corpus naturaliter corruptibile', 'habens corpus naturaliter corruptibile', 'habens corpus naturaliter corruptibile'), 'one having a body naturally corruptible', 'one having a body naturally corruptible').
+st_adjective(like_an_angel, la('Angelo similis', 'Angelo similis', 'Angelo simile'), 'like an angel', 'thing like an angel').
+st_adjective(living_for_ever, la('in perpetuum vivens', 'in perpetuum vivens', 'in perpetuum vivens'), 'one living for ever', 'one living for ever').
+st_adjective(made_like_the_beasts, la('bestiis similis factus', 'bestiis similis facta', 'bestiis simile factum'), 'made like the beasts', 'thing made like the beasts').
+st_adjective(made_male_and_female_before_sin, la('ante peccatum masculus et femina factus', 'ante peccatum masculus et femina facta', 'ante peccatum masculus et femina factum'), 'made male and female before sin', 'thing made male and female before sin').
+st_adjective(one_in_whom_virginal_integrity_is_corrupted, la('in quo integritas virginalis corrumpitur', 'in quo integritas virginalis corrumpitur', 'in quo integritas virginalis corrumpitur'), 'one in whom virginal integrity is corrupted', 'one in whom virginal integrity is corrupted').
+st_adjective(one_who_awaited_the_divine_command_as_to_the_time_of_union, la('expectans divinam auctoritatem ad determinatum tempus commixtionis', 'expectans divinam auctoritatem ad determinatum tempus commixtionis', 'expectans divinam auctoritatem ad determinatum tempus commixtionis'), 'one who awaited the special Divine command relative to the time of union', 'one who awaited the special Divine command relative to the time of union').
+st_adjective(one_who_had_intercourse_in_paradise, la('in Paradiso carnaliter coniunctus', 'in Paradiso carnaliter coniuncta', 'in Paradiso carnaliter coniunctum'), 'one who had intercourse while still in paradise', 'one who had intercourse while still in paradise').
+st_adjective(one_who_would_use_things_in_common_without_strife, la('rebus communiter utens absque periculo discordiae', 'rebus communiter utens absque periculo discordiae', 'rebus communiter utens absque periculo discordiae'), 'one who would use things in common without any danger of strife', 'one who would use things in common without any danger of strife').
+st_adjective(one_whose_individuals_are_directly_intended_by_the_author_of_nature, la('cuius multitudo individuorum est per se intenta a naturae auctore', 'cuius multitudo individuorum est per se intenta a naturae auctore', 'cuius multitudo individuorum est per se intenta a naturae auctore'), 'one whose multitude of individuals is the direct purpose of the Author of nature', 'one whose multitude of individuals is the direct purpose of the Author of nature').
+st_adjective(requiring_a_division_of_possessions, la('indigens divisione possessionum', 'indigens divisione possessionum', 'indigens divisione possessionum'), 'one requiring a division of possessions', 'one requiring a division of possessions').
+st_adjective(subject_to_corruption, la('corruptioni subiectus', 'corruptioni subiecta', 'corruptioni subiectum'), 'subject to corruption', 'thing subject to corruption').
+st_adjective(subject_to_the_deformity_of_immoderate_concupiscence, la('deformitati immoderatae concupiscentiae subiectus', 'deformitati immoderatae concupiscentiae subiecta', 'deformitati immoderatae concupiscentiae subiectum'), 'subject to the deformity of excessive concupiscence', 'thing subject to the deformity of excessive concupiscence').
+st_sense(sensus(quantum_ad_praeservationem_corporis_per_animam), 'quantum ad praeservationem corporis a corruptione per animam', 'as to the bodys being preserved from corruption by the soul').
+st_sense(sensus(quantum_ad_corpus_quantum_erat_de_se), 'quantum ad corpus, quantum erat de se', 'as to the body in itself').
+st_sense(sensus(de_generatione_propter_conservationem_speciei), 'de generatione propter conservationem speciei', 'of generation for the preservation of the species').
+st_sense(sensus(de_generatione_propter_multiplicationem_individuorum), 'de generatione propter multiplicationem individuorum', 'of generation for the multiplication of individuals').
+st_sense(sensus(per_spiritualem_mentem), 'per spiritualem mentem', 'in his spirituality of mind').
+st_sense(sensus(secundum_vitam_animalem_quantum_ad_corpus), 'secundum vitam animalem quantum ad corpus', 'as to the animal life of his body').
+st_sense(sensus(inquantum_fervorem_concupiscentiae_ratione_moderari_non_potest), 'inquantum delectationem coitus et fervorem concupiscentiae ratione moderari non potest', 'in that he cannot moderate the delight and ardor of concupiscence by reason').
+st_sense(sensus(in_statu_in_quo_nihil_fuisset_quod_ratione_non_moderaretur), 'in statu in quo nihil fuisset quod ratione non moderaretur', 'in the state in which nothing would have happened that was not regulated by reason').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
