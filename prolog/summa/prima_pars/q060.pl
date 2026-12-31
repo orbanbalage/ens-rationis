@@ -59,7 +59,9 @@ solutio(st(i, 60, 1), 1, distinguo(amor_naturalis_contra_intellectualem, sensus(
 %   given it by the author of its nature, yet not so as not to act, since
 %   it has free will.
 solutio(st(i, 60, 1), 2, distinguo(angeli_non_aguntur_sed_agunt, sensus(sic_quod_non_agant), sensus(inquantum_inclinatio_naturalis_est_eis_indita_ab_auctore_naturae))).
-solutio(st(i, 60, 1), 3, distinguo(dilectio_recta_aut_non_recta, sensus(de_rectitudine_caritatis_et_virtutis), sensus(de_rectitudine_naturalis_dilectionis))).
+%   Ad 3: natural love is not right with the rectitude of charity nor
+%   wrong, but has its own rectitude; so the premiss is denied.
+solutio(st(i, 60, 1), 3, nego(dilectio_recta_aut_non_recta)).
 
 st_cite(amor_naturalis_contra_intellectualem, 'amor enim naturalis dividitur contra intellectualem; ut patet per Dionysium, IV cap. de Div. Nom.', 'for natural love is contradistinguished from intellectual love, as Dionysius states (Div. Nom. iv)').
 st_cite(amor_angeli_intellectualis, 'sed amor Angeli est intellectualis; ergo non est naturalis', 'but an angel\'s love is intellectual; therefore it is not natural').
@@ -221,16 +223,18 @@ ratio(st(i, 60, 4), respondeo,
         diligit_quod_est_secum_unum_secundum_speciem - prop(a, agreeing_in_nature_with_another_angel, loving_another_angel_naturally_as_itself) ],
       prop(a, angel, loving_another_angel_naturally_as_itself)).
 %   Ad 1: "as itself" taken on the side of the thing known: it knows the
-%   other to be as it knows itself to be.
+%   other as itself, knowing the other to be as it knows itself to be.
 ratio(st(i, 60, 4), ad(1),
-      [ cognoscit_alium_esse_sicut_seipsum - prop(a, angel, knowing_another_to_be_as_it_knows_itself_to_be) ],
-      prop(a, angel, knowing_another_to_be_as_it_knows_itself_to_be)).
+      [ cognoscit_alium_esse_sicut_seipsum - prop(a, angel, knowing_another_angel_as_itself) ],
+      prop(a, angel, knowing_another_angel_as_itself)).
 %   Ad 3: nor can this natural love be removed even from the bad angels.
 ratio(st(i, 60, 4), ad(3),
       [ nec_removeri_potest_ab_angelis_malis - prop(a, daemones, having_natural_love_towards_the_other_angels) ],
       prop(a, daemones, having_natural_love_towards_the_other_angels)).
 
-solutio(st(i, 60, 4), 1, distinguo(dilectio_sequitur_cognitionem_alterius, sensus(ex_parte_diligentis_et_cognoscentis), sensus(ex_parte_cogniti_et_dilecti))).
+%   The minor holds of "as itself" on the part of the knower (itself by
+%   its essence, another not), not on the part of the thing known.
+solutio(st(i, 60, 4), 1, distinguo(non_cognoscit_alium_sicut_seipsum, sensus(ex_parte_diligentis_et_cognoscentis), sensus(ex_parte_cogniti_et_dilecti))).
 %   Ad 2: "as" designates not equality but likeness: it naturally loves
 %   more what is one in number than what is one in species.
 solutio(st(i, 60, 4), 2, distinguo(causa_potior_causato, sensus(si_sicut_designet_aequalitatem), sensus(cum_sicut_designet_similitudinem))).
