@@ -248,7 +248,7 @@ text(st(i, 26, 4, ad(2)), la,
      "Ad secundum dicendum quod bona quae sunt in corporalibus corporaliter, in Deo sunt spiritualiter, secundum modum suum. Et haec dicta sufficiant de his quae pertinent ad divinae essentiae unitatem.").
 source(st(i, 26, 4, ad(2)), la, aquinas(summa_theologiae, part(1), q(26), a(4), ad(2))).
 text(st(i, 26, 4, ad(2)), en,
-     "The good that exists in things corporeal in a corporeal manner, is also in God, but in a spiritual manner. We have now spoken enough concerning what pertains to the unity of the divine essence. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "The good that exists in things corporeal in a corporeal manner, is also in God, but in a spiritual manner. We have now spoken enough concerning what pertains to the unity of the divine essence.").
 source(st(i, 26, 4, ad(2)), en, aquinas(summa_theologiae, part(1), q(26), a(4), ad(2))).
 translator(st(i, 26, 4, ad(2)), en, published(dominican_fathers_1920)).
 about(st(i, 26, 4, ad(2)), st(i, 26, 4)).

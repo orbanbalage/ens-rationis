@@ -611,7 +611,7 @@ text(st(i, 16, 8, ad(4)), la,
      "Ad quartum dicendum quod sessio Socratis, quae est causa veritatis huius propositionis, Socrates sedet, non eodem modo se habet dum Socrates sedet, et postquam sederit, et antequam sederet. Unde et veritas ab hoc causata, diversimode se habet; et diversimode significatur propositionibus de praesenti, praeterito et futuro. Unde non sequitur quod, licet altera trium propositionum sit vera, quod eadem veritas invariabilis maneat.").
 source(st(i, 16, 8, ad(4)), la, aquinas(summa_theologiae, part(1), q(16), a(8), ad(4))).
 text(st(i, 16, 8, ad(4)), en,
-     "The sitting of Socrates, which is the cause of the truth of the proposition, \"Socrates sits,\" has not the same meaning when Socrates sits, after he sits, and before he sits. Hence the truth which results, varies, and is variously signified by these propositions concerning present, past, or future. Thus it does not follow, though one of the three propositions is true, that the same truth remains invariable. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "The sitting of Socrates, which is the cause of the truth of the proposition, \"Socrates sits,\" has not the same meaning when Socrates sits, after he sits, and before he sits. Hence the truth which results, varies, and is variously signified by these propositions concerning present, past, or future. Thus it does not follow, though one of the three propositions is true, that the same truth remains invariable.").
 source(st(i, 16, 8, ad(4)), en, aquinas(summa_theologiae, part(1), q(16), a(8), ad(4))).
 translator(st(i, 16, 8, ad(4)), en, published(dominican_fathers_1920)).
 about(st(i, 16, 8, ad(4)), st(i, 16, 8)).

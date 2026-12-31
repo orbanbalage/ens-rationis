@@ -1013,7 +1013,7 @@ text(st(i, 12, 13, ad(3)), la,
      "Ad tertium dicendum quod fides cognitio quaedam est, inquantum intellectus determinatur per fidem ad aliquod cognoscibile. Sed haec determinatio ad unum non procedit ex visione credentis, sed a visione eius cui creditur. Et sic, inquantum deest visio, deficit a ratione cognitionis quae est in scientia, nam scientia determinat intellectum ad unum per visionem et intellectum primorum principiorum.").
 source(st(i, 12, 13, ad(3)), la, aquinas(summa_theologiae, part(1), q(12), a(13), ad(3))).
 text(st(i, 12, 13, ad(3)), en,
-     "Faith is a kind of knowledge, inasmuch as the intellect is determined by faith to some knowable object. But this determination to one object does not proceed from the vision of the believer, but from the vision of Him who is believed. Thus as far as faith falls short of vision, it falls short of the knowledge which belongs to science, for science determines the intellect to one object by the vision and understanding of first principles. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "Faith is a kind of knowledge, inasmuch as the intellect is determined by faith to some knowable object. But this determination to one object does not proceed from the vision of the believer, but from the vision of Him who is believed. Thus as far as faith falls short of vision, it falls short of the knowledge which belongs to science, for science determines the intellect to one object by the vision and understanding of first principles.").
 source(st(i, 12, 13, ad(3)), en, aquinas(summa_theologiae, part(1), q(12), a(13), ad(3))).
 translator(st(i, 12, 13, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 12, 13, ad(3)), st(i, 12, 13)).

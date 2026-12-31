@@ -320,7 +320,7 @@ text(st(i, 21, 4, ad(4)), la,
      "Ad quartum dicendum quod, licet creationi non praesupponatur aliquid in rerum natura, praesupponitur tamen aliquid in Dei cognitione. Et secundum hoc etiam salvatur ibi ratio iustitiae, inquantum res in esse producitur, secundum quod convenit divinae sapientiae et bonitati. Et salvatur quodammodo ratio misericordiae, inquantum res de non esse in esse mutatur.").
 source(st(i, 21, 4, ad(4)), la, aquinas(summa_theologiae, part(1), q(21), a(4), ad(4))).
 text(st(i, 21, 4, ad(4)), en,
-     "Although creation presupposes nothing in the universe; yet it does presuppose something in the knowledge of God. In this way too the idea of justice is preserved in creation; by the production of beings in a manner that accords with the divine wisdom and goodness. And the idea of mercy, also, is preserved in the change of creatures from non-existence to existence. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "Although creation presupposes nothing in the universe; yet it does presuppose something in the knowledge of God. In this way too the idea of justice is preserved in creation; by the production of beings in a manner that accords with the divine wisdom and goodness. And the idea of mercy, also, is preserved in the change of creatures from non-existence to existence.").
 source(st(i, 21, 4, ad(4)), en, aquinas(summa_theologiae, part(1), q(21), a(4), ad(4))).
 translator(st(i, 21, 4, ad(4)), en, published(dominican_fathers_1920)).
 about(st(i, 21, 4, ad(4)), st(i, 21, 4)).

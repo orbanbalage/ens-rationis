@@ -3842,6 +3842,53 @@ st_sense(sensus(quia_ab_eo_incipit_tempus), 'quia ab eo incipit tempus', 'becaus
 st_sense(sensus(in_causis_efficientibus_per_accidens), 'quod in causis efficientibus per accidens proceditur in infinitum, ut homo generatur ab homine', 'that there is an infinite series of efficient causes accidentally, as man is begotten of man').
 st_sense(sensus(in_causis_efficientibus_per_se), 'quod in causis efficientibus per se proceditur in infinitum, quod improbatur', 'that there is an infinite series of efficient causes per se, which is disproved').
 
+%   ---------------------------------------------------------------- I q.47
+
+st_name(distinctio_et_multitudo_rerum, 'distinctio et multitudo rerum', 'the distinction and multitude of things').
+st_name(finis_creaturae, 'finis creaturae', 'the end of the creation').
+st_name(inaequalitas_rerum, 'inaequalitas rerum', 'the inequality of things').
+st_adjective(from_the_intention_of_the_first_agent, la('ex intentione primi agentis', 'ex intentione primi agentis', 'ex intentione primi agentis'), 'from the intention of the first agent', 'thing from the intention of the first agent').
+st_adjective(being_from_god, la('a Deo', 'a Deo', 'a Deo'), 'from God', 'thing from God').
+st_adjective(supremely_one, la('maxime unus', 'maxime unus', 'maxime unus'), 'supremely one', 'thing supremely one').
+st_adjective(the_one_exemplar_cause_of_his_effect, la('unus et causa exemplaris sui effectus', 'unus et causa exemplaris sui effectus', 'unus et causa exemplaris sui effectus'), 'one and the exemplar cause of His effect', 'one who is one and the exemplar cause of his effect').
+st_adjective(required_to_represent_the_divine_goodness, la('ad repraesentandam divinam bonitatem requisitus', 'ad repraesentandam divinam bonitatem requisitus', 'ad repraesentandam divinam bonitatem requisitus'), 'required to represent the divine goodness, which one creature cannot do sufficiently', 'thing required to represent the divine goodness').
+st_adjective(a_voluntary_agent_acting_by_an_understood_form, la('agens voluntarium per formam intellectam agens', 'agens voluntarium per formam intellectam agens', 'agens voluntarium per formam intellectam agens'), 'a voluntary agent, acting by an intellectual form', 'voluntary agent acting by an intellectual form').
+st_adjective(able_to_make_many_things_though_one, la('licet unus, potens multa facere', 'licet unus, potens multa facere', 'licet unus, potens multa facere'), 'able, though one, to make many things', 'one able, though one, to make many things').
+st_adjective(representing_the_first_exemplar_perfectly, la('exemplar primum perfecte repraesentans', 'exemplar primum perfecte repraesentans', 'exemplar primum perfecte repraesentans'), 'such as to represent the first exemplar perfectly', 'thing representing the first exemplar perfectly').
+st_adjective(equal_to_its_end_which_is_god, la('fini qui est Deus adaequatus', 'fini qui est Deus adaequatus', 'fini qui est Deus adaequatus'), 'a means equal to its end, which is God', 'thing equal to its end which is God').
+st_adjective(caused_by_the_wisdom_of_god, la('ex sapientia Dei causata', 'ex sapientia Dei causata', 'ex sapientia Dei causata'), 'caused by the wisdom of God', 'thing caused by the wisdom of God').
+st_adjective(making_all_things_equal, la('omnia aequalia faciens', 'omnia aequalia faciens', 'omnia aequalia faciens'), 'one who makes all things equal', 'one who makes all things equal').
+st_adjective(the_best_agent, la('optimus', 'optimus', 'optimus'), 'the best', 'one who is the best').
+st_adjective(one_in_unity, la('unus', 'unus', 'unus'), 'one', 'one who is one').
+st_adjective(presupposing_inequality_in_giving_being, la('inaequalitatem rerum praesupponens in operatione qua esse communicat', 'inaequalitatem rerum praesupponens in operatione qua esse communicat', 'inaequalitatem rerum praesupponens in operatione qua esse communicat'), 'one who presupposes an inequality of things to the operation whereby He gives being', 'one presupposing an inequality of things in giving being').
+st_adjective(required_for_the_perfection_of_the_universe, la('ad perfectionem universi requisita', 'ad perfectionem universi requisita', 'ad perfectionem universi requisita'), 'required for the perfection of the universe', 'thing required for the perfection of the universe').
+st_adjective(the_cause_of_the_formal_distinction_of_things, la('causa distinctionis formalis rerum', 'causa distinctionis formalis rerum', 'causa distinctionis formalis rerum'), 'the cause of the formal distinction of things', 'cause of the formal distinction of things').
+st_adjective(making_the_universe_best_as_a_whole_and_one_creature_better_than_another, la('totum universum optimum constituens, unam creaturam alia meliorem', 'totum universum optimum constituens, unam creaturam alia meliorem', 'totum universum optimum constituens, unam creaturam alia meliorem'), 'one who made the universe best as a whole, and one creature better than another', 'one making the universe best as a whole').
+st_adjective(sharing_only_in_an_equality_of_proportion, la('aequalitatem proportionis tantum participans', 'aequalitatem proportionis tantum participans', 'aequalitatem proportionis tantum participans'), 'such as to share in an equality of proportion only', 'thing sharing in an equality of proportion only').
+st_adjective(a_maker_of_many_worlds, la('plures mundos producens', 'plures mundos producens', 'plures mundos producens'), 'one who has produced many worlds', 'one producing many worlds').
+st_adjective(creating_by_a_reason_with_infinite_power, la('non sine ratione creans, potentia infinitus', 'non sine ratione creans, potentia infinitus', 'non sine ratione creans, potentia infinitus'), 'one who created things not without a reason, and whose power is infinite', 'one creating by a reason with infinite power').
+st_adjective(doing_what_is_better, la('faciens quod melius est', 'faciens quod melius est', 'faciens quod melius est'), 'one who does what is best', 'one doing what is best').
+st_adjective(having_a_form_in_matter, la('formam in materia habens', 'formam in materia habens', 'formam in materia habens'), 'a thing having a form in matter', 'thing having a form in matter').
+st_adjective(multipliable_in_number, la('secundum numerum multiplicabilis', 'secundum numerum multiplicabilis', 'secundum numerum multiplicabilis'), 'such as can be multiplied in number', 'thing multipliable in number').
+st_adjective(the_whole_of_things_from_god_ordered_to_each_other_and_to_god, la('universitas eorum quae sunt a Deo, ad invicem et ad Deum ordinata', 'universitas eorum quae sunt a Deo, ad invicem et ad Deum ordinata', 'universitas eorum quae sunt a Deo, ad invicem et ad Deum ordinata'), 'the whole of what comes from God, ordered to each other and to God', 'whole of things from God ordered to each other and to God').
+st_adjective(ordering_all_things_in_one_order_and_to_one_end, la('omnia uno ordine et ad unum ordinans', 'omnia uno ordine et ad unum ordinans', 'omnia uno ordine et ad unum ordinans'), 'one who orders all things in one order and to one end', 'one ordering all things in one order and to one end').
+st_adjective(intending_material_plurality_as_end, la('pluralitatem materialem ut finem intendens', 'pluralitatem materialem ut finem intendens', 'pluralitatem materialem ut finem intendens'), 'one who intends material plurality as the end', 'one intending material plurality as end').
+st_adjective(composed_of_the_whole_of_its_matter, la('ex sua tota materia constans', 'ex sua tota materia constans', 'ex sua tota materia constans'), 'composed of the whole of its matter', 'thing composed of the whole of its matter').
+st_sense(sensus(de_agente_per_naturam_quod_agit_per_formam_per_quam_est), 'de agente per naturam, quod agit per formam per quam est', 'of a natural agent, which acts by the form which makes it what it is').
+st_sense(sensus(de_agente_voluntario_quod_agit_per_formam_intellectam), 'de agente voluntario, quale est Deus, quod agit per formam intellectam', 'of a voluntary agent, such as God is, which acts by an intellectual form').
+st_sense(sensus(de_exemplato_quod_perfecte_repraesentat_exemplar), 'de exemplato quod perfecte repraesentat exemplar, ut imago increata', 'of a representation which reflects the exemplar perfectly, as the uncreated image').
+st_sense(sensus(de_exemplato_quod_non_perfecte_repraesentat), 'de exemplato quod non perfecte repraesentat exemplar, ut omnis creatura', 'of a representation which does not reflect the exemplar perfectly, as every creature').
+st_sense(sensus(quando_id_quod_est_ad_finem_adaequat_finem), 'quando id quod est ad finem adaequat finem', 'when the means is equal to the end').
+st_sense(sensus(quando_non_adaequat_ut_creatura_deum), 'quando non adaequat finem, sicut creatura finem qui est Deus', 'when it is not equal to the end, as the creature to its end, which is God').
+st_sense(sensus(producere_totum_effectum_optimum), 'producere totum effectum suum optimum', 'to produce an effect which is best in its entirety').
+st_sense(sensus(quamlibet_partem_facere_optimam_simpliciter), 'quamlibet partem totius facere optimam simpliciter', 'to make every part of the whole the best absolutely').
+st_sense(sensus(de_primo_quod_procedit_ab_unitate_scilicet_filio), 'de primo quod procedit ab unitate, scilicet filio, cui appropriatur aequalitas', 'of the first that proceeds from unity, the Son, to whom equality is appropriated').
+st_sense(sensus(de_creatura_cui_competit_inaequalitas), 'de creatura, cui competit inaequalitas', 'of the creature, to which inequality belongs').
+st_sense(sensus(in_retributione_praemiorum), 'in retributione praemiorum, quorum inaequalitas debetur inaequalibus meritis', 'in the distribution of rewards, whose inequality is due to unequal merits').
+st_sense(sensus(in_constitutione_rerum), 'in constitutione rerum', 'in the constitution of things').
+st_sense(sensus(de_eo_quod_non_constat_ex_tota_sua_materia), 'de eo quod non constat ex tota sua materia', 'of what is not composed of the whole of its matter').
+st_sense(sensus(de_mundo_qui_constat_ex_tota_sua_materia), 'de mundo, qui constat ex tota sua materia', 'of the world, which is composed of the whole of its matter').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).

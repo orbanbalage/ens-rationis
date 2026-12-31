@@ -320,7 +320,7 @@ text(st(i, 11, 4, ad(3)), la,
      "Ad tertium dicendum quod, licet omne ens sit unum per suam substantiam, non tamen se habet aequaliter substantia cuiuslibet ad causandam unitatem, quia substantia quorundam est ex multis composita, quorundam vero non.").
 source(st(i, 11, 4, ad(3)), la, aquinas(summa_theologiae, part(1), q(11), a(4), ad(3))).
 text(st(i, 11, 4, ad(3)), en,
-     "Although every being is \"one\" by its substance, still every such substance is not equally the cause of unity; for the substance of some things is compound and of others simple. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "Although every being is \"one\" by its substance, still every such substance is not equally the cause of unity; for the substance of some things is compound and of others simple.").
 source(st(i, 11, 4, ad(3)), en, aquinas(summa_theologiae, part(1), q(11), a(4), ad(3))).
 translator(st(i, 11, 4, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 11, 4, ad(3)), st(i, 11, 4)).

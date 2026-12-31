@@ -692,7 +692,7 @@ text(st(i, 43, 8, ad(all)), la,
      "Et per hoc patet solutio ad obiecta.").
 source(st(i, 43, 8, ad(all)), la, aquinas(summa_theologiae, part(1), q(43), a(8), ad(all))).
 text(st(i, 43, 8, ad(all)), en,
-     "The answers to the objections appear from the above. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "The answers to the objections appear from the above.").
 source(st(i, 43, 8, ad(all)), en, aquinas(summa_theologiae, part(1), q(43), a(8), ad(all))).
 translator(st(i, 43, 8, ad(all)), en, published(dominican_fathers_1920)).
 about(st(i, 43, 8, ad(all)), st(i, 43, 8)).

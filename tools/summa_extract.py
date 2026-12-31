@@ -43,7 +43,10 @@ def clean(s):
     s = re.sub(r"<br\s*/?>", " ", s, flags=re.I)
     s = re.sub(r"<[^>]+>", "", s)
     s = html.unescape(s).replace("\xa0", " ")
-    return re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s+", " ", s).strip()
+    # The isidore.co pages end with a converter's footer, which would
+    # otherwise stick to the last English reply of each question.
+    return re.sub(r"\s*This document converted to HTML on [^.]*\.$", "", s)
 
 
 # ---------------------------------------------------------------- Latin

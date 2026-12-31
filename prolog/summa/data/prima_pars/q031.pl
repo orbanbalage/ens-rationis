@@ -392,7 +392,7 @@ text(st(i, 31, 4, ad(4)), la,
      "Ad quartum dicendum quod non dicimus absolute quod solus filius sit altissimus, sed quod solus sit altissimus cum spiritu sancto, in gloria Dei patris.").
 source(st(i, 31, 4, ad(4)), la, aquinas(summa_theologiae, part(1), q(31), a(4), ad(4))).
 text(st(i, 31, 4, ad(4)), en,
-     "We do not say absolutely that the Son alone is Most High; but that He alone is Most High \"with the Holy Ghost, in the glory of God the Father.\" This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "We do not say absolutely that the Son alone is Most High; but that He alone is Most High \"with the Holy Ghost, in the glory of God the Father.\"").
 source(st(i, 31, 4, ad(4)), en, aquinas(summa_theologiae, part(1), q(31), a(4), ad(4))).
 translator(st(i, 31, 4, ad(4)), en, published(dominican_fathers_1920)).
 about(st(i, 31, 4, ad(4)), st(i, 31, 4)).

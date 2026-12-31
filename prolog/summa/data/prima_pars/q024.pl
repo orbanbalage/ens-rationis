@@ -254,7 +254,7 @@ text(st(i, 24, 3, ad(3)), la,
      "Ad tertium dicendum quod eo modo quo aliquis dicitur deleri de libro vitae, potest dici quod ibi scribatur de novo; vel secundum opinionem hominum, vel secundum quod de novo incipit habere ordinem ad vitam aeternam per gratiam. Quod etiam sub divina notitia comprehenditur, licet non de novo.").
 source(st(i, 24, 3, ad(3)), la, aquinas(summa_theologiae, part(1), q(24), a(3), ad(3))).
 text(st(i, 24, 3, ad(3)), en,
-     "The way in which one is said to be blotted out of the book of life is that in which one is said to be written therein anew; either in the opinion of men, or because he begins again to have relation towards eternal life through grace; which also is included in the knowledge of God, although not anew. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "The way in which one is said to be blotted out of the book of life is that in which one is said to be written therein anew; either in the opinion of men, or because he begins again to have relation towards eternal life through grace; which also is included in the knowledge of God, although not anew.").
 source(st(i, 24, 3, ad(3)), en, aquinas(summa_theologiae, part(1), q(24), a(3), ad(3))).
 translator(st(i, 24, 3, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 24, 3, ad(3)), st(i, 24, 3)).

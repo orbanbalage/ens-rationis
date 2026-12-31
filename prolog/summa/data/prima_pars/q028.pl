@@ -365,7 +365,7 @@ text(st(i, 28, 4, ad(5)), la,
      "Ad quintum dicendum quod via est eadem ab uno termino ad alterum, et e converso; sed tamen respectus sunt diversi. Unde ex hoc non potest concludi quod eadem sit relatio patris ad filium, et e converso, sed posset hoc concludi de aliquo absoluto, si esset medium inter ea.").
 source(st(i, 28, 4, ad(5)), la, aquinas(summa_theologiae, part(1), q(28), a(4), ad(5))).
 text(st(i, 28, 4, ad(5)), en,
-     "The way from one term to another and conversely is the same; nevertheless the mutual relations are not the same. Hence, we cannot conclude that the relation of the father to the son is the same as that of the son to the father; but we could conclude this of something absolute, if there were such between them. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "The way from one term to another and conversely is the same; nevertheless the mutual relations are not the same. Hence, we cannot conclude that the relation of the father to the son is the same as that of the son to the father; but we could conclude this of something absolute, if there were such between them.").
 source(st(i, 28, 4, ad(5)), en, aquinas(summa_theologiae, part(1), q(28), a(4), ad(5))).
 translator(st(i, 28, 4, ad(5)), en, published(dominican_fathers_1920)).
 about(st(i, 28, 4, ad(5)), st(i, 28, 4)).

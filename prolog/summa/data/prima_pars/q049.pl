@@ -317,7 +317,7 @@ text(st(i, 49, 3, ad(6)), la,
      "Ad sextum dicendum quod in causis mali non est procedere in infinitum, sed est reducere omnia mala in aliquam causam bonam, ex qua sequitur malum per accidens.").
 source(st(i, 49, 3, ad(6)), la, aquinas(summa_theologiae, part(1), q(49), a(3), ad(6))).
 text(st(i, 49, 3, ad(6)), en,
-     "In the causes of evil we do not proceed to infinity, but reduce all evils to some good cause, whence evil follows accidentally. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "In the causes of evil we do not proceed to infinity, but reduce all evils to some good cause, whence evil follows accidentally.").
 source(st(i, 49, 3, ad(6)), en, aquinas(summa_theologiae, part(1), q(49), a(3), ad(6))).
 translator(st(i, 49, 3, ad(6)), en, published(dominican_fathers_1920)).
 about(st(i, 49, 3, ad(6)), st(i, 49, 3)).

@@ -245,7 +245,7 @@ text(st(i, 47, 3, ad(3)), la,
      "Ad tertium dicendum quod mundus constat ex sua tota materia. Non enim est possibile esse aliam terram quam istam, quia omnis terra ferretur naturaliter ad hoc medium, ubicumque esset. Et eadem ratio est de aliis corporibus quae sunt partes mundi.").
 source(st(i, 47, 3, ad(3)), la, aquinas(summa_theologiae, part(1), q(47), a(3), ad(3))).
 text(st(i, 47, 3, ad(3)), en,
-     "The world is composed of the whole of its matter. For it is not possible for there to be another earth than this one, since every earth would naturally be carried to this central one, wherever it was. The same applies to the other bodies which are part of the world. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "The world is composed of the whole of its matter. For it is not possible for there to be another earth than this one, since every earth would naturally be carried to this central one, wherever it was. The same applies to the other bodies which are part of the world.").
 source(st(i, 47, 3, ad(3)), en, aquinas(summa_theologiae, part(1), q(47), a(3), ad(3))).
 translator(st(i, 47, 3, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 47, 3, ad(3)), st(i, 47, 3)).

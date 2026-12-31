@@ -356,7 +356,7 @@ text(st(i, 44, 4, ad(4)), la,
      "Ad quartum dicendum quod, cum Deus sit causa efficiens, exemplaris et finalis omnium rerum, et materia prima sit ab ipso, sequitur quod primum principium omnium rerum sit unum tantum secundum rem. Nihil tamen prohibet in eo considerari multa secundum rationem, quorum quaedam prius cadunt in intellectu nostro quam alia.").
 source(st(i, 44, 4, ad(4)), la, aquinas(summa_theologiae, part(1), q(44), a(4), ad(4))).
 text(st(i, 44, 4, ad(4)), en,
-     "Since God is the efficient, the exemplar and the final cause of all things, and since primary matter is from Him, it follows that the first principle of all things is one in reality. But this does not prevent us from mentally considering many things in Him, some of which come into our mind before others. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "Since God is the efficient, the exemplar and the final cause of all things, and since primary matter is from Him, it follows that the first principle of all things is one in reality. But this does not prevent us from mentally considering many things in Him, some of which come into our mind before others.").
 source(st(i, 44, 4, ad(4)), en, aquinas(summa_theologiae, part(1), q(44), a(4), ad(4))).
 translator(st(i, 44, 4, ad(4)), en, published(dominican_fathers_1920)).
 about(st(i, 44, 4, ad(4)), st(i, 44, 4)).

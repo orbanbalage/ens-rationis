@@ -188,7 +188,7 @@ text(st(i, 38, 2, ad(3)), la,
      "Ad tertium dicendum quod donum, antequam detur, est tantum dantis, sed postquam datur, est eius cui datur. Quia igitur donum non importat dationem in actu, non potest dici quod sit donum hominis; sed donum Dei dantis. Cum autem iam datum est, tunc hominis est vel spiritus vel datum.").
 source(st(i, 38, 2, ad(3)), la, aquinas(summa_theologiae, part(1), q(38), a(2), ad(3))).
 text(st(i, 38, 2, ad(3)), en,
-     "Before a gift is given, it belongs only to the giver; but when it is given, it is his to whom it is given. Therefore, because \"Gift\" does not import the actual giving, it cannot be called a gift of man, but the Gift of God giving. When, however, it has been given, then it is the spirit of man, or a gift bestowed on man. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "Before a gift is given, it belongs only to the giver; but when it is given, it is his to whom it is given. Therefore, because \"Gift\" does not import the actual giving, it cannot be called a gift of man, but the Gift of God giving. When, however, it has been given, then it is the spirit of man, or a gift bestowed on man.").
 source(st(i, 38, 2, ad(3)), en, aquinas(summa_theologiae, part(1), q(38), a(2), ad(3))).
 translator(st(i, 38, 2, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 38, 2, ad(3)), st(i, 38, 2)).

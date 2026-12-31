@@ -656,7 +656,7 @@ text(st(i, 23, 8, ad(3)), la,
      "Ad tertium dicendum quod secundae causae non possunt egredi ordinem causae primae universalis, ut supra dictum est; sed ipsum exequuntur. Et ideo praedestinatio per creaturas potest adiuvari, sed non impediri.").
 source(st(i, 23, 8, ad(3)), la, aquinas(summa_theologiae, part(1), q(23), a(8), ad(3))).
 text(st(i, 23, 8, ad(3)), en,
-     "Secondary causes cannot escape the order of the first universal cause, as has been said above (Question [19], Article [6]), indeed, they execute that order. And therefore predestination can be furthered by creatures, but it cannot be impeded by them. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "Secondary causes cannot escape the order of the first universal cause, as has been said above (Question [19], Article [6]), indeed, they execute that order. And therefore predestination can be furthered by creatures, but it cannot be impeded by them.").
 source(st(i, 23, 8, ad(3)), en, aquinas(summa_theologiae, part(1), q(23), a(8), ad(3))).
 translator(st(i, 23, 8, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 23, 8, ad(3)), st(i, 23, 8)).
