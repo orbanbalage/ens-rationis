@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_seventy_five_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 275).
+test(all_two_hundred_eighty_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 280).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,16 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.57: angels know material things and singulars, the future only in
+%   its causes, thoughts only in their effects, and some mysteries of
+%   grace only as revealed in the Word.
+test(angels_knowledge_of_material_things, [nondet]) :-
+    conclusio(st(i, 57, 1), prop(a, angel, knowing_material_things)),
+    prove_ratio(st(i, 57, 2), respondeo(2), _),
+    conclusio(st(i, 57, 3), prop(e, angel, knowing_future_things_in_themselves)),
+    prove_ratio(st(i, 57, 4), respondeo, _),
+    prove_ratio(st(i, 57, 5), respondeo(2), _).
 
 %   q.56: an angel knows itself, another angel, and God by its natural
 %   principles.
