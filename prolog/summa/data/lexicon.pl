@@ -7940,6 +7940,80 @@ st_sense(sensus(statim_post_victoriam), 'statim post victoriam', 'immediately af
 st_sense(sensus(de_poena_quae_ad_impugnandum_relinquit), 'de poena qua daemon superatus ad impugnandum relinquitur', 'of the punishment by which the overcome demon is left to assail').
 st_sense(sensus(de_repulsione_propter_divinam_clementiam), 'de repulsione qua propter divinam clementiam ad tempus repellitur', 'of the driving off by which he is for a time repelled through the divine clemency').
 
+%   ---------------------------------------------------------------- I q.115
+
+st_name(materia_corporalis, 'materia corporalis', 'corporeal matter').
+st_noun(actus_humanus, 'actus humanus', m, 'human action', a).
+st_noun(astrologus, 'astrologus', m, 'astrologer', an).
+st_noun(causa_impediens_effectum_caelestem, 'causa corporea impediens effectum caelestis corporis', f, 'corporeal cause hindering the effect of a heavenly body', a).
+st_noun(concursus_duarum_causarum, 'concursus duarum causarum', m, 'clashing of two causes', a).
+st_noun(dispositio_materialis, 'materialis dispositio ad formas substantiales', f, 'material disposition to the substantial forms', a).
+st_noun(effectus_agentis_materiam_totaliter_subiicientis, 'effectus agentis quod sibi totaliter materiam subiicit', m, 'effect of an agent that subjects the matter to itself entirely', an).
+st_noun(effectus_caelestis_cum_causa_impediente_concurrens, 'effectus corporis caelestis cui causa impediens per accidens concurrit', m, 'effect of a heavenly body with which a hindering cause clashes by accident', an).
+st_noun(effectus_caelestis_in_materia_indisposita, 'effectus corporis caelestis in materia non disposita', m, 'effect of a heavenly body in matter not disposed', an).
+st_noun(effectus_caelestis_mediante_causa_deficiente, 'effectus corporis caelestis mediante causa particulari quae deficere potest', m, 'effect of a heavenly body through a particular cause that can fail', an).
+st_noun(effectus_causae_sufficientis, 'effectus causae sufficientis', m, 'effect of a sufficient cause', an).
+st_noun(effectus_corporis_caelestis, 'effectus corporis caelestis', m, 'effect of a heavenly body', an).
+st_noun(ignis_corporeus, 'ignis corporeus', m, 'corporeal fire', a).
+st_noun(qualitas_activa_elementorum, 'qualitas activa elementorum', f, 'active quality of the elements', an).
+st_noun(ratio_causalis, 'ratio causalis', f, 'causal virtue', a).
+st_noun(ratio_seminalis, 'ratio seminalis', f, 'seminal virtue', a).
+st_noun(semen_quod_daemones_adhibent, 'semen quod Daemones occultis motibus adhibent', n, 'seed that the demons employ with a hidden movement', a).
+st_noun(substantia_intellectualis_non_unita, 'substantia intellectualis corporibus non unita', f, 'intellectual substance not united to a body', an).
+st_noun(substantia_movens_caelestia_corpora, 'substantia spiritualis quae caelestia corpora movet', f, 'spiritual substance that moves the heavenly bodies', a).
+st_adjective(able_to_be_hindered_by_voluntary_action, la('per voluntariam actionem impediri potens', 'per voluntariam actionem impediri potens', 'per voluntariam actionem impediri potens'), 'able to be hindered by the action of the will', 'thing able to be hindered by the action of the will').
+st_adjective(able_to_resist_his_passions_by_free_will, la('potens per liberum arbitrium passionibus resistere', 'potens per liberum arbitrium passionibus resistere', 'potens per liberum arbitrium passionibus resistere'), 'able to resist his passions by free-will', 'one able to resist his passions by free-will').
+st_adjective(acting_directly_on_the_will, la('directe in voluntatem agens', 'directe in voluntatem agens', 'directe in voluntatem agens'), 'acting directly on the will', 'thing acting directly on the will').
+st_adjective(acting_on_the_human_intellect_immediately, la('in intellectum humanum immediate agens', 'in intellectum humanum immediate agens', 'in intellectum humanum immediate agens'), 'acting immediately on the human intellect', 'thing acting immediately on the human intellect').
+st_adjective(acting_to_a_substantial_or_an_accidental_form, la('agens ad formam substantialem vel accidentalem', 'agens ad formam substantialem vel accidentalem', 'agens ad formam substantialem vel accidentalem'), 'acting to a substantial or an accidental form', 'thing acting to a substantial or an accidental form').
+st_adjective(active, la('activus', 'activa', 'activum'), 'active', 'thing active').
+st_adjective(applied_by_local_movement, la('per motum localem adhibitus', 'per motum localem adhibita', 'per motum localem adhibitum'), 'employed with local movement', 'thing employed with local movement').
+st_adjective(causing_human_actions, la('causans actus humanos', 'causans actus humanos', 'causans actus humanos'), 'causing human actions', 'thing causing human actions').
+st_adjective(causing_the_movements_of_bodies_here_below, la('causans motus inferiorum corporum', 'causans motus inferiorum corporum', 'causans motus inferiorum corporum'), 'causing the movements of bodies here below', 'thing causing the movements of bodies here below').
+st_adjective(causing_the_sex_of_the_body, la('causans corporis sexum', 'causans corporis sexum', 'causans corporis sexum'), 'causing the sex of the body', 'thing causing the sex of the body').
+st_adjective(coming_when_summoned_to_lead_men_into_error, la('veniens advocatus ut homines in errorem inducat', 'veniens advocatus ut homines in errorem inducat', 'veniens advocatus ut homines in errorem inducat'), 'coming when summoned, to lead men into error', 'one coming when summoned, to lead men into error').
+st_adjective(composed_of_potency_and_act, la('ex potentia et actu compositus', 'ex potentia et actu composita', 'ex potentia et actu compositum'), 'composed of potentiality and act', 'thing composed of potentiality and act').
+st_adjective(confined_by_certain_inferior_bodies, la('quibusdam inferioribus corporibus arcitus', 'quibusdam inferioribus corporibus arcita', 'quibusdam inferioribus corporibus arcitum'), 'confined by certain inferior bodies', 'one confined by certain inferior bodies').
+st_adjective(considering_the_aptitude_of_bodies_for_the_intended_effects, la('considerans corporum aptitudines ad effectus intentos', 'considerans corporum aptitudines ad effectus intentos', 'considerans corporum aptitudines ad effectus intentos'), 'taking into account the aptitude of bodies for the intended result', 'one taking into account the aptitude of bodies for the intended result').
+st_adjective(enclosed_by_quantity, la('quantitate conclusus', 'quantitate conclusa', 'quantitate conclusum'), 'limited by quantity', 'thing limited by quantity').
+st_adjective(enticed_as_a_spirit_by_signs, la('ut spiritus signis allectus', 'ut spiritus signis allecta', 'ut spiritus signis allectum'), 'enticed as a spirit by signs', 'one enticed as a spirit by signs').
+st_adjective(harassing_men_according_to_the_phases_of_the_moon, la('secundum certa augmenta lunae homines vexans', 'secundum certa augmenta lunae homines vexans', 'secundum certa augmenta lunae homines vexans'), 'harassing men according to certain phases of the moon', 'one harassing men according to certain phases of the moon').
+st_adjective(having_a_body_below_it_susceptible_of_its_action, la('habens infra se corpus susceptibile suae actionis', 'habens infra se corpus susceptibile suae actionis', 'habens infra se corpus susceptibile suae actionis'), 'having below it a body susceptible of its action', 'thing having below it a body susceptible of its action').
+st_adjective(having_an_active_principle, la('habens principium activum', 'habens principium activum', 'habens principium activum'), 'having an active principle', 'thing having an active principle').
+st_adjective(having_both_passive_matter_and_contrary_agents, la('habens et materiam patientem et contraria agentia', 'habens et materiam patientem et contraria agentia', 'habens et materiam patientem et contraria agentia'), 'having both passive matter and contrary agents', 'thing having both passive matter and contrary agents').
+st_adjective(having_seminal_virtues, la('habens rationes seminales', 'habens rationes seminales', 'habens rationes seminales'), 'having seminal virtues', 'thing having seminal virtues').
+st_adjective(having_something_in_spiritual_being, la('habens aliquid secundum esse spirituale', 'habens aliquid secundum esse spirituale', 'habens aliquid secundum esse spirituale'), 'having something in spiritual being', 'thing having something in spiritual being').
+st_adjective(having_the_active_and_passive_principles_of_natural_generation, la('habens virtutes activas et passivas quae sunt principia generationum naturalium', 'habens virtutes activas et passivas quae sunt principia generationum naturalium', 'habens virtutes activas et passivas quae sunt principia generationum naturalium'), 'having the active and passive virtues that are the principles of natural generation', 'thing having the active and passive virtues that are the principles of natural generation').
+st_adjective(having_the_qualities_by_which_things_here_below_are_altered, la('habens qualitates quibus haec inferiora alterantur', 'habens qualitates quibus haec inferiora alterantur', 'habens qualitates quibus haec inferiora alterantur'), 'having the qualities by which things here below are altered', 'thing having the qualities by which things here below are altered').
+st_adjective(inferior_to_heavenly_bodies, la('inferior corporibus caelestibus', 'inferior corporibus caelestibus', 'inferius corporibus caelestibus'), 'inferior to the heavenly bodies', 'thing inferior to the heavenly bodies').
+st_adjective(instrument_of_spiritual_substances_superior_to_our_souls, la('agens in virtute substantiarum spiritualium quae sunt superiores animabus nostris', 'agens in virtute substantiarum spiritualium quae sunt superiores animabus nostris', 'agens in virtute substantiarum spiritualium quae sunt superiores animabus nostris'), 'acting by virtue of spiritual substances superior to our souls', 'thing acting by virtue of spiritual substances superior to our souls').
+st_adjective(insufficient_of_itself_to_act, la('non sufficiens ad agendum', 'non sufficiens ad agendum', 'non sufficiens ad agendum'), 'not of itself sufficient to act', 'thing not of itself sufficient to act').
+st_adjective(invoked_under_certain_constellations, la('per certas constellationes invocatus', 'per certas constellationes invocata', 'per certas constellationes invocatum'), 'invoked under certain constellations', 'one invoked under certain constellations').
+st_adjective(most_distant_from_the_first_active_cause, la('maxime distans a primo activo', 'maxime distans a primo activo', 'maxime distans a primo activo'), 'most distant from the first active cause', 'thing most distant from the first active cause').
+st_adjective(most_immovable_of_bodies, la('inter corpora magis immobilis', 'inter corpora magis immobilis', 'inter corpora magis immobile'), 'among bodies most immovable', 'thing among bodies most immovable').
+st_adjective(multiform, la('multiformis', 'multiformis', 'multiforme'), 'multiform', 'thing multiform').
+st_adjective(often_foretelling_the_truth_about_human_actions, la('frequenter vera annuntians de humanis actibus', 'frequenter vera annuntians de humanis actibus', 'frequenter vera annuntians de humanis actibus'), 'often foretelling the truth concerning human actions', 'one often foretelling the truth concerning human actions').
+st_adjective(reaching_the_intellect_and_will_indirectly, la('indirecte ad intellectum et voluntatem pertingens', 'indirecte ad intellectum et voluntatem pertingens', 'indirecte ad intellectum et voluntatem pertingens'), 'reaching the intellect and will indirectly', 'thing reaching the intellect and will indirectly').
+st_adjective(reduced_to_a_heavenly_cause, la('in causam caelestem reductus', 'in causam caelestem reducta', 'in causam caelestem reductum'), 'reduced to a heavenly cause', 'thing reduced to a heavenly cause').
+st_adjective(reduced_to_the_divine_intellect_and_will, la('in intellectum et voluntatem divinam reductus', 'in intellectum et voluntatem divinam reducta', 'in intellectum et voluntatem divinam reductum'), 'reduced to the Divine intellect and will', 'thing reduced to the Divine intellect and will').
+st_adjective(reducible_to_a_necessary_heavenly_principle, la('reducibilis in aliquod caeleste principium necessarium', 'reducibilis in aliquod caeleste principium necessarium', 'reducibile in aliquod caeleste principium necessarium'), 'reducible to some necessary heavenly principle', 'thing reducible to some necessary heavenly principle').
+st_adjective(resulting_of_necessity, la('ex necessitate eveniens', 'ex necessitate eveniens', 'ex necessitate eveniens'), 'resulting of necessity', 'thing resulting of necessity').
+st_adjective(subject_to_the_action_of_heavenly_bodies, la('subiectus actioni caelestium corporum', 'subiecta actioni caelestium corporum', 'subiectum actioni caelestium corporum'), 'subject to the action of heavenly bodies', 'thing subject to the action of heavenly bodies').
+st_sense(sensus(de_tota_natura_corporali_simul_accepta), 'de tota natura corporali simul accepta', 'of the whole corporeal nature considered as a whole').
+st_sense(sensus(de_uno_corpore_respectu_alterius), 'de uno corpore respectu alterius, quod est in potentia ad id quod ipsum habet in actu', 'of one body in respect of another, which is in potentiality to what it has in act').
+st_sense(sensus(ne_sit_agens_universale), 'ne sit agens universale', 'from being a universal agent').
+st_sense(sensus(omnino_ab_actione), 'omnino ab actione', 'from all action').
+st_sense(sensus(rationes_proprie_dictae), 'de rationibus proprie dictis, quae important aliquid secundum esse spirituale', 'of virtues properly so called, which imply something of a spiritual order').
+st_sense(sensus(rationes_per_comparationem_ad_originem), 'de rationibus per comparationem ad suam originem, quae sunt rationes ideales', 'of virtues in respect of their origin, the typal ideas').
+st_sense(sensus(de_semine_maris), 'de semine maris, quod est principium activum', 'of the seed of the male, which is the active principle').
+st_sense(sensus(de_semine_comprehendente_vires_passivas), 'de semine prout comprehendit etiam vires passivas', 'of seed as it covers the passive principles too').
+st_sense(sensus(ut_prima_causa), 'ut prima causa', 'as the first cause').
+st_sense(sensus(ut_causa_mota_a_primo), 'ut causa non prima', 'as a cause that is not the first').
+st_sense(sensus(similitudine_speciei), 'similitudine speciei', 'by likeness of species').
+st_sense(sensus(virtute_universali), 'secundum quod sua universali virtute continent in se quidquid in inferioribus generatur', 'inasmuch as by their universal power they contain whatever is generated here below').
+st_sense(sensus(absque_dispositione_materiae), 'ut causa cuius actio non dependet a dispositione materiae', 'as a cause whose action does not depend on the disposition of matter').
+st_sense(sensus(secundum_diversam_materiae_dispositionem), 'ut causa cuius actio recipitur secundum diversam materiae dispositionem', 'as a cause whose action is received according to the various dispositions of matter').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -8134,6 +8208,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(materia_corporalis, f).
 name_gender(antichristus, m).
 name_gender(diabolus, m).
 name_gender(christus, m).
