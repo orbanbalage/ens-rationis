@@ -243,7 +243,10 @@ def fix_english(q, en):
             who[(a, p)] = ["claude"]
     for k, t in en.items():
         if isinstance(k, tuple) and t.startswith(MISSING):
-            en[k] = t[len(MISSING):].strip()
+            # The supplement keeps its own label ("Reply to Objection 3:"),
+            # which the Dominican pieces lose when the rows are split.
+            en[k] = re.sub(r"^(?:Objection \d+:|Reply to Objection \d+:)\s*", "",
+                           t[len(MISSING):].strip())
             who[k] = ["supplied(isidore_co)"]
         elif isinstance(k, tuple) and MISSING in t:
             # A supplement continuing a Dominican piece (I q.89 a.3: the

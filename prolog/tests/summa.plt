@@ -119,8 +119,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_ninety_one_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 391).
+test(all_three_hundred_ninety_three_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 393).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -306,6 +306,13 @@ test(the_intellectual_powers, [nondet]) :-
                         11-respondeo, 12-respondeo(1), 13-respondeo(3)]),
            prove_ratio(st(i, 79, A), P, _)),
     conclusio(st(i, 79, 13), prop(e, conscientia, power_of_the_soul)).
+
+%   q.80: the appetitive is a special power of the soul (a.1); the
+%   sensitive and intellectual appetites are two powers (a.2).
+test(the_appetitive_powers_in_general, [nondet]) :-
+    prove_ratio(st(i, 80, 1), respondeo(2), _),
+    prove_ratio(st(i, 80, 2), respondeo, _),
+    conclusio(st(i, 80, 2), prop(a, appetitus_sensitivus_et_intellectivus, two_powers)).
 
 %   q.74: the seven days are sufficiently enumerated, are distinguished
 %   by some order on either reading, and the words of Scripture for them

@@ -15,8 +15,8 @@ which is what logic studies. A Prolog knowledge base is exactly that.
    Done for all 24 theses: [`prolog/`](prolog/README.md#the-metaphysics-the-24-theses).
 4. **Then the Summa,** built on that foundation.
    Begun: I qq.2-89 (440 articles, to the end of the treatise on the soul)
-   as texts, and I qq.2-79 (391 articles: *De Deo uno*, the Trinity,
-   creation, evil, the angels, the six days, the essence of the soul, its union with the body, and its powers)
+   as texts, and I qq.2-80 (393 articles: *De Deo uno*, the Trinity,
+   creation, evil, the angels, the six days, the essence of the soul, its union with the body, its powers, and the appetite in general)
    as proved arguments:
    [`prolog/`](prolog/README.md#the-summa-theologiae).
 

@@ -6015,6 +6015,30 @@ st_sense(sensus(secundum_quod_spiritus_pro_mente_ponitur_quia_est_mentis_dictame
 st_sense(sensus(quasi_conscientia_sit_ipsa_mens_vel_potentia), 'quasi conscientia sit ipsa mens vel potentia', 'as though conscience were the mind itself, or a power').
 st_sense(sensus(sicut_cognitum_in_cognitione), 'sicut cognitum in cognitione', 'as the thing known is in knowledge').
 
+%   ---------------------------------------------------------------- I q.80
+
+st_name(habentia_cognitionem, 'habentia cognitionem', 'things that have knowledge').
+st_name(appetitus_sensitivus_et_intellectivus, 'appetitus sensitivus et intellectivus', 'the sensitive and intellectual appetites').
+st_name(vis_motiva_consequens_intellectum_et_sensum, 'vis motiva consequens intellectum et vis motiva consequens sensum', 'the motive power following the intellect and that following sense').
+st_name(appetitus_superior, 'appetitus superior', 'the higher appetite').
+st_noun(a_special_power_of_the_soul, 'specialis potentia animae', f, 'special power of the soul', a).
+st_adjective(having_an_inclination_above_the_natural_inclination, la('habens inclinationem supra modum inclinationis naturalis', 'habentia inclinationem supra modum inclinationis naturalis', 'habens inclinationem supra modum inclinationis naturalis'), 'things having an inclination surpassing the natural inclination', 'thing having an inclination surpassing the natural inclination').
+st_adjective(common_to_animate_and_inanimate_things, la('communis animatis et inanimatis', 'communis animatis et inanimatis', 'commune animatis et inanimatis'), 'common to animate and inanimate things', 'thing common to animate and inanimate things').
+st_adjective(having_the_same_object_as_the_apprehensive_power, la('habens idem obiectum quod vis apprehensiva', 'habens idem obiectum quod vis apprehensiva', 'habens idem obiectum quod vis apprehensiva'), 'a thing having the same object as the apprehensive power', 'thing having the same object as the apprehensive power').
+st_adjective(regarding_the_desirable_in_general, la('respiciens appetibile in communi', 'respiciens appetibile in communi', 'respiciens appetibile in communi'), 'a power regarding the desirable in general', 'power regarding the desirable in general').
+st_adjective(having_forms_above_the_mode_of_natural_forms, la('habens formas supra modum formarum naturalium', 'habentia formas supra modum formarum naturalium', 'habens formas supra modum formarum naturalium'), 'things having forms above the manner of natural forms', 'thing having forms above the manner of natural forms').
+st_adjective(that_by_which_the_animal_desires_what_it_apprehends, la('id per quod animal appetere potest ea quae apprehendit', 'id per quod animal appetere potest ea quae apprehendit', 'id per quod animal appetere potest ea quae apprehendit'), 'that by which the animal is able to desire what it apprehends', 'thing by which the animal is able to desire what it apprehends').
+st_adjective(differing_by_what_is_accidental_to_the_appetible, la('differentes per id quod accidit appetibili', 'differentes per id quod accidit appetibili', 'differens per id quod accidit appetibili'), 'distinguished by what is accidental to the appetible', 'pair distinguished by what is accidental to the appetible').
+st_adjective(tending_only_to_singular_things, la('tendentes in res singulares tantum', 'tendentes in res singulares tantum', 'tendens in res singulares tantum'), 'powers tending only to individual things', 'pair tending only to individual things').
+st_adjective(moved_by_apprehended_things_of_different_genera, la('moti ab apprehensis alterius generis', 'motae ab apprehensis alterius generis', 'motum ab apprehensis alterius generis'), 'moved by apprehended things of different genera', 'pair of powers moved by apprehended things of different genera').
+st_adjective(distinguished_by_the_differences_of_things_apprehended_as_by_proper_objects, la('distincti secundum differentiam apprehensorum sicut secundum propria obiecta', 'distinctae secundum differentiam apprehensorum sicut secundum propria obiecta', 'distinctum secundum differentiam apprehensorum sicut secundum propria obiecta'), 'distinguished by the differences of the things apprehended as by their proper objects', 'pair distinguished by the differences of the things apprehended as by their proper objects').
+st_adjective(moving_by_means_of_the_lower_appetite, la('movens mediante appetitu inferiori', 'movens mediante appetitu inferiori', 'movens mediante appetitu inferiori'), 'a thing moving by means of the lower appetite', 'thing moving by means of the lower appetite').
+st_adjective(requiring_another_motive_power, la('requirens aliam vim motivam', 'requirens aliam vim motivam', 'requirens aliam vim motivam'), 'a thing requiring another motive power', 'thing requiring another motive power').
+st_sense(sensus(secundum_modum_communem_quo_invenitur_in_omnibus), 'secundum modum communem quo invenitur in omnibus', 'in the common manner in which it is found in all things').
+st_sense(sensus(supra_modum_communem_in_habentibus_cognitionem), 'supra modum communem, prout invenitur in habentibus cognitionem', 'above the common manner, as it is found in things that have knowledge').
+st_sense(sensus(quantum_ad_res_extra_animam_in_quas_fertur), 'quantum ad res extra animam in quas fertur', 'as to the things outside the soul to which it tends').
+st_sense(sensus(quantum_ad_rationem_secundum_quam_fertur), 'quantum ad rationem secundum quam fertur', 'as to the aspect under which it tends to them').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -6099,6 +6123,9 @@ plural_name(ratio_superior_et_inferior).
 plural_name(scientificum_et_ratiocinativum).
 plural_name(intellectus_speculativus_et_practicus).
 plural_name(aestimativa_et_imaginativa).
+plural_name(habentia_cognitionem).
+plural_name(appetitus_sensitivus_et_intellectivus).
+plural_name(vis_motiva_consequens_intellectum_et_sensum).
 name_gender(terra, f).
 name_gender(aquae_supra_firmamentum, f).
 name_gender(aquae_supra_et_infra_firmamentum, f).
@@ -6183,6 +6210,10 @@ name_gender(aestimativa_et_imaginativa, f).
 name_gender(intellectus_practicus, m).
 name_gender(synderesis, f).
 name_gender(conscientia, f).
+name_gender(habentia_cognitionem, f).
+name_gender(appetitus_sensitivus_et_intellectivus, m).
+name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
+name_gender(appetitus_superior, m).
 name_gender(anima_humana, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).
