@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_eighty_seven_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 187).
+test(all_one_hundred_eighty_nine_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 189).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -213,6 +213,13 @@ test(filioque_one_principle, [nondet]) :-
     sub_string(La, _, _, _, " sunt "),
     render:render(prop(a, pater_et_filius, one_principle_of_the_holy_ghost), en, En),
     sub_string(En, _, _, _, " are ").
+
+%   q.37: "Love" is the Holy Ghost's proper name, and the Father loves
+%   Himself (and the Son, and us) by the Holy Ghost.
+test(love_proper_to_holy_ghost, [nondet]) :-
+    conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
+    conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
+    ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
 
 %   q.21: distributive, not commutative, justice in God; mercy as to
 %   effect, not as to passion.
