@@ -119,8 +119,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_seventy_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 374).
+test(all_three_hundred_seventy_eight_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 378).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -283,6 +283,16 @@ test(the_powers_of_the_soul_in_general, [nondet]) :-
            prove_ratio(st(i, 77, A), P, _)),
     conclusio(st(i, 77, 1), prop(e, essentia_animae, power_of_the_soul)),
     conclusio(st(i, 77, 8), prop(e, potentiae_sensitivae, actually_in_the_separated_soul)).
+
+%   q.78: the appetitive and the locomotive are genera of powers, though
+%   neither a soul nor a mode of living (a.1); the vegetative powers
+%   (a.2); five exterior senses (a.3); four interior senses, Avicenna's
+%   fifth not being distinct from the imagination (a.4).
+test(the_specific_powers_of_the_soul, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 1-respondeo(3), 2-respondeo(1),
+                        2-respondeo(2), 3-respondeo, 4-respondeo(1), 4-respondeo(5)]),
+           prove_ratio(st(i, 78, A), P, _)),
+    conclusio(st(i, 78, 4), prop(e, vis_quinta_avicennae, distinct_from_the_imagination)).
 
 %   q.74: the seven days are sufficiently enumerated, are distinguished
 %   by some order on either reading, and the words of Scripture for them

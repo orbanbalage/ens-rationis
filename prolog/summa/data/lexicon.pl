@@ -5737,6 +5737,94 @@ st_sense(sensus(sicut_ad_subiectum), 'sicut ad subiectum', 'as to their subject'
 st_sense(sensus(sicut_in_principio), 'sicut in principio', 'as in their principle').
 st_sense(sensus(virtute_tantum), 'virtute tantum', 'virtually only').
 
+%   ---------------------------------------------------------------- I q.78
+
+st_name(appetitivum, 'appetitivum', 'the appetitive power').
+st_name(motivum_secundum_locum, 'motivum secundum locum', 'the locomotive power').
+st_name(nutritivum_augmentativum_generativum, 'nutritivum, augmentativum et generativum', 'the nutritive, augmentative, and generative').
+st_name(vis_generativa, 'vis generativa', 'the generative power').
+st_name(vis_augmentativa, 'vis augmentativa', 'the augmentative power').
+st_name(vis_nutritiva, 'vis nutritiva', 'the nutritive power').
+st_name(natura_corporea, 'natura corporea', 'corporeal nature').
+st_name(sensus_exteriores, 'sensus exteriores', 'the exterior senses').
+st_name(sensibilia_communia, 'sensibilia communia', 'the common sensibles').
+st_name(tactus, 'tactus', 'touch').
+st_name(gustus, 'gustus', 'taste').
+st_name(sensus_communis, 'sensus communis', 'the common sense').
+st_name(intellectus_noster, 'intellectus noster', 'our intellect').
+st_name(vis_aestimativa, 'vis aestimativa', 'the estimative power').
+st_name(phantasia_et_memoria, 'phantasia et memoria', 'imagination and memory').
+st_name(aestimativa_et_memorativa, 'aestimativa et memorativa', 'the estimative and memorative powers').
+st_name(cogitativa_et_reminiscitiva, 'cogitativa et reminiscitiva', 'the cogitative and reminiscitive powers').
+st_name(visio_spiritualis, 'visio spiritualis', 'spiritual vision').
+st_name(discretio_et_perceptio_actuum_sensuum, 'discernere sensibilia et percipere actus sensuum', 'discerning sensibles and perceiving the acts of the senses').
+st_name(vis_quinta_avicennae, 'quintum quod Avicenna ponit, quod componit et dividit formas imaginatas', 'the fifth power Avicenna assigns, which combines and divides imaginary forms').
+st_noun(a_genus_of_powers_of_the_soul, 'genus potentiarum animae', n, 'genus of powers of the soul', a).
+st_noun(one_of_the_three_souls, 'una ex tribus animabus', f, 'one of the three souls', none).
+st_noun(a_mode_of_living, 'modus vivendi', m, 'mode of living', a).
+st_noun(a_power_preparing_the_semen, 'potentia per quam semen praeparatur', f, 'power that prepares the semen', a).
+st_noun(a_kind_of_touch, 'tactus quidam', m, 'kind of touch', a).
+st_noun(a_sense_distinct_from_touch, 'sensus alter praeter tactum', m, 'sense distinct from touch', a).
+st_noun(an_action_of_the_imagination_alone, 'actio imaginationis tantum', f, 'action of the imagination alone', an).
+st_noun(an_interior_power_besides_the_proper_exterior_senses, 'vis interior praeter sensus exteriores proprios', f, 'interior power besides the proper exterior senses', an).
+st_noun(the_thing_to_which_all_the_apprehensions_of_the_senses_are_referred, 'id ad quod referuntur omnes apprehensiones sensuum', n, 'thing to which all the apprehensions of the senses are referred', the).
+st_adjective(among_the_powers_of_the_soul, la('inter potentias animae', 'inter potentias animae', 'inter potentias animae'), 'among the powers of the soul', 'thing among the powers of the soul').
+st_adjective(called_a_natural_force, la('qui dicitur vis naturalis', 'vires naturales dictae', 'quod dicitur vis naturalis'), 'called natural forces', 'thing called a natural force').
+st_adjective(ordained_to_what_is_common_to_living_and_non_living_things, la('ordinatus ad id quod est commune viventibus et non viventibus', 'ordinata ad id quod est commune viventibus et non viventibus', 'ordinatum ad id quod est commune viventibus et non viventibus'), 'ordained to what is common to living and non-living things', 'thing ordained to what is common to living and non-living things').
+st_adjective(giving_species_and_due_quantity_by_the_same_active_power, la('dans speciem et debitam quantitatem eadem virtute activa', 'dans speciem et debitam quantitatem eadem virtute activa', 'dans speciem et debitam quantitatem eadem virtute activa'), 'a thing giving species and due quantity by the same active power', 'thing giving species and due quantity by the same active power').
+st_adjective(generating_the_inanimate_body_from_determinate_matter_as_an_extrinsic_agent, la('generans corpus inanimatum ex materia determinata ut agens extrinsecum', 'generans corpus inanimatum ex materia determinata ut agens extrinsecum', 'generans corpus inanimatum ex materia determinata ut agens extrinsecum'), 'a thing generating the inanimate body from determinate matter as an extrinsic agent', 'thing generating the inanimate body from determinate matter as an extrinsic agent').
+st_adjective(other_than_the_generative_power, la('alius a generativa', 'alia a generativa', 'aliud a generativa'), 'other than the generative power', 'thing other than the generative power').
+st_adjective(preservative_of_the_living_thing, la('conservativus rei viventis', 'conservativa rei viventis', 'conservativum rei viventis'), 'preservative of the living thing', 'thing preservative of the living thing').
+st_adjective(directed_to_the_operations_required_by_the_body_living_by_the_soul, la('ordinatus ad operationes necessarias corpori viventi per animam', 'ordinatae ad operationes necessarias corpori viventi per animam', 'ordinatum ad operationes necessarias corpori viventi per animam'), 'directed to the operations required by the body living by the soul', 'thing directed to the operations required by the body living by the soul').
+st_adjective(directed_to_the_acquiring_of_due_quantity, la('ordinatus ad debitam quantitatem acquirendam', 'ordinata ad debitam quantitatem acquirendam', 'ordinatum ad debitam quantitatem acquirendam'), 'directed to the acquiring of due quantity', 'thing directed to the acquiring of due quantity').
+st_adjective(directed_to_preserving_the_living_body_in_existence_and_due_quantity, la('ordinatus ad conservandum corpus vivens in esse et quantitate debita', 'ordinata ad conservandum corpus vivens in esse et quantitate debita', 'ordinatum ad conservandum corpus vivens in esse et quantitate debita'), 'directed to preserving the living body in existence and due quantity', 'thing directed to preserving the living body in existence and due quantity').
+st_adjective(common_to_all_the_powers_of_the_soul, la('commune omnibus potentiis animae', 'commune omnibus potentiis animae', 'commune omnibus potentiis animae'), 'common to all the powers of the soul', 'thing common to all the powers of the soul').
+st_adjective(contained_in_sense_intellect_or_appetite, la('contentus in sensu, intellectu aut appetitu', 'contenta in sensu, intellectu aut appetitu', 'contentum in sensu, intellectu aut appetitu'), 'contained in sense, intellect or appetite', 'thing contained in sense, intellect or appetite').
+st_adjective(regarding_something_extrinsic_as_its_end, la('respiciens rem extrinsecam ut finem', 'respiciens rem extrinsecam ut finem', 'respiciens rem extrinsecam ut finem'), 'a power regarding something extrinsic as its end', 'power regarding something extrinsic as its end').
+st_adjective(regarding_something_extrinsic_as_the_term_of_its_movement, la('respiciens rem exteriorem ut terminum operationis et motus', 'respiciens rem exteriorem ut terminum operationis et motus', 'respiciens rem exteriorem ut terminum operationis et motus'), 'a power regarding something extrinsic as the term of its operation and movement', 'power regarding something extrinsic as the term of its operation and movement').
+st_adjective(cognizant_of_accidents, la('cognoscitivi accidentium', 'cognoscitiva accidentium', 'cognoscitivum accidentium'), 'cognizant of accidents', 'thing cognizant of accidents').
+st_adjective(multiplied_according_to_the_number_of_the_genera_of_accidents, la('multiplicati secundum numerum generum accidentium', 'multiplicata secundum numerum generum accidentium', 'multiplicatum secundum numerum generum accidentium'), 'multiplied according to the number of the genera of accidents', 'thing multiplied according to the number of the genera of accidents').
+st_adjective(fittingly_distinguished_as_five, la('convenienter quinque distincti', 'convenienter quinque distincta', 'convenienter quinque distinctum'), 'fittingly distinguished as five', 'thing fittingly distinguished as five').
+st_adjective(distinguished_according_to_the_diversity_of_the_exterior_immuting_sensible, la('distincti secundum diversitatem exterioris immutativi', 'distincta secundum diversitatem exterioris immutativi', 'distinctum secundum diversitatem exterioris immutativi'), 'distinguished according to the diversity of the exterior sensible that immutes them', 'thing distinguished according to the diversity of the exterior sensible that immutes it').
+st_adjective(sensible_per_se_and_not_by_accident, la('sensibilia per se, et non per accidens', 'sensibilia per se, et non per accidens', 'sensibilia per se, et non per accidens'), 'sensibles per se, and not by accident', 'sensible per se, and not by accident').
+st_adjective(cognizant_of_several_contrarieties, la('cognoscitivus plurium contrarietatum', 'cognoscitiva plurium contrarietatum', 'cognoscitivum plurium contrarietatum'), 'cognizant of several contrarieties', 'thing cognizant of several contrarieties').
+st_adjective(one_in_genus_but_divided_into_several_specific_senses, la('unus genere, sed divisus in multos sensus secundum speciem', 'una genere, sed divisa in multos sensus secundum speciem', 'unum genere, sed divisum in multos sensus secundum speciem'), 'one in genus, but divided into several specific senses', 'sense one in genus, but divided into several specific senses').
+st_adjective(not_necessarily_immuted_naturally_in_its_organ_by_its_proper_quality, la('non de necessitate naturaliter immutatus in organo secundum qualitatem sibi proprie obiectam', 'non de necessitate naturaliter immutata in organo secundum qualitatem sibi proprie obiectam', 'non de necessitate naturaliter immutatum in organo secundum qualitatem sibi proprie obiectam'), 'not necessarily immuted naturally in its organ by its proper quality', 'sense not necessarily immuted naturally in its organ by its proper quality').
+st_adjective(common_to_the_proper_senses, la('communis sensibus propriis', 'communis sensibus propriis', 'commune sensibus propriis'), 'common to the proper senses', 'thing common to the proper senses').
+st_adjective(sufficiently_done_by_the_proper_senses, la('sufficienter factus per sensus proprios', 'sufficienter facta per sensus proprios', 'sufficienter factum per sensus proprios'), 'sufficiently done by the proper senses', 'thing sufficiently done by the proper senses').
+st_adjective(requiring_the_common_sense, la('requirens sensum communem', 'requirens sensum communem', 'requirens sensum communem'), 'a thing requiring the common sense', 'thing requiring the common sense').
+st_adjective(passions_of_the_first_sensitive, la('qui est passio primi sensitivi', 'passiones primi sensitivi', 'quod est passio primi sensitivi'), 'passions of the first sensitive', 'passion of the first sensitive').
+st_adjective(distinct_from_sense, la('a sensu distinctus', 'a sensu distinctae', 'a sensu distinctum'), 'distinct from sense', 'thing distinct from sense').
+st_adjective(knowing_something_besides_what_it_receives_from_the_senses, la('cognoscens aliquid praeter id quod a sensu accipit', 'cognoscens aliquid praeter id quod a sensu accipit', 'cognoscens aliquid praeter id quod a sensu accipit'), 'a power knowing anything besides what it receives from the senses', 'power knowing anything besides what it receives from the senses').
+st_adjective(perceiving_intentions_which_the_exterior_sense_does_not_perceive, la('percipiens intentiones quas sensus exterior non percipit', 'percipiens intentiones quas sensus exterior non percipit', 'percipiens intentiones quas sensus exterior non percipit'), 'a power perceiving intentions which the exterior sense does not perceive', 'power perceiving intentions which the exterior sense does not perceive').
+st_adjective(appointed_for_the_apprehension_of_intentions_not_received_through_the_senses, la('ordinatus ad apprehendendum intentiones quae per sensum non accipiuntur', 'ordinata ad apprehendendum intentiones quae per sensum non accipiuntur', 'ordinatum ad apprehendendum intentiones quae per sensum non accipiuntur'), 'appointed for the apprehension of intentions not received through the senses', 'thing appointed for the apprehension of intentions not received through the senses').
+st_adjective(distinct_from_the_imagination, la('ab imaginatione distinctus', 'ab imaginatione distinctae', 'ab imaginatione distinctum'), 'distinct from the imagination', 'thing distinct from the imagination').
+st_adjective(apprehending_or_preserving_intentions_not_received_through_the_senses, la('apprehendens vel conservans intentiones quae per sensum non accipiuntur', 'apprehendentes vel conservantes intentiones quae per sensum non accipiuntur', 'apprehendens vel conservans intentiones quae per sensum non accipiuntur'), 'for apprehending or preserving intentions not received through the senses', 'power apprehending or preserving intentions not received through the senses').
+st_adjective(a_storehouse_of_forms_or_intentions_received, la('qui est thesaurus formarum vel intentionum', 'thesauri formarum vel intentionum', 'quod est thesaurus formarum vel intentionum'), 'storehouses of forms or intentions', 'storehouse of forms or intentions').
+st_adjective(sufficiently_provided_for_by_the_imaginative_power, la('per virtutem imaginativam sufficienter praestitus', 'per virtutem imaginativam sufficienter praestita', 'per virtutem imaginativam sufficienter praestitum'), 'sufficiently provided for by the imaginative power', 'thing sufficiently provided for by the imaginative power').
+st_adjective(other_than_the_estimative_and_memorative_powers, la('alius praeter aestimativam et memorativam', 'aliae vires praeter aestimativam et memorativam', 'alia vis praeter aestimativam et memorativam'), 'other than the estimative and memorative powers', 'power other than the estimative and memorative').
+st_adjective(excelling_by_affinity_to_the_universal_reason_and_not_by_what_is_proper_to_sense, la('eminentiam habens per affinitatem ad rationem universalem, non per id quod est proprium sensitivae partis', 'eminentiam habentes per affinitatem ad rationem universalem, non per id quod est proprium sensitivae partis', 'eminentiam habens per affinitatem ad rationem universalem, non per id quod est proprium sensitivae partis'), 'raised by an affinity to the universal reason, not by what is proper to the sensitive part', 'thing raised by an affinity to the universal reason, not by what is proper to the sensitive part').
+st_sense(sensus(de_appetitu_animali_qui_consequitur_formam_apprehensam), 'de appetitu animali, qui consequitur formam apprehensam', 'of the animal appetite, which results from the form apprehended').
+st_sense(sensus(de_appetitu_naturali), 'de appetitu naturali', 'of the natural appetite').
+st_sense(sensus(de_distinctione_a_speciebus_tactus_per_totum_corpus_diffusis), 'de distinctione a tactu quantum ad illas species quae per totum corpus diffunduntur', 'of distinction from the species of touch distributed in the body').
+st_sense(sensus(de_distinctione_a_tactu_in_genere), 'de distinctione a tactu in genere', 'of distinction from touch in general').
+st_sense(sensus(de_generatione_communiter_sumpta), 'de generatione communiter sumpta', 'of generation taken commonly').
+st_sense(sensus(de_generatione_viventium_per_semen), 'de generatione viventium, quae est per semen', 'of the generation of living things, which is through the semen').
+st_sense(sensus(de_viribus_quae_dicuntur_naturales_propter_similitudinem_effectus_et_instrumentum), 'de viribus quae dicuntur naturales quia habent effectum similem naturae et agunt instrumentaliter per qualitates', 'of forces called natural because their effect is like that of nature and they act instrumentally through the qualities').
+st_sense(sensus(de_viribus_quae_sunt_naturales_tantum), 'de viribus quae sunt naturales tantum', 'of forces which are natural only').
+st_sense(sensus(inquantum_anima_subiicitur_eis_mediante_primo_sensitivo), 'inquantum anima subiicitur eis mediante primo sensitivo', 'inasmuch as the soul is their subject through the first sensitive').
+st_sense(sensus(inquantum_non_sunt_sensibilia_per_accidens), 'inquantum non sunt sensibilia per accidens', 'inasmuch as they are not accidental sensibles').
+st_sense(sensus(inquantum_primo_et_per_se_immutarent_sensum), 'inquantum primo et per se immutarent sensum', 'inasmuch as they would move the senses first and of their own nature').
+st_sense(sensus(per_praedicationem_sicut_genus), 'per praedicationem, sicut genus', 'by predication, as a genus').
+st_sense(sensus(quantum_ad_ea_quae_in_re_apprehensa_per_sensum_cognoscit), 'quantum ad ea quae in re apprehensa per sensum cognoscit', 'as to what it knows in the thing apprehended through the senses').
+st_sense(sensus(quantum_ad_originem_operationis), 'quantum ad originem operationis', 'as to the origin of its operation').
+st_sense(sensus(si_nihil_deperderetur), 'si nihil deperderetur', 'if nothing were lost').
+st_sense(sensus(sicut_accidentia_quorum_subiectum_est_ipse_sensus), 'sicut accidentia quorum subiectum est ipse sensus', 'as accidents whose subject is the sense itself').
+st_sense(sensus(sicut_communis_radix_et_principium_exteriorum_sensuum), 'sicut communis radix et principium exteriorum sensuum', 'as the common root and principle of the exterior senses').
+st_sense(sensus(ubi_humidum_per_calorem_consumptum_restaurari_oportet), 'ubi humidum per calorem consumptum restaurari oportet', 'where the humidity consumed by heat must be restored').
+st_sense(sensus(ut_imperans_motum), 'ut imperans motum', 'as commanding the movement').
+st_sense(sensus(ut_in_partibus_corporis_obedientibus_appetitui), 'ut in partibus corporis, ut sint habilia ad obediendum appetitui', 'as in the parts of the body, to make them obey the appetite').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -5810,6 +5898,12 @@ plural_name(mens_notitia_et_amor).
 plural_name(potentiae_animae).
 plural_name(potentiae_sensitivae).
 plural_name(sonus_et_color).
+plural_name(nutritivum_augmentativum_generativum).
+plural_name(sensus_exteriores).
+plural_name(sensibilia_communia).
+plural_name(phantasia_et_memoria).
+plural_name(aestimativa_et_memorativa).
+plural_name(cogitativa_et_reminiscitiva).
 name_gender(terra, f).
 name_gender(aquae_supra_firmamentum, f).
 name_gender(aquae_supra_et_infra_firmamentum, f).
@@ -5857,6 +5951,21 @@ name_gender(sensus_hominis, m).
 name_gender(phantasia, f).
 name_gender(memoria, f).
 name_gender(vis_concupiscibilis, f).
+name_gender(nutritivum_augmentativum_generativum, f).
+name_gender(vis_generativa, f).
+name_gender(vis_augmentativa, f).
+name_gender(vis_nutritiva, f).
+name_gender(natura_corporea, f).
+name_gender(sensus_exteriores, m).
+name_gender(tactus, m).
+name_gender(gustus, m).
+name_gender(sensus_communis, m).
+name_gender(intellectus_noster, m).
+name_gender(vis_aestimativa, f).
+name_gender(phantasia_et_memoria, f).
+name_gender(aestimativa_et_memorativa, f).
+name_gender(cogitativa_et_reminiscitiva, f).
+name_gender(visio_spiritualis, f).
 name_gender(anima_humana, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).
