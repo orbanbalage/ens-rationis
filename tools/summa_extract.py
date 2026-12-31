@@ -24,7 +24,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CT = ROOT / "sources/aquinas/corpusthomisticum"
 ISI = ROOT / "sources/aquinas/summa/FP"
 CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html",
-            "sth1044.html", "sth1050.html", "sth1065.html"]
+            "sth1044.html", "sth1050.html", "sth1065.html",
+            "sth1075.html", "sth1077.html", "sth1084.html"]
 
 # Questions of one article (I qq.71-72): no prologue and no article
 # title of their own.  The Leonine prints the prologue's sentence at the
@@ -326,6 +327,21 @@ LATIN_QTITLES = {
     72: "De opere sextae diei",
     73: "De his quae pertinent ad septimum diem",
     74: "De omnibus septem diebus in communi",
+    75: "De homine, qui ex spirituali et corporali substantia componitur, et primo, quantum ad essentiam animae",
+    76: "De unione animae ad corpus",
+    77: "De his quae pertinent ad potentias animae in generali",
+    78: "De potentiis animae in speciali",
+    79: "De potentiis intellectivis",
+    80: "De potentiis appetitivis in communi",
+    81: "De sensualitate",
+    82: "De voluntate",
+    83: "De libero arbitrio",
+    84: "Quomodo anima coniuncta intelligat corporalia, quae sunt infra ipsam",
+    85: "De modo et ordine intelligendi",
+    86: "Quid intellectus noster in rebus materialibus cognoscat",
+    87: "Quomodo anima intellectiva cognoscat seipsam, et ea quae in se sunt",
+    88: "Quomodo anima humana cognoscat ea quae supra se sunt",
+    89: "De cognitione animae separatae",
 }
 
 
