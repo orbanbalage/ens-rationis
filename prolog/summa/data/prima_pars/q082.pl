@@ -44,7 +44,7 @@ text(st(i, 82, 1, obj(1)), la,
      "Ad primum sic proceditur. Videtur quod voluntas nihil ex necessitate appetat. Dicit enim Augustinus, in V de Civ. Dei, quod si aliquid est necessarium, non est voluntarium. Sed omne quod voluntas appetit, est voluntarium. Ergo nihil quod voluntas appetit, est necessario desideratum.").
 source(st(i, 82, 1, obj(1)), la, aquinas(summa_theologiae, part(1), q(82), a(1), obj(1))).
 text(st(i, 82, 1, obj(1)), en,
-     "It would seem that the will desires nothing. For Augustine says (De Civ. Dei v, 10) that it anything is necessary, it is not voluntary. But whatever the will desires is voluntary. Therefore nothing that the will desires is desired of necessity.").
+     "It would seem that the will desires nothing of necessity. For Augustine says (De Civ. Dei v, 10) that if anything is necessary, it is not voluntary. But whatever the will desires is voluntary. Therefore nothing that the will desires is desired of necessity.").
 source(st(i, 82, 1, obj(1)), en, aquinas(summa_theologiae, part(1), q(82), a(1), obj(1))).
 translator(st(i, 82, 1, obj(1)), en, published(dominican_fathers_1920)).
 about(st(i, 82, 1, obj(1)), st(i, 82, 1)).
@@ -215,7 +215,7 @@ text(st(i, 82, 3, sed_contra), la,
      "Sed contra est quod philosophus, in X Ethic., ponit altissimam potentiam animae esse intellectum.").
 source(st(i, 82, 3, sed_contra), la, aquinas(summa_theologiae, part(1), q(82), a(3), sed_contra)).
 text(st(i, 82, 3, sed_contra), en,
-     "The Philosopher holds the intellect to be the higher power than the intellect.").
+     "The Philosopher holds the intellect to be the highest power of the soul.").
 source(st(i, 82, 3, sed_contra), en, aquinas(summa_theologiae, part(1), q(82), a(3), sed_contra)).
 translator(st(i, 82, 3, sed_contra), en, published(dominican_fathers_1920)).
 about(st(i, 82, 3, sed_contra), st(i, 82, 3)).

@@ -6076,6 +6076,87 @@ st_sense(sensus(quantum_ad_actum_ad_quem_inducuntur_ex_ratione), 'quantum ad act
 st_sense(sensus(de_principatu_despotico), 'de principatu despotico', 'of despotic rule').
 st_sense(sensus(de_principatu_politico_et_regali), 'de principatu politico et regali', 'of politic and royal rule').
 
+%   ---------------------------------------------------------------- I q.82
+
+st_name(voluntas, 'voluntas', 'the will').
+st_name(intellectus, 'intellectus', 'the intellect').
+st_name(appetitus_sensitivus, 'appetitus sensitivus', 'the sensitive appetite').
+st_name(voluntas_videntis_deum_per_essentiam, 'voluntas videntis Deum per essentiam', 'the will of one who sees God in His essence').
+st_noun(a_rational_power, 'potestas rationalis', f, 'rational power', a).
+st_noun(an_act_of_the_will_regarding_a_thing_nobler_than_the_soul, 'actus voluntatis circa rem nobiliorem ipsa anima', m, 'act of the will regarding a thing nobler than the soul', an).
+st_noun(a_power_of_the_soul_not_of_the_vegetative_part, 'potentia animae quae non est ex viribus vegetativae partis', f, 'power of the soul not belonging to the vegetative part', a).
+st_adjective(desiring_something_of_necessity, la('appetens aliquid ex necessitate', 'appetens aliquid ex necessitate', 'appetens aliquid ex necessitate'), 'a thing desiring something of necessity', 'thing desiring something of necessity').
+st_adjective(subject_to_the_necessity_of_coercion, la('subiectus necessitati coactionis', 'subiecta necessitati coactionis', 'subiectum necessitati coactionis'), 'subject to the necessity of coercion', 'thing subject to the necessity of coercion').
+st_adjective(whose_movement_is_an_inclination, la('cuius motus est inclinatio quaedam in aliquid', 'cuius motus est inclinatio quaedam in aliquid', 'cuius motus est inclinatio quaedam in aliquid'), 'a power whose movement is an inclination to something', 'power whose movement is an inclination to something').
+st_adjective(related_to_the_last_end_as_the_intellect_to_first_principles, la('se habens ad ultimum finem sicut intellectus ad prima principia', 'se habens ad ultimum finem sicut intellectus ad prima principia', 'se habens ad ultimum finem sicut intellectus ad prima principia'), 'related to the last end as the intellect is to the first principles', 'thing related to the last end as the intellect is to the first principles').
+st_adjective(adhering_of_necessity_to_the_last_end, la('inhaerens ex necessitate ultimo fini', 'inhaerens ex necessitate ultimo fini', 'inhaerens ex necessitate ultimo fini'), 'a thing adhering of necessity to the last end', 'thing adhering of necessity to the last end').
+st_adjective(by_which_all_desire_happiness, la('quo omnes beatitudinem appetunt', 'qua omnes beatitudinem appetunt', 'quo omnes beatitudinem appetunt'), 'that by which all desire happiness', 'thing by which all desire happiness').
+st_adjective(whose_desires_are_voluntary, la('cuius appetita sunt voluntaria', 'cuius appetita sunt voluntaria', 'cuius appetita sunt voluntaria'), 'a thing whose desires are voluntary', 'thing whose desires are voluntary').
+st_adjective(extending_to_opposites, la('se habens ad opposita', 'se habens ad opposita', 'se habens ad opposita'), 'a thing extending to opposite things', 'thing extending to opposite things').
+st_adjective(by_which_we_are_masters_of_our_acts, la('secundum quem sumus domini nostrorum actuum', 'secundum quam sumus domini nostrorum actuum', 'secundum quod sumus domini nostrorum actuum'), 'that by which we are masters of our own actions', 'thing by which we are masters of our own actions').
+st_adjective(willing_of_necessity_whatever_it_wills, la('volens ex necessitate quaecumque vult', 'volens ex necessitate quaecumque vult', 'volens ex necessitate quaecumque vult'), 'a thing desiring of necessity whatever it desires', 'thing desiring of necessity whatever it desires').
+st_adjective(tending_only_to_good, la('tendens tantum in bonum', 'tendens tantum in bonum', 'tendens tantum in bonum'), 'a thing tending only to the good', 'thing tending only to the good').
+st_adjective(regarding_a_good_of_many_kinds, la('respiciens bonum quod est multiplex', 'respiciens bonum quod est multiplex', 'respiciens bonum quod est multiplex'), 'a thing regarding a good that is of many kinds', 'thing regarding a good that is of many kinds').
+st_adjective(related_to_its_object_as_the_movable_to_the_mover, la('comparatus ad obiectum suum sicut mobile ad movens', 'comparata ad obiectum suum sicut mobile ad movens', 'comparatum ad obiectum suum sicut mobile ad movens'), 'related to its object as the movable to the mover', 'thing related to its object as the movable to the mover').
+st_adjective(moved_of_necessity_by_its_object, la('ex necessitate motus ab obiecto suo', 'ex necessitate mota ab obiecto suo', 'ex necessitate motum ab obiecto suo'), 'moved of necessity by its object', 'thing moved of necessity by its object').
+st_adjective(moved_of_necessity_by_what_is_apprehended, la('ex necessitate motus ab apprehenso', 'ex necessitate mota ab apprehenso', 'ex necessitate motum ab apprehenso'), 'moved of necessity by what is apprehended', 'thing moved of necessity by what is apprehended').
+st_adjective(moved_by_a_reason_that_compares_several_things, la('motus a ratione quae est collativa plurium', 'mota a ratione quae est collativa plurium', 'motum a ratione quae est collativa plurium'), 'moved by a reason that compares several things together', 'thing moved by a reason that compares several things together').
+st_adjective(moved_of_necessity_by_one_thing, la('ex necessitate motus ex uno', 'ex necessitate mota ex uno', 'ex necessitate motum ex uno'), 'moved of necessity by one thing', 'thing moved of necessity by one thing').
+st_adjective(by_which_we_sin_and_live_rightly, la('quo peccatur et recte vivitur', 'qua peccatur et recte vivitur', 'quo peccatur et recte vivitur'), 'that by which we sin and live well', 'thing by which we sin and live well').
+st_adjective(willing_goods_not_necessarily_connected_with_happiness, la('volens quaedam particularia bona quae non habent necessariam connexionem ad beatitudinem', 'volens quaedam particularia bona quae non habent necessariam connexionem ad beatitudinem', 'volens quaedam particularia bona quae non habent necessariam connexionem ad beatitudinem'), 'a thing willing individual goods that have no necessary connection with happiness', 'thing willing individual goods that have no necessary connection with happiness').
+st_adjective(shown_the_necessary_connection_with_god_by_vision, la('cui per certitudinem divinae visionis demonstrata est necessitas connexionis ad Deum', 'cui per certitudinem divinae visionis demonstrata est necessitas connexionis ad Deum', 'cui per certitudinem divinae visionis demonstrata est necessitas connexionis ad Deum'), 'shown by the certitude of the Divine Vision the necessity of its connection with God', 'thing shown by the certitude of the Divine Vision the necessity of its connection with God').
+st_adjective(adhering_of_necessity_to_god, la('inhaerens de necessitate Deo', 'inhaerens de necessitate Deo', 'inhaerens de necessitate Deo'), 'a thing adhering of necessity to God', 'thing adhering of necessity to God').
+st_adjective(simply_a_higher_power_than_the_intellect, la('simpliciter altior potentia quam intellectus', 'simpliciter altior potentia quam intellectus', 'simpliciter altior potentia quam intellectus'), 'absolutely a higher power than the intellect', 'power absolutely higher than the intellect').
+st_adjective(simply_higher_than_the_will, la('simpliciter altior voluntate', 'simpliciter altior voluntate', 'simpliciter altius voluntate'), 'absolutely higher than the will', 'thing absolutely higher than the will').
+st_adjective(having_a_simpler_and_more_absolute_object_than_the_will, la('habens obiectum simplicius et magis absolutum quam obiectum voluntatis', 'habens obiectum simplicius et magis absolutum quam obiectum voluntatis', 'habens obiectum simplicius et magis absolutum quam obiectum voluntatis'), 'a thing having a simpler and more absolute object than the will', 'thing having a simpler and more absolute object than the will').
+st_adjective(having_a_less_simple_object_than_the_intellect, la('habens obiectum minus simplex quam obiectum intellectus', 'habens obiectum minus simplex quam obiectum intellectus', 'habens obiectum minus simplex quam obiectum intellectus'), 'a thing having a less simple object than the intellect', 'thing having a less simple object than the intellect').
+st_adjective(better_than_the_knowledge_of_its_object, la('melior quam cognitio sui obiecti', 'melior quam cognitio sui obiecti', 'melius quam cognitio sui obiecti'), 'better than the knowledge of its object', 'thing better than the knowledge of its object').
+st_adjective(having_as_object_the_first_and_highest_of_causes, la('habens obiectum quod est prima et altissima causarum', 'habens obiectum quod est prima et altissima causarum', 'habens obiectum quod est prima et altissima causarum'), 'a thing having as its object the first and highest cause', 'thing having as its object the first and highest cause').
+st_adjective(following_the_intellect_in_the_natural_process, la('consequens intellectum in naturali processu', 'consequens intellectum in naturali processu', 'consequens intellectum in naturali processu'), 'a thing following the intellect in the natural order', 'thing following the intellect in the natural order').
+st_adjective(perfected_by_a_habit_nobler_than_the_habits_of_the_intellect, la('perfectus habitu nobiliore habitibus intellectus', 'perfecta habitu nobiliore habitibus intellectus', 'perfectum habitu nobiliore habitibus intellectus'), 'perfected by a habit nobler than the habits of the intellect', 'thing perfected by a habit nobler than the habits of the intellect').
+st_adjective(the_highest_power_of_the_soul, la('altissima potentia animae', 'altissima potentia animae', 'quod est altissima potentia animae'), 'the highest power of the soul', 'thing that is the highest power of the soul').
+st_adjective(moving_the_intellect, la('movens intellectum', 'movens intellectum', 'movens intellectum'), 'a thing moving the intellect', 'thing moving the intellect').
+st_adjective(moved_by_the_will, la('motus a voluntate', 'mota a voluntate', 'motum a voluntate'), 'moved by the will', 'thing moved by the will').
+st_adjective(moving_the_will_as_an_end, la('movens voluntatem per modum finis', 'movens voluntatem per modum finis', 'movens voluntatem per modum finis'), 'a thing moving the will as an end', 'thing moving the will as an end').
+st_adjective(nobler_than_the_intellect, la('nobilior intellectu', 'nobilior intellectu', 'nobilius intellectu'), 'nobler than the intellect', 'thing nobler than the intellect').
+st_adjective(moving_the_will, la('movens voluntatem', 'movens voluntatem', 'movens voluntatem'), 'a thing moving the will', 'thing moving the will').
+st_adjective(proceeding_to_infinity_in_acts_of_willing_and_understanding, la('procedens in infinitum in actibus volendi et intelligendi', 'procedens in infinitum in actibus volendi et intelligendi', 'procedens in infinitum in actibus volendi et intelligendi'), 'a thing going on indefinitely in acts of willing and understanding', 'thing going on indefinitely in acts of willing and understanding').
+st_adjective(by_which_learning_an_art_is_in_our_power, la('per quem in nobis est percipere quamcumque volumus artem', 'per quam in nobis est percipere quamcumque volumus artem', 'per quod in nobis est percipere quamcumque volumus artem'), 'that by which it is in our power to learn an art', 'thing by which it is in our power to learn an art').
+st_adjective(regarding_the_good_and_the_end_in_common, la('respiciens bonum et finem in communi', 'respiciens bonum et finem in communi', 'respiciens bonum et finem in communi'), 'a thing regarding the good and the end in general', 'thing regarding the good and the end in general').
+st_adjective(moving_the_powers_that_regard_particular_ends, la('movens potentias quae respiciunt fines particulares', 'movens potentias quae respiciunt fines particulares', 'movens potentias quae respiciunt fines particulares'), 'a thing moving the powers that regard particular ends', 'thing moving the powers that regard particular ends').
+st_adjective(presenting_the_understood_good_which_is_the_object_of_the_will, la('per quem bonum intellectum fit obiectum voluntatis', 'per quem bonum intellectum fit obiectum voluntatis', 'per quem bonum intellectum fit obiectum voluntatis'), 'that by which the good understood is the object of the will', 'thing by which the good understood is the object of the will').
+st_adjective(moved_first_from_an_apprehension_not_preceded_by_willing, la('motus primo ex apprehensione quam non praecedit motus voluntatis', 'mota primo ex apprehensione quam non praecedit motus voluntatis', 'motum primo ex apprehensione quam non praecedit motus voluntatis'), 'moved first from an apprehension not preceded by an act of the will', 'thing moved first from an apprehension not preceded by an act of the will').
+st_adjective(divided_into_irascible_and_concupiscible_powers, la('distinctus in irascibilem et concupiscibilem', 'distincta in irascibilem et concupiscibilem', 'distinctum in irascibilem et concupiscibilem'), 'divided into an irascible and a concupiscible power', 'thing divided into an irascible and a concupiscible power').
+st_adjective(regarding_the_good_under_the_common_notion_of_good, la('respiciens bonum sub communi ratione boni', 'respiciens bonum sub communi ratione boni', 'respiciens bonum sub communi ratione boni'), 'a thing regarding good according to the common notion of good', 'thing regarding good according to the common notion of good').
+st_adjective(having_a_concupiscence_and_an_anger_that_cannot_belong_to_the_sensitive_appetite, la('habens concupiscentiam et iram quae ad appetitum sensitivum pertinere non possunt', 'habens concupiscentiam et iram quae ad appetitum sensitivum pertinere non possunt', 'habens concupiscentiam et iram quae ad appetitum sensitivum pertinere non possunt'), 'a thing having a concupiscence and an anger that cannot belong to the sensitive appetite', 'thing having a concupiscence and an anger that cannot belong to the sensitive appetite').
+st_adjective(the_seat_of_charity_and_hope, la('subiectum caritatis et spei', 'subiectum caritatis et spei', 'quod est subiectum caritatis et spei'), 'the seat of charity and hope', 'seat of charity and hope').
+st_adjective(in_the_soul_before_its_union_with_the_body, la('in anima antequam corpori misceatur', 'in anima antequam corpori misceatur', 'quod est in anima antequam corpori misceatur'), 'in the soul before it is united to the body', 'thing in the soul before it is united to the body').
+st_adjective(in_the_will, la('in voluntate', 'in voluntate', 'quod est in voluntate'), 'in the will', 'thing in the will').
+st_adjective(in_the_reason, la('in ratione', 'in ratione', 'quod est in ratione'), 'in the reason', 'thing in the reason').
+st_sense(sensus(de_necessario_necessitate_coactionis), 'de necessario necessitate coactionis', 'of what is necessary by the necessity of coercion').
+st_sense(sensus(de_necessario_necessitate_naturali), 'de necessario necessitate naturali', 'of what is necessary by natural necessity').
+st_sense(sensus(non_secundum_quod_aliquid_naturaliter_vult), 'non secundum quod aliquid naturaliter vult', 'not as it desires a thing naturally').
+st_sense(sensus(secundum_quod_aliquid_naturaliter_vult), 'secundum quod aliquid naturaliter vult', 'so far as it desires a thing naturally').
+st_sense(sensus(quantum_ad_ea_quae_sunt_ad_finem), 'quantum ad ea quae sunt ad finem', 'as to the means to the end').
+st_sense(sensus(quantum_ad_appetitum_ultimi_finis), 'quantum ad appetitum ultimi finis', 'as to the desire of the ultimate end').
+st_sense(sensus(quando_potestas_moventis_excedit_mobile), 'quando potestas moventis excedit mobile', 'when the power of the mover exceeds the thing movable').
+st_sense(sensus(quando_possibilitas_mobilis_non_tota_subditur_moventi), 'quando possibilitas mobilis non tota subditur moventi', 'when the capacity of the movable is not wholly subject to the mover').
+st_sense(sensus(secundum_comparationem_unius_ad_alterum), 'secundum comparationem unius ad alterum', 'by comparing one thing to another').
+st_sense(sensus(simpliciter_et_absolute), 'simpliciter et absolute', 'absolutely').
+st_sense(sensus(in_ordine_generationis_et_temporis), 'in ordine generationis et temporis', 'in the order of generation and time').
+st_sense(sensus(simpliciter_et_secundum_naturae_ordinem), 'simpliciter et secundum naturae ordinem', 'absolutely and in the order of nature').
+st_sense(sensus(secundum_comparationem_ad_id_quod_supra_animam_est), 'secundum comparationem ad id quod supra animam est', 'as compared with what is above the soul').
+st_sense(sensus(secundum_rationem_communitatis_obiectorum_utriusque), 'secundum rationem communitatis obiectorum utriusque', 'according to the universality of their respective objects').
+st_sense(sensus(voluntate_secundum_communem_rationem_boni_et_intellectu_ut_res_specialis), 'voluntate secundum communem rationem boni et intellectu ut res specialis', 'the will as regards the common nature of its object and the intellect as a thing and a special power').
+st_sense(sensus(secundum_eundem_modum_movendi), 'secundum eundem modum movendi', 'in the same way of moving').
+st_sense(sensus(secundum_alium_modum_movendi), 'secundum alium modum movendi', 'in another way of moving').
+st_sense(sensus(prout_sunt_passiones_cum_concitatione_animi), 'prout sunt passiones cum concitatione animi', 'as passions arising with a commotion of the soul').
+st_sense(sensus(prout_significant_simplicem_affectum), 'prout significant simplicem affectum', 'as simple affections without passion').
+st_sense(sensus(prout_ipsa_voluntas_dicitur_irascibilis_et_concupiscibilis), 'prout ipsa voluntas dicitur irascibilis et concupiscibilis', 'as the will itself is called irascible and concupiscible').
+st_sense(sensus(prout_irascibilis_et_concupiscibilis_sunt_diversae_potentiae), 'prout irascibilis et concupiscibilis sunt diversae potentiae', 'as the irascible and concupiscible are different powers').
+st_sense(sensus(de_voluntate_quae_dicitur_irascibilis_et_concupiscibilis_ordine_naturae), 'de voluntate quae dicitur irascibilis et concupiscibilis, ordine naturae', 'of the will so called, by priority of nature').
+st_sense(sensus(de_partibus_appetitus_sensitivi), 'de partibus appetitus sensitivi', 'of the parts of the sensitive appetite').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -6252,6 +6333,11 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(voluntas, f).
+name_gender(intellectus, m).
+name_gender(appetitus_sensitivus, m).
+name_gender(voluntas_videntis_deum_per_essentiam, f).
+name_gender(amor_dei, m).
 name_gender(sensualitas, f).
 name_gender(irascibilis_et_concupiscibilis, f).
 name_gender(anima_humana, f).
