@@ -6531,6 +6531,55 @@ st_sense(sensus(quia_per_nihil_aliud_in_eius_notitiam_devenitur), 'quia per nihi
 st_sense(sensus(si_sint_praesentia_sicut_obiecta_intellectus), 'si sint praesentia sicut obiecta intellectus', 'if they are present as objects of the intellect').
 st_sense(sensus(si_sint_praesentia_ut_quibus_intellectus_intelligit), 'si sint praesentia ut quibus intellectus intelligit', 'if they are present as that by which the intellect understands').
 
+%   ---------------------------------------------------------------- I q.88
+
+st_name(intellectus_noster_in_praesenti_vita, 'intellectus noster secundum statum praesentis vitae', 'our intellect in the present state of life').
+st_name(natura, 'natura', 'nature').
+st_name(visus_noster, 'visus noster', 'our sight').
+st_name(quidditas_rei_materialis, 'quidditas rei materialis', 'the quiddity of a material thing').
+st_name(substantiae_separatae, 'substantiae separatae', 'separate substances').
+st_name(substantiae_immateriales_creatae, 'substantiae immateriales creatae', 'created immaterial substances').
+st_adjective(understanding_immaterial_substances_in_themselves, la('intelligens substantias immateriales per seipsas', 'intelligens substantias immateriales per seipsas', 'intelligens substantias immateriales per seipsas'), 'a thing understanding immaterial substances in themselves', 'thing understanding immaterial substances in themselves').
+st_adjective(gaining_from_itself_the_knowledge_of_incorporeal_things, la('colligens per semetipsum notitias rerum incorporearum', 'colligens per semetipsum notitias rerum incorporearum', 'colligens per semetipsum notitias rerum incorporearum'), 'a thing gaining from itself the knowledge of incorporeal things', 'thing gaining from itself the knowledge of incorporeal things').
+st_adjective(more_akin_to_immaterial_than_to_material_things, la('magis assimilatus rebus immaterialibus quam materialibus', 'magis assimilata rebus immaterialibus quam materialibus', 'magis assimilatum rebus immaterialibus quam materialibus'), 'more akin to immaterial than to material things', 'thing more akin to immaterial than to material things').
+st_adjective(understanding_most_what_is_most_intelligible_in_itself, la('maxime intelligens ea quae sunt secundum se maxime intelligibilia', 'maxime intelligens ea quae sunt secundum se maxime intelligibilia', 'maxime intelligens ea quae sunt secundum se maxime intelligibilia'), 'a thing understanding most what is in itself most intelligible', 'thing understanding most what is in itself most intelligible').
+st_adjective(acting_in_vain, la('otiose agens', 'otiose agens', 'otiose agens'), 'a thing acting in vain', 'thing acting in vain').
+st_adjective(able_to_see_all_bodies_superior_and_inferior, la('potens videre omnia corpora, superiora et inferiora', 'potens videre omnia corpora, superiora et inferiora', 'potens videre omnia corpora, superiora et inferiora'), 'able to see all things corporeal, superior and lower', 'thing able to see all things corporeal, superior and lower').
+st_adjective(searching_out_the_things_that_are_in_heaven, la('investigans ea quae in caelis sunt', 'investigans ea quae in caelis sunt', 'investigans ea quae in caelis sunt'), 'a thing searching out the things that are in heaven', 'thing searching out the things that are in heaven').
+st_adjective(understanding_only_by_turning_to_the_phantasms, la('nihil intelligens nisi convertendo se ad phantasmata', 'nihil intelligens nisi convertendo se ad phantasmata', 'quod nihil intelligit nisi convertendo se ad phantasmata'), 'a thing understanding only by turning to the phantasms', 'thing understanding only by turning to the phantasms').
+st_adjective(extending_by_both_its_intellects_to_material_things_only, la('se extendens utroque intellectu ad materialia sola', 'se extendens utroque intellectu ad materialia sola', 'se extendens utroque intellectu ad materialia sola'), 'a thing extending by both its intellects to material things only', 'thing extending by both its intellects to material things only').
+st_adjective(having_its_highest_objects_improportionate_to_it, la('habens obiecta suprema sibi improportionata', 'habens obiecta suprema sibi improportionata', 'habens obiecta suprema sibi improportionata'), 'a thing to which its highest objects are improportionate', 'thing to which its highest objects are improportionate').
+st_adjective(understood_by_themselves_and_by_one_another, la('a seipsis et a se invicem intellecti', 'a seipsis et a se invicem intellectae', 'a seipso et ab aliis intellectum'), 'understood by themselves and by one another', 'thing understood by itself and by others').
+st_adjective(understanding_material_and_immaterial_substances_in_the_same_way, la('eodem modo intelligens substantias materiales et immateriales', 'eodem modo intelligens substantias materiales et immateriales', 'eodem modo intelligens substantias materiales et immateriales'), 'a thing understanding material and immaterial substances in the same way', 'thing understanding material and immaterial substances in the same way').
+st_adjective(understanding_immaterial_substances_perfectly_through_material_things, la('perfecte intelligens substantias immateriales per res materiales', 'perfecte intelligens substantias immateriales per res materiales', 'perfecte intelligens substantias immateriales per res materiales'), 'a thing perfectly understanding immaterial substances through material things', 'thing perfectly understanding immaterial substances through material things').
+st_adjective(led_by_material_guidance_to_the_contemplation_of_immaterial_things, la('manuductus per materialia ad contemplationem immaterialium', 'manuducta per materialia ad contemplationem immaterialium', 'manuductum per materialia ad contemplationem immaterialium'), 'led by material guidance to immaterial contemplation', 'thing led by material guidance to immaterial contemplation').
+st_adjective(having_sciences_and_definitions_of_immaterial_substances, la('habens scientias et definitiones de substantiis immaterialibus', 'habens scientias et definitiones de substantiis immaterialibus', 'habens scientias et definitiones de substantiis immaterialibus'), 'a thing having sciences and definitions of immaterial substances', 'thing having sciences and definitions of immaterial substances').
+st_adjective(understood_by_us_through_its_act_by_which_it_understands_material_things, la('intellectus a nobis per actum suum quo intelligit materialia', 'intellecta a nobis per actum suum quo intelligit materialia', 'intellectum a nobis per actum suum quo intelligit materialia'), 'understood by us through its act by which it understands material things', 'thing understood by us through its act by which it understands material things').
+st_adjective(infinitely_distant_from_their_effects, la('in infinitum distantes a suis effectibus', 'in infinitum distantes a suis effectibus', 'in infinitum distans a suis effectibus'), 'infinitely distant from their effects', 'thing infinitely distant from its effects').
+st_adjective(apprehending_incorporeal_things_through_corporeal_things, la('apprehendens corporalibus incorporalia', 'apprehendens corporalibus incorporalia', 'apprehendens corporalibus incorporalia'), 'a thing understanding the incorporeal through the corporeal', 'thing understanding the incorporeal through the corporeal').
+st_adjective(abstracting_the_quiddities_of_material_things_which_are_of_another_nature_than_immaterial_substances, la('abstrahens quidditates rerum materialium, quae sunt omnino alterius rationis a substantiis immaterialibus', 'abstrahens quidditates rerum materialium, quae sunt omnino alterius rationis a substantiis immaterialibus', 'abstrahens quidditates rerum materialium, quae sunt omnino alterius rationis a substantiis immaterialibus'), 'a thing abstracting the quiddities of material things, which differ altogether from immaterial substances', 'thing abstracting the quiddities of material things, which differ altogether from immaterial substances').
+st_adjective(agreeing_with_material_substances_in_the_logical_genus, la('convenientes cum substantiis materialibus in genere logico', 'convenientes cum substantiis materialibus in genere logico', 'conveniens cum substantiis materialibus in genere logico'), 'things belonging to the same logical genus as material substances', 'thing belonging to the same logical genus as material substances').
+st_adjective(known_by_us_according_to_a_common_notion_but_not_according_to_the_species, la('cogniti a nobis secundum rationem communem, non secundum rationem speciei', 'cognitae a nobis secundum rationem communem, non secundum rationem speciei', 'cognitum a nobis secundum rationem communem, non secundum rationem speciei'), 'known by us according to some common notion, though not according to the specific nature', 'thing known by us according to some common notion, though not according to the specific nature').
+st_adjective(first_known_by_us_in_this_life, la('primo cognitus a nobis secundum statum praesentis vitae', 'primo cognita a nobis secundum statum praesentis vitae', 'primo cognitum a nobis secundum statum praesentis vitae'), 'the first object known by us in this life', 'first object known by us in this life').
+st_adjective(that_in_which_all_others_are_known_and_by_which_we_judge_others, la('id in quo omnia alia cognoscuntur, et per quod de aliis iudicamus', 'id in quo omnia alia cognoscuntur, et per quod de aliis iudicamus', 'id in quo omnia alia cognoscuntur, et per quod de aliis iudicamus'), 'that in which all others are known, and by which we judge others', 'thing in which all others are known, and by which we judge others').
+st_adjective(the_cause_of_all_our_knowledge, la('causa omnis nostrae cognitionis', 'causa omnis nostrae cognitionis', 'quod est causa omnis nostrae cognitionis'), 'the cause of all our knowledge', 'cause of all our knowledge').
+st_adjective(the_exemplar_of_the_image_in_our_mind, la('exemplar imaginis quae est in mente nostra', 'exemplar imaginis quae est in mente nostra', 'exemplar imaginis quae est in mente nostra'), 'the exemplar of the image in our mind', 'exemplar of the image in our mind').
+st_adjective(seen_by_man, la('ab homine visus', 'ab homine visa', 'ab homine visum'), 'seen by man', 'thing seen by man').
+st_adjective(an_uncreated_substance_whose_essence_we_understand_still_less_than_created_immaterial_substances, la('substantia increata, cuius essentiam multo minus intelligimus quam substantias immateriales creatas', 'substantia increata, cuius essentiam multo minus intelligimus quam substantias immateriales creatas', 'quod est substantia increata, cuius essentiam multo minus intelligimus quam substantias immateriales creatas'), 'the uncreated substance, whose essence we can understand much less than created immaterial substances', 'uncreated substance whose essence we can understand much less than created immaterial substances').
+st_adjective(the_proper_object_of_our_intellect, la('nostri intellectus obiectum', 'nostri intellectus obiectum', 'quod est nostri intellectus obiectum'), 'the proper object of our intellect', 'proper object of our intellect').
+st_sense(sensus(ad_aliqualem_cognitionem_immaterialium_rerum), 'ad aliqualem cognitionem immaterialium rerum', 'to some kind of knowledge of immaterial things').
+st_sense(sensus(ad_perfectam_cognitionem_immaterialium_rerum), 'ad perfectam cognitionem immaterialium rerum', 'to the perfect knowledge of immaterial things').
+st_sense(sensus(in_imagine_perfecta), 'si in anima nostra esset perfecta imago Dei', 'if there existed in our souls a perfect image of God').
+st_sense(sensus(in_imagine_imperfecta), 'cum imago in mente nostra sit imperfecta', 'since the image in our mind is imperfect').
+st_sense(sensus(per_viam_remotionis_et_alicuius_habitudinis_ad_res_materiales), 'per viam remotionis et alicuius habitudinis ad res materiales', 'by way of negation and by their relation to material things').
+st_sense(sensus(ut_earum_quidditates_apprehendamus), 'ut earum quidditates apprehendamus', 'in such a way as to make us know their quiddity').
+st_sense(sensus(quantum_ad_aliquam_cognitionem_qualem_eam_contingit_habere), 'quantum ad cognitionem aliquam, qualem eam contingit habere', 'as to some knowledge of them, such as is within its compass').
+st_sense(sensus(quantum_ad_cognitionem_simpliciter_et_perfectam), 'quantum ad cognitionem simpliciter et perfectam', 'as to a perfect and absolute knowledge of them').
+st_sense(sensus(secundum_rationem_communem), 'secundum rationem communem', 'according to some common notion').
+st_sense(sensus(secundum_rationem_speciei), 'secundum rationem speciei', 'according to the specific nature').
+st_sense(sensus(ut_id_quo_intelligitur), 'sicut quo intelligitur', 'as that by which we understand').
+st_sense(sensus(ut_id_quod_intelligitur), 'sicut quod intelligitur', 'as the object understood').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -6624,6 +6673,8 @@ plural_name(species_intelligibiles_nostri_intellectus).
 plural_name(species_sensibiles).
 plural_name(res_materiales).
 plural_name(acta_dormientis_contra_mores).
+plural_name(substantiae_separatae).
+plural_name(substantiae_immateriales_creatae).
 plural_name(habitus_animae).
 plural_name(contradictoriae).
 plural_name(magis_universalia).
@@ -6718,6 +6769,12 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(intellectus_noster_in_praesenti_vita, m).
+name_gender(natura, f).
+name_gender(visus_noster, m).
+name_gender(quidditas_rei_materialis, f).
+name_gender(substantiae_separatae, f).
+name_gender(substantiae_immateriales_creatae, f).
 name_gender(actus_intellectus, m).
 name_gender(actus_voluntatis, m).
 name_gender(habitus_animae, m).
