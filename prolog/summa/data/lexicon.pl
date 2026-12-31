@@ -5283,6 +5283,41 @@ st_sense(sensus(si_considerentur_secundum_quod_sunt_nata_moveri_talibus_motibus)
 st_sense(sensus(secundum_propriam_dignitatem), 'secundum propriam dignitatem', 'as to the superiority of the animals themselves').
 st_sense(sensus(secundum_ordinem_corporum_quae_eis_ornantur), 'secundum ordinem corporum quae eis ornantur', 'as to the order of the bodies which they are set to adorn').
 
+%   ---------------------------------------------------------------- I q.72
+
+st_name(productio_animalium_terrestrium, 'productio animalium terrestrium', 'the production of land animals').
+st_name(enumeratio_quadrupedum, 'enumeratio quadrupedum cum iumentis et bestiis', 'the enumeration of quadrupeds with cattle and beasts').
+st_name(factio_hominis, 'factio hominis', 'the making of man').
+st_name(productio_animalium_ex_corruptione_inanimatorum, 'productio animalium quae generantur ex corruptione rerum inanimatarum vel plantarum', 'the production of animals generated from the corruption of inanimate things or of plants').
+st_name(productio_animalium_venenosorum, 'productio animalium venenosorum', 'the production of poisonous animals').
+st_noun(a_production_of_things_that_are_themselves_living_souls, 'productio eorum quae sunt ipsa anima vivens', f, 'production of things that are themselves living souls', a).
+st_noun(a_division_of_a_genus_against_its_species, 'divisio generis contra speciem', f, 'division of a genus against its species', a).
+st_noun(an_addition_to_include_animals_falling_under_none_of_these_classes, 'additio ut comprehendantur animalia quae sub nullo horum comprehenduntur', f, 'addition made to include animals that fall under none of these classes', an).
+st_noun(a_production_whose_mention_of_genus_and_species_denotes_the_generation_of_like_from_like, 'productio in qua mentio generis et speciei designat generationes similium ex similibus', f, 'production in which the mention of genus and species denotes the generation of like from like', a).
+st_noun(a_production_of_animals_more_like_man_than_birds_and_fishes, 'productio animalium magis similium homini quam aves et pisces', f, 'production of animals more like man than birds and fishes', a).
+st_noun(a_production_in_which_the_blessing_given_to_birds_and_fishes_is_understood, 'productio in qua intelligitur benedictio avibus et piscibus data', f, 'production in which the blessing given to birds and fishes is understood', a).
+st_noun(a_generation_of_animals_from_putrefaction, 'generatio animalium ex putrefactione', f, 'generation of animals from putrefaction', a).
+st_noun(a_generation_from_corruption, 'generatio ex corruptione', f, 'generation from corruption', a).
+st_noun(a_generation_of_the_nobler_from_the_corruption_of_the_less_noble, 'generatio nobiliorum ex corruptione ignobiliorum', f, 'generation of the more perfect from the corruption of the less perfect', a).
+st_noun(a_production_of_things_harmful_to_man, 'productio rerum homini noxiarum', f, 'production of things injurious to man', a).
+st_noun(a_production_of_things_completing_the_integrity_of_the_universe, 'productio rerum quibus completur universitatis integritas', f, 'production of things necessary for the perfection of the universe', a).
+st_noun(a_production_of_animals_whose_life_is_more_perfect_than_that_of_fishes, 'productio animalium quorum vita perfectior est quam piscium', f, 'production of animals whose life is more perfect than that of fishes', a).
+st_noun(the_adornment_of_the_lowest_body, 'ornatus ultimi corporis', m, 'adornment of the lowest body', the).
+st_adjective(fittingly_placed_on_the_sixth_day, la('convenienter sexta die positus', 'convenienter sexta die posita', 'convenienter sexta die positum'), 'fittingly placed on the sixth day', 'thing fittingly placed on the sixth day').
+st_adjective(fittingly_described_by_the_words_let_the_earth_bring_forth_the_living_creature, la('convenienter per verba, producat terra animam viventem, descriptus', 'convenienter per verba, producat terra animam viventem, descripta', 'convenienter per verba, producat terra animam viventem, descriptum'), 'fittingly described by the words "Let the earth bring forth the living creature"', 'thing fittingly described by the words "Let the earth bring forth the living creature"').
+st_adjective(described_with_mention_of_genus_and_species, la('cum mentione generis et speciei descriptus', 'cum mentione generis et speciei descripta', 'cum mentione generis et speciei descriptum'), 'described with mention of genus and species', 'thing described with mention of genus and species').
+st_adjective(fittingly_described_with_mention_of_genus_and_species, la('convenienter cum mentione generis et speciei descriptus', 'convenienter cum mentione generis et speciei descripta', 'convenienter cum mentione generis et speciei descriptum'), 'fittingly described with mention of genus and species', 'thing fittingly described with mention of genus and species').
+st_adjective(needing_to_be_expressly_said_to_be_blessed, la('indigens ut expresse benedici dicatur', 'indigens ut expresse benedici dicatur', 'indigens ut expresse benedici dicatur'), 'in need of being expressly said to be blessed', 'thing in need of being expressly said to be blessed').
+st_adjective(fitting_to_the_first_institution_of_things, la('primae rerum institutioni conveniens', 'primae rerum institutioni conveniens', 'primae rerum institutioni conveniens'), 'compatible with the first formation of things', 'thing compatible with the first formation of things').
+st_adjective(fittingly_made_before_sin, la('convenienter ante peccatum factus', 'convenienter ante peccatum facta', 'convenienter ante peccatum factum'), 'fittingly made before sin', 'thing fittingly made before sin').
+st_adjective(described_with_mention_of_the_earth, la('cum mentione terrae descriptus', 'cum mentione terrae descripta', 'cum mentione terrae descriptum'), 'described with mention of the earth', 'thing described with mention of the earth').
+st_sense(sensus(proprie_ut_sint_ipsa_anima_vivens), 'proprie, ut sint ipsa anima vivens', 'properly, as being themselves living souls').
+st_sense(sensus(quasi_animae_dominantes_corporibus_propter_perfectionem_vitae), 'quasi animae dominantes corporibus, propter perfectionem vitae', 'as it were living souls with bodies subject to them, from the higher perfection of their life').
+st_sense(sensus(de_generatione_ex_corruptione_animalium), 'de generatione ex corruptione animalium, nisi potentialiter tantum', 'of generation from the corruption of animals, otherwise than potentially').
+st_sense(sensus(de_generatione_nobiliorum_ex_corruptione_ignobiliorum), 'de generatione nobiliorum ex corruptione ignobiliorum', 'of the generation of the more perfect from the corruption of the less perfect').
+st_sense(sensus(post_peccatum_hominis), 'post peccatum hominis', 'after man sinned').
+st_sense(sensus(ante_peccatum_cum_homo_ordinate_usus_fuisset_rebus_mundi), 'ante peccatum, cum homo ordinate usus fuisset rebus mundi', 'before sin, when man would have used the things of this world conformably to the order designed').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -5366,6 +5401,11 @@ name_gender(distinctio_temporum, f).
 name_gender(productio_piscium_et_avium, f).
 name_gender(productio_avium, f).
 name_gender(productio_piscium, f).
+name_gender(productio_animalium_terrestrium, f).
+name_gender(enumeratio_quadrupedum, f).
+name_gender(factio_hominis, f).
+name_gender(productio_animalium_ex_corruptione_inanimatorum, f).
+name_gender(productio_animalium_venenosorum, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).

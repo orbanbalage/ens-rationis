@@ -99,8 +99,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 344).
+test(all_three_hundred_forty_five_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 345).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -228,6 +228,12 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.72: the land animals, adorning the lowest body, are fittingly
+%   produced on the sixth day, and the work is fittingly described.
+test(work_of_the_sixth_day, [nondet]) :-
+    prove_ratio(st(i, 72, 1), respondeo(1), _),
+    prove_ratio(st(i, 72, 1), respondeo(2), _).
 
 %   q.71: the fishes and birds, adorning the middle body, are fittingly
 %   produced on the fifth day, and the work is fittingly described.
