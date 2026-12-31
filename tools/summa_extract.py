@@ -36,7 +36,11 @@ AD_ALL = [(39, 8), (52, 2), (54, 5), (58, 5)]
 # terram" is printed "give life to the earth".
 EN_FIXES = {46: [("Objection 1:</i></b>: Further, eternal action", "Objection 10:</i></b> Further, eternal action"),
            ("Reply to Objection 1:</i></b>: Given the action", "Reply to Objection 10:</i></b> Given the action")],
-            70: [("firmament and give life to the earth", "firmament and give light to the earth")]}
+            70: [("firmament and give life to the earth", "firmament and give light to the earth")],
+            82: [("the will desires nothing.", "the will desires nothing of necessity."),
+                 ("that it anything is necessary", "that if anything is necessary"),
+                 ("holds the intellect to be the higher power than the intellect.",
+                  "holds the intellect to be the highest power of the soul.")]}
 SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2, (48, 5): 1, (74, 1): 2}
 # Pieces the Dominican translation leaves out.  isidore.co supplies its
 # own English for them, marked "[missing in Benziger]"; those are kept
