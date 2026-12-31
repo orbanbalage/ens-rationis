@@ -6482,6 +6482,55 @@ st_sense(sensus(quantum_ad_rationes_universales_scibilium), 'quantum ad rationes
 st_sense(sensus(secundum_naturam_animae), 'secundum naturam animae', 'by the nature of the soul').
 st_sense(sensus(secundum_quod_universale_ad_infinita_individua_se_extendit), 'secundum quod universale ad infinita individua se extendit', 'inasmuch as the universal extends to an infinite number of individuals').
 
+%   ---------------------------------------------------------------- I q.87
+
+st_name(actus_intellectus, 'actus intellectus', 'the act of the intellect').
+st_name(actus_voluntatis, 'actus voluntatis', 'the act of the will').
+st_name(habitus_animae, 'habitus animae', 'the habits of the soul').
+st_name(sensus_proprius, 'sensus proprius', 'the proper sense').
+st_adjective(knowing_itself_through_its_essence, la('cognoscens seipsum per suam essentiam', 'cognoscens seipsum per suam essentiam', 'cognoscens seipsum per suam essentiam'), 'a thing knowing itself by its own essence', 'thing knowing itself by its own essence').
+st_adjective(knowing_itself_through_its_act, la('cognoscens seipsum per suum actum', 'cognoscens seipsum per suum actum', 'cognoscens seipsum per suum actum'), 'a thing knowing itself by its act', 'thing knowing itself by its act').
+st_adjective(knowing_itself_by_means_of_itself, la('noscens seipsum per seipsum', 'noscens seipsum per seipsum', 'noscens seipsum per seipsum'), 'a thing knowing itself by means of itself', 'thing knowing itself by means of itself').
+st_adjective(being_without_matter, la('sine materia existens', 'sine materia existens', 'sine materia existens'), 'void of matter', 'thing void of matter').
+st_adjective(understanding_itself_as_it_understands_other_things, la('intelligens seipsum sicut et alia', 'intelligens seipsum sicut et alia', 'intelligens seipsum sicut et alia'), 'a thing understanding itself in the same way as it understands other things', 'thing understanding itself in the same way as it understands other things').
+st_adjective(only_potentially_intelligible_in_its_essence, la('in sua essentia intelligibilis in potentia tantum', 'in sua essentia intelligibilis in potentia tantum', 'in sua essentia intelligibile in potentia tantum'), 'in its essence only potentially intelligible', 'thing in its essence only potentially intelligible').
+st_adjective(made_actual_by_species_abstracted_from_sensible_things, la('factus actu per species a sensibilibus abstractas', 'facta actu per species a sensibilibus abstractas', 'factum actu per species a sensibilibus abstractas'), 'made actual by the species abstracted from sensible things', 'thing made actual by the species abstracted from sensible things').
+st_adjective(an_act_in_the_genus_of_intelligible_things, la('actus in genere intelligibilium', 'actus in genere intelligibilium', 'actus in genere intelligibilium'), 'an act in the genus of intelligible things', 'thing that is an act in the genus of intelligible things').
+st_adjective(known_through_their_essence, la('per suam essentiam cogniti', 'per suam essentiam cognita', 'per suam essentiam cognitum'), 'known by essence', 'thing known by its essence').
+st_adjective(known_through_their_acts, la('per suos actus cogniti', 'per suos actus cognita', 'per suum actum cognitum'), 'known by acts', 'thing known by its act').
+st_adjective(known_most_certainly_and_not_by_bodily_movements, la('certissima scientia tenti, non ex motibus corporis visi', 'certissima scientia tenta, non ex motibus corporis visa', 'certissima scientia tentum, non ex motibus corporis visum'), 'known most certainly, and not from the movement of the body', 'thing known most certainly, and not from the movement of the body').
+st_adjective(present_in_the_soul_by_their_essence, la('praesentialiter per suam essentiam in anima existentes', 'praesentialiter per suam essentiam in anima existens', 'praesentialiter per suam essentiam in anima existens'), 'present by their essence in the soul', 'thing present by its essence in the soul').
+st_adjective(that_on_account_of_which_other_things_are_known, la('ea propter quae res aliae cognoscuntur', 'id propter quod res aliae cognoscuntur', 'id propter quod res aliae cognoscuntur'), 'the things on account of which other things are known', 'thing on account of which other things are known').
+st_adjective(principles_of_acts_as_powers_are, la('principia actuum, sicut et potentiae', 'principium actuum, sicut et potentia', 'principium actuum, sicut et potentia'), 'like powers, the principles of acts', 'thing that is, like a power, a principle of acts').
+st_adjective(falling_short_of_perfect_act, la('deficientes ab actu perfecto', 'deficiens ab actu perfecto', 'deficiens ab actu perfecto'), 'things falling short of being a perfect act', 'thing falling short of being a perfect act').
+st_adjective(causing_by_their_presence_the_act_in_which_they_are_perceived, la('ex hoc ipso quod sunt praesentes actum causantes in quo percipiuntur', 'ex hoc ipso quod est praesens actum causans in quo percipitur', 'ex hoc ipso quod est praesens actum causans in quo percipitur'), 'things whose very presence causes the act whereby they are known', 'thing whose very presence causes the act whereby it is known').
+st_adjective(knowing_its_own_act, la('cognoscens proprium actum', 'cognoscens proprium actum', 'cognoscens proprium actum'), 'a thing knowing its own act', 'thing knowing its own act').
+st_adjective(knowing_first_the_nature_of_a_material_thing_and_its_own_act_secondarily, la('cognoscens primo naturam rei materialis, et secundario proprium actum', 'cognoscens primo naturam rei materialis, et secundario proprium actum', 'cognoscens primo naturam rei materialis, et secundario proprium actum'), 'a thing knowing first the nature of a material thing, and secondarily its own act', 'thing knowing first the nature of a material thing, and secondarily its own act').
+st_adjective(contained_under_the_object_of_the_intellect, la('contentus sub obiecto intellectus', 'contenta sub obiecto intellectus', 'contentum sub obiecto intellectus'), 'contained under the object of the intellect', 'thing contained under the object of the intellect').
+st_adjective(comprised_under_being_and_the_true, la('comprehensus sub ente et vero', 'comprehensa sub ente et vero', 'comprehensum sub ente et vero'), 'comprised in "being" and "the true"', 'thing comprised in "being" and "the true"').
+st_adjective(proceeding_to_infinity_in_its_acts, la('procedens in infinitum in suis actibus', 'procedens in infinitum in suis actibus', 'procedens in infinitum in suis actibus'), 'a thing proceeding indefinitely in its acts', 'thing proceeding indefinitely in its acts').
+st_adjective(perceiving_its_own_act, la('sentiens actum suum', 'sentiens actum suum', 'sentiens actum suum'), 'a thing feeling its own act', 'thing feeling its own act').
+st_adjective(having_its_own_operation_as_its_ultimate_perfection, la('habens pro ultima perfectione suam operationem', 'habens pro ultima perfectione suam operationem', 'habens pro ultima perfectione suam operationem'), 'a thing having its own operation as its ultimate perfection', 'thing having its own operation as its ultimate perfection').
+st_adjective(having_as_first_object_the_nature_of_a_material_thing, la('habens pro obiecto primo naturam rei materialis', 'habens pro obiecto primo naturam rei materialis', 'habens pro obiecto primo naturam rei materialis'), 'a thing having as the first object of its act the nature of a material thing', 'thing having as the first object of its act the nature of a material thing').
+st_adjective(sensing_by_the_material_immutation_of_an_organ, la('sentiens secundum immutationem materialis organi', 'sentiens secundum immutationem materialis organi', 'sentiens secundum immutationem materialis organi'), 'a thing feeling by reason of the immutation of a material organ', 'thing feeling by reason of the immutation of a material organ').
+st_adjective(unable_to_perceive_its_own_act, la('non potens percipere actum suum', 'non potens percipere actum suum', 'non potens percipere actum suum'), 'a thing unable to perceive its own act', 'thing unable to perceive its own act').
+st_adjective(understood_by_the_intellect, la('ab intellectu cognitus', 'ab intellectu cognita', 'ab intellectu cognitum'), 'understood by the intellect', 'thing understood by the intellect').
+st_adjective(present_in_the_intellect, la('praesens in intellectu', 'praesens in intellectu', 'praesens in intellectu'), 'present in the intellect', 'thing present in the intellect').
+st_adjective(falling_under_the_object_of_the_intellect, la('cadens sub obiecto intellectus', 'cadens sub obiecto intellectus', 'cadens sub obiecto intellectus'), 'a thing falling under the object of the intellect', 'thing falling under the object of the intellect').
+st_adjective(in_the_soul_by_its_essence_or_by_its_likeness, la('in anima per suam essentiam vel per suam similitudinem', 'in anima per suam essentiam vel per suam similitudinem', 'in anima per suam essentiam vel per suam similitudinem'), 'in the soul by its essence or by its likeness', 'thing in the soul by its essence or by its likeness').
+st_adjective(intelligibly_in_the_one_who_understands, la('intelligibiliter in intelligente existens', 'intelligibiliter in intelligente existens', 'quod intelligibiliter est in intelligente'), 'intelligibly in the intelligent subject', 'thing intelligibly in the intelligent subject').
+st_adjective(rooted_with_the_intellect_in_one_substance_of_the_soul, la('radicatus cum intellectu in una substantia animae', 'radicata cum intellectu in una substantia animae', 'radicatum cum intellectu in una substantia animae'), 'rooted with the intellect in the same substance of the soul', 'thing rooted with the intellect in the same substance of the soul').
+st_adjective(having_for_object_the_good_which_is_a_kind_of_true, la('habens pro obiecto bonum, quod est quoddam verum', 'habens pro obiecto bonum, quod est quoddam verum', 'habens pro obiecto bonum, quod est quoddam verum'), 'a thing having for its object the good, which is in a way true', 'thing having for its object the good, which is in a way true').
+st_adjective(in_the_intellect_as_the_thing_caused_in_its_principle, la('in intellectu sicut principiatum in principio', 'in intellectu sicut principiatum in principio', 'in intellectu sicut principiatum in principio'), 'in the intellect as the thing caused is in its principle', 'thing in the intellect as the thing caused is in its principle').
+st_sense(sensus(in_his_quae_sunt_diversorum_ordinum), 'in his quae sunt diversorum ordinum', 'of things of different orders').
+st_sense(sensus(in_his_quae_sunt_unius_ordinis), 'in his quae sunt unius ordinis', 'of things of the same order').
+st_sense(sensus(in_intellectu_humano_qui_fit_in_actu_per_speciem_rei_intellectae), 'in intellectu humano, qui fit in actu per speciem rei intellectae', 'in the human intellect, which becomes actual by the species of the object understood').
+st_sense(sensus(in_substantiis_separatis_quarum_essentiae_sunt_intellectae_in_actu), 'in substantiis separatis, quarum essentiae sunt sine materia', 'in separate substances, whose essences are immaterial').
+st_sense(sensus(quia_non_est_cognoscibilis_per_accidens), 'quia non est cognoscibilis per accidens', 'because it is not accidentally knowable').
+st_sense(sensus(quia_per_nihil_aliud_in_eius_notitiam_devenitur), 'quia per nihil aliud in eius notitiam devenitur', 'because we can know it by nothing else').
+st_sense(sensus(si_sint_praesentia_sicut_obiecta_intellectus), 'si sint praesentia sicut obiecta intellectus', 'if they are present as objects of the intellect').
+st_sense(sensus(si_sint_praesentia_ut_quibus_intellectus_intelligit), 'si sint praesentia ut quibus intellectus intelligit', 'if they are present as that by which the intellect understands').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -6575,6 +6624,7 @@ plural_name(species_intelligibiles_nostri_intellectus).
 plural_name(species_sensibiles).
 plural_name(res_materiales).
 plural_name(acta_dormientis_contra_mores).
+plural_name(habitus_animae).
 plural_name(contradictoriae).
 plural_name(magis_universalia).
 plural_name(phantasmata).
@@ -6668,6 +6718,10 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(actus_intellectus, m).
+name_gender(actus_voluntatis, m).
+name_gender(habitus_animae, m).
+name_gender(sensus_proprius, m).
 name_gender(cognitio_singularium, f).
 name_gender(contradictoriae, f).
 name_gender(magis_universalia, f).
