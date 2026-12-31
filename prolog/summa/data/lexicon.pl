@@ -7771,6 +7771,46 @@ st_sense(sensus(commixtione_per_effectum), 'commixtione per effectum quem in ima
 st_sense(sensus(ordinem_totius_creaturae), 'ordinem totius creaturae', 'the order of the whole creature').
 st_sense(sensus(ordinem_alicuius_particularis_naturae), 'ordinem alicuius particularis naturae', 'the order of some particular nature').
 
+%   ---------------------------------------------------------------- I q.112
+
+st_name(angelus_qui_purgavit_labia_prophetae, 'Angelus qui purgavit labia prophetae', 'the angel who purified the lips of the prophet').
+st_name(raphael, 'Raphael', 'Raphael').
+st_name(numerus_ministrantium, 'numerus ministrantium', 'the number of those who minister').
+st_noun(angelus_habens_inferiorem_angelum, 'Angelus habens inferiorem Angelum', m, 'angel who has an angel inferior to himself', an).
+st_noun(angelus_inferior_primae_hierarchiae, 'Angelus inferior primae hierarchiae', m, 'inferior angel of the highest hierarchy', an).
+st_noun(angelus_missus_ad_altius_ministerium, 'Angelus missus ad altius ministerium', m, 'angel sent to a higher ministry', an).
+st_noun(angelus_missus_in_ministerium, 'Angelus missus in ministerium', m, 'angel sent in ministry', an).
+st_noun(angelus_operans_circa_creaturam_corpoream, 'Angelus operans circa creaturam corpoream', m, 'angel who works on a corporeal creature', an).
+st_noun(angelus_ordinis_dominationum, 'Angelus ordinis dominationum', m, 'angel of the order of Dominations', an).
+st_noun(angelus_ordinum_superiorum, 'Angelus superiorum ordinum', m, 'angel of the higher orders', an).
+st_noun(angelus_quinque_inferiorum_ordinum, 'Angelus quinque inferiorum ordinum', m, 'angel of the five lower orders', an).
+st_noun(angelus_secundae_hierarchiae, 'Angelus secundae hierarchiae', m, 'angel of the second hierarchy', an).
+st_noun(persona_divina, 'persona divina', f, 'Divine Person', a).
+st_adjective(acting_in_a_determinate_place, la('operans in loco determinato', 'operans in loco determinato', 'operans in loco determinato'), 'acting in a determinate place', 'thing acting in a determinate place').
+st_adjective(assisting_before_god, la('assistens Deo', 'assistens Deo', 'assistens Deo'), 'assisting before God', 'one assisting before God').
+st_adjective(enlightened_through_a_superior_angel, la('illuminatus per superiorem Angelum', 'illuminata per superiorem Angelum', 'illuminatum per superiorem Angelum'), 'enlightened through a superior angel', 'thing enlightened through a superior angel').
+st_adjective(executing_the_divine_ministries_through_the_inferior_angels, la('exequens divina ministeria per inferiores Angelos', 'exequens divina ministeria per inferiores Angelos', 'exequens divina ministeria per inferiores Angelos'), 'executing the Divine ministries by means of the inferior angels', 'one executing the Divine ministries by means of the inferior angels').
+st_adjective(going_forth_to_announce_things_to_men, la('exiens ad aliqua hominibus nuntianda', 'exiens ad aliqua hominibus nuntianda', 'exiens ad aliqua hominibus nuntianda'), 'going forth as a messenger to men', 'one going forth as a messenger to men').
+st_adjective(greater_than_men, la('maior hominibus', 'maior hominibus', 'maius hominibus'), 'greater than men', 'thing greater than men').
+st_adjective(greater_than_the_number_of_the_assistants, la('maior numero assistentium', 'maior numero assistentium', 'maius numero assistentium'), 'greater than the number of the assistants', 'thing greater than the number of the assistants').
+st_adjective(having_a_name_that_signifies_some_execution, la('habens nomen ex quo aliqua executio datur intelligi', 'habens nomen ex quo aliqua executio datur intelligi', 'habens nomen ex quo aliqua executio datur intelligi'), 'having a name that signifies some administration', 'one having a name that signifies some administration').
+st_adjective(hindered_from_contemplation, la('retardatus a contemplatione', 'retardata a contemplatione', 'retardatum a contemplatione'), 'hindered from contemplation', 'thing hindered from contemplation').
+st_adjective(losing_something_of_its_dignity, la('amittens aliquid suae dignitatis', 'amittens aliquid suae dignitatis', 'amittens aliquid suae dignitatis'), 'losing something of its dignity', 'thing losing something of its dignity').
+st_adjective(ministering, la('ministrans', 'ministrans', 'ministrans'), 'ministering', 'one ministering').
+st_adjective(of_the_first_hierarchy, la('de prima hierarchia', 'de prima hierarchia', 'de prima hierarchia'), 'of the highest hierarchy', 'thing of the highest hierarchy').
+st_adjective(seeing_the_divine_essence_immediately, la('videns divinam essentiam immediate', 'videns divinam essentiam immediate', 'videns divinam essentiam immediate'), 'seeing the Divine Essence immediately', 'thing seeing the Divine Essence immediately').
+st_adjective(sent_into_ministry_by_god, la('missus in ministerium a Deo', 'missa in ministerium a Deo', 'missum in ministerium a Deo'), 'sent in ministry by God', 'one sent in ministry by God').
+st_adjective(sent_to_the_outward_ministry, la('missus ad exterius ministerium', 'missa ad exterius ministerium', 'missum ad exterius ministerium'), 'sent to the external ministry', 'one sent to the external ministry').
+st_adjective(subject_to_another, la('subiectus alteri', 'subiecta alteri', 'subiectum alteri'), 'subject to another', 'thing subject to another').
+st_sense(sensus(operatio_in_ipso_intellectu_consistens), 'de operatione in ipso intellectu consistente, ut contemplatione', 'of an operation dwelling in the intellect itself, as contemplation').
+st_sense(sensus(operatio_ab_intellectu_regulata_et_imperata), 'de operatione ab aliquo intellectu regulata et imperata', 'of an operation regulated and commanded by some intellect').
+st_sense(sensus(ministrando_principaliter_ei_cui_ministratur), 'ministrando principaliter ei cui ministratur', 'ministering chiefly to him who is served').
+st_sense(sensus(ministrando_principaliter_deo_et_secundario_homini), 'ministrando principaliter Deo, et secundario nobis', 'ministering chiefly to God, and secondarily to us').
+st_sense(sensus(primo_modo_assistendi), 'primo modo assistendi, quo omnes Angeli divinam essentiam immediate vident', 'in the first mode of assisting, by which all the angels gaze upon the Divine Essence immediately').
+st_sense(sensus(secundo_modo_assistendi), 'secundo modo assistendi, quo soli superiores secreta divinorum mysteriorum in ipsa claritate divinae essentiae percipiunt', 'in the second mode of assisting, by which only the superior angels perceive the secrets of the Divine mysteries in the clearness of the Divine Essence').
+st_sense(sensus(qui_nihil_immediate_videt_in_claritate_divinae_essentiae), 'de eo qui nihil immediate videt in claritate divinae essentiae', 'of one who sees nothing immediately in the glory of the Divine Essence').
+st_sense(sensus(qui_plura_per_superiorem_percipit), 'de eo qui aliqua immediate videt, sed plura per superiorem percipit', 'of one who sees some things immediately, but receives more through a superior').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7965,6 +8005,9 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(angelus_qui_purgavit_labia_prophetae, m).
+name_gender(raphael, m).
+name_gender(numerus_ministrantium, m).
 name_gender(numerus_ordinum_angelorum, m).
 name_gender(multitudo_daemonum, f).
 name_gender(nominatio_ordinum_angelorum, f).

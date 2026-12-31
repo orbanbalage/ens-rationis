@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 538).
+    aggregate_all(count, encoded_article(_), 542).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,15 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.112: some angels are sent in ministry (a.1); the higher are never
+%   sent to the outward ministry (a.2); those sent see God but do not
+%   assist (a.3); the Dominations are not sent, the five lower orders are
+%   (a.4).
+test(mission_of_the_angels, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo(1), 3-respondeo(1), 3-respondeo(2), 4-respondeo(1), 4-respondeo(2)]),
+           prove_ratio(st(i, 112, A), P, _)),
+    conclusio(st(i, 112, 2), prop(e, angelus_ordinum_superiorum, sent_to_the_outward_ministry)).
+
 %   q.111: men are enlightened by the angels (a.1); an angel cannot
 %   change man's will from within, though he can move it (a.2); he can
 %   change man's imagination (a.3) and senses (a.4).
