@@ -224,7 +224,8 @@ ratio(st(i, 66, 3), obj(3),
         si_dicatur_locus_contemplationis - if(prop(e, a_bodily_place, assigned_to_contemplation), prop(e, caelum_empyreum, created_together_with_formless_matter)) ],
       prop(e, caelum_empyreum, created_together_with_formless_matter)).
 ratio(st(i, 66, 3), obj(4),
-      [ oportet_quod_sit_totum_lucidum - if(prop(a, caelum_empyreum, created_together_with_formless_matter), prop(a, caelum_empyreum, shining_so_as_to_light_the_air_always)),
+      [ oportet_quod_sit_totum_lucidum - if(prop(a, caelum_empyreum, created_together_with_formless_matter), prop(a, caelum_empyreum, wholly_luminous)),
+        sic_continue_aer_illuminaretur - if(prop(a, caelum_empyreum, wholly_luminous), prop(a, caelum_empyreum, shining_so_as_to_light_the_air_always)),
         nec_unquam_nox_esset - prop(e, caelum_empyreum, shining_so_as_to_light_the_air_always) ],
       prop(e, caelum_empyreum, created_together_with_formless_matter)).
 ratio(st(i, 66, 3), sed_contra,
@@ -261,7 +262,10 @@ solutio(st(i, 66, 3), 2, distinguo(nullum_corpus_movet_nisi_motum, sensus(influe
 %   but of congruity, that the brightness without may answer to that
 %   within.
 solutio(st(i, 66, 3), 3, distinguo(contemplatio_mentem_supra_corporalia_elevat, sensus(propter_necessitatem), sensus(propter_congruitatem))).
-solutio(st(i, 66, 3), 4, nego(oportet_quod_sit_totum_lucidum)).
+%   St Thomas grants that the empyrean is wholly luminous ("totaliter
+%   lucidum", in the respondeo) and denies that it would then light the
+%   air constantly.
+solutio(st(i, 66, 3), 4, nego(sic_continue_aer_illuminaretur)).
 
 st_cite(omne_corpus_sensibile_mobile, 'caelum enim Empyreum, si est aliquid, oportet quod sit corpus sensibile. Omne autem corpus sensibile est mobile', 'for the empyrean, if it is anything at all, must be a sensible body; but all sensible bodies are movable').
 st_cite(caelum_empyreum_non_mobile, 'caelum autem Empyreum non est mobile, quia motus eius deprehenderetur per motum alicuius corporis apparentis; quod minime apparet', 'and the empyrean heaven is not movable, for if it were so, its movement would be ascertained by the movement of some visible body, which is not the case').
@@ -272,7 +276,8 @@ st_cite(inferiora_corpora_per_superiora_reguntur, 'Augustinus dicit, in III de T
 st_cite(contemplatio_mentem_supra_corporalia_elevat, 'Augustinus dicit, in IV de Trin., quod nos, secundum quod mente aliquid aeternum capimus, non in hoc mundo sumus; ex quo patet quod contemplatio mentem supra corporalia elevat. Non ergo contemplationi locus corporeus deputatur', 'Augustine says (De Trin. iv, 20): In so far as we mentally apprehend eternal things, so far are we not of this world; from which it is clear that contemplation lifts the mind above the things of this world; corporeal place, therefore, cannot be the seat of contemplation').
 st_cite(si_dicatur_locus_contemplationis, 'si dicatur quod caelum Empyreum est locus contemplationis, non ordinatum ad naturales effectus', 'if it is held that the empyrean heaven is the place of contemplation, and not ordained to natural effects').
 st_cite(oportet_quod_sit_totum_lucidum, 'inter corpora caelestia invenitur aliquod corpus partim diaphanum et partim lucidum, scilicet caelum sidereum. Invenitur etiam aliquod caelum totum diaphanum ... si ergo est aliud superius caelum, oportet quod sit totum lucidum', 'among the heavenly bodies exists a body, partly transparent and partly luminous, which we call the sidereal heaven; there exists also a heaven wholly transparent ... if, then, there exists a still higher heaven, it must be wholly luminous').
-st_cite(nec_unquam_nox_esset, 'sed hoc esse non potest, quia sic continue aer illuminaretur, nec unquam nox esset', 'but this cannot be, for then the air would be constantly illuminated, and there would be no night').
+st_cite(sic_continue_aer_illuminaretur, 'quia sic continue aer illuminaretur', 'for then the air would be constantly illuminated').
+st_cite(nec_unquam_nox_esset, 'sed hoc esse non potest ... nec unquam nox esset', 'but this cannot be ... and there would be no night').
 st_cite(strabus_caelum_empyreum, 'Strabus dicit, quod cum dicitur, in principio creavit Deus caelum et terram, caelum dicit non visibile firmamentum, sed Empyreum, idest igneum', 'Strabus says that in the passage, In the beginning God created heaven and earth, heaven denotes not the visible firmament, but the empyrean or fiery heaven').
 st_cite(in_principio_creavit_deus_caelum, '(implicitum:) caelum quod in principio creavit Deus, concreatum est materiae informi, quae per terram significatur', '(implicitum:) the heaven God created in the beginning was created together with formless matter, which is signified by the earth').
 st_cite(conveniens_fuit_corporalem_gloriam_inchoari, 'inchoata est autem spiritualis gloria ab ipso mundi principio in beatitudine Angelorum ... unde conveniens fuit ut etiam a principio corporalis gloria inchoaretur in aliquo corpore ... et ideo illud caelum dicitur Empyreum, idest igneum, non ab ardore, sed a splendore', 'now spiritual glory began from the very beginning of the world in the beatitude of the angels ... hence it was fitting that bodily glory also should begin from the beginning in some body ... and so that heaven is called empyrean, that is, fiery, not from its heat, but from its brightness').

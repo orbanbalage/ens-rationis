@@ -5031,6 +5031,7 @@ st_adjective(signified_by_the_earth_void_and_empty, la('per terram inanem et vac
 st_adjective(such_that_the_forms_that_follow_are_accidents, la('talis ut sequentes formae essent accidentia', 'talis ut sequentes formae essent accidentia', 'talis ut sequentes formae essent accidentia'), 'such that the forms that follow are accidents', 'thing such that the forms that follow are accidents').
 st_adjective(understood_in_act, la('intellectum in actu', 'intellectum in actu', 'intellectum in actu'), 'understood in act', 'thing understood in act').
 st_adjective(understood_in_the_empyrean_heaven_containing_all, la('in caelo Empyreo omnia continente intellectus', 'in caelo Empyreo omnia continente intellectus', 'in caelo Empyreo omnia continente intellectus'), 'understood in the empyrean heaven containing all', 'thing understood in the empyrean heaven containing all').
+st_adjective(wholly_luminous, la('totus lucidus', 'tota lucida', 'totum lucidum'), 'wholly luminous', 'thing wholly luminous').
 st_adjective(wholly_form_and_act, la('totum forma et actus', 'totum forma et actus', 'totum forma et actus'), 'wholly form and act', 'thing wholly form and act').
 st_sense(sensus(duratione), 'duratione', 'in duration').
 st_sense(sensus(in_ultima_consummatione_gloriae), 'in ultima consummatione gloriae', 'in the final consummation of glory').
