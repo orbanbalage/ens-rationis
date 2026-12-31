@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 555).
+    aggregate_all(count, encoded_article(_), 561).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,15 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.115: some bodies are active (a.1); there are seminal virtues in
+%   corporeal matter (a.2); the heavenly bodies cause the movements of
+%   bodies here below (a.3) but not human actions (a.4); the demons are
+%   not subject to them (a.5); not all their effects are necessary (a.6).
+test(action_of_bodies, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo, 3-respondeo, 4-respondeo(1), 5-respondeo, 6-respondeo(1)]),
+           prove_ratio(st(i, 115, A), P, _)),
+    conclusio(st(i, 115, 6), prop(o, effectus_corporis_caelestis, resulting_of_necessity)).
+
 %   q.114: the demons assail men (a.1); tempting is the devil's proper
 %   office (a.2); not every sin is from his instigation (a.3); they work
 %   wonders but not true miracles (a.4); the demon overcome is kept for a
