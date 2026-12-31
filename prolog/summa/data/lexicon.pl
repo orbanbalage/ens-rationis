@@ -8014,6 +8014,48 @@ st_sense(sensus(virtute_universali), 'secundum quod sua universali virtute conti
 st_sense(sensus(absque_dispositione_materiae), 'ut causa cuius actio non dependet a dispositione materiae', 'as a cause whose action does not depend on the disposition of matter').
 st_sense(sensus(secundum_diversam_materiae_dispositionem), 'ut causa cuius actio recipitur secundum diversam materiae dispositionem', 'as a cause whose action is received according to the various dispositions of matter').
 
+%   ---------------------------------------------------------------- I q.116
+
+st_name(fatum, 'fatum', 'fate').
+st_name(voluntas_vel_potestas_dei, 'voluntas vel potestas Dei', 'the Divine will or power').
+st_noun(creatura_immediate_a_deo_facta, 'creatura quae immediate a Deo fit', f, 'creature made immediately by God', a).
+st_noun(ordo_causarum_secundarum, 'ordo causarum secundarum', m, 'order of second causes', an).
+st_noun(quod_hic_per_accidens_agitur, 'id quod hic per accidens agitur', n, 'thing that happens here by accident', a).
+st_noun(res_inferior, 'res inferior', f, 'thing here below', a).
+st_adjective(acting_after_the_manner_of_a_natural_principle, la('agens per modum naturalis principii', 'agens per modum naturalis principii', 'agens per modum naturalis principii'), 'acting after the manner of a natural principle', 'thing acting after the manner of a natural principle').
+st_adjective(causing_per_se_what_happens_here_by_accident, la('per se causans ea quae hic per accidens aguntur', 'per se causans ea quae hic per accidens aguntur', 'per se causans ea quae hic per accidens aguntur'), 'of itself causing what happens here by accident', 'thing of itself causing what happens here by accident').
+st_noun(causing_what_happens_by_fate, 'causa eorum quae ex fato aguntur', f, 'cause of what happens by fate', a).
+st_adjective(changeable, la('mutabilis', 'mutabilis', 'mutabile'), 'changeable', 'thing changeable').
+st_adjective(changeable_as_considered_in_the_second_causes, la('secundum considerationem secundarum causarum mobilis', 'secundum considerationem secundarum causarum mobilis', 'secundum considerationem secundarum causarum mobile'), 'changeable, considered in regard to second causes', 'thing changeable, considered in regard to second causes').
+st_adjective(defined, la('definitus', 'definita', 'definitum'), 'defined', 'thing defined').
+st_adjective(fortuitous_or_by_chance, la('fortuitus vel casualis', 'fortuita vel casualis', 'fortuitum vel casuale'), 'by luck or by chance', 'thing by luck or by chance').
+st_adjective(imposing_necessity_on_what_is_subject_to_it, la('necessitatem imponens his quae ei subduntur', 'necessitatem imponens his quae ei subduntur', 'necessitatem imponens his quae ei subduntur'), 'imposing necessity on what is subject to it', 'thing imposing necessity on what is subject to it').
+st_adjective(in_the_created_causes, la('in ipsis causis creatis', 'in ipsis causis creatis', 'in ipsis causis creatis'), 'in the created causes themselves', 'thing in the created causes themselves').
+st_adjective(inhering_in_changeable_things, la('rebus mobilibus inhaerens', 'rebus mobilibus inhaerens', 'rebus mobilibus inhaerens'), 'inherent to changeable things', 'thing inherent to changeable things').
+st_adjective(multiplied_according_to_the_number_of_creatures, la('multiplicatus secundum creaturarum multitudinem', 'multiplicata secundum creaturarum multitudinem', 'multiplicatum secundum creaturarum multitudinem'), 'multiplied according to the number of creatures', 'thing multiplied according to the number of creatures').
+st_adjective(reduced_to_divine_providence, la('in providentiam divinam reductus', 'in providentiam divinam reducta', 'in providentiam divinam reductum'), 'reduced to Divine Providence', 'thing reduced to Divine Providence').
+st_adjective(something_real, la('aliquid', 'aliquid', 'aliquid'), 'something real', 'thing that is something real').
+st_adjective(subject_to_fate, la('subiectus fato', 'subiecta fato', 'subiectum fato'), 'subject to fate', 'thing subject to fate').
+st_adjective(subject_to_second_causes, la('subiectus causis secundis', 'subiecta causis secundis', 'subiectum causis secundis'), 'subject to second causes', 'thing subject to second causes').
+st_adjective(subject_to_the_divine_will, la('subiectus voluntati divinae', 'subiecta voluntati divinae', 'subiectum voluntati divinae'), 'subject to the Divine will', 'thing subject to the Divine will').
+st_adjective(unchangeable_as_subject_to_divine_providence, la('secundum quod subest divinae providentiae immobilis', 'secundum quod subest divinae providentiae immobilis', 'secundum quod subest divinae providentiae immobile'), 'unchangeable as subject to Divine Providence', 'thing unchangeable as subject to Divine Providence').
+st_sense(sensus(fatum_ut_vis_positionis_siderum), 'de fato secundum quod ponitur in vi positionis siderum', 'of fate as placed in the force of the position of the stars').
+st_sense(sensus(fatum_ut_ordinatio_providentiae), 'de fato ut ordinatione divinae providentiae', 'of fate as the ordering of Divine Providence').
+st_sense(sensus(fatum_causaliter_acceptum), 'causaliter', 'causally').
+st_sense(sensus(fatum_essentialiter_acceptum), 'essentialiter', 'essentially').
+st_sense(sensus(ut_causa_prima_et_universalis), 'ut causa prima et universalis', 'as the first and universal cause').
+st_sense(sensus(ut_causae_secundae_quarum_ordinatio_fatum_vocatur), 'sicut ipsae causae secundae, quarum ordinatio fatum vocatur', 'as the second causes themselves, whose ordering is called fate').
+st_sense(sensus(per_comparationem_ad_principium), 'per comparationem ad principium', 'as compared to its principle').
+st_sense(sensus(per_comparationem_ad_effectus_vel_causas_medias), 'per comparationem ad effectus vel ad ipsas causas medias', 'as compared to its effects or to the mediate causes').
+st_sense(sensus(secundum_considerationem_causarum_secundarum), 'secundum considerationem causarum secundarum', 'considered in regard to second causes').
+st_sense(sensus(secundum_quod_subest_divinae_providentiae), 'secundum quod subest divinae providentiae', 'as subject to Divine Providence').
+st_sense(sensus(secundum_considerationem_causarum_secundarum_2), 'secundum considerationem causarum secundarum', 'considered in regard to second causes').
+st_sense(sensus(secundum_quod_subest_divinae_providentiae_2), 'secundum quod subest divinae providentiae', 'as subject to Divine Providence').
+st_sense(sensus(de_immobilitate_absolutae_necessitatis), 'de immobilitate absolutae necessitatis', 'of the unchangeableness of absolute necessity').
+st_sense(sensus(de_immobilitate_necessitatis_conditionatae), 'de immobilitate necessitatis conditionatae', 'of the unchangeableness of conditional necessity').
+st_sense(sensus(de_his_quae_fiunt_mediantibus_causis_secundis), 'de his quae a Deo fiunt mediantibus causis secundis', 'of what God does by means of second causes').
+st_sense(sensus(de_his_quae_immediate_a_deo_fiunt), 'de his quae immediate a Deo fiunt', 'of what God does immediately').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -8208,6 +8250,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(voluntas_vel_potestas_dei, f).
 name_gender(materia_corporalis, f).
 name_gender(antichristus, m).
 name_gender(diabolus, m).

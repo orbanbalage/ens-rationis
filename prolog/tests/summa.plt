@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 561).
+    aggregate_all(count, encoded_article(_), 565).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,14 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.116: fate is something, as the ordering of providence (a.1); it is
+%   in the created causes (a.2); as subject to providence it is
+%   unchangeable (a.3); not all things are subject to it (a.4).
+test(fate, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo, 3-respondeo(1), 4-respondeo(1)]),
+           prove_ratio(st(i, 116, A), P, _)),
+    conclusio(st(i, 116, 4), prop(o, creature, subject_to_fate)).
+
 %   q.115: some bodies are active (a.1); there are seminal virtues in
 %   corporeal matter (a.2); the heavenly bodies cause the movements of
 %   bodies here below (a.3) but not human actions (a.4); the demons are
