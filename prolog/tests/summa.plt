@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_eighty_seven_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 287).
+test(all_two_hundred_ninety_one_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 291).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,14 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.59: the angels have will, distinct from their nature and intellect,
+%   and free choice, but no irascible and concupiscible.
+test(will_of_the_angels, [nondet]) :-
+    prove_ratio(st(i, 59, 1), respondeo, _),
+    prove_ratio(st(i, 59, 2), respondeo(2), _),
+    conclusio(st(i, 59, 3), prop(a, angel, having_free_choice)),
+    prove_ratio(st(i, 59, 4), respondeo, _).
 
 %   q.58: the angel knows without discursion, composition or falsity,
 %   with a morning and an evening knowledge that are not one.
