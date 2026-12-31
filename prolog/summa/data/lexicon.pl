@@ -4058,7 +4058,7 @@ st_adjective(to_be_multiplied_the_more_as_more_perfect_in_nature, la('tanto magi
 st_adjective(first_middle_or_last_even_in_one_order, la('primus vel medius vel ultimus etiam in uno ordine', 'primus vel medius vel ultimus etiam in uno ordine', 'primus vel medius vel ultimus etiam in uno ordine'), 'first, middle or last, even within one order', 'thing first, middle or last within one order').
 st_adjective(distinguished_materially_from_another_angel, la('materialiter ab alio Angelo distinctus', 'materialiter ab alio Angelo distinctus', 'materialiter ab alio Angelo distinctus'), 'distinguished materially from another angel', 'thing distinguished materially from another angel').
 st_adjective(multiplied_in_species_rather_than_in_individuals, la('secundum species magis quam secundum individua multiplicatus', 'secundum species magis quam secundum individua multiplicatus', 'secundum species magis quam secundum individua multiplicatus'), 'such as to be multiplied in species rather than in individuals of one species', 'thing multiplied in species rather than individuals').
-st_adjective(immortal_by_nature, la('natura immortalis', 'natura immortalis', 'natura immortalis'), 'immortal by nature', 'thing immortal by nature').
+st_adjective(immortal_by_nature, la('natura immortalis', 'natura immortalis', 'natura immortale'), 'immortal by nature', 'thing immortal by nature').
 st_adjective(dissoluble_by_nature, la('natura dissolubilis', 'natura dissolubilis', 'natura dissolubilis'), 'dissoluble by nature', 'thing dissoluble by nature').
 st_adjective(able_to_be_brought_to_nothing, la('in nihilum redigi potens', 'in nihilum redigi potens', 'in nihilum redigi potens'), 'such as can be brought to nothing', 'thing that can be brought to nothing').
 st_sense(sensus(quia_medium_deo_comparatum_videtur_corporeum), 'quia medium, Deo comparatum, videtur corporeum', 'in that a medium, compared with God, seems corporeal').
@@ -7110,6 +7110,57 @@ st_sense(sensus(de_dominio_quo_quis_gubernat_et_dirigit_liberos), 'de dominio qu
 st_sense(sensus(de_subiectione_liberi_ad_dirigentem), 'de subiectione liberi ad eum qui dirigit', 'of the subjection of a free man to one who directs him').
 st_sense(sensus(de_subiectione_servi_qui_ordinatur_ad_alium), 'de subiectione servi, qui ordinatur ad alium', 'of the subjection of a slave, who is ordered to another').
 st_sense(sensus(de_subiectione_liberi_qui_dirigitur_ad_proprium_bonum_vel_commune), 'de subiectione liberi, qui dirigitur ad proprium bonum vel ad bonum commune', 'of the subjection of a free man, directed to his own good or the common good').
+
+%   ---------------------------------------------------------------- I q.97
+
+st_name(lignum_vitae, 'lignum vitae', 'the tree of life').
+st_noun(a_cause_of_immortality_absolutely, 'causa immortalitatis simpliciter', f, 'cause of immortality absolutely', a).
+st_noun(a_cause_of_immortality_by_warding_off_corruption, 'causa immortalitatis quodammodo, corruptionem impediendo', f, 'cause of immortality in a certain degree, by warding off corruption', a).
+st_noun(a_cause_of_natural_immortality, 'causa immortalitatis naturalis', f, 'cause of natural immortality', a).
+st_noun(a_food_said_to_make_its_eater_immortal, 'cibus quo comedentes immortales fieri dicuntur', m, 'food by eating which some are said to become immortal', a).
+st_adjective(corruptible, la('corruptibilis', 'corruptibilis', 'corruptibile'), 'corruptible', 'thing corruptible').
+st_adjective(having_a_body_indissoluble_by_an_intrinsic_vigor_of_immortality, la('habens corpus indissolubile per aliquem immortalitatis vigorem in eo existentem', 'habens corpus indissolubile per aliquem immortalitatis vigorem in eo existentem', 'habens corpus indissolubile per aliquem immortalitatis vigorem in eo existentem'), 'one having a body indissoluble by reason of an intrinsic vigor of immortality', 'one having a body indissoluble by reason of an intrinsic vigor of immortality').
+st_adjective(having_a_finite_power, la('habens virtutem finitam', 'habens virtutem finitam', 'habens virtutem finitam'), 'a thing having a finite power', 'thing having a finite power').
+st_adjective(having_a_soft_body, la('habens corpus molle', 'habens corpus molle', 'habens corpus molle'), 'one having a soft body', 'one having a soft body').
+st_adjective(having_an_animal_life, la('habens vitam animalem', 'habens vitam animalem', 'habens vitam animalem'), 'one having an animal life', 'one having an animal life').
+st_adjective(immortal, la('immortalis', 'immortalis', 'immortale'), 'immortal', 'thing immortal').
+st_adjective(immortal_by_a_gift_of_grace, la('immortalis per donum gratiae', 'immortalis per donum gratiae', 'immortale per donum gratiae'), 'immortal by a gift of grace', 'thing immortal by a gift of grace').
+st_adjective(in_the_state_of_reward, la('constitutus in statu praemii', 'constituta in statu praemii', 'constitutum in statu praemii'), 'in the state of reward', 'thing in the state of reward').
+st_adjective(mortal, la('mortalis', 'mortalis', 'mortale'), 'mortal', 'thing mortal').
+st_adjective(needing_food, la('cibis indigens', 'cibis indigens', 'cibis indigens'), 'one requiring food', 'one requiring food').
+st_adjective(one_from_whom_a_rib_was_taken, la('cui ablata est una de costis', 'cui ablata est una de costis', 'cui ablata est una de costis'), 'one from whom a rib was taken', 'one from whom a rib was taken').
+st_adjective(one_unable_to_curb_passion, la('passionem prohibere non potens', 'passionem prohibere non potens', 'passionem prohibere non potens'), 'one unable to curb passion', 'one unable to curb passion').
+st_adjective(one_who_could_not_pass_into_corruptibility, la('in corruptibilitatem transmutari non potens', 'in corruptibilitatem transmutari non potens', 'in corruptibilitatem transmutari non potens'), 'one who could not pass into corruptibility', 'one who could not pass into corruptibility').
+st_adjective(one_who_could_preserve_his_life_only_by_food, la('non nisi cibo vitam conservare potens', 'non nisi cibo vitam conservare potens', 'non nisi cibo vitam conservare potens'), 'one who could preserve his life only by food', 'one who could preserve his life only by food').
+st_adjective(one_who_slept, la('dormiens', 'dormiens', 'dormiens'), 'one who slept', 'one who slept').
+st_adjective(one_who_voids_superfluities_with_unbecoming_indecency, la('superfluitates cum indecentia emittens', 'superfluitates cum indecentia emittens', 'superfluitates cum indecentia emittens'), 'one who voids the surplus with an indecency unsuited to the state of innocence', 'one who voids the surplus with an indecency unsuited to the state of innocence').
+st_adjective(one_whose_body_loses_something, la('cuius corpus aliquid deperdit', 'cuius corpus aliquid deperdit', 'cuius corpus aliquid deperdit'), 'one whose body loses something', 'one whose body loses something').
+st_adjective(one_whose_soul_could_preserve_the_body_from_all_corruption, la('cuius anima poterat corpus ab omni corruptione praeservare', 'cuius anima poterat corpus ab omni corruptione praeservare', 'cuius anima poterat corpus ab omni corruptione praeservare'), 'one whose soul could preserve the body from all corruption', 'one whose soul could preserve the body from all corruption').
+st_adjective(passible_in_the_general_sense_of_any_change, la('passibilis communiter, secundum quamcumque mutationem', 'passibilis communiter, secundum quamcumque mutationem', 'passibile communiter, secundum quamcumque mutationem'), 'passible in the general sense of any kind of change', 'thing passible in the general sense of any kind of change').
+st_adjective(passible_so_as_to_be_changed_from_his_natural_disposition, la('passibilis proprie, ut a sua naturali dispositione removeri possit', 'passibilis proprie, ut a sua naturali dispositione removeri possit', 'passibile proprie, ut a sua naturali dispositione removeri possit'), 'passible in the proper sense, so as to be changed from his natural disposition', 'thing passible in the proper sense, so as to be changed from his natural disposition').
+st_adjective(sensitive, la('sensibilis', 'sensibilis', 'sensibile'), 'sensitive', 'thing sensitive').
+st_adjective(strengthening_the_power_of_the_species_against_extraneous_admixture, la('fortificans virtutem speciei contra debilitatem ex admixtione extranei', 'fortificans virtutem speciei contra debilitatem ex admixtione extranei', 'fortificans virtutem speciei contra debilitatem ex admixtione extranei'), 'a thing strengthening the force of the species against the weakness resulting from the admixture of extraneous nutriment', 'thing strengthening the force of the species against the weakness resulting from the admixture of extraneous nutriment').
+st_adjective(understanding_and_sensing, la('intelligens et sentiens', 'intelligens et sentiens', 'intelligens et sentiens'), 'one understanding and sensing', 'one understanding and sensing').
+st_sense(sensus(de_immortali_per_naturam), 'de immortali per naturam', 'of what is immortal by nature').
+st_sense(sensus(de_immortali_ex_parte_causae_efficientis), 'de immortali ex parte causae efficientis', 'of what is immortal on the part of its efficient cause').
+st_sense(sensus(de_incorruptibili_per_naturam), 'de incorruptibili per naturam', 'of natural incorruptibility').
+st_sense(sensus(de_incorruptibili_ex_parte_causae_efficientis), 'de incorruptibili ex parte causae efficientis', 'of incorruptibility on the part of the efficient cause').
+st_sense(sensus(de_immortalitate_gloriae), 'de immortalitate gloriae, quae promittitur in praemium', 'of the immortality of glory, promised as a reward').
+st_sense(sensus(de_immortalitate_collata_in_statu_innocentiae), 'de immortalitate quae fuit homini collata in statu innocentiae', 'of the immortality bestowed on man in the state of innocence').
+st_sense(sensus(de_passione_communiter_dicta), 'de passione communiter dicta, secundum quamcumque mutationem', 'of passion in the general sense, for any kind of change').
+st_sense(sensus(de_passione_proprie_dicta), 'de passione proprie dicta, qua aliquid a sua naturali dispositione removetur', 'of passion in its proper sense, by which a thing is changed from its natural disposition').
+st_sense(sensus(de_passione_communiter_dicta_quae_ad_bonum_naturae_ordinatur), 'de passione communiter dicta, quae ad bonum naturae ordinatur', 'of passion in the general sense, ordered to the good of nature').
+st_sense(sensus(de_passione_quae_removet_a_naturali_dispositione), 'de passione quae removet a naturali dispositione', 'of passion that removes from the natural disposition').
+st_sense(sensus(quantum_ad_hoc_quod_si_non_peccaret_non_moreretur), 'quantum ad hoc quod, si non peccaret, non moreretur', 'in that, had he not sinned, he would not have died').
+st_sense(sensus(quasi_absque_cibo_cum_non_sumendo_cibum_peccasset), 'quasi absque cibo, cum non sumendo cibum peccasset', 'as if without food, since by not taking food he would have sinned').
+st_sense(sensus(quantum_ad_emissionem_superfluitatum), 'quantum ad emissionem superfluitatum', 'as to the voiding of the surplus').
+st_sense(sensus(quantum_ad_indecentiam_quam_divinitus_provisum_fuisset_ne_esset), 'quantum ad indecentiam, quam divinitus provisum fuisset ne esset', 'as to indecency, which God would have provided against').
+st_sense(sensus(de_causa_incorruptibilitatis_simpliciter), 'de causa incorruptibilitatis simpliciter', 'of a cause of incorruptibility absolutely').
+st_sense(sensus(de_causa_incorruptibilitatis_impediendo_corruptionem), 'de causa incorruptibilitatis impediendo corruptionem', 'of a cause of incorruptibility by warding off corruption').
+st_sense(sensus(quantum_ad_effectum_impediendi_corruptionem_secundum_virtutem_speciei), 'quantum ad effectum impediendi corruptionem, fortificando virtutem speciei', 'as to the effect of warding off corruption, by strengthening the force of the species').
+st_sense(sensus(quantum_ad_immortalitatem_simpliciter), 'quantum ad immortalitatem simpliciter', 'as to immortality absolutely').
+st_sense(sensus(si_cibus_immortalem_simpliciter_faceret), 'si cibus immortalem simpliciter faceret', 'if the food made one immortal absolutely').
+st_sense(sensus(si_corruptionem_impediret_ad_determinatum_tempus), 'si corruptionem impediret usque ad determinatum tempus', 'if it warded off corruption for a definite time').
 
 %   ---------------------------------------------------------------- derived
 
