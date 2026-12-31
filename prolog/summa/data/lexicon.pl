@@ -3293,6 +3293,8 @@ st_adjective(the_same_in_reality_as_its_supposit, la('idem secundum rem quod suu
 st_adjective(three_by_substance, la('per substantiam tria', 'per substantiam tria', 'per substantiam tria'), 'three by substance', 'ones three by substance').
 st_adjective(to_be_appropriated_to_the_father, la('patri appropriandum', 'patri appropriandum', 'patri appropriandum'), 'to be appropriated to the Father', 'thing to be appropriated to the Father').
 st_adjective(verified_of_no_supposit_of_the_divine_nature, la('pro nullo supposito naturae divinae verificabilis', 'pro nullo supposito naturae divinae verificabilis', 'pro nullo supposito naturae divinae verificabilis'), 'such as to be verified of no supposit of the divine nature', 'proposition verified of no supposit of the divine nature').
+st_sense(sensus(si_idem_essent_et_secundum_rem_et_secundum_modum_significandi), 'si Deus et essentia idem essent et secundum rem et secundum modum significandi', 'if God and the essence were the same both in reality and in mode of signifying').
+st_sense(sensus(cum_idem_sint_secundum_rem_sed_alio_modo_significent), 'cum idem sint secundum rem, sed alio modo significent', 'since they are the same in reality, but signify in another mode').
 st_sense(sensus(de_termino_qui_per_se_supponit_pro_persona), 'de termino qui per se supponit pro persona, ut homo', 'of a term which of itself stands for a person, as "man"').
 st_sense(sensus(de_termino_qui_per_se_stat_pro_essentia), 'de termino qui per se stat pro essentia, ut Deus', 'of a term which of itself stands for the essence, as "God"').
 st_sense(sensus(quasi_sit_ibi_subiectio_secundum_rem), 'quasi sit ibi aliqua suppositio vel subiectio secundum rem', 'as if there were some subjection there in reality').

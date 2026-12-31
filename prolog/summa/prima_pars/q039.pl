@@ -234,6 +234,7 @@ st_cite(personalitas_pluraliter, 'non singulariter, sed pluraliter praedicatur d
 %   a.4  Utrum nomina essentialia concretiva possint supponere pro
 %   persona.
 
+conclusio(st(i, 39, 4), prop(a, nomen_deus, able_to_stand_for_a_person)).
 conclusio(st(i, 39, 4), prop(a, locutio_deus_genuit_deum, a_true_locution)).
 
 ratio(st(i, 39, 4), obj(1),
@@ -333,6 +334,7 @@ st_cite(genuit_alterum_se, 'neque est contrarium quod Augustinus dicit, ad maxim
 %   a.5  Utrum nomina essentialia in abstracto significata possint
 %   supponere pro persona.
 
+conclusio(st(i, 39, 5), prop(e, nomen_essentiae, able_to_stand_for_a_person)).
 conclusio(st(i, 39, 5), prop(e, locutio_essentia_generat_essentiam, a_true_locution)).
 
 ratio(st(i, 39, 5), obj(1),
@@ -373,8 +375,8 @@ ratio(st(i, 39, 5), respondeo,
       prop(e, locutio_essentia_generat_essentiam, a_true_locution)).
 ratio(st(i, 39, 5), respondeo(2),
       [ essentia_ut_forma_abstracta - prop(a, nomen_essentiae, signifying_the_essence_as_an_abstract_form),
-        non_supponit_pro_persona - prop(e, signifying_the_essence_as_an_abstract_form, able_to_stand_for_the_father) ],
-      prop(e, nomen_essentiae, able_to_stand_for_the_father)).
+        non_supponit_pro_persona - prop(e, signifying_the_essence_as_an_abstract_form, able_to_stand_for_a_person) ],
+      prop(e, nomen_essentiae, able_to_stand_for_a_person)).
 %   Ad 2: in creatures the generated receives a nature other in number,
 %   which begins in it; the Son receives the same nature in number, so
 %   the divine nature in the Son is not generated, either essentially
@@ -408,7 +410,9 @@ solutio(st(i, 39, 5), 1, distinguo(sapientia_de_sapientia, sensus(ut_exponatur_p
 %   Ad 2: in creatures, where the generated receives another nature in
 %   number, what is in it is generated accidentally; not so in God.
 solutio(st(i, 39, 5), 2, distinguo(generatis_nobis_generantur, sensus(ubi_generatum_accipit_naturam_aliam_numero), sensus(ubi_genitus_accipit_eandem_naturam_numero))).
-solutio(st(i, 39, 5), 3, nego(idem_deus_et_essentia)).
+%   Ad 3: God and the divine essence are the same in reality, but
+%   differ in mode of signifying, so the inference fails.
+solutio(st(i, 39, 5), 3, distinguo(idem_deus_et_essentia, sensus(si_idem_essent_et_secundum_rem_et_secundum_modum_significandi), sensus(cum_idem_sint_secundum_rem_sed_alio_modo_significent))).
 %   Ad 4: the argument holds where one is predicated of the other as a
 %   universal of a particular, not where, as here, it is predicated by
 %   identity with a different mode of signifying.
