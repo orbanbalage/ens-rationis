@@ -170,7 +170,7 @@ text(st(i, 80, 2, ad(3)), la,
      "Ad tertium dicendum quod, sicut dicitur in III de anima, opinio universalis non movet nisi mediante particulari, et similiter appetitus superior movet mediante inferiori. Et ideo non est alia vis motiva consequens intellectum et sensum.").
 source(st(i, 80, 2, ad(3)), la, aquinas(summa_theologiae, part(1), q(80), a(2), ad(3))).
 text(st(i, 80, 2, ad(3)), en,
-     "Reply to Objection 3: As it is said in De Anima III, a universal opinion moves only through a particular one. Likewise, the superior appetite moves by means of the inferior. Therefore, there is no other motive power following upon the intellect and sense.").
+     "As it is said in De Anima III, a universal opinion moves only through a particular one. Likewise, the superior appetite moves by means of the inferior. Therefore, there is no other motive power following upon the intellect and sense.").
 source(st(i, 80, 2, ad(3)), en, aquinas(summa_theologiae, part(1), q(80), a(2), ad(3))).
 translator(st(i, 80, 2, ad(3)), en, supplied(isidore_co)).
 about(st(i, 80, 2, ad(3)), st(i, 80, 2)).
