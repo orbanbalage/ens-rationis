@@ -60,8 +60,12 @@ solutio(st(i, 37, 1), 2, distinguo(amor_ut_actio_transiens, sensus(de_amore_in_n
 %   Ad 3: as to origin the Holy Ghost is not the middle, but the third
 %   person; as to the relation of lover and beloved He is the middle
 %   bond of the two, proceeding from both, since their mutual love must
-%   proceed from both.
-solutio(st(i, 37, 1), 3, distinguo(nexus_medium_non_procedens, sensus(de_nexu_qui_esset_medius_secundum_originem), sensus(de_amore_mutuo_qui_est_nexus_ab_utroque_procedens))).
+%   proceed from both: so the minor is denied outright.
+ratio(st(i, 37, 1), ad(3),
+      [ mutuus_amor_ab_utroque - prop(a, nomen_amoris, signifying_the_mutual_love_of_the_father_and_the_son),
+        oportet_ab_utroque_procedat - prop(a, signifying_the_mutual_love_of_the_father_and_the_son, signifying_one_proceeding_from_the_father_and_the_son) ],
+      prop(a, nomen_amoris, signifying_one_proceeding_from_the_father_and_the_son)).
+solutio(st(i, 37, 1), 3, nego(nexus_medium_non_procedens)).
 %   Ad 4: as the Son understands but does not produce a word, since
 %   understanding belongs to Him as the Word proceeding, so the Holy
 %   Ghost loves essentially, as the Love proceeding, not as that from
@@ -74,6 +78,8 @@ st_cite(spiritus_persona_subsistens, 'spiritus sanctus est persona subsistens', 
 st_cite(amor_ut_actio_transiens, 'sed amor non significatur ut persona subsistens, sed ut actio quaedam ab amante transiens in amatum; ergo amor non est proprium nomen spiritus sancti', 'but love is not used to signify a subsisting person, but rather an action passing from the lover to the beloved; therefore Love is not the proper name of the Holy Ghost').
 st_cite(spiritus_procedit_ab_utroque, 'cum igitur spiritus sanctus procedat a patre et filio, sicut ostensum est', 'therefore, since the Holy Ghost proceeds from the Father and the Son, as above explained').
 st_cite(nexus_medium_non_procedens, 'amor est nexus amantium, quia secundum Dionysium, IV cap. de Div. Nom., est quaedam vis unitiva; sed nexus est medium inter ea quae connectit, non autem aliquid ab eis procedens; videtur quod non sit amor aut nexus patris et filii', 'love is the bond between lovers, for as Dionysius says (Div. Nom. iv): love is a uniting force; but a bond is a medium between what it joins together, not something proceeding from them; it seems that He is not the Love or the bond of the Father and the Son').
+st_cite(mutuus_amor_ab_utroque, 'spiritus sanctus dicitur esse nexus patris et filii, inquantum est amor, quia, cum pater amet unica dilectione se et filium, et e converso, importatur in spiritu sancto, prout est amor, habitudo patris ad filium, et e converso, ut amantis ad amatum', 'the Holy Ghost is said to be the bond of the Father and Son, inasmuch as He is Love; because, since the Father loves Himself and the Son with one Love, and conversely, there is expressed in the Holy Ghost, as Love, the relation of the Father to the Son, and conversely, as that of the lover to the beloved').
+st_cite(oportet_ab_utroque_procedat, 'sed ex hoc ipso quod pater et filius se mutuo amant, oportet quod mutuus amor, qui est spiritus sanctus, ab utroque procedat; secundum igitur originem, spiritus sanctus non est medius, sed tertia in Trinitate persona; secundum vero praedictam habitudinem, est medius nexus duorum, ab utroque procedens', 'but from the fact that the Father and the Son mutually love one another, it necessarily follows that this mutual Love, the Holy Ghost, proceeds from both; as regards origin, therefore, the Holy Ghost is not the medium, but the third person in the Trinity; whereas as regards the aforesaid relation He is the bond between the two persons, as proceeding from both').
 st_cite(cuiuslibet_amantis_amor, 'cuiuslibet amantis est aliquis amor', 'love belongs to every lover').
 st_cite(spiritus_est_amans, 'sed spiritus sanctus est amans; ergo eius est aliquis amor', 'but the Holy Ghost is a lover; therefore He loves').
 st_cite(amor_amoris, 'si igitur spiritus sanctus est amor, erit amor amoris, et spiritus a spiritu; quod est inconveniens', 'so if the Holy Ghost is Love, He must be love of love, and spirit from spirit; which is not admissible').
