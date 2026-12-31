@@ -3889,6 +3889,103 @@ st_sense(sensus(in_constitutione_rerum), 'in constitutione rerum', 'in the const
 st_sense(sensus(de_eo_quod_non_constat_ex_tota_sua_materia), 'de eo quod non constat ex tota sua materia', 'of what is not composed of the whole of its matter').
 st_sense(sensus(de_mundo_qui_constat_ex_tota_sua_materia), 'de mundo, qui constat ex tota sua materia', 'of the world, which is composed of the whole of its matter').
 
+%   ---------------------------------------------------------------- I q.48
+
+st_name(malum, 'malum', 'evil').
+st_name(bonum_et_malum, 'bonum et malum', 'good and evil').
+st_name(bonum_inquantum_bonum, 'bonum, secundum quod est bonum', 'good as such').
+st_name(malum_in_rebus_voluntariis, 'malum in rebus voluntariis', 'evil in voluntary things').
+st_name(defectus_creaturae_se_in_esse_non_conservandi, 'defectus creaturae quod se in esse conservare non potest', 'the defect of a creature in not being able to preserve its own existence').
+st_name(corruptio_in_rebus_irrationalibus, 'corruptio et defectus in rebus irrationalibus', 'the corruption and defect in irrational creatures').
+st_name(tentatio, 'tentatio', 'temptation').
+st_name(culpa, 'culpa', 'fault').
+st_name(poena, 'poena', 'pain').
+st_name(divisio_mali_per_poenam_et_culpam, 'divisio mali per poenam et culpam', 'the division of evil into pain and fault').
+st_adjective(a_fitting_division, la('divisio conveniens', 'divisio conveniens', 'divisio conveniens'), 'a fitting division of evil in voluntary things, neither insufficient nor superfluous', 'fitting division of evil in voluntary things').
+st_adjective(signifying_an_absence_of_good, la('absentiam boni significans', 'absentiam boni significans', 'absentiam boni significans'), 'such as to signify an absence of good', 'thing signifying an absence of good').
+st_adjective(a_genus, la('genus quoddam', 'genus quoddam', 'genus quoddam'), 'a genus', 'genus').
+st_adjective(a_difference_constituting_a_species, la('differentia constitutiva speciei', 'differentia constitutiva speciei', 'differentia constitutiva speciei'), 'a difference constituting a species', 'difference constituting a species').
+st_adjective(an_extreme_of_two_contraries, la('unum contrariorum', 'unum contrariorum', 'unum contrariorum'), 'one of two contraries', 'one of two contraries').
+st_adjective(acting_by_corrupting_good, la('agens, corrumpendo bonum', 'agens, corrumpendo bonum', 'agens, corrumpendo bonum'), 'such as to act, by corrupting good', 'thing acting by corrupting good').
+st_adjective(belonging_to_the_perfection_of_the_universe, la('ad perfectionem universitatis rerum pertinens', 'ad perfectionem universitatis rerum pertinens', 'ad perfectionem universitatis rerum pertinens'), 'such as to belong to the perfection of the universe', 'thing belonging to the perfection of the universe').
+st_adjective(an_existing_being, la('ens existens', 'ens existens', 'ens existens'), 'an existing being', 'existing being').
+st_adjective(having_the_nature_of_good, la('rationem bonitatis habens', 'rationem bonitatis habens', 'rationem bonitatis habens'), 'such as to have the nature of good', 'thing having the nature of good').
+st_adjective(found_in_things, la('in rebus inventum', 'in rebus inventum', 'in rebus inventum'), 'found in things', 'thing found in things').
+st_adjective(a_being_or_a_privation_of_being, la('ens aliquod vel privatio entis', 'ens aliquod vel privatio entis', 'ens aliquod vel privatio entis'), 'either something or a privation of something', 'thing that is something or a privation of something').
+st_adjective(a_being_in_things, la('ens in rebus', 'ens in rebus', 'ens in rebus'), 'a being in things', 'being in things').
+st_adjective(a_thing, la('res quaedam', 'res quaedam', 'res quaedam'), 'a thing', 'thing').
+st_adjective(always_making_what_is_better, la('semper faciens quod melius est', 'semper faciens quod melius est', 'semper faciens quod melius est'), 'one who always makes what is best', 'one always making what is best').
+st_adjective(found_in_things_made_by_god, la('in rebus a Deo conditis inventum', 'in rebus a Deo conditis inventum', 'in rebus a Deo conditis inventum'), 'found in things made by God', 'thing found in things made by God').
+st_adjective(the_failing_of_a_thing_in_goodness, la('defectus alicuius a bono', 'defectus alicuius a bono', 'defectus alicuius a bono'), 'in this, that a thing fails in goodness', 'failing of a thing in goodness').
+st_adjective(a_being_as_signifying_the_truth_of_a_proposition, la('ens, ut significat veritatem propositionis', 'ens, ut significat veritatem propositionis', 'ens, ut significat veritatem propositionis'), 'a being, in the sense of the truth of a proposition', 'being in the sense of the truth of a proposition').
+st_adjective(making_what_is_best_in_the_whole_not_in_every_part, la('faciens quod melius est in toto, non in unaquaque parte', 'faciens quod melius est in toto, non in unaquaque parte', 'faciens quod melius est in toto, non in unaquaque parte'), 'one who makes what is best in the whole, not in every part', 'one making what is best in the whole, not in every part').
+st_adjective(in_good_as_in_its_subject, la('in bono sicut in subiecto', 'in bono sicut in subiecto', 'in bono sicut in subiecto'), 'in good as in its subject', 'thing in good as in its subject').
+st_adjective(in_what_exists, la('in existentibus', 'in existentibus', 'in existentibus'), 'in that which exists', 'thing in that which exists').
+st_adjective(a_non_being, la('non ens', 'non ens', 'non ens'), 'a non-being', 'non-being').
+st_adjective(requiring_a_being_as_its_subject, la('requirens ens in quo sit sicut in subiecto', 'requirens ens in quo sit sicut in subiecto', 'requirens ens in quo sit sicut in subiecto'), 'such as to require being as its subject', 'thing requiring being as its subject').
+st_adjective(contraries, la('contraria', 'contraria', 'contraria'), 'contraries', 'contraries').
+st_adjective(a_privation_whose_subject_is_being_in_potency, la('privatio cuius subiectum est ens in potentia', 'privatio cuius subiectum est ens in potentia', 'privatio cuius subiectum est ens in potentia'), 'a privation, whose subject is being in potentiality', 'privation whose subject is being in potentiality').
+st_adjective(in_a_good_other_than_the_good_opposed_to_it, la('in quodam alio bono quam quod ei opponitur', 'in quodam alio bono quam quod ei opponitur', 'in quodam alio bono quam quod ei opponitur'), 'in some good other than the good opposed to it', 'thing in some good other than the good opposed to it').
+st_adjective(wholly_consuming_good, la('totaliter consumens bonum', 'totaliter consumens bonum', 'totaliter consumens bonum'), 'such as to consume good wholly', 'thing wholly consuming good').
+st_adjective(hurting_by_taking_away_good, la('nocens inquantum adimit bonum', 'nocens inquantum adimit bonum', 'nocens inquantum adimit bonum'), 'such as to hurt by taking away good', 'thing hurting by taking away good').
+st_adjective(always_taking_away_from_a_finite_created_good, la('semper aliquid auferens a bono creato finito', 'semper aliquid auferens a bono creato finito', 'semper aliquid auferens a bono creato finito'), 'such as always to take away something from a finite created good', 'thing always taking from a finite created good').
+st_adjective(leaving_the_aptitude_of_the_subject_in_its_root, la('habilitatem subiecti in sua radice relinquens', 'habilitatem subiecti in sua radice relinquens', 'habilitatem subiecti in sua radice relinquens'), 'such as to leave the aptitude of the subject in its root, the substance of the subject', 'thing leaving the aptitude of the subject in its root').
+st_adjective(either_pain_or_fault, la('vel poena vel culpa', 'vel poena vel culpa', 'vel poena vel culpa'), 'either a pain or a fault', 'thing that is either a pain or a fault').
+st_adjective(an_evil, la('malum quoddam', 'malum quoddam', 'malum quoddam'), 'an evil', 'evil').
+st_adjective(hurting, la('nocens', 'nocens', 'nocens'), 'such as to hurt', 'thing that hurts').
+st_adjective(a_pain, la('poenale', 'poenale', 'poenale'), 'penal', 'penal thing').
+st_adjective(a_subtraction_of_form_and_integrity_or_of_due_operation, la('subtractio formae et integritatis vel debitae operationis', 'subtractio formae et integritatis vel debitae operationis', 'subtractio formae et integritatis vel debitae operationis'), 'a subtraction either of the form and integrity of a thing or of its due operation', 'subtraction of form and integrity or of due operation').
+st_adjective(having_more_of_evil_than_pain, la('plus de ratione mali habens quam poena', 'plus de ratione mali habens quam poena', 'plus de ratione mali habens quam poena'), 'such as to have more of evil than pain has', 'thing having more of evil than pain').
+st_adjective(having_more_of_evil_than_fault, la('plus de ratione mali habens quam culpa', 'plus de ratione mali habens quam culpa', 'plus de ratione mali habens quam culpa'), 'such as to have more of evil than fault has', 'thing having more of evil than fault').
+st_adjective(related_to_fault_as_reward_to_merit, la('ad culpam se habens ut praemium ad meritum', 'ad culpam se habens ut praemium ad meritum', 'ad culpam se habens ut praemium ad meritum'), 'related to fault as reward to merit', 'thing related to fault as reward to merit').
+st_adjective(opposed_to_the_good_of_the_agent, la('bono agentis oppositum', 'bono agentis oppositum', 'bono agentis oppositum'), 'opposed to the good of the agent', 'thing opposed to the good of the agent').
+st_adjective(a_privation_of_the_end, la('privatio finis', 'privatio finis', 'privatio finis'), 'a privation of the end', 'privation of the end').
+st_adjective(that_which_wisdom_inflicts_pain_to_avoid, la('id ad quod vitandum sapientia infert poenam', 'id ad quod vitandum sapientia infert poenam', 'id ad quod vitandum sapientia infert poenam'), 'that which divine wisdom inflicts pain to prevent', 'thing divine wisdom inflicts pain to prevent').
+st_adjective(that_by_which_one_becomes_evil, la('id ex quo fit aliquis malus', 'id ex quo fit aliquis malus', 'id ex quo fit aliquis malus'), 'that by which one becomes evil', 'thing by which one becomes evil').
+st_adjective(that_of_which_god_is_the_author, la('id cuius Deus est auctor', 'id cuius Deus est auctor', 'id cuius Deus est auctor'), 'that of which God is the author', 'thing of which God is the author').
+st_sense(sensus(genus_contrariorum_non_simpliciter), 'genus non simpliciter, sed contrariorum', 'a genus not simply, but in regard to contraries').
+st_sense(sensus(genus_simpliciter), 'genus simpliciter', 'a genus simply').
+st_sense(sensus(ratione_boni_adiuncti), 'ratione boni adiuncti', 'by reason of the good annexed').
+st_sense(sensus(malum_inquantum_malum), 'malum inquantum malum', 'evil as such').
+st_sense(sensus(secundum_quod_inveniuntur_in_moralibus), 'secundum quod inveniuntur in moralibus', 'as they are found in morals').
+st_sense(sensus(de_quocumque_malo), 'de quocumque malo', 'of any sort of evil').
+st_sense(sensus(de_agente_effective_vel_per_modum_finis), 'de agente effective vel per modum causae finalis', 'of what acts effectively or as a final cause').
+st_sense(sensus(de_agente_formaliter_ut_privatio_corrumpit), 'de agente formaliter, sicut privatio boni corrumpit bonum', 'of what acts formally, as the privation of good corrupts good').
+st_sense(sensus(per_accidens_ratione_boni_adiuncti), 'per accidens, idest ratione boni adiuncti', 'accidentally, that is, by reason of some good joined to it').
+st_sense(sensus(per_se_ut_malum), 'per se, ut malum', 'of itself, as evil').
+st_sense(sensus(ab_ente_et_non_ente_simpliciter_ut_habitu_et_pura_negatione), 'ab ente simpliciter et non ente simpliciter, idest ab habitu et pura negatione', 'from simple being and simple not-being, that is, from habit and pure negation').
+st_sense(sensus(a_privatione_entis), 'a privatione entis', 'from the privation of being').
+st_sense(sensus(de_ente_ut_significat_entitatem_rei), 'de ente ut significat entitatem rei, prout dividitur per decem praedicamenta', 'of being as signifying the entity of a thing, divisible by the ten predicaments').
+st_sense(sensus(de_ente_ut_significat_veritatem_propositionis), 'de ente ut significat veritatem propositionis', 'of being as conveying the truth of a proposition').
+st_sense(sensus(si_deus_faceret_melius_in_unaquaque_parte), 'si Deus faceret quod melius est in unaquaque parte', 'if God made what is best in every single part').
+st_sense(sensus(cum_deus_faciat_melius_in_toto), 'cum Deus faciat quod melius est in toto', 'since God makes what is best in the whole').
+st_sense(sensus(sicut_pars_aut_proprietas_naturalis), 'sicut pars, aut sicut proprietas naturalis alicuius existentis', 'as a part, or as a natural property of any existing thing').
+st_sense(sensus(sicut_in_subiecto), 'sicut in subiecto', 'as in a subject').
+st_sense(sensus(de_non_ente_negative_accepto), 'de non ente negative accepto', 'of not-being understood negatively').
+st_sense(sensus(de_privatione_quae_est_negatio_in_subiecto), 'de privatione, quae est negatio in subiecto', 'of privation, which is negation in a subject').
+st_sense(sensus(de_bono_quod_malo_opponitur), 'de bono quod malo opponitur', 'of the good opposed to the evil').
+st_sense(sensus(de_quodam_alio_bono), 'de quodam alio bono', 'of some other good').
+st_sense(sensus(de_bono_quod_opponitur_malo), 'de bono quod opponitur malo, sicut lumen tenebris', 'of the good opposed to evil, as light to darkness').
+st_sense(sensus(de_aliis_bonis), 'de aliis bonis', 'of other goods').
+st_sense(sensus(ex_parte_qua_attingit_actum), 'ex ea parte qua attingit actum', 'where it touches act').
+st_sense(sensus(ex_parte_qua_tenet_se_cum_subiecto), 'ex ea parte qua tenet se cum subiecto', 'where it touches the subject').
+st_sense(sensus(de_diminutione_per_subtractionem_ut_in_quantitate), 'de diminutione per subtractionem, ut in quantitatibus', 'of diminution by subtraction, as in quantities').
+st_sense(sensus(de_diminutione_per_remissionem_ut_in_qualitatibus), 'de diminutione per remissionem, ut in qualitatibus et formis, quae in infinitum fit per accidens', 'of diminution by remission, as in qualities and forms, which may go on infinitely, accidentally').
+st_sense(sensus(de_defectu_boni_quod_natum_est_et_debet_haberi), 'de defectu boni quod natum est et debet haberi', 'of the defect of a good which is naturally due').
+st_sense(sensus(de_defectu_eius_quod_est_contra_rationem_rei), 'de defectu eius quod est contra rationem rei', 'of the defect of what is against the nature of the thing').
+st_sense(sensus(si_poena_et_culpa_dividerent_malum_simpliciter), 'si poena et culpa dividerent malum simpliciter', 'if pain and fault divided evil absolutely considered').
+st_sense(sensus(cum_dividant_malum_in_rebus_voluntariis), 'cum dividant malum in rebus voluntariis', 'since they divide evil in voluntary things').
+st_sense(sensus(in_eo_qui_tentatur_non_immutato), 'in eo qui tentatur, nisi aliqualiter immutetur', 'in the one tempted, unless some change is wrought in him').
+st_sense(sensus(in_tentante_aut_in_tentato_immutato_ad_malum), 'in tentante, aut in tentato immutato ad malum', 'in the tempter, or in the tempted when changed to evil').
+st_sense(sensus(quod_nocet_agenti_in_seipso), 'quod nocet agenti in seipso', 'of what injures the agent in himself').
+st_sense(sensus(quod_nocet_agenti_in_sua_actione), 'quod nocet agenti in sua actione', 'of what injures the agent in his operation').
+st_sense(sensus(quantum_ad_terminationem), 'quantum ad terminationem, quia culpa terminatur ad poenam', 'as to its outcome, since fault results in pain').
+st_sense(sensus(quantum_ad_intentionem), 'quantum ad intentionem, quia culpa non intenditur propter poenam', 'as to intention, since fault is not intended for the pain').
+st_sense(sensus(bono_agentis_quod_est_perfectio_prima), 'bono agentis quod est perfectio prima', 'to the good of the agent which is the first perfection').
+st_sense(sensus(perfectiori_bono_agentis_quod_est_ordo_actionis), 'perfectiori bono agentis, quod est ordo actionis', 'to the more perfect good of the agent, the order of action').
+st_sense(sensus(si_culpa_privaret_tantum_ordine_ad_finem), 'si culpa privaret tantum ordine ad finem, poena vero fine', 'if fault deprived only of the order to the end, and pain of the end').
+st_sense(sensus(cum_utrumque_privetur_et_per_culpam_et_per_poenam), 'cum utrumque privetur aliquo modo et per culpam et per poenam', 'since both may be lost in some way both by fault and by pain').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -3933,6 +4030,7 @@ plural_name(creaturae_facientes_ex_contrario).
 plural_name(proprietates_creaturae).
 plural_name(ea_quae_sunt_a_natura).
 plural_name(artes_et_habitationes).
+plural_name(bonum_et_malum).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
