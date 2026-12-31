@@ -4288,6 +4288,42 @@ st_sense(sensus(ex_parte_medii_cognoscendi), 'ex parte medii cognoscendi', 'on t
 st_sense(sensus(de_ratione_propria_adaequata), 'de ratione propria adaequata', 'of the proper and adequate type').
 st_sense(sensus(de_ratione_excellenti), 'de ratione excellenti', 'of an eminent type').
 
+%   ---------------------------------------------------------------- I q.56
+
+st_name(homines, 'homines', 'men').
+st_adjective(intelligible_in_act, la('intelligibilis actu', 'intelligibilis actu', 'intelligibilis actu'), 'intelligible in act', 'thing intelligible in act').
+st_adjective(knowing_itself, la('seipsum cognoscens', 'seipsum cognoscens', 'seipsum cognoscens'), 'such as to know itself', 'thing knowing itself').
+st_adjective(knowing_its_own_powers, la('proprias virtutes cognoscens', 'proprias virtutes cognoscens', 'proprias virtutes cognoscens'), 'such as to know its own powers', 'thing knowing its own powers').
+st_adjective(a_singular_substance, la('substantia singularis', 'substantia singularis', 'substantia singularis'), 'a singular substance', 'singular substance').
+st_adjective(moved_and_acted_upon_by_itself, la('a seipso motus et passus', 'a seipso motus et passus', 'a seipso motus et passus'), 'moved by and passive to itself', 'thing moved by and passive to itself').
+st_adjective(an_immaterial_subsisting_form, la('forma subsistens immaterialis', 'forma subsistens immaterialis', 'forma subsistens immaterialis'), 'an immaterial subsisting form', 'immaterial subsisting form').
+st_adjective(a_subsisting_intelligible_form, la('forma intelligibilis subsistens in genere intelligibilium', 'forma intelligibilis subsistens in genere intelligibilium', 'forma intelligibilis subsistens in genere intelligibilium'), 'a subsisting intelligible form in the genus of intelligible beings', 'subsisting intelligible form').
+st_adjective(in_potency_as_to_understanding_itself, la('in potentia quantum ad hoc quod intelligit seipsum', 'in potentia quantum ad hoc quod intelligit seipsum', 'in potentia quantum ad hoc quod intelligit seipsum'), 'in potency as regards understanding itself', 'thing in potency as regards understanding itself').
+st_adjective(knowing_another_angel, la('alium Angelum cognoscens', 'alium Angelum cognoscens', 'alium Angelum cognoscens'), 'such as to know another angel', 'thing knowing another angel').
+st_adjective(having_in_itself_a_determinate_nature_of_those_it_would_know, la('aliquam naturam determinatam de numero naturarum cognoscendarum in se habens', 'aliquam naturam determinatam de numero naturarum cognoscendarum in se habens', 'aliquam naturam determinatam de numero naturarum cognoscendarum in se habens'), 'having within itself some determinate nature from the number of the natures it would know', 'thing having within itself a determinate nature from those it would know').
+st_adjective(the_cause_or_effect_of_the_angel_it_knows, la('causa vel causatum Angeli quem cognoscit', 'causa vel causatum Angeli quem cognoscit', 'causa vel causatum Angeli quem cognoscit'), 'the cause or the effect of the angel it knows', 'cause or effect of the angel it knows').
+st_adjective(knowing_another_angel_by_a_species_in_its_intellect, la('alium Angelum per speciem in intellectu suo existentem cognoscens', 'alium Angelum per speciem in intellectu suo existentem cognoscens', 'alium Angelum per speciem in intellectu suo existentem cognoscens'), 'such as to know another angel by a species existing in its intellect', 'thing knowing another angel by a species in its intellect').
+st_adjective(unable_to_know_an_angel_god_might_now_create_anew, la('Angelum quem Deus nunc de novo crearet cognoscere non potens', 'Angelum quem Deus nunc de novo crearet cognoscere non potens', 'Angelum quem Deus nunc de novo crearet cognoscere non potens'), 'unable to know an angel whom God might now create anew', 'thing unable to know an angel God might now create anew').
+st_adjective(knowing_the_things_that_are_not_corrupted, la('res quae non corrumpuntur sciens', 'res quae non corrumpuntur sciens', 'res quae non corrumpuntur sciens'), 'such as to know the things which are not corrupted', 'thing knowing the things which are not corrupted').
+st_adjective(having_impressed_on_it_the_types_of_all_spiritual_creatures, la('rationes omnium spiritualium creaturarum sibi impressas habens', 'rationes omnium spiritualium creaturarum sibi impressas habens', 'rationes omnium spiritualium creaturarum sibi impressas habens'), 'having impressed on it the forms of all spiritual creatures', 'thing having impressed on it the forms of all spiritual creatures').
+st_adjective(proportioned_to_the_universe_god_disposed_to_make, la('universo quod Deus facere disposuit proportionatus', 'universo quod Deus facere disposuit proportionatus', 'universo quod Deus facere disposuit proportionatus'), 'proportioned to the universe which God determined to make', 'thing proportioned to the universe which God determined to make').
+st_adjective(able_to_know_god_by_its_natural_principles, la('per sua naturalia Deum cognoscere potens', 'per sua naturalia Deum cognoscere potens', 'per sua naturalia Deum cognoscere potens'), 'able to know God by its natural principles', 'thing able to know God by its natural principles').
+st_adjective(a_heavenly_mind, la('mens caelestis', 'mens caelestis', 'mens caelestis'), 'a heavenly mind', 'heavenly mind').
+st_adjective(infinitely_distant_from_god, la('in infinitum a Deo distans', 'in infinitum a Deo distans', 'in infinitum a Deo distans'), 'infinitely distant from God', 'thing infinitely distant from God').
+st_adjective(knowing_god_either_by_his_essence_or_in_the_mirror_of_sensible_things, la('Deum vel per eius essentiam vel in speculo rerum sensibilium cognoscens', 'Deum vel per eius essentiam vel in speculo rerum sensibilium cognoscens', 'Deum vel per eius essentiam vel in speculo rerum sensibilium cognoscens'), 'such as to know God either in His essence or in the mirror of sensible creatures', 'thing knowing God either in His essence or in the mirror of sensible creatures').
+st_adjective(bearing_the_image_of_god_impressed_on_its_nature, la('imaginem Dei in sua natura impressam habens', 'imaginem Dei in sua natura impressam habens', 'imaginem Dei in sua natura impressam habens'), 'bearing the image of God impressed on its nature', 'thing bearing the image of God impressed on its nature').
+st_sense(sensus(perfecte_secundum_quod_procedit_ab_ordine_divinae_sapientiae), 'perfecte, secundum quod virtus procedit ab ordine divinae sapientiae', 'perfectly, as the power proceeds from the order of the divine wisdom').
+st_sense(sensus(de_singularibus_in_rebus_corporalibus_ratione_materiae), 'de singularibus quae sunt in rebus corporalibus, ratione materiae', 'of the singulars in corporeal things, by reason of matter').
+st_sense(sensus(de_singularibus_sine_materia_subsistentibus), 'de singularibus sine materia subsistentibus', 'of singulars subsisting without matter').
+st_sense(sensus(si_natura_interius_existens_affinitatem_cum_aliis_non_haberet), 'si natura interius existens affinitatem cum aliis naturis non haberet', 'if the nature within had no affinity with the other natures').
+st_sense(sensus(cum_naturae_angelorum_ordine_distinguantur_et_affinitatem_habeant), 'cum naturae Angelorum ordine distinguantur et affinitatem ad invicem habeant', 'since the angels\' natures are distinguished by order and have affinity with one another').
+st_sense(sensus(per_speciem_differentem_secundum_esse_materiale_et_immateriale), 'per speciem quae differret ab Angelo cognito secundum esse materiale et immateriale', 'by a species differing from the angel known as material from immaterial being').
+st_sense(sensus(per_speciem_differentem_secundum_esse_naturale_et_intentionale), 'per speciem quae differt ab Angelo cognito secundum esse naturale et intentionale', 'by a species differing from the angel known as natural from intentional being').
+st_sense(sensus(de_cognitione_comprehensionis), 'de cognitione comprehensionis', 'of the knowledge of comprehension').
+st_sense(sensus(de_quacumque_cognitione), 'de quacumque cognitione', 'of any knowledge whatever').
+st_sense(sensus(quantum_ad_comprehensionem_et_visionem_essentiae), 'quantum ad comprehensionem et visionem essentiae', 'as to comprehension and the vision of the essence').
+st_sense(sensus(quantum_ad_aliquam_cognitionem), 'quantum ad aliquam cognitionem', 'as to some knowledge').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -4344,6 +4380,7 @@ plural_name(duae_animae).
 plural_name(intellectus_et_intellectum_angeli).
 plural_name(daemones).
 plural_name(angeli_superiores).
+plural_name(homines).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
