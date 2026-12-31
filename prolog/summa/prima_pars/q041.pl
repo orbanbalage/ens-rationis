@@ -236,8 +236,8 @@ st_cite(essentia_communicata_subsistit, 'haec praepositio de semper denotat cons
 conclusio(st(i, 41, 4), prop(a, potentia_generandi_et_spirandi, to_be_admitted_in_god)).
 
 ratio(st(i, 41, 4), obj(1),
-      [ vel_activa_vel_passiva - prop(a, potentia_generandi_et_spirandi, either_a_passive_power_or_an_active_power_regarding_something_made),
-        neutra_hic_competit - prop(e, either_a_passive_power_or_an_active_power_regarding_something_made, to_be_admitted_in_god) ],
+      [ vel_activa_vel_passiva - prop(a, potentia_generandi_et_spirandi, either_an_active_or_a_passive_power),
+        neutra_hic_competit - prop(e, either_an_active_or_a_passive_power, to_be_admitted_in_god) ],
       prop(e, potentia_generandi_et_spirandi, to_be_admitted_in_god)).
 ratio(st(i, 41, 4), obj(2),
       [ potentia_ad_possibile - prop(a, potentia_generandi_et_spirandi, a_power_regarding_the_possible),
@@ -259,12 +259,6 @@ ratio(st(i, 41, 4), respondeo,
       [ pater_principium_generationis - prop(a, potentia_generandi_et_spirandi, the_principle_of_acts_posited_in_god),
         potentia_principium_actus - prop(a, the_principle_of_acts_posited_in_god, to_be_admitted_in_god) ],
       prop(a, potentia_generandi_et_spirandi, to_be_admitted_in_god)).
-%   Ad 1: as no person proceeds by the notional acts as made, so the
-%   power regarding them is said not with respect to a person made,
-%   but to the person proceeding.
-ratio(st(i, 41, 4), ad(1),
-      [ per_respectum_ad_personam_procedentem - prop(e, potentia_generandi_et_spirandi, either_a_passive_power_or_an_active_power_regarding_something_made) ],
-      prop(e, potentia_generandi_et_spirandi, either_a_passive_power_or_an_active_power_regarding_something_made)).
 %   Ad 3: power signifies a principle, which implies distinction from
 %   what it is the principle of; generating and spirating designate
 %   the procession of something personally distinct from God, as
@@ -275,7 +269,10 @@ ratio(st(i, 41, 4), ad(3),
         intelligere_et_velle_non_tales - prop(e, a_power_regarding_actions_by_which_something_proceeds_distinct_from_god, a_power_regarding_understanding_and_willing) ],
       prop(e, potentia_generandi_et_spirandi, a_power_regarding_understanding_and_willing)).
 
-solutio(st(i, 41, 4), 1, nego(vel_activa_vel_passiva)).
+%   Ad 1: as no person proceeds by the notional acts as made, so the
+%   power regarding them is said not with respect to a person made,
+%   but only to the person proceeding.
+solutio(st(i, 41, 4), 1, distinguo(neutra_hic_competit, sensus(de_potentia_passiva_vel_activa_respectu_personae_factae), sensus(de_potentia_activa_respectu_personae_procedentis))).
 %   Ad 2: the possible as opposed to the necessary follows passive
 %   power, which is not in God; as contained under the necessary, it is
 %   possible that the Son is begotten, as it is possible that God is.
@@ -292,7 +289,6 @@ st_cite(ubi_omnipotentia, 'dicit Augustinus, contra Maximinum haereticum, si Deu
 st_cite(omnipotentia_implicitum, 'est ergo in divinis potentia respectu actuum notionalium', 'power therefore exists in God regarding the notional acts').
 st_cite(pater_principium_generationis, 'unde, cum patrem intelligamus ut principium generationis, et patrem et filium ut principium spirationis, necesse est quod patri attribuamus potentiam generandi, et patri et filio potentiam spirandi', 'hence, as we understand the Father to be the principle of generation, and the Father and the Son to be the principle of spiration, we must attribute the power of begetting to the Father, and the power of spiration to the Father and the Son').
 st_cite(potentia_principium_actus, 'sicut ponuntur actus notionales in divinis, ita necesse est ibi ponere potentiam respectu huiusmodi actuum, cum potentia nihil aliud significet quam principium alicuius actus', 'as the notional acts exist in God, so must there be also a power in God regarding these acts; since power only means the principle of act').
-st_cite(per_respectum_ad_personam_procedentem, 'sicut secundum actus notionales non procedit aliqua persona ut facta, ita neque potentia ad actus notionales dicitur in divinis per respectum ad aliquam personam factam, sed solum per respectum ad personam procedentem', 'as a person, according to notional acts, does not proceed as if made; so the power in God as regards the notional acts has no reference to a person as if made, but only as regards the person as proceeding').
 st_cite(actiones_quibus_res_procedunt_distinctae, 'et ideo respectu illarum actionum secundum quas aliquae res procedunt distinctae a Deo, vel essentialiter vel personaliter, potest Deo attribui potentia, secundum propriam rationem principii; et ideo, sicut potentiam ponimus creandi in Deo, ita possumus ponere potentiam generandi vel spirandi', 'so as regards those actions whereby things proceed from God as distinct from Him, either essentially or personally, we can ascribe power to God in its proper sense of principle; and as we ascribe to God the power of creating, so we can ascribe the power of begetting or spirating').
 st_cite(intelligere_et_velle_non_tales, 'sed intelligere et velle non sunt tales actus qui designent processionem alicuius rei a Deo distinctae, vel essentialiter vel personaliter', 'but to understand and to will are not such actions as to designate the procession of something distinct from God, either essentially or personally').
 
@@ -302,6 +298,7 @@ st_cite(intelligere_et_velle_non_tales, 'sed intelligere et velle non sunt tales
 
 conclusio(st(i, 41, 5), prop(a, potentia_generandi, signifying_the_divine_nature_directly_and_the_relation_obliquely)).
 conclusio(st(i, 41, 5), prop(e, potentia_generandi, signifying_the_relation_and_not_the_essence)).
+conclusio(st(i, 41, 5), prop(a, potentia_generandi, signifying_the_essence)).
 
 ratio(st(i, 41, 5), obj(1),
       [ potentia_significat_principium - prop(a, potentia_generandi, signifying_a_principle),
@@ -317,8 +314,13 @@ ratio(st(i, 41, 5), obj(3),
       prop(e, potentia_generandi, signifying_the_divine_nature_directly_and_the_relation_obliquely)).
 ratio(st(i, 41, 5), sed_contra,
       [ sicut_potest_ita_vult - prop(a, potentia_generandi, said_of_god_as_the_will_to_beget_is),
-        voluntas_generandi_essentiam - prop(a, said_of_god_as_the_will_to_beget_is, signifying_the_divine_nature_directly_and_the_relation_obliquely) ],
-      prop(a, potentia_generandi, signifying_the_divine_nature_directly_and_the_relation_obliquely)).
+        voluntas_generandi_essentiam - prop(a, said_of_god_as_the_will_to_beget_is, signifying_the_essence) ],
+      prop(a, potentia_generandi, signifying_the_essence)).
+%   "Potentia generandi principaliter significat divinam essentiam".
+ratio(st(i, 41, 5), respondeo(3),
+      [ quo_generans_generat_natura - prop(a, potentia_generandi, signifying_the_divine_nature_directly_and_the_relation_obliquely),
+        principaliter_essentiam - prop(a, signifying_the_divine_nature_directly_and_the_relation_obliquely, signifying_the_essence) ],
+      prop(a, potentia_generandi, signifying_the_essence)).
 %   Power is that by which an agent acts; what produces, produces its
 %   like in the form by which it acts; the Son is like the Father in the
 %   divine nature, so the divine nature in the Father is His power of
@@ -355,6 +357,8 @@ st_cite(voluntas_generandi_essentiam, 'sed voluntas generandi significat essenti
 st_cite(quo_generans_generat, 'nam illud proprie dicitur potentia in quocumque agente, quo agens agit', 'for in every agent, that is properly called power, by which the agent acts').
 st_cite(natura_in_qua_assimilatur, 'filius autem Dei similatur patri gignenti in natura divina; unde natura divina in patre, est potentia generandi in ipso; ... et ideo potentia generandi significat in recto naturam divinam, sed in obliquo relationem', 'now the Son of God is like the Father, who begets Him, in the divine nature; wherefore the divine nature in the Father is in Him the power of begetting; ... consequently the power of begetting signifies the divine nature directly, but the relation indirectly').
 st_cite(potentia_quo_agens_agit, 'illud ergo est potentia generativa in aliquo generante, in quo genitum similatur generanti', 'so the power of begetting in the begetter is that wherein the begotten is like the begetter').
+st_cite(quo_generans_generat_natura, 'id quo pater generat, est natura divina, in qua sibi filius assimilatur; ... et ideo potentia generandi significat in recto naturam divinam, sed in obliquo relationem', 'that whereby the Father begets is the divine nature, in which the Son is like to Him; ... and so the power of begetting signifies the divine nature directly, but the relation indirectly').
+st_cite(principaliter_essentiam, 'sic igitur dicendum est quod potentia generandi principaliter significat divinam essentiam, ut Magister dicit, VII dist. I Sent.', 'so we must say that the power of begetting signifies principally the divine essence, as the Master says (Sent. i, D, 7)').
 st_cite(paternitas_non_quo_generat, 'unde neque paternitas potest intelligi ut quo pater generat, sed ut constituens personam generantis, alioquin pater generaret patrem; ... sic igitur dicendum est quod potentia generandi principaliter significat divinam essentiam, ... non autem tantum relationem', 'hence neither can paternity be understood as that whereby the Father begets, but as constituting the person of the Father, otherwise the Father would beget the Father; ... so we must say that the power of begetting signifies principally the divine essence, ... and not the relation only').
 
 %   ================================================================
