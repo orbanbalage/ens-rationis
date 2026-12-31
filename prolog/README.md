@@ -210,7 +210,7 @@ an angel), so that "Deus non est compositum" is a singular proposition.
 
 ## The Summa Theologiae
 
-The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-60 proved.
+The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-61 proved.
 
 - **Texts, I qq.2-64** (322 articles): every piece of every article (prologue,
   objections, sed contra, respondeo, replies) in Latin and English, as
@@ -223,11 +223,11 @@ The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, ho
   in q.19 a.8 the English "I answer that" stands one row above its
   Latin, and in q.13 a.10 the reply "ad secundum et tertium" answers two
   objections, so the article has no separate reply to the third.
-- **Arguments, I qq.2-60** (296 articles: all of *De Deo uno* and of the Trinity, and creation so far: the existence of God, His
+- **Arguments, I qq.2-61** (300 articles: all of *De Deo uno* and of the Trinity, and creation so far: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
   q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
-  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, His justice and mercy, q.21, providence, q.22, predestination, q.23, the book of life, q.24, the power of God, q.25, His beatitude, q.26, the processions in God, q.27, the divine relations, q.28, the divine persons, q.29, their plurality, q.30, what pertains to unity or plurality, q.31, the knowledge of the persons, q.32, the person of the Father, q.33, the Word, q.34, the Image, q.35, the Holy Ghost, q.36, and the name "Love", q.37, the name "Gift", q.38, the persons compared with the essence, q.39, with the relations, q.40, and with the notional acts, q.41, their equality and likeness, q.42, and their missions, q.43, the first cause of all beings, q.44, creation, q.45, the beginning of the duration of creatures, q.46, the distinction of things, q.47, evil, q.48, its cause, q.49, the substance of the angels, q.50, the angels compared with bodies, q.51, with place, q.52, their local movement, q.53, their knowledge, q.54, its medium, q.55, immaterial things, q.56, material things, q.57, the mode of their knowledge, q.58, their will, q.59, and their love, q.60): every
+  God, q.13, God's knowledge, q.14, the divine ideas, q.15, truth, q.16, falsity, q.17, the life of God, q.18, the will of God, q.19, the love of God, q.20, His justice and mercy, q.21, providence, q.22, predestination, q.23, the book of life, q.24, the power of God, q.25, His beatitude, q.26, the processions in God, q.27, the divine relations, q.28, the divine persons, q.29, their plurality, q.30, what pertains to unity or plurality, q.31, the knowledge of the persons, q.32, the person of the Father, q.33, the Word, q.34, the Image, q.35, the Holy Ghost, q.36, and the name "Love", q.37, the name "Gift", q.38, the persons compared with the essence, q.39, with the relations, q.40, and with the notional acts, q.41, their equality and likeness, q.42, and their missions, q.43, the first cause of all beings, q.44, creation, q.45, the beginning of the duration of creatures, q.46, the distinction of things, q.47, evil, q.48, its cause, q.49, the substance of the angels, q.50, the angels compared with bodies, q.51, with place, q.52, their local movement, q.53, their knowledge, q.54, its medium, q.55, immaterial things, q.56, material things, q.57, the mode of their knowledge, q.58, their will, q.59, their love, q.60, and their production, q.61): every
   objection, sed contra, respondeo and reply stated as an argument and
   proved.
 
@@ -512,6 +512,6 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: the arguments of I qq.61-64 (their texts are in), and
+From the Summa: the arguments of I qq.62-64 (their texts are in), and
 everything after I q.64 (later questions need more Corpus Thomisticum
 files, after `sth1050.html`).
