@@ -165,8 +165,8 @@ ratio(st(i, 56, 3), obj(2),
         deus_in_infinitum_distat_ab_intellectu_angeli - prop(a, angel, infinitely_distant_from_god) ],
       prop(e, angel, able_to_know_god_by_its_natural_principles)).
 ratio(st(i, 56, 3), obj(3),
-      [ duplex_dei_cognitio - prop(a, able_to_know_god_by_its_natural_principles, knowing_god_either_by_his_essence_or_in_the_mirror_of_sensible_things),
-        neutra_angelis_per_naturalia - prop(e, angel, knowing_god_either_by_his_essence_or_in_the_mirror_of_sensible_things) ],
+      [ duplex_dei_cognitio - prop(a, able_to_know_god_by_its_natural_principles, knowing_god_either_by_his_essence_or_in_the_mirror_of_creatures),
+        neutra_angelis_per_naturalia - prop(e, angel, knowing_god_either_by_his_essence_or_in_the_mirror_of_creatures) ],
       prop(e, angel, able_to_know_god_by_its_natural_principles)).
 ratio(st(i, 56, 3), sed_contra,
       [ multo_magis_angeli - if(prop(a, homines, able_to_know_god_by_its_natural_principles), prop(a, angel, able_to_know_god_by_its_natural_principles)),
@@ -179,18 +179,15 @@ ratio(st(i, 56, 3), respondeo,
       [ imago_dei_in_natura_angeli - prop(a, angel, bearing_the_image_of_god_impressed_on_its_nature),
         angelus_deum_cognoscit_inquantum_similitudo - prop(a, bearing_the_image_of_god_impressed_on_its_nature, able_to_know_god_by_its_natural_principles) ],
       prop(a, angel, able_to_know_god_by_its_natural_principles)).
-%   Ad 3: the angel's natural knowledge of God is midway between the two,
-%   though it holds rather with knowledge in a mirror.
-ratio(st(i, 56, 3), ad(3),
-      [ cognitio_media_inter_utramque - prop(e, angel, knowing_god_either_by_his_essence_or_in_the_mirror_of_sensible_things) ],
-      prop(e, angel, knowing_god_either_by_his_essence_or_in_the_mirror_of_sensible_things)).
-
 %   Ad 1: Dionysius speaks of the knowledge of comprehension.
 solutio(st(i, 56, 3), 1, distinguo(deus_ab_omni_cognitione_segregatus, sensus(de_cognitione_comprehensionis), sensus(de_quacumque_cognitione))).
 %   Ad 2: the infinite distance shows the angel cannot comprehend God nor
 %   see His essence by nature, not that it can have no knowledge of Him.
 solutio(st(i, 56, 3), 2, distinguo(in_infinitum_distantia_non_attinguntur, sensus(quantum_ad_comprehensionem_et_visionem_essentiae), sensus(quantum_ad_aliquam_cognitionem))).
-solutio(st(i, 56, 3), 3, nego(duplex_dei_cognitio)).
+%   Ad 3: the angel's natural knowledge of God is midway between the two,
+%   yet holds rather with knowledge in a mirror, the angelic nature
+%   itself being a mirror representing the divine likeness (respondeo).
+solutio(st(i, 56, 3), 3, distinguo(neutra_angelis_per_naturalia, sensus(de_speculo_rerum_sensibilium), sensus(de_speculo_ipsius_naturae_angelicae))).
 
 st_cite(deus_ab_omni_cognitione_segregatus, 'dicit enim Dionysius, I cap. de Div. Nom., quod Deus est super omnes caelestes mentes incomprehensibili virtute collocatus; et postea subdit quod, quia est supra omnem substantiam, ab omni cognitione est segregatus', 'for Dionysius says (Div. Nom. i) that God is placed by His incomprehensible might above all heavenly minds; and afterwards he adds that, since He is above all substances, He is remote from all knowledge').
 st_cite(angelus_mens_caelestis, '(implicitum:) Angelus est una ex caelestibus mentibus', '(implicit:) an angel is one of the heavenly minds').
@@ -201,5 +198,4 @@ st_cite(neutra_angelis_per_naturalia, 'sed primam Dei cognitionem Angelus habere
 st_cite(multo_magis_angeli, 'Angeli sunt potentiores in cognoscendo quam homines; ... ergo multo magis Angeli', 'the angels are mightier in knowledge than men; ... much more so, then, can the angels').
 st_cite(quod_notum_est_dei_manifestum, 'sed homines per sua naturalia Deum cognoscere possunt; secundum illud Rom. I, quod notum est Dei, manifestum est in illis', 'yet men can know God through their natural principles; according to Rom. 1:19, what is known of God is manifest in them').
 st_cite(imago_dei_in_natura_angeli, 'quia enim imago Dei est in ipsa natura Angeli impressa per suam essentiam', 'for since an angel\'s nature is an image of God, and the image is impressed on it through its essence').
-st_cite(angelus_deum_cognoscit_inquantum_similitudo, 'Angelus Deum cognoscit, inquantum est similitudo Dei; non tamen ipsam essentiam Dei videt, quia nulla similitudo creata est sufficiens ad repraesentandam divinam essentiam', 'the angel knows God in as much as he is the image of God; yet he does not behold God\'s essence; because no created likeness is sufficient to represent the Divine essence').
-st_cite(cognitio_media_inter_utramque, 'cognitio quam naturaliter Angelus habet de Deo, est media inter utramque cognitionem, et tamen magis se tenet cum una, ut supra dictum est', 'an angel\'s natural knowledge of God is midway between these two kinds of knowledge; nevertheless it approaches more to one of them, as was said above').
+st_cite(angelus_deum_cognoscit_inquantum_similitudo, 'Angelus Deum cognoscit, inquantum est similitudo Dei; non tamen ipsam essentiam Dei videt, quia nulla similitudo creata est sufficiens ad repraesentandam divinam essentiam; unde magis ista cognitio tenet se cum speculari, quia et ipsa natura angelica est quoddam speculum divinam similitudinem repraesentans', 'the angel knows God in as much as he is the image of God; yet he does not behold God\'s essence; because no created likeness is sufficient to represent the Divine essence; such knowledge then approaches rather to specular knowledge; because the angelic nature is itself a kind of mirror representing the Divine image').
