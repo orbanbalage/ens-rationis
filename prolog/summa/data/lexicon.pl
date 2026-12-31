@@ -4599,6 +4599,51 @@ st_sense(sensus(sic_quod_non_agant), 'sic quod non agant', 'so as not to act').
 st_sense(sensus(tanquam_bonum_quod_quis_vult_sibi_et_per_consequens_alii), 'tanquam bonum quod quis vult sibi, et per consequens alii', 'as the good one wills to oneself, and so to another').
 st_sense(sensus(tanquam_cui_aliquis_velit_bonum), 'tanquam cui aliquis velit bonum', 'as that to which one wills good').
 
+%   ---------------------------------------------------------------- I q.61
+
+st_name(angelus_peccans, 'Angelus peccans', 'the angel who sinned').
+st_adjective(a_part_of_the_one_universe_with_the_corporeal_creature, la('pars unius universi cum creatura corporea', 'pars unius universi cum creatura corporea', 'pars unius universi cum creatura corporea'), 'a part of the one universe with the corporeal creature', 'part of the one universe with the corporeal creature').
+st_adjective(capable_of_truth_by_its_intellect, la('per intellectum capax veritatis', 'per intellectum capax veritatis', 'per intellectum capax veritatis'), 'capable of truth by its intellect', 'thing capable of truth by its intellect').
+st_adjective(created_before_the_corporeal_world, la('ante mundum corporeum creatus', 'ante mundum corporeum creatus', 'ante mundum corporeum creatus'), 'created before the corporeal world', 'thing created before the corporeal world').
+st_adjective(created_in_a_corporeal_place, la('in loco corporeo creatus', 'in loco corporeo creatus', 'in loco corporeo creatus'), 'created in a corporeal place', 'thing created in a corporeal place').
+st_adjective(created_in_the_highest_body, la('in supremo corpore, idest caelo Empyreo, creatus', 'in supremo corpore, idest caelo Empyreo, creatus', 'in supremo corpore, idest caelo Empyreo, creatus'), 'created in the highest body, the empyrean heaven', 'thing created in the highest body, the empyrean heaven').
+st_adjective(created_in_the_upper_air, la('in superiori parte aeris creatus', 'in superiori parte aeris creatus', 'in superiori parte aeris creatus'), 'created in the upper air', 'thing created in the upper air').
+st_adjective(depending_on_a_body_in_its_being_or_becoming, la('a corpore secundum esse vel fieri dependens', 'a corpore secundum esse vel fieri dependens', 'a corpore secundum esse vel fieri dependens'), 'depending on a body in its being or its becoming', 'thing depending on a body in its being or its becoming').
+st_adjective(differing_from_corporeal_nature_more_than_one_corporeal_nature_from_another, la('plus a natura corporali distans quam una natura corporalis ab alia', 'plus a natura corporali distans quam una natura corporalis ab alia', 'plus a natura corporali distans quam una natura corporalis ab alia'), 'more distant from corporeal nature than one corporeal nature from another', 'thing more distant from corporeal nature than one corporeal nature from another').
+st_adjective(having_a_cause_producing_its_whole_substance, la('causam producentem totam substantiam habens', 'causam producentem totam substantiam habens', 'causam producentem totam substantiam habens'), 'having a cause producing its whole substance', 'thing having a cause producing its whole substance').
+st_adjective(having_no_cause_of_its_being_and_unity, la('nullam causam sui esse et unitatis habens', 'nullam causam sui esse et unitatis habens', 'nullam causam sui esse et unitatis habens'), 'having no cause of its being and unity', 'thing having no cause of its being and unity').
+st_adjective(made_by_an_agent, la('ab aliquo agente factus', 'ab aliquo agente factus', 'ab aliquo agente factus'), 'made by some agent', 'thing made by some agent').
+st_adjective(made_from_nothing_after_nothing_had_been, la('ex nihilo factus, postquam nihil fuerat', 'ex nihilo factus, postquam nihil fuerat', 'ex nihilo factus, postquam nihil fuerat'), 'made from nothing, after nothing had been', 'thing made from nothing, after nothing had been').
+st_adjective(made_in_a_corporeal_place_to_show_its_order_to_corporeal_nature, la('in loco corporeo factus ad ostendendum ordinem ad naturam corpoream', 'in loco corporeo factus ad ostendendum ordinem ad naturam corpoream', 'in loco corporeo factus ad ostendendum ordinem ad naturam corpoream'), 'made in a corporeal place to show its order to corporeal nature', 'thing made in a corporeal place to show its order to corporeal nature').
+st_adjective(mentioned_in_the_account_of_creation_in_genesis, la('in Genesis I inter creata memoratus', 'in Genesis I inter creata memoratus', 'in Genesis I inter creata memoratus'), 'mentioned in the account of creation in Genesis 1', 'thing mentioned in the account of creation in Genesis 1').
+st_adjective(midway_between_the_divine_and_the_corporeal_nature, la('medius inter naturam divinam et naturam corpoream', 'medius inter naturam divinam et naturam corpoream', 'medius inter naturam divinam et naturam corpoream'), 'midway between the divine and the corporeal nature', 'thing midway between the divine and the corporeal nature').
+st_adjective(presiding_over_the_whole_corporeal_creature, la('toti creaturae corporali praesidens', 'toti creaturae corporali praesidens', 'toti creaturae corporali praesidens'), 'presiding over the whole corporeal creature', 'thing presiding over the whole corporeal creature').
+st_adjective(produced_by_god_through_his_being, la('a Deo per suum esse productus', 'a Deo per suum esse productus', 'a Deo per suum esse productus'), 'produced by God through His being', 'thing produced by God through His being').
+st_adjective(receiving_its_form_from_the_agent, la('formam ab agente accipiens', 'formam ab agente accipiens', 'formam ab agente accipiens'), 'receiving its form from the agent', 'thing receiving its form from the agent').
+st_adjective(sometimes_being_and_sometimes_not, la('quandoque ens et quandoque non ens', 'quandoque ens et quandoque non ens', 'quandoque ens et quandoque non ens'), 'such as sometimes to be and sometimes not to be', 'thing that sometimes is and sometimes is not').
+st_adjective(subject_to_time, la('tempori subiectus', 'tempori subiectus', 'tempori subiectus'), 'subject to time', 'thing subject to time').
+st_adjective(under_the_time_that_numbers_the_succession_of_its_being_after_non_being, la('sub tempore quod est numerus successionis esse eius post non esse', 'sub tempore quod est numerus successionis esse eius post non esse', 'sub tempore quod est numerus successionis esse eius post non esse'), 'under the time that numbers the succession of its being after non-being', 'thing under the time that numbers the succession of its being after non-being').
+st_adjective(willing_to_ascend_into_a_higher_heaven, la('in superius caelum ascendere volens', 'in superius caelum ascendere volens', 'in superius caelum ascendere volens'), 'willing to ascend into a higher heaven', 'thing willing to ascend into a higher heaven').
+st_sense(sensus(ad_ostendendum_ordinem_eorum_ad_naturam_corpoream), 'ad ostendendum ordinem eorum ad naturam corpoream', 'to show their order to corporeal nature').
+st_sense(sensus(cum_deus_non_sit_pars_universi_sed_supra_totum), 'cum Deus non sit pars universi, sed supra totum universum', 'since God is not a part of the universe, but above it').
+st_sense(sensus(cum_esse_dei_sit_eius_velle_non_necessario_se_habens_ad_creaturas), 'cum esse Dei sit eius velle, quod non de necessitate se habet ad productionem creaturarum', 'since God\'s being is His willing, which is not of necessity related to producing creatures').
+st_sense(sensus(de_agente_per_transmutationem_materiae), 'de agente per transmutationem materiae', 'of an agent acting by transmutation of matter').
+st_sense(sensus(de_angelis_qui_peccaverunt_de_inferioribus_ordinibus), 'de Angelis qui peccaverunt, qui fuerunt de inferioribus ordinibus', 'of the angels who sinned, who were of the lower orders').
+st_sense(sensus(de_caelo_aliquo_corporeo), 'de caelo aliquo corporeo', 'of some corporeal heaven').
+st_sense(sensus(de_caelo_sanctae_trinitatis), 'de caelo sanctae Trinitatis', 'of the heaven of the Holy Trinity').
+st_sense(sensus(de_causa_formali_aut_agente_per_transmutationem_materiae), 'de causa formali, aut agente per transmutationem materiae', 'of a formal cause, or an agent by transmutation of matter').
+st_sense(sensus(de_causa_producente_totam_substantiam), 'de causa producente totam substantiam', 'of a cause producing the whole substance').
+st_sense(sensus(de_omnibus_angelis), 'de omnibus Angelis', 'of all the angels').
+st_sense(sensus(de_tempore_quod_est_numerus_motus_caeli), 'de tempore quod est numerus motus caeli', 'of the time that numbers the movement of the heavens').
+st_sense(sensus(de_tempore_quod_est_numerus_successionis_esse_eius_post_non_esse), 'de tempore quod est numerus successionis esse eius post non esse', 'of the time that numbers the succession of its being after non-being').
+st_sense(sensus(quantum_ad_expressam_mentionem), 'quantum ad expressam mentionem', 'as to express mention').
+st_sense(sensus(quantum_ad_significationem_nomine_caeli_aut_lucis), 'quantum ad significationem nomine caeli aut lucis', 'as to their being signified by the name of heaven or of light').
+st_sense(sensus(quasi_dependentes_a_corpore_secundum_esse_vel_fieri), 'quasi dependentes a corpore secundum esse vel fieri', 'as depending on a body in being or becoming').
+st_sense(sensus(secundum_sententiam_doctorum_graecorum), 'secundum sententiam doctorum Graecorum', 'according to the opinion of the Greek doctors').
+st_sense(sensus(secundum_sententiam_probabiliorem), 'secundum sententiam probabiliorem', 'according to the more probable opinion').
+st_sense(sensus(si_deus_esset_pars_universi_sicut_angelus), 'si Deus esset pars universi, sicut Angelus', 'if God were a part of the universe, as the angel is').
+st_sense(sensus(si_produceret_per_esse_ex_necessitate_naturae), 'si per esse suum ex necessitate naturae produceret', 'if He produced through His being by necessity of nature').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).

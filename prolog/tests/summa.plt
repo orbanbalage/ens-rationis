@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_ninety_six_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 296).
+test(all_three_hundred_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 300).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,14 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.61: the angels were made by God, not from eternity, not before the
+%   corporeal world, and in the highest body.
+test(production_of_the_angels, [nondet]) :-
+    prove_ratio(st(i, 61, 1), respondeo, _),
+    prove_ratio(st(i, 61, 2), respondeo, _),
+    conclusio(st(i, 61, 3), prop(e, angel, created_before_the_corporeal_world)),
+    prove_ratio(st(i, 61, 4), respondeo(2), _).
 
 %   q.60: the angels love with natural and elective love, themselves,
 %   one another as themselves, and God more than themselves.
