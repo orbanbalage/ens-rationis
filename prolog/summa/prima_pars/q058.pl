@@ -240,7 +240,9 @@ ratio(st(i, 58, 4), ad(2),
 %   Ad 1: not any multitude of concepts causes composition, but only of
 %   those of which one is attributed to or removed from another.
 solutio(st(i, 58, 4), 1, distinguo(ubi_multitudo_ibi_compositio, sensus(de_multitudine_intellectuum_quorum_unum_attribuitur_alteri), sensus(de_qualibet_multitudine_intellectuum))).
-solutio(st(i, 58, 4), 2, nego(plus_distat_negatio_ab_affirmatione)).
+%   Ad 2: negation is more distant from affirmation as to the ground of
+%   existing, but agrees with it more as to the ground of knowing.
+solutio(st(i, 58, 4), 2, distinguo(plus_distat_negatio_ab_affirmatione, sensus(quantum_ad_rationem_existendi), sensus(quantum_ad_rationem_cognoscendi))).
 %   Ad 3: that angels utter enunciations shows that they know
 %   composition and division, not that they know by composing and
 %   dividing.
@@ -367,7 +369,10 @@ ratio(st(i, 58, 6), ad(3),
 %   of darkness, but to beginning and end.
 solutio(st(i, 58, 6), 1, distinguo(vespere_et_mane_admixtionem_tenebrarum, sensus(secundum_similitudinem_admixtionis_tenebrarum), sensus(secundum_similitudinem_principii_et_termini))).
 solutio(st(i, 58, 6), 2, nego(inter_vespere_et_mane_nox)).
-solutio(st(i, 58, 6), 3, nego(triplex_esse_rerum)).
+%   Ad 3: the threefold being of things is granted, but the being of
+%   things in the angelic mind is the being of a creature, and so falls
+%   under evening knowledge.
+solutio(st(i, 58, 6), 3, distinguo(triplex_esse_rerum, sensus(si_esse_in_intelligentia_angelica_non_esset_esse_creaturae), sensus(cum_angeli_ipsi_creaturae_sint))).
 
 st_cite(vespere_et_mane_admixtionem_tenebrarum, 'vespere enim et mane admixtionem tenebrarum habent; ... ergo cognitio Angeli non debet dici matutina vel vespertina', 'for evening and morning have an admixture of darkness; ... therefore the angelic knowledge ought not to be termed morning and evening knowledge').
 st_cite(in_cognitione_angeli_non_tenebrositas, 'sed in cognitione Angeli non est aliqua tenebrositas; cum non sit ibi error vel falsitas', 'but there is no darkness in the angel\'s knowledge; since there is no error nor falsehood therein').
@@ -426,7 +431,10 @@ ratio(st(i, 58, 7), ad(3),
 %   which can be known by diverse knowledges.
 solutio(st(i, 58, 7), 1, distinguo(factum_est_vespere_et_mane_dies_unus, sensus(secundum_unitatem_rei_cognitae), sensus(secundum_unitatem_cognitionis))).
 solutio(st(i, 58, 7), 2, nego(impossibile_unam_potentiam_duas_operationes)).
-solutio(st(i, 58, 7), 3, nego(evacuabitur_quod_ex_parte_est)).
+%   Ad 3: when the perfect comes, the imperfect opposed to it is done
+%   away; but the imperfection of evening knowledge is not opposed to the
+%   perfection of morning knowledge.
+solutio(st(i, 58, 7), 3, distinguo(evacuabitur_quod_ex_parte_est, sensus(de_imperfecto_quod_perfecto_opponitur), sensus(de_imperfecto_quod_perfecto_non_opponitur))).
 
 st_cite(factum_est_vespere_et_mane_dies_unus, 'dicitur enim Gen. I, factum est vespere et mane dies unus; ... ergo una et eadem est cognitio in Angelis matutina et vespertina', 'for it is said (Gn. 1:5): There was evening and morning, one day; ... therefore the morning and evening knowledge in the angels is one and the same').
 st_cite(per_diem_cognitio_angelica, 'sed per diem intelligitur cognitio angelica, ut Augustinus dicit', 'but by the expression day the angelic knowledge is to be understood, as Augustine says').

@@ -4477,6 +4477,13 @@ st_sense(sensus(si_potentia_esset_denudata_ab_actu), 'si potentia esset denudata
 st_sense(sensus(simul_in_uno_inspecto_aliud_sicut_in_speculo), 'simul in uno inspecto aliud inspiciendo, sicut imago in speculo', 'by seeing one thing at once in another, as an image in a mirror').
 st_sense(sensus(tanquam_syllogismum_cognoscentes), 'tanquam syllogismum cognoscentes', 'as knowing a syllogism').
 
+st_sense(sensus(quantum_ad_rationem_existendi), 'quantum ad rationem existendi', 'as to the ground of existing').
+st_sense(sensus(quantum_ad_rationem_cognoscendi), 'quantum ad rationem cognoscendi', 'as to the ground of knowing').
+st_sense(sensus(si_esse_in_intelligentia_angelica_non_esset_esse_creaturae), 'si esse rerum in intelligentia angelica non esset esse creaturae', 'if the being of things in the angelic mind were not the being of a creature').
+st_sense(sensus(cum_angeli_ipsi_creaturae_sint), 'cum etiam ipsi Angeli creaturae sint', 'since the angels themselves are creatures').
+st_sense(sensus(de_imperfecto_quod_perfecto_opponitur), 'de imperfecto quod perfecto opponitur', 'of the imperfect that is opposed to the perfect').
+st_sense(sensus(de_imperfecto_quod_perfecto_non_opponitur), 'de imperfecto quod perfecto non opponitur', 'of the imperfect that is not opposed to the perfect').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
