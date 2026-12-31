@@ -7212,6 +7212,28 @@ st_sense(sensus(de_defectu_virtutis_ad_quoslibet_actus), 'de defectu virtutis ad
 st_sense(sensus(praeter_intentionem_naturae_particularis), 'praeter intentionem naturae particularis', 'outside the purpose of nature considered in the individual case').
 st_sense(sensus(praeter_intentionem_naturae_universalis), 'praeter intentionem naturae universalis', 'against the purpose of universal nature').
 
+%   ---------------------------------------------------------------- I q.100
+
+st_name(iustitia_originalis, 'iustitia originalis', 'original righteousness').
+st_adjective(an_accident_of_the_nature_of_the_species, la('accidens naturae speciei', 'accidens naturae speciei', 'accidens naturae speciei'), 'an accident pertaining to the nature of the species', 'accident pertaining to the nature of the species').
+st_adjective(begetting_children, la('generans filios', 'generans filios', 'generans filios'), 'one begetting children', 'one begetting children').
+st_adjective(begotten_by_a_parent_confirmed_in_righteousness, la('a parente in iustitia confirmato genitus', 'a parente in iustitia confirmato genita', 'a parente in iustitia confirmato genitum'), 'begotten by a parent confirmed in righteousness', 'thing begotten by a parent confirmed in righteousness').
+st_adjective(begotten_by_parents_not_confirmed_in_righteousness, la('a parentibus in iustitia non confirmatis genitus', 'a parentibus in iustitia non confirmatis genita', 'a parentibus in iustitia non confirmatis genitum'), 'begotten by parents not confirmed in righteousness', 'thing begotten by parents not confirmed in righteousness').
+st_adjective(born_confirmed_in_righteousness, la('in iustitia confirmatus natus', 'in iustitia confirmata nata', 'in iustitia confirmatum natum'), 'born confirmed in righteousness', 'thing born confirmed in righteousness').
+st_adjective(born_with_original_righteousness, la('cum iustitia originali natus', 'cum iustitia originali nata', 'cum iustitia originali natum'), 'born with original righteousness', 'thing born with original righteousness').
+st_adjective(confirmed_in_righteousness_by_the_common_law, la('secundum legem communem in iustitia confirmatus', 'secundum legem communem in iustitia confirmata', 'secundum legem communem in iustitia confirmatum'), 'confirmed in righteousness according to the general law', 'thing confirmed in righteousness according to the general law').
+st_adjective(descended_from_a_first_parent_who_persevered_in_righteousness, la('a primo parente in iustitia perstante descendens', 'a primo parente in iustitia perstante descendens', 'a primo parente in iustitia perstante descendens'), 'descended from a first parent who persevered in righteousness', 'thing descended from a first parent who persevered in righteousness').
+st_adjective(having_a_soul_transmitted_from_the_parents, la('habens animam ex traduce a parentibus', 'habens animam ex traduce a parentibus', 'habens animam ex traduce a parentibus'), 'one having a soul transmitted from the parents', 'one having a soul transmitted from the parents').
+st_adjective(having_grace_transfused_from_the_parents, la('habens gratiam a parentibus transfusam', 'habens gratiam a parentibus transfusam', 'habens gratiam a parentibus transfusam'), 'one having grace transfused from the parents', 'one having grace transfused from the parents').
+st_adjective(one_who_would_not_become_a_child_of_hell, la('filius Gehennae non futurus', 'filia Gehennae non futura', 'quod filius Gehennae non fiet'), 'one who would not become a child of hell', 'one who would not become a child of hell').
+st_adjective(one_whose_rational_soul_god_infuses_as_soon_as_the_body_is_disposed, la('cui Deus animam rationalem infundit statim cum corpus est dispositum', 'cui Deus animam rationalem infundit statim cum corpus est dispositum', 'cui Deus animam rationalem infundit statim cum corpus est dispositum'), 'one into whom God infuses the rational soul as soon as the body is apt to receive it', 'one into whom God infuses the rational soul as soon as the body is apt to receive it').
+st_adjective(opposed_to_a_sin_of_nature, la('peccato naturae oppositus', 'peccato naturae opposita', 'peccato naturae oppositum'), 'opposed to a sin of nature', 'thing opposed to a sin of nature').
+st_adjective(receiving_grace_from_god_as_soon_as_he_has_a_rational_soul, la('recipiens gratiam a Deo statim cum habet animam rationalem', 'recipiens gratiam a Deo statim cum habet animam rationalem', 'recipiens gratiam a Deo statim cum habet animam rationalem'), 'one receiving grace from God immediately on receiving a rational soul', 'one receiving grace from God immediately on receiving a rational soul').
+st_adjective(resembling_his_parents_in_the_accidents_of_the_nature_of_the_species, la('parentibus similis in accidentibus quae consequuntur naturam speciei', 'parentibus similis in accidentibus quae consequuntur naturam speciei', 'parentibus simile in accidentibus quae consequuntur naturam speciei'), 'one resembling his parents in the accidents that result from the nature of the species', 'one resembling his parents in the accidents that result from the nature of the species').
+st_adjective(seeing_god_in_his_essence, la('Deum per essentiam videns', 'Deum per essentiam videns', 'Deum per essentiam videns'), 'one seeing God in His Essence', 'one seeing God in His Essence').
+st_sense(sensus(quantum_ad_executionem_actus_iustitiae), 'quantum ad executionem actus iustitiae', 'as referring to the execution of the act of righteousness').
+st_sense(sensus(quantum_ad_habitum_iustitiae), 'quantum ad habitum iustitiae', 'as referring to the habit of righteousness').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7406,6 +7428,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(iustitia_originalis, f).
 name_gender(status_innocentiae, m).
 name_gender(homo_post_peccatum, m).
 name_gender(opera_primi_hominis, f).
