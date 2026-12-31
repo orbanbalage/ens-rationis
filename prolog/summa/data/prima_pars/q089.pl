@@ -215,9 +215,10 @@ text(st(i, 89, 3, sed_contra), la,
      "Sed contra, in Daemonibus magis viget naturalis cognitio quam in anima separata. Sed Daemones non omnia naturalia cognoscunt; sed multa addiscunt per longi temporis experientiam, ut Isidorus dicit. Ergo neque animae separatae omnia naturalia cognoscunt. Praeterea, si anima statim cum est separata, omnia naturalia cognosceret, frustra homines studerent ad rerum scientiam capessendam. Hoc autem est inconveniens. Non ergo anima separata omnia naturalia cognoscit.").
 source(st(i, 89, 3, sed_contra), la, aquinas(summa_theologiae, part(1), q(89), a(3), sed_contra)).
 text(st(i, 89, 3, sed_contra), en,
-     "The devils have greater natural knowledge than the separated soul; yet they do not know all natural things, but have to learn many things by long experience, as Isidore says (De Summo Bono i). Therefore neither can the separated soul know all natural things. [missing in Benziger] Besides, if the soul, as soon as it is separated, knew all natural things, then people would waste their time studying to gain knowledge of things. But that is not reasonable. Therefore the separated soul does not know all natural things.").
+     "The devils have greater natural knowledge than the separated soul; yet they do not know all natural things, but have to learn many things by long experience, as Isidore says (De Summo Bono i). Therefore neither can the separated soul know all natural things. Besides, if the soul, as soon as it is separated, knew all natural things, then people would waste their time studying to gain knowledge of things. But that is not reasonable. Therefore the separated soul does not know all natural things.").
 source(st(i, 89, 3, sed_contra), en, aquinas(summa_theologiae, part(1), q(89), a(3), sed_contra)).
 translator(st(i, 89, 3, sed_contra), en, published(dominican_fathers_1920)).
+translator(st(i, 89, 3, sed_contra), en, supplied(isidore_co)).
 about(st(i, 89, 3, sed_contra), st(i, 89, 3)).
 
 text(st(i, 89, 3, respondeo), la,

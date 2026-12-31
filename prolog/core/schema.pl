@@ -16,7 +16,9 @@
       text(Id, Lang, Text)         a passage (string) attached to Id.
       source(Id, Lang, Ref)        where text(Id, Lang, _) comes from.
       translator(Id, Lang, Who)    who made a translated text:
-                                     published(Edition) or claude.
+                                     published(Edition), supplied(Site)
+                                     (a website's own supplement to an
+                                     edition), or claude.
       about(PassageId, Id)         a passage (text/3 Id) bears on concept Id.
       cites(Id, Ref)               a passage this doctrine rests on (the
                                    logic map's "cited" and "parallel"

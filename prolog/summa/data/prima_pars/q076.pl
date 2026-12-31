@@ -314,16 +314,16 @@ text(st(i, 76, 3, obj(3)), la,
      "Praeterea, philosophus dicit, in libro de Generat. Animal., quod embryo prius est animal quam homo. Sed hoc esse non posset, si esset eadem essentia animae sensitivae et intellectivae, est enim animal per animam sensitivam, homo vero per animam intellectivam. Non ergo in homine est una essentia animae sensitivae et intellectivae.").
 source(st(i, 76, 3, obj(3)), la, aquinas(summa_theologiae, part(1), q(76), a(3), obj(3))).
 text(st(i, 76, 3, obj(3)), en,
-     "Further, the Philosopher says, Metaph. viii (Did. vii, 2), that the genus is taken from the matter, and difference from the form. But \"rational,\" which is the difference constituting man, is taken from the intellectual soul; while he is called \"animal\" by reason of his having a body animated by a sensitive soul. Therefore the intellectual soul may be compared to the body animated by a sensitive soul, as form to matter. Therefore in man the intellectual soul is not essentially the same as the sensitive soul, but presupposes it as a material subject.").
+     "Further, the Philosopher says (De Gener. Animal. ii, 3) that the embryo is an animal before it is a man. But this could not be, if the essence of the sensitive and of the intellectual soul were the same; for it is an animal by its sensitive soul, and a man by its intellectual soul. Therefore in man there is not one essence of the sensitive and the intellectual soul.").
 source(st(i, 76, 3, obj(3)), en, aquinas(summa_theologiae, part(1), q(76), a(3), obj(3))).
-translator(st(i, 76, 3, obj(3)), en, published(dominican_fathers_1920)).
+translator(st(i, 76, 3, obj(3)), en, claude).
 about(st(i, 76, 3, obj(3)), st(i, 76, 3)).
 
 text(st(i, 76, 3, obj(4)), la,
      "Praeterea, philosophus dicit, in VIII Metaphys., quod genus sumitur a materia, differentia vero a forma. Sed rationale, quod est differentia constitutiva hominis, sumitur ab anima intellectiva; animal vero dicitur ex hoc quod habet corpus animatum anima sensitiva. Anima ergo intellectiva comparatur ad corpus animatum anima sensitiva, sicut forma ad materiam. Non ergo anima intellectiva est eadem per essentiam cum anima sensitiva in homine; sed praesupponit eam sicut materiale suppositum.").
 source(st(i, 76, 3, obj(4)), la, aquinas(summa_theologiae, part(1), q(76), a(3), obj(4))).
 text(st(i, 76, 3, obj(4)), en,
-     "[missing in Benziger] Besides, the Philosopher says, in Metaphysics VIII, that the genus is taken from matter, but the difference from the form. But \"rational\", which is the constitutive difference of man, is taken from the intellective soul, but he is said to be an animal because he has a body animated with a sensitive soul. Therefore, the intellective soul is compared to the body animated with a sensitive soul as form to matter. Therefore, the intellective soul is not essentially the same as the sensitive soul in man, but presupposes it as a material supposit.").
+     "Further, the Philosopher says, Metaph. viii (Did. vii, 2), that the genus is taken from the matter, and difference from the form. But \"rational,\" which is the difference constituting man, is taken from the intellectual soul; while he is called \"animal\" by reason of his having a body animated by a sensitive soul. Therefore the intellectual soul may be compared to the body animated by a sensitive soul, as form to matter. Therefore in man the intellectual soul is not essentially the same as the sensitive soul, but presupposes it as a material subject.").
 source(st(i, 76, 3, obj(4)), en, aquinas(summa_theologiae, part(1), q(76), a(3), obj(4))).
 translator(st(i, 76, 3, obj(4)), en, published(dominican_fathers_1920)).
 about(st(i, 76, 3, obj(4)), st(i, 76, 3)).

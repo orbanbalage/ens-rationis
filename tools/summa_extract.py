@@ -38,6 +38,20 @@ EN_FIXES = {46: [("Objection 1:</i></b>: Further, eternal action", "Objection 10
            ("Reply to Objection 1:</i></b>: Given the action", "Reply to Objection 10:</i></b> Given the action")],
             70: [("firmament and give life to the earth", "firmament and give light to the earth")]}
 SC_AS_OBJ = {(28, 4): 1, (29, 2): 2, (32, 3): 2, (48, 5): 1, (74, 1): 2}
+# Pieces the Dominican translation leaves out.  isidore.co supplies its
+# own English for them, marked "[missing in Benziger]"; those are kept
+# with translator supplied(isidore_co).  At I q.76 a.3 the Dominican
+# "Objection 3" translates the Leonine arg. 4 and leaves out arg. 3 (the
+# embryo), and isidore.co's supplement translates arg. 4 again: so the
+# Dominican text goes to arg. 4, and arg. 3 is translated here.
+MISSING = "[missing in Benziger]"
+OWN_EN = {(76, 3, "obj(3)"): "Further, the Philosopher says (De Gener. Animal. ii, 3) "
+          "that the embryo is an animal before it is a man. But this could not be, if "
+          "the essence of the sensitive and of the intellectual soul were the same; for "
+          "it is an animal by its sensitive soul, and a man by its intellectual soul. "
+          "Therefore in man there is not one essence of the sensitive and the "
+          "intellectual soul."}
+MOVE_EN = {(76, 3, "obj(3)"): "obj(4)"}
 
 ORDINALS = ["primo", "secundo", "tertio", "quarto", "quinto", "sexto",
             "septimo", "octavo", "nono", "decimo", "undecimo",
@@ -212,6 +226,31 @@ def english_question(q, la):
             out[(a, piece)] = text
             current = piece
     return out
+
+
+def fix_english(q, en):
+    """Move and supply the pieces listed in MOVE_EN and OWN_EN; return
+    the translator of each piece that is not the Dominican Fathers'."""
+    who = {}
+    for (qq, a, p), to in MOVE_EN.items():
+        if qq == q:
+            if en[(a, p)].startswith(MISSING) or not en[(a, to)].startswith(MISSING):
+                raise SystemExit("q%d a%d: English move no longer applies" % (q, a))
+            en[(a, to)] = en[(a, p)]
+    for (qq, a, p), t in OWN_EN.items():
+        if qq == q:
+            en[(a, p)] = t
+            who[(a, p)] = ["claude"]
+    for k, t in en.items():
+        if isinstance(k, tuple) and t.startswith(MISSING):
+            en[k] = t[len(MISSING):].strip()
+            who[k] = ["supplied(isidore_co)"]
+        elif isinstance(k, tuple) and MISSING in t:
+            # A supplement continuing a Dominican piece (I q.89 a.3: the
+            # second argument of the sed contra).
+            en[k] = re.sub(r"\s*" + re.escape(MISSING) + r"\s*", " ", t)
+            who[k] = ["published(dominican_fathers_1920)", "supplied(isidore_co)"]
+    return who
 
 
 def english_prologue(head):
@@ -394,6 +433,7 @@ def write_question(q, la, en, outdir):
         w("label(st(i, %d, %d), en, %s)." % (q, a, pl_atom(en_qtitle(en["qtitle"]) if q in SINGLE
                                                          else en[(a, "title")])))
     w("")
+    who = fix_english(q, en)
     pieces = [(0, "prologue")]
     for a in arts:
         ps = [k[2] for k in la if k[0] == q and k[1] == a]
@@ -412,7 +452,8 @@ def write_question(q, la, en, outdir):
         w("text(%s, en," % pid)
         w("     %s)." % pl_string(en[(a, p)]))
         w("source(%s, en, %s)." % (pid, ref(q, a, p)))
-        w("translator(%s, en, published(dominican_fathers_1920))." % pid)
+        for t in who.get((a, p), ["published(dominican_fathers_1920)"]):
+            w("translator(%s, en, %s)." % (pid, t))
         w("about(%s, %s)." % (pid, "st(i, %d)" % q if a == 0 else "st(i, %d, %d)" % (q, a)))
         w("")
     extra = set(k for k in en if isinstance(k, tuple)) - set(pieces) - {(a, "title") for a in arts}

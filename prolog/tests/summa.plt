@@ -75,9 +75,24 @@ test(latin_titles_from_the_prologue, [nondet]) :-
     label(st(i, 3, 7), la, 'Utrum sit quocumque modo compositus, vel totaliter simplex'),
     label(st(i, 12, 13), la, 'Utrum, supra cognitionem naturalis rationis, sit in praesenti vita aliqua cognitio Dei per gratiam').
 
+%   The English is the Dominican Fathers', except three pieces they leave
+%   out: two supplied by isidore.co, and the embryo argument of I q.76
+%   a.3, translated for this edition.
 test(english_is_the_dominican_fathers) :-
-    forall(( text(T, en, _), T = st(_, _, _, _) ),
+    forall(( text(T, en, _), T = st(_, _, _, _),
+             \+ not_dominican(T, _) ),
            translator(T, en, published(dominican_fathers_1920))).
+
+test(pieces_the_dominican_fathers_leave_out, [nondet]) :-
+    findall(T-W, ( translator(T, en, W), T = st(_, _, _, _),
+                   W \= published(dominican_fathers_1920) ), L),
+    msort(L, S),
+    findall(T-W, not_dominican(T, W), E),
+    msort(E, S).
+
+not_dominican(st(i, 76, 3, obj(3)), claude).
+not_dominican(st(i, 80, 2, ad(3)), supplied(isidore_co)).
+not_dominican(st(i, 89, 3, sed_contra), supplied(isidore_co)).
 
 test(latin_is_leonine_text, [nondet]) :-
     text(st(i, 2, 3, respondeo), la, T),
