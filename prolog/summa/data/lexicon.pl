@@ -3786,6 +3786,62 @@ st_sense(sensus(quasi_formae_ipsae_per_se_fiant), 'quasi formae ipsae per se fia
 st_sense(sensus(si_nullum_agens_naturale_sufficeret), 'si nullum agens naturale sufficeret', 'if no natural agent sufficed').
 st_sense(sensus(cum_sufficiat_agens_universale_quod_est_virtus_caelestis), 'cum sufficiat agens universale, quod est virtus caelestis', 'since the universal agent, the heavenly power, suffices').
 
+%   ---------------------------------------------------------------- I q.46
+
+st_name(mundus, 'mundus', 'the world').
+st_name(motus, 'motus', 'movement').
+st_name(tempus, 'tempus', 'time').
+st_name(novitas_mundi, 'novitas mundi', 'the newness of the world').
+st_name(artes_et_habitationes, 'artes et habitationes regionum', 'the arts and the inhabiting of countries').
+st_adjective(existing_from_eternity, la('ab aeterno existens', 'ab aeterno existens', 'ab aeterno existens'), 'existing from eternity', 'thing existing from eternity').
+st_adjective(necessarily_always_existing, la('necessario semper existens', 'necessario semper existens', 'necessario semper existens'), 'such as necessarily to exist always', 'thing necessarily existing always').
+st_adjective(preceded_by_a_matter_in_potency_to_it, la('a materia in potentia ad ipsum praecessus', 'a materia in potentia ad ipsum praecessus', 'a materia in potentia ad ipsum praecessus'), 'preceded by a matter in potency to it', 'thing preceded by a matter in potency to it').
+st_adjective(containing_incorruptible_things, la('incorruptibilia continens', 'incorruptibilia continens', 'incorruptibilia continens'), 'containing incorruptible things', 'thing containing incorruptible things').
+st_adjective(containing_an_ungenerated_matter_and_heaven, la('materiam et caelum ingenita continens', 'materiam et caelum ingenita continens', 'materiam et caelum ingenita continens'), 'containing an unbegotten matter and heaven', 'thing containing an unbegotten matter and heaven').
+st_adjective(preceded_by_a_vacuum, la('a vacuo praecessus', 'a vacuo praecessus', 'a vacuo praecessus'), 'preceded by a vacuum', 'thing preceded by a vacuum').
+st_adjective(beginning_to_move_only_upon_some_preexisting_change, la('non incipiens movere nisi aliquo motu praeexistente', 'non incipiens movere nisi aliquo motu praeexistente', 'non incipiens movere nisi aliquo motu praeexistente'), 'one who begins to move only upon some pre-existing movement', 'one who begins to move only upon some pre-existing movement').
+st_adjective(always_in_its_beginning_and_end, la('semper in suo principio et fine', 'semper in suo principio et fine', 'semper in suo principio et fine'), 'always in its beginning and end', 'thing always in its beginning and end').
+st_adjective(prior_to_the_world_in_duration, la('prior mundo duratione', 'prior mundo duratione', 'prior mundo duratione'), 'prior to the world by duration', 'one prior to the world by duration').
+st_adjective(the_sufficient_cause_of_the_world_from_eternity, la('ab aeterno sufficiens causa mundi', 'ab aeterno sufficiens causa mundi', 'ab aeterno sufficiens causa mundi'), 'the sufficient cause of the world from eternity', 'sufficient cause of the world from eternity').
+st_adjective(acting_by_an_eternal_action, la('actione aeterna agens', 'actione aeterna agens', 'actione aeterna agens'), 'one whose action is eternal', 'one whose action is eternal').
+st_adjective(depending_for_its_being_on_the_will_of_god, la('cuius esse ex voluntate Dei dependet', 'cuius esse ex voluntate Dei dependet', 'cuius esse ex voluntate Dei dependet'), 'a thing whose being depends on the will of God', 'thing whose being depends on the will of God').
+st_adjective(possible_before_it_was_by_the_active_power_of_god, la('antequam esset possibilis secundum potentiam activam Dei', 'antequam esset possibilis secundum potentiam activam Dei', 'antequam esset possibilis secundum potentiam activam Dei'), 'possible before it existed, by the active power of God', 'thing possible before it existed by the active power of God').
+st_adjective(preceded_by_a_place_or_space, la('a loco aut spatio praecessus', 'a loco aut spatio praecessus', 'a loco aut spatio praecessus'), 'preceded by a place or space', 'thing preceded by a place or space').
+st_adjective(having_being_after_non_being_as_god_willed, la('habens esse post non esse, qualem Deus voluit', 'habens esse post non esse, qualem Deus voluit', 'habens esse post non esse, qualem Deus voluit'), 'such as to have being after not being, as God willed', 'thing having being after not being as God willed').
+st_adjective(held_by_faith_alone, la('sola fide tentus', 'sola fide tentus', 'sola fide tentus'), 'held by faith alone', 'thing held by faith alone').
+st_adjective(demonstrably_the_efficient_cause_of_the_world, la('demonstrative causa effectiva mundi', 'demonstrative causa effectiva mundi', 'demonstrative causa effectiva mundi'), 'demonstrably the effective cause of the world', 'one demonstrably the effective cause of the world').
+st_adjective(an_agent_by_intellect, la('agens per intellectum', 'agens per intellectum', 'agens per intellectum'), 'one acting by intellect', 'one acting by intellect').
+st_adjective(begun_at_determinate_times, la('ex determinatis temporibus incepta', 'ex determinatis temporibus incepta', 'ex determinatis temporibus incepta'), 'begun at some fixed time', 'things begun at some fixed time').
+st_adjective(proved_from_this_that_nothing_can_equal_god, la('probata ex hoc quod nihil Deo aequari potest', 'probata ex hoc quod nihil Deo aequari potest', 'probata ex hoc quod nihil Deo aequari potest'), 'proved from this, that nothing can be equal to God', 'thing proved from this, that nothing can be equal to God').
+st_adjective(proved_from_the_impossibility_of_traversing_infinite_days, la('probata ex hoc quod infiniti dies pertransiri non possunt', 'probata ex hoc quod infiniti dies pertransiri non possunt', 'probata ex hoc quod infiniti dies pertransiri non possunt'), 'proved from this, that infinite days cannot be passed through', 'thing proved from the impossibility of passing through infinite days').
+st_adjective(proved_from_the_impossibility_of_infinite_efficient_causes, la('probata ex hoc quod in causis efficientibus non est procedere in infinitum', 'probata ex hoc quod in causis efficientibus non est procedere in infinitum', 'probata ex hoc quod in causis efficientibus non est procedere in infinitum'), 'proved from this, that there is no infinite series in efficient causes', 'thing proved from the impossibility of an infinite series of efficient causes').
+st_adjective(proved_from_the_impossibility_of_infinite_souls_in_act, la('probata ex hoc quod infinitae animae actu esse non possunt', 'probata ex hoc quod infinitae animae actu esse non possunt', 'probata ex hoc quod infinitae animae actu esse non possunt'), 'proved from this, that an infinite number of souls cannot actually exist', 'thing proved from the impossibility of infinite souls in act').
+st_adjective(knowable_only_from_the_divine_will, la('non nisi ex voluntate divina cognoscibilis', 'non nisi ex voluntate divina cognoscibilis', 'non nisi ex voluntate divina cognoscibilis'), 'knowable only from the divine will', 'thing knowable only from the divine will').
+st_adjective(necessarily_prior_in_duration_to_what_he_makes, la('necessario prior facto duratione', 'necessario prior facto duratione', 'necessario prior facto duratione'), 'necessarily prior in duration to the thing He makes', 'one necessarily prior in duration to the thing made').
+st_adjective(made_from_nothing_as_not_made_from_something, la('ex nihilo factus, non post nihilum, sed quia non de aliquo', 'ex nihilo factus, non post nihilum, sed quia non de aliquo', 'ex nihilo factus, non post nihilum, sed quia non de aliquo'), 'made from nothing, not after nothing, but as not made from anything', 'thing made from nothing as not made from anything').
+st_adjective(an_intellect_deliberating_what_is_to_be_done, la('intellectus deliberando investigans quid agendum sit', 'intellectus deliberando investigans quid agendum sit', 'intellectus deliberando investigans quid agendum sit'), 'an intellect which deliberates to find out what should be done', 'intellect deliberating what should be done').
+st_adjective(compatible_with_an_eternal_world, la('cum aeternitate mundi compossibiles', 'cum aeternitate mundi compossibiles', 'cum aeternitate mundi compossibiles'), 'compatible with the eternity of the world', 'things compatible with the eternity of the world').
+st_adjective(in_the_beginning_of_time, la('in principio temporis', 'in principio temporis', 'in principio temporis'), 'in the beginning of time', 'thing in the beginning of time').
+st_adjective(in_time, la('in tempore', 'in tempore', 'in tempore'), 'in time', 'thing in time').
+st_adjective(created_in_the_indivisible_beginning_of_time, la('in principio temporis indivisibili creatum', 'in principio temporis indivisibili creatum', 'in principio temporis indivisibili creatum'), 'created in the indivisible beginning of time', 'thing created in the indivisible beginning of time').
+st_adjective(that_by_which_heaven_and_earth_were_created_together_with_time, la('qua caelum et terra simul cum tempore creata sunt', 'qua caelum et terra simul cum tempore creata sunt', 'qua caelum et terra simul cum tempore creata sunt'), 'that by which heaven and earth were created together with time', 'thing by which heaven and earth were created together with time').
+st_sense(sensus(quantum_ad_modum_naturalem_quo_generabilia_incipiunt), 'quantum ad modum naturalem quo generabilia et corruptibilia incipiunt esse', 'as to the natural mode in which generable and corruptible things begin to be').
+st_sense(sensus(simpliciter_etiam_per_creationem), 'simpliciter, etiam per creationem', 'absolutely, even by creation').
+st_sense(sensus(quantum_ad_inceptionem_per_generationem), 'quantum ad inceptionem per generationem', 'as to a beginning by generation').
+st_sense(sensus(quantum_ad_productionem_in_esse_per_creationem), 'quantum ad productionem in esse per creationem', 'as to production into being by creation').
+st_sense(sensus(contra_ponentes_mobilia_aeterna_sed_motum_non_aeternum), 'contra eos qui ponebant mobilia aeterna, sed motum non aeternum', 'against those who held eternal movable things but not eternal movement').
+st_sense(sensus(si_mobilia_per_creationem_incoeperunt), 'si mobilia per creationem incoeperunt', 'if the movable things began by creation').
+st_sense(sensus(de_agente_particulari_quod_praesupponit_materiam_et_tempus), 'de agente particulari, quod praesupponit materiam et tempus', 'of a particular agent, which presupposes matter and time').
+st_sense(sensus(de_agente_universali_quod_producit_rem_et_tempus), 'de agente universali, quod producit rem et tempus', 'of the universal agent, which produces the thing and time').
+st_sense(sensus(supposita_aeternitate_motus), 'supposita aeternitate motus', 'supposing the eternity of movement').
+st_sense(sensus(si_motus_incipiat), 'si motus incipiat', 'if movement begins').
+st_sense(sensus(si_principium_temporis_esset_mensura_creationis), 'si principium temporis esset mensura creationis', 'if the beginning of time were the measure of creation').
+st_sense(sensus(quia_simul_cum_tempore_caelum_et_terra_creata_sunt), 'quia simul cum tempore caelum et terra creata sunt', 'because heaven and earth were created together with time').
+st_sense(sensus(quasi_in_ipso_primo_nunc_sit_tempus), 'quasi in ipso primo nunc sit tempus', 'as if time were in the first now itself').
+st_sense(sensus(quia_ab_eo_incipit_tempus), 'quia ab eo incipit tempus', 'because time begins from it').
+st_sense(sensus(in_causis_efficientibus_per_accidens), 'quod in causis efficientibus per accidens proceditur in infinitum, ut homo generatur ab homine', 'that there is an infinite series of efficient causes accidentally, as man is begotten of man').
+st_sense(sensus(in_causis_efficientibus_per_se), 'quod in causis efficientibus per se proceditur in infinitum, quod improbatur', 'that there is an infinite series of efficient causes per se, which is disproved').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -3829,6 +3885,7 @@ plural_name(substantiae_immateriales).
 plural_name(creaturae_facientes_ex_contrario).
 plural_name(proprietates_creaturae).
 plural_name(ea_quae_sunt_a_natura).
+plural_name(artes_et_habitationes).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
