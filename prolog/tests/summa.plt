@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 542).
+    aggregate_all(count, encoded_article(_), 550).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,15 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.113: men are guarded by the angels (a.1), each by his own (a.2), of
+%   the lowest order (a.3), every wayfarer (a.4), from birth (a.5); the
+%   guardian never forsakes him (a.6) nor grieves (a.7); the angels resist
+%   one another only by consulting God on contrary merits (a.8).
+test(guardian_angels, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo(1), 3-respondeo(1), 4-respondeo, 5-respondeo, 6-respondeo(1), 7-respondeo, 8-respondeo(1)]),
+           prove_ratio(st(i, 113, A), P, _)),
+    conclusio(st(i, 113, 6), prop(e, angelus_custos, forsaking_the_man_in_his_charge)).
+
 %   q.112: some angels are sent in ministry (a.1); the higher are never
 %   sent to the outward ministry (a.2); those sent see God but do not
 %   assist (a.3); the Dominations are not sent, the five lower orders are
