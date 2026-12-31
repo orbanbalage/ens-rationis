@@ -3652,6 +3652,55 @@ st_sense(sensus(quantum_ad_id_ad_quod_demonstrandum_specialiter_factae_sunt), 'q
 st_sense(sensus(si_mittens_designetur_ut_principium_personae_quae_mittitur), 'si mittens designetur ut principium personae quae mittitur', 'if the sender is designated as the principle of the person sent').
 st_sense(sensus(si_mittens_intelligatur_principium_effectus_secundum_quem_attenditur_missio), 'si mittens intelligatur principium effectus secundum quem attenditur missio', 'if the sender is understood as the principle of the effect by which the mission is').
 
+%   ---------------------------------------------------------------- I q.44
+
+st_name(entia_intellecta_sine_habitudine_ad_causam, 'entia quae sine habitudine ad causam intelliguntur', 'the beings that are understood without the relation to a cause').
+st_name(necessaria_in_rebus, 'multa necessaria in rebus', 'the many necessary things in existence').
+st_name(mathematica, 'mathematica', 'mathematical things').
+st_name(materia_prima, 'materia prima', 'prime matter').
+st_name(exemplaria_prima_rerum, 'prima rerum exemplaria', 'the first exemplars of things').
+st_name(locutio_ipsum_per_se_esse_prius_est_per_se_vita, 'haec locutio: ipsum secundum se esse prius est eo quod est per se vitam esse', 'the saying "self-subsisting being is before self-subsisting life"').
+st_adjective(caused_by_god, la('a Deo causatum', 'a Deo causatum', 'a Deo causatum'), 'caused by God', 'thing caused by God').
+st_adjective(demonstrable_through_their_agent_cause, la('per causam agentem demonstrabile', 'per causam agentem demonstrabile', 'per causam agentem demonstrabile'), 'demonstrable through its agent cause', 'thing demonstrable by its agent cause').
+st_adjective(participating_being_and_not_being_its_own_being, la('non suum esse sed esse participans', 'non suum esse sed esse participans', 'non suum esse sed esse participans'), 'a thing not its own being, but participating being', 'thing that is not its own being but participates being').
+st_adjective(created_by_god, la('a Deo creata', 'a Deo creata', 'a Deo creata'), 'created by God', 'thing created by God').
+st_adjective(composed_of_a_subject_and_something_else, la('ex subiecto et aliquo alio composita', 'ex subiecto et aliquo alio composita', 'ex subiecto et aliquo alio composita'), 'composed of a subject and of something else', 'thing composed of a subject and of something else').
+st_adjective(the_first_passive_principle, la('primum principium passivum', 'primum principium passivum', 'primum principium passivum'), 'the first passive principle', 'first passive principle').
+st_adjective(in_act_in_some_way, la('aliquo modo in actu', 'aliquo modo in actu', 'aliquo modo in actu'), 'in some way actual', 'thing in some way actual').
+st_adjective(pertaining_in_some_way_to_the_being_of_things, la('ad esse rerum aliquo modo pertinens', 'ad esse rerum aliquo modo pertinens', 'ad esse rerum aliquo modo pertinens'), 'something pertaining in some way to the being of things', 'thing pertaining in some way to the being of things').
+st_adjective(the_first_exemplar_cause_of_all_things, la('prima causa exemplaris omnium rerum', 'prima causa exemplaris omnium rerum', 'prima causa exemplaris omnium rerum'), 'the first exemplar cause of all things', 'first exemplar cause of all things').
+st_adjective(existing_outside_god, la('extra Deum existentia', 'extra Deum existentia', 'extra Deum existentia'), 'things existing outside God', 'thing existing outside God').
+st_adjective(one_whom_creatures_resemble, la('cuius creaturae similitudinem habent', 'cuius creaturae similitudinem habent', 'cuius creaturae similitudinem habent'), 'one whom creatures are like', 'one whom creatures are like').
+st_adjective(species_of_sensible_things_existing_per_se, la('species sensibilium per se existentes', 'species sensibilium per se existentes', 'species sensibilium per se existentes'), 'species of sensible things existing per se, as a per se man', 'species of sensible things existing per se').
+st_adjective(species_existing_not_in_singulars, la('species non in singularibus existentes', 'species non in singularibus existentes', 'species non in singularibus existentes'), 'species existing not in singular things', 'species existing not in singular things').
+st_adjective(principal_forms_contained_in_the_divine_intelligence, la('formae principales quae divina intelligentia continentur', 'formae principales quae divina intelligentia continentur', 'formae principales quae divina intelligentia continentur'), 'master forms contained in the divine intelligence', 'master form contained in the divine intelligence').
+st_adjective(having_in_his_wisdom_the_ratios_of_all_things, la('in sua sapientia rationes omnium rerum habens', 'in sua sapientia rationes omnium rerum habens', 'in sua sapientia rationes omnium rerum habens'), 'one having in His wisdom the types of all things', 'one having in His wisdom the types of all things').
+st_adjective(said_of_god_or_of_powers_given_to_things, la('de Deo vel de virtutibus rebus datis dicta', 'de Deo vel de virtutibus rebus datis dicta', 'de Deo vel de virtutibus rebus datis dicta'), 'a saying of God or of the powers given to things', 'saying of God or of the powers given to things').
+st_adjective(the_final_cause_of_all_things, la('causa finalis omnium rerum', 'causa finalis omnium rerum', 'causa finalis omnium rerum'), 'the final cause of all things', 'final cause of all things').
+st_adjective(acting_for_an_end, la('propter finem agens', 'propter finem agens', 'propter finem agens'), 'one acting for an end', 'one acting for an end').
+st_adjective(in_need_of_the_end, la('fine indigens', 'fine indigens', 'fine indigens'), 'in need of the end', 'one in need of the end').
+st_adjective(the_first_agent_of_all_things, la('primum agens omnium', 'primum agens omnium', 'primum agens omnium'), 'the first agent producing everything', 'first agent producing everything').
+st_adjective(desired_by_all_things, la('ab omnibus appetitus', 'ab omnibus appetitus', 'ab omnibus appetitus'), 'desired by all things', 'thing desired by all things').
+st_adjective(having_prior_and_posterior_in_himself, la('in se prius et posterius habens', 'in se prius et posterius habens', 'in se prius et posterius habens'), 'one in whom are before and after', 'one in whom are before and after').
+st_adjective(intending_only_to_communicate_his_goodness_which_every_creature_seeks, la('intendens solum communicare suam bonitatem, quam omnis creatura consequi intendit', 'intendens solum communicare suam bonitatem, quam omnis creatura consequi intendit', 'intendens solum communicare suam bonitatem, quam omnis creatura consequi intendit'), 'one intending only to communicate His goodness, which every creature intends to acquire', 'one intending only to communicate His goodness').
+st_sense(sensus(quantum_ad_definitionem_entis_causati), 'quantum ad definitionem entis quod est causatum', 'as to the definition of a caused being').
+st_sense(sensus(quantum_ad_ea_quae_sequuntur_ad_ens_per_participationem), 'quantum ad ea quae sequuntur ad ens per participationem', 'as to what follows on being by participation').
+st_sense(sensus(si_causa_agens_requireretur_solum_quia_effectus_potest_non_esse), 'si causa agens requireretur solum quia effectus potest non esse', 'if an agent cause were required only because the effect can not be').
+st_sense(sensus(cum_requiratur_quia_effectus_non_esset_si_causa_non_esset), 'cum requiratur quia effectus non esset, si causa non esset', 'since it is required because the effect would not be if the cause were not').
+st_sense(sensus(de_his_quae_considerantur_secundum_habitudinem_ad_causam_agentem), 'de his quae considerantur secundum habitudinem quam habent ad causam agentem', 'of things considered in their relation to the agent cause').
+st_sense(sensus(de_his_quae_accipiuntur_ut_abstracta_secundum_rationem), 'de his quae accipiuntur ut abstracta secundum rationem', 'of things taken as abstract in reason').
+st_sense(sensus(de_fieri_particulari_quod_est_de_forma_in_formam), 'de fieri particulari, quod est de forma in formam', 'of particular becoming, from form to form').
+st_sense(sensus(de_emanatione_rerum_ab_universali_principio_essendi), 'de emanatione rerum ab universali principio essendi', 'of the emanation of things from the universal principle of being').
+st_sense(sensus(de_eo_quod_creatur_ut_totum), 'de eo quod creatur ut totum', 'of what is created as a whole').
+st_sense(sensus(de_eo_quod_concreatur_ut_id_quod_se_habet_ex_parte_potentiae), 'de eo quod concreatur, ut id quod se habet ex parte potentiae', 'of what is created with it, as that which is on the side of potency').
+st_sense(sensus(secundum_naturam_similitudine_speciei), 'secundum naturam, similitudine speciei', 'in nature, by likeness of species').
+st_sense(sensus(secundum_repraesentationem_rationis_intellectae_a_deo), 'secundum repraesentationem rationis intellectae a Deo', 'by representation of the type understood by God').
+st_sense(sensus(de_agente_imperfecto_quod_natum_est_agere_et_pati), 'de agente imperfecto, quod natum est agere et pati', 'of an imperfect agent, apt both to act and to be acted upon').
+st_sense(sensus(de_primo_agente_qui_est_agens_tantum), 'de primo agente, qui est agens tantum', 'of the first agent, who is agent only').
+st_sense(sensus(de_forma_generati_secundum_se), 'de forma generati secundum se', 'of the form of the thing generated in itself').
+st_sense(sensus(de_forma_generati_inquantum_est_similitudo_formae_generantis), 'de forma generati inquantum est similitudo formae generantis', 'of the form of the thing generated as a likeness of the generator''s form').
+st_sense(sensus(secundum_rationem_quae_in_intellectu_nostro_prius_et_posterius_cadunt), 'secundum rationem, quorum quaedam prius cadunt in intellectu nostro quam alia', 'in reason, some of which fall into our understanding before others').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -3686,6 +3735,10 @@ plural_name(patres_veteris_testamenti).
 plural_name(christus_et_beati).
 plural_name(sacramenta_novae_legis).
 plural_name(creaturae_visibiles_illae).
+plural_name(entia_intellecta_sine_habitudine_ad_causam).
+plural_name(necessaria_in_rebus).
+plural_name(mathematica).
+plural_name(exemplaria_prima_rerum).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
