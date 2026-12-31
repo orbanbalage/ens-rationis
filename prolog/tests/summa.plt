@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 534).
+    aggregate_all(count, encoded_article(_), 538).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,14 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.111: men are enlightened by the angels (a.1); an angel cannot
+%   change man's will from within, though he can move it (a.2); he can
+%   change man's imagination (a.3) and senses (a.4).
+test(angels_and_men, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 2-respondeo(1), 2-respondeo(2), 3-respondeo, 4-respondeo]),
+           prove_ratio(st(i, 111, A), P, _)),
+    conclusio(st(i, 111, 2), prop(e, angel, able_to_change_the_will_of_man_from_within)).
+
 %   q.110: the corporeal creature is governed by the angels (a.1); they
 %   cannot give form to matter immediately (a.2); they can move bodies
 %   locally (a.3); they cannot work miracles (a.4).
