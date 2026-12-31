@@ -99,8 +99,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_twenty_six_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 326).
+test(all_three_hundred_thirty_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 330).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -228,6 +228,15 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.66: prime matter was not formless before its formation in time;
+%   heavenly bodies have not the matter of the elements.
+test(order_of_creation_to_distinction, [nondet]) :-
+    prove_ratio(st(i, 66, 1), respondeo(1), _),
+    prove_ratio(st(i, 66, 1), respondeo(2), _),
+    prove_ratio(st(i, 66, 2), respondeo(1), _),
+    prove_ratio(st(i, 66, 3), respondeo, _),
+    prove_ratio(st(i, 66, 4), respondeo, _).
 
 %   q.65: corporeal creatures are from God, made for His goodness,
 %   produced immediately by Him; their forms are not poured in by angels.

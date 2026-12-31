@@ -4983,6 +4983,69 @@ st_sense(sensus(si_aliquid_praesupponatur), 'si aliquid praesupponatur', 'if som
 st_sense(sensus(ut_diversi_gradus_in_creaturis_constituantur), 'ita quod ex divina sapientia diversi gradus in creaturis constituuntur', 'such that by the divine wisdom diverse grades are constituted in creatures').
 st_sense(sensus(ut_una_creatura_creetur_ab_alia), 'ut una creatura creetur ab alia', 'such that one creature is created by another').
 
+%   ---------------------------------------------------------------- I q.66
+
+st_name(caelum_empyreum, 'caelum Empyreum', 'the empyrean heaven').
+st_name(locus, 'locus', 'place').
+st_name(materia_informis, 'materia informis', 'formless matter').
+st_noun(a_being_in_act_without_act, 'ens actu sine actu', n, 'being in act without act', a).
+st_noun(a_being_in_potency_by_what_it_is, 'ens in potentia secundum id quod est', n, 'being in potency by what it is', a).
+st_noun(a_bodily_place, 'locus corporeus', m, 'bodily place', a).
+st_noun(a_sensible_body, 'corpus sensibile', n, 'sensible body', a).
+st_noun(a_work_of_nature, 'opus naturae', n, 'work of nature', a).
+st_noun(an_effect_proving_imperfection_in_its_agent, 'effectus imperfectioni agentis attestans', m, 'effect proving imperfection in its agent', an).
+st_noun(matter_considered_in_itself, 'materia in se considerata', f, 'matter considered in itself', none).
+st_noun(the_accident_in_the_sacrament_of_the_altar, 'accidens in sacramento altaris', n, 'accident in the Sacrament of the Altar', the).
+st_noun(the_body_in_which_bodily_glory_began_from_the_beginning, 'corpus in quo a principio corporalis gloria inchoata est', n, 'body in which bodily glory began from the beginning', the).
+st_noun(the_heaven_god_created_in_the_beginning, 'caelum quod in principio creavit Deus', n, 'heaven that God created in the beginning', the).
+st_noun(the_measure_of_the_duration_of_formless_matter, 'mensura durationis materiae informis', f, 'measure of the duration of formless matter', the).
+st_noun(the_measure_of_the_movement_of_the_firmament, 'numerus motus firmamenti', m, 'measure of the firmament\'s movement', the).
+st_noun(one_matter_of_all_corporeal_things, 'una materia omnium corporalium', f, 'one matter of all corporeal things', the).
+st_adjective(able_to_be_made_by_god_to_be_in_act_without_form, la('a Deo fieri potens ut sit in actu sine forma', 'a Deo fieri potens ut sit in actu sine forma', 'a Deo fieri potens ut sit in actu sine forma'), 'able to be made by God to be in act without form', 'thing able to be made by God to be in act without form').
+st_adjective(able_to_produce_a_perfect_thing_at_once, la('statim rem perfectam producere potens', 'statim rem perfectam producere potens', 'statim rem perfectam producere potens'), 'able to produce a perfect thing at once', 'thing able to produce a perfect thing at once').
+st_adjective(acting_and_acted_upon_mutually_with_the_elements, la('cum elementis agens et patiens ad invicem', 'cum elementis agens et patiens ad invicem', 'cum elementis agens et patiens ad invicem'), 'such as to act and be acted upon mutually with the elements', 'thing acting and acted upon mutually with the elements').
+st_adjective(assigned_to_contemplation, la('contemplationi deputatus', 'contemplationi deputatus', 'contemplationi deputatus'), 'assigned to contemplation', 'thing assigned to contemplation').
+st_adjective(called_invisible_or_void_as_considered_in_itself, la('in se consideratus invisibilis vel inanis dictus', 'in se consideratus invisibilis vel inanis dictus', 'in se consideratus invisibilis vel inanis dictus'), 'called invisible or void as considered in itself', 'thing called invisible or void as considered in itself').
+st_adjective(corruptible_by_nature, la('per naturam corruptibilis', 'per naturam corruptibilis', 'per naturam corruptibilis'), 'corruptible by nature', 'thing corruptible by nature').
+st_adjective(counted_among_the_first_created_things, la('inter primo creata computatus', 'inter primo creata computatus', 'inter primo creata computatus'), 'counted among the first created things', 'thing counted among the first created things').
+st_adjective(created_at_the_beginning_of_time, la('in principio temporis creatus', 'in principio temporis creatus', 'in principio temporis creatus'), 'created at the beginning of time', 'thing created at the beginning of time').
+st_adjective(created_before_time, la('carens temporibus', 'carens temporibus', 'carens temporibus'), 'created before time was', 'thing created before time was').
+st_adjective(created_together_with_formless_matter, la('materiae informi concreatus', 'materiae informi concreatus', 'materiae informi concreatus'), 'created together with formless matter', 'thing created together with formless matter').
+st_adjective(created_under_one_common_form, la('sub forma una communi creatus', 'sub forma una communi creatus', 'sub forma una communi creatus'), 'created under one common form', 'thing created under one common form').
+st_adjective(divided_by_day_and_night_from_the_beginning, la('a principio per diem et noctem divisus', 'a principio per diem et noctem divisus', 'a principio per diem et noctem divisus'), 'divided by day and night from the beginning', 'thing divided by day and night from the beginning').
+st_adjective(existing_without_a_subject_by_the_power_of_god, la('virtute divina sine subiecto existens', 'virtute divina sine subiecto existens', 'virtute divina sine subiecto existens'), 'such as to exist without a subject by the power of God', 'thing existing without a subject by the power of God').
+st_adjective(formless_before_its_formation_in_time, la('tempore ante suam formationem informis', 'tempore ante suam formationem informis', 'tempore ante suam formationem informis'), 'formless before its formation in time', 'thing formless before its formation in time').
+st_adjective(formless_in_a_way_and_afterwards_formed_and_distinguished, la('quodammodo informis et postmodum formatus et distinctus', 'quodammodo informis et postmodum formatus et distinctus', 'quodammodo informis et postmodum formatus et distinctus'), 'formless in a way and afterwards formed and distinguished', 'thing formless in a way and afterwards formed and distinguished').
+st_adjective(having_a_general_relation_to_things, la('generalem habitudinem ad res habens', 'generalem habitudinem ad res habens', 'generalem habitudinem ad res habens'), 'such as to have a general relation to things', 'thing having a general relation to things').
+st_adjective(having_influence_on_the_lower_bodies, la('influentiam in inferiora corpora habens', 'influentiam in inferiora corpora habens', 'influentiam in inferiora corpora habens'), 'such as to have influence on the lower bodies', 'thing having influence on the lower bodies').
+st_adjective(having_matter_in_potency_to_the_form_of_a_corruptible_body, la('materiam in potentia ad formam corruptibilis corporis habens', 'materiam in potentia ad formam corruptibilis corporis habens', 'materiam in potentia ad formam corruptibilis corporis habens'), 'such as to have matter in potency to the form of a corruptible body', 'thing having matter in potency to the form of a corruptible body').
+st_adjective(having_matter_in_potency_to_the_form_of_an_element, la('materiam in potentia ad formam elementi habens', 'materiam in potentia ad formam elementi habens', 'materiam in potentia ad formam elementi habens'), 'such as to have matter in potency to the form of an element', 'thing having matter in potency to the form of an element').
+st_adjective(having_the_same_form_of_corporeity_as_the_elements, la('eandem formam corporeitatis cum elementis habens', 'eandem formam corporeitatis cum elementis habens', 'eandem formam corporeitatis cum elementis habens'), 'such as to have the same form of corporeity as the elements', 'thing having the same form of corporeity as the elements').
+st_adjective(having_the_same_matter_as_the_elements, la('eandem materiam cum elementis habens', 'eandem materiam cum elementis habens', 'eandem materiam cum elementis habens'), 'such as to have the same matter as the elements', 'thing having the same matter as the elements').
+st_adjective(having_the_same_specific_form_as_the_elements, la('eandem formam qua corpora distinguuntur cum elementis habens', 'eandem formam qua corpora distinguuntur cum elementis habens', 'eandem formam qua corpora distinguuntur cum elementis habens'), 'such as to have the same distinguishing form as the elements', 'thing having the same distinguishing form as the elements').
+st_adjective(one_in_genus_with_the_elements, la('unum genere cum elementis', 'unum genere cum elementis', 'unum genere cum elementis'), 'one in genus with the elements', 'thing one in genus with the elements').
+st_adjective(only_in_potency, la('solum in potentia', 'solum in potentia', 'solum in potentia'), 'only in potency', 'thing only in potency').
+st_adjective(producing_being_in_act_out_of_nothing, la('ens actu ex nihilo producens', 'ens actu ex nihilo producens', 'ens actu ex nihilo producens'), 'such as to produce being in act out of nothing', 'thing producing being in act out of nothing').
+st_adjective(shining_so_as_to_light_the_air_always, la('ita lucidus ut aer continue illuminaretur', 'ita lucidus ut aer continue illuminaretur', 'ita lucidus ut aer continue illuminaretur'), 'so luminous as to light the air constantly', 'thing so luminous as to light the air constantly').
+st_adjective(signified_by_the_earth_void_and_empty, la('per terram inanem et vacuam significatus', 'per terram inanem et vacuam significatus', 'per terram inanem et vacuam significatus'), 'signified by the earth void and empty', 'thing signified by the earth void and empty').
+st_adjective(such_that_the_forms_that_follow_are_accidents, la('talis ut sequentes formae essent accidentia', 'talis ut sequentes formae essent accidentia', 'talis ut sequentes formae essent accidentia'), 'such that the forms that follow are accidents', 'thing such that the forms that follow are accidents').
+st_adjective(understood_in_act, la('intellectum in actu', 'intellectum in actu', 'intellectum in actu'), 'understood in act', 'thing understood in act').
+st_adjective(understood_in_the_empyrean_heaven_containing_all, la('in caelo Empyreo omnia continente intellectus', 'in caelo Empyreo omnia continente intellectus', 'in caelo Empyreo omnia continente intellectus'), 'understood in the empyrean heaven containing all', 'thing understood in the empyrean heaven containing all').
+st_adjective(wholly_form_and_act, la('totum forma et actus', 'totum forma et actus', 'totum forma et actus'), 'wholly form and act', 'thing wholly form and act').
+st_sense(sensus(duratione), 'duratione', 'in duration').
+st_sense(sensus(in_ultima_consummatione_gloriae), 'in ultima consummatione gloriae', 'in the final consummation of glory').
+st_sense(sensus(influendo_aliquid_fixum_et_stabile), 'influendo aliquid fixum et stabile', 'by giving something fixed and stable').
+st_sense(sensus(influendo_aliquid_transiens_per_motum), 'influendo aliquid transiens et adveniens per motum', 'by giving something that comes and goes by movement').
+st_sense(sensus(inquantum_hic_motus_est_primus_motuum), 'inquantum hic motus est primus motuum', 'in so far as this movement is the first movement').
+st_sense(sensus(origine_seu_natura), 'origine seu natura', 'by origin or nature').
+st_sense(sensus(propter_congruitatem), 'propter congruitatem', 'as congruous').
+st_sense(sensus(propter_necessitatem), 'propter necessitatem', 'as necessary').
+st_sense(sensus(secundum_logicam_considerationem), 'secundum logicam considerationem', 'logically considered').
+st_sense(sensus(secundum_statum_mundi), 'secundum ipsum statum mundi', 'in the present state of the world').
+st_sense(sensus(si_genus_consideretur_physice), 'si genus consideretur physice', 'if genus is taken in a physical sense').
+st_sense(sensus(unitate_materiae), 'unitate materiae', 'with the unity of matter').
+st_sense(sensus(unitate_ordinis), 'unitate ordinis', 'with the unity of order').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
