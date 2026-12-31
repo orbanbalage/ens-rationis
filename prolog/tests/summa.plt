@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_three_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 203).
+test(all_two_hundred_nine_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 209).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,15 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.41: the Son is begotten by nature, not by will as principle, of
+%   the Father's substance; the power of begetting signifies the divine
+%   nature directly; there cannot be several Sons.
+test(notional_acts, [nondet]) :-
+    conclusio(st(i, 41, 2), prop(a, filius, begotten_by_nature)),
+    conclusio(st(i, 41, 3), prop(a, filius, begotten_of_the_substance_of_the_father)),
+    prove_ratio(st(i, 41, 5), respondeo(2), _),
+    conclusio(st(i, 41, 6), prop(e, locutio_possunt_esse_plures_filii_in_divinis, a_true_locution)).
 
 %   q.40: the relations distinguish and constitute the persons; without
 %   the personal property no hypostasis remains; paternity as
