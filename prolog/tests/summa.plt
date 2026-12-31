@@ -99,8 +99,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_thirty_eight_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 338).
+test(all_three_hundred_forty_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 340).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -228,6 +228,13 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.69: the gathering of the waters and the production of plants are
+%   fittingly placed on the third day.
+test(work_of_the_third_day, [nondet]) :-
+    prove_ratio(st(i, 69, 1), respondeo(1), _),
+    prove_ratio(st(i, 69, 1), respondeo(2), _),
+    prove_ratio(st(i, 69, 2), respondeo, _).
 
 %   q.68: the firmament was made on the second day; there are waters
 %   above it; there is not one heaven only.

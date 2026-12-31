@@ -5157,6 +5157,40 @@ st_sense(sensus(quantum_ad_substantiam), 'quantum ad substantiam', 'as to substa
 st_sense(sensus(secundum_quod_dicitur_proprie_et_naturaliter), 'secundum quod caelum dicitur proprie et naturaliter', 'as heaven is said in its proper and natural sense').
 st_sense(sensus(secundum_quod_importat_universitatem_creaturarum_corporalium), 'secundum quod importat universitatem creaturarum corporalium', 'as it means the whole of corporeal creatures').
 
+%   ---------------------------------------------------------------- I q.69
+
+st_name(congregatio_aquarum, 'congregatio aquarum', 'the gathering together of the waters').
+st_name(omnes_aquae, 'omnes aquae', 'all the waters').
+st_name(productio_plantarum, 'productio plantarum', 'the production of plants').
+st_name(productio_mineralium, 'productio lapidum et metallorum', 'the production of stones and metals').
+st_name(productio_spinarum_et_tribulorum, 'productio spinarum et tribulorum', 'the production of thorns and thistles').
+st_noun(a_local_movement_natural_to_the_waters, 'motus localis aquis naturalis', m, 'local movement natural to the waters', a).
+st_noun(a_work_perfected_by_local_movement_only, 'opus secundum solum motum localem perfectum', n, 'work perfected by local movement only', a).
+st_noun(the_formation_of_the_lowest_body_by_its_uncovering, 'formatio ultimi corporis per hoc quod discooperta est aquis', f, 'formation of the lowest body by its uncovering', the).
+st_noun(the_impression_of_the_forms_of_water_and_earth_on_formless_matter, 'impressio formarum aquae et terrae in materiam informem', f, 'impression of the forms of water and earth on formless matter', the).
+st_noun(the_production_of_living_things, 'productio viventium', f, 'production of living things', the).
+st_noun(the_removal_of_the_earths_want_of_comeliness, 'remotio informitatis terrae quae erat incomposita sive vacua', f, 'removal of the earth\'s want of comeliness', the).
+st_adjective(belonging_to_the_curse_of_the_earth, la('ad maledictionem terrae pertinens', 'ad maledictionem terrae pertinens', 'ad maledictionem terrae pertinens'), 'belonging to the curse of the earth', 'thing belonging to the curse of the earth').
+st_adjective(continuous_with_one_another, la('ad invicem continuatus', 'ad invicem continuatae', 'ad invicem continuatum'), 'in continuous contact with one another', 'thing in continuous contact with one another').
+st_adjective(gathered_into_one_place, la('in unum locum congregatus', 'in unum locum congregatae', 'in unum locum congregatum'), 'gathered into one place', 'thing gathered into one place').
+st_adjective(expressed_by_the_word_of_making, la('verbo factionis expressus', 'verbo factionis expressa', 'verbo factionis expressum'), 'expressed by the word of making', 'thing expressed by the word of making').
+st_adjective(fittingly_placed_on_the_third_day, la('convenienter tertia die positus', 'convenienter tertia die posita', 'convenienter tertia die positum'), 'fittingly placed on the third day', 'thing fittingly placed on the third day').
+st_adjective(fittingly_said_to_be_made_on_the_third_day, la('convenienter tertia die factus esse dictus', 'convenienter tertia die facta esse dicta', 'convenienter tertia die factum esse dictum'), 'fittingly said to be made on the third day', 'thing fittingly said to be made on the third day').
+st_adjective(having_a_place_on_the_earth_to_gather_into, la('locum super terram habens in quo aquae congregari possent', 'locum super terram habens in quo aquae congregari possent', 'locum super terram habens in quo aquae congregari possent'), 'such as to have a place on the earth to be gathered into', 'thing having a place on the earth to be gathered into').
+st_adjective(hidden_and_not_manifestly_distinct_from_the_earth, la('occultus et a terra non manifeste distinctus', 'occulta et a terra non manifeste distincta', 'occultum et a terra non manifeste distinctum'), 'hidden and not manifestly distinct from the earth', 'thing hidden and not manifestly distinct from the earth').
+st_adjective(mentioned_in_the_formation_of_the_earth, la('in terrae formatione commemoratus', 'in terrae formatione commemorata', 'in terrae formatione commemoratum'), 'mentioned in the formation of the earth', 'thing mentioned in the formation of the earth').
+st_adjective(named_at_the_beginning_of_creation, la('in principio suae creationis nominatus', 'in principio suae creationis nominata', 'in principio suae creationis nominatum'), 'named at the beginning of creation', 'thing named at the beginning of creation').
+st_adjective(needing_no_divine_command, la('divino praecepto non indigens', 'divino praecepto non indigens', 'divino praecepto non indigens'), 'in need of no Divine command', 'thing in need of no Divine command').
+st_adjective(said_by_scripture_to_be_on_the_third_day, la('a Scriptura tertia die factus esse dictus', 'a Scriptura tertia die facta esse dicta', 'a Scriptura tertia die factum esse dictum'), 'said by scripture to be on the third day', 'thing said by scripture to be on the third day').
+st_sense(sensus(de_vita_manifesta_per_motum_et_sensum), 'de vita manifesta per motum localem et sensum', 'of life manifest by local movement and sense').
+st_sense(sensus(de_vita_occulta_plantarum), 'de vita occulta plantarum', 'of the hidden life of plants').
+st_sense(sensus(pro_arida_prout_distinguitur_contra_mare), 'pro arida, prout distinguitur contra mare', 'for the dry land as distinct from the sea').
+st_sense(sensus(pro_materia_prima_vel_secundum_suam_naturam), 'pro materia prima, vel secundum suam naturam', 'for prime matter, or in respect of its nature').
+st_sense(sensus(secundum_se_productarum), 'secundum se productarum', 'as produced in themselves').
+st_sense(sensus(si_unus_locus_accipiatur_simpliciter), 'si unus locus accipiatur simpliciter', 'if one place is taken simply').
+st_sense(sensus(si_unus_locus_sit_unus_terminus_vel_seorsum_a_terra), 'si unus locus sit unus terminus, scilicet mare, vel seorsum a terra sicca', 'if one place is one goal, the sea, or apart from the dry land').
+st_sense(sensus(ut_homini_in_poenam_germinantium), 'ut homini in poenam germinantium', 'as springing up in punishment of man').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -5224,9 +5258,15 @@ plural_name(intellectus_et_voluntas).
 plural_name(homines_mali).
 plural_name(aquae_supra_firmamentum).
 plural_name(aquae_supra_et_infra_firmamentum).
+plural_name(omnes_aquae).
 name_gender(terra, f).
 name_gender(aquae_supra_firmamentum, f).
 name_gender(aquae_supra_et_infra_firmamentum, f).
+name_gender(omnes_aquae, f).
+name_gender(congregatio_aquarum, f).
+name_gender(productio_plantarum, f).
+name_gender(productio_mineralium, f).
+name_gender(productio_spinarum_et_tribulorum, f).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).
