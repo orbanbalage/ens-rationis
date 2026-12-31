@@ -476,8 +476,9 @@ immutable and one.
 - q.50 begins the angels. The texts of I qq.50-64 come from Corpus
   Thomisticum `sth1050.html`. I q.52 a.2, q.54 a.5 and q.58 a.5 end with
   one reply to all the objections, kept as a reply to all. In I q.50 a.4
-  the reply "ad tertium" (the good of the species outweighs the good of
-  the individual) is read as answering objection 3, on souls.
+  the Leonine labels as "ad tertium" the reply that the good of the species
+  outweighs the good of the individual; it is kept as the reply to
+  objection 3, on souls.
 - q.28 a.4's "s. c." argues for *fewer* than four relations and has its
   own reply, so it is objection 5; the article's two conclusions are
   "not more than four" and "not fewer than four".

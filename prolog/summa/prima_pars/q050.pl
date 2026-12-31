@@ -258,9 +258,9 @@ solutio(st(i, 50, 4), 1, distinguo(convenientes_in_nobilissimo_eadem_specie, sen
 %   Ad 2: more and less from intensity and remission of one form do not
 %   change the species; from forms of diverse degrees they do.
 solutio(st(i, 50, 4), 2, distinguo(magis_et_minus_non_diversificant, sensus(secundum_quod_causantur_ex_intensione_et_remissione_unius_formae), sensus(secundum_quod_causantur_ex_formis_diversorum_graduum))).
-%   Ad 3 (the Leonine reply, read as answering obj 3): souls may be
-%   multiplied in one species, but in the angels it is better that the
-%   species be multiplied.
+%   Ad 3 (so labelled in the Leonine, "Ad tertium dicendum quod bonum
+%   speciei praeponderat"): souls may be multiplied in one species, but
+%   in the angels it is better that the species be multiplied.
 solutio(st(i, 50, 4), 3, distinguo(anima_et_angelus_ex_opposito, sensus(si_angeli_multiplicarentur_sicut_animae_secundum_individua), sensus(cum_in_angelis_melius_sit_multiplicari_species))).
 %   Ad 4: numerical multiplication, which can go on infinitely, is not
 %   intended by the agent, but only multiplication by species.
