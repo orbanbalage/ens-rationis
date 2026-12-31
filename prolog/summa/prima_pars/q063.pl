@@ -29,7 +29,7 @@ ratio(st(i, 63, 1), obj(1),
         formae_subsistentes_non_in_potentia - prop(e, angel, being_in_potency) ],
       prop(e, angel, able_to_sin)).
 ratio(st(i, 63, 1), obj(2),
-      [ angeli_digniores_corporibus_caelestibus - if(prop(e, heavenly_body, able_to_have_evil), prop(e, angel, able_to_sin)),
+      [ ergo_neque_in_angelis_malum - if(prop(e, heavenly_body, able_to_have_evil), prop(e, angel, able_to_sin)),
         in_corporibus_caelestibus_non_malum - prop(e, heavenly_body, able_to_have_evil) ],
       prop(e, angel, able_to_sin)).
 ratio(st(i, 63, 1), obj(3),
@@ -67,8 +67,9 @@ ratio(st(i, 63, 1), ad(4),
 %   part to turn to this or that.
 solutio(st(i, 63, 1), 1, distinguo(formae_subsistentes_non_in_potentia, sensus(quantum_ad_esse_naturale), sensus(quantum_ad_partem_intellectivam_ut_convertantur_in_hoc_vel_in_illud))).
 %   Ad 2: the heavenly bodies have only natural operation; the angels
-%   have free choice besides; so the inference does not hold.
-solutio(st(i, 63, 1), 2, nego(angeli_digniores_corporibus_caelestibus)).
+%   have free choice besides; so the consequence is denied, granting that
+%   the angels are higher.
+solutio(st(i, 63, 1), 2, nego(ergo_neque_in_angelis_malum)).
 %   Ad 3: natural as to God the principle of natural being; as to God the
 %   object of supernatural beatitude it is of gratuitous love, from which
 %   the angel could turn away by sinning.
@@ -79,7 +80,7 @@ solutio(st(i, 63, 1), 4, distinguo(nullus_appetendo_vere_bonum_peccat, sensus(ex
 
 st_cite(malum_nisi_in_potentia, 'malum non potest esse nisi in his quae sunt in potentia, ut dicitur in IX Metaphys., subiectum enim privationis est ens in potentia', 'there can be no evil except in things which are in potentiality, as is said by the Philosopher (Metaph. ix, text. 19), because the subject of privation is a being in potentiality').
 st_cite(formae_subsistentes_non_in_potentia, 'sed Angeli, cum sint formae subsistentes, non habent esse in potentia; ergo in eis non potest esse malum', 'but the angels have not being in potentiality, since they are subsisting forms; therefore there can be no evil in them').
-st_cite(angeli_digniores_corporibus_caelestibus, 'Angeli sunt digniores quam corpora caelestia; ... ergo neque in Angelis', 'the angels are higher than the heavenly bodies; ... therefore neither can there be in the angels').
+st_cite(ergo_neque_in_angelis_malum, 'Angeli sunt digniores quam corpora caelestia; ... ergo neque in Angelis', 'the angels are higher than the heavenly bodies; ... therefore neither can there be in the angels').
 st_cite(in_corporibus_caelestibus_non_malum, 'sed in corporibus caelestibus non potest esse malum, ut philosophi dicunt', 'but philosophers say that there cannot be evil in the heavenly bodies').
 st_cite(naturaliter_moventur_dilectione_in_deum, 'sed naturale est Angelis quod moveantur motu dilectionis in Deum', 'but it is natural for the angels to be moved by the movement of love towards God').
 st_cite(naturale_semper_inest, 'id quod est naturale, semper inest; ... ergo hoc ab eis removeri non potest', 'what is natural to a thing is always in it; ... therefore such love cannot be withdrawn from them').
@@ -531,7 +532,7 @@ ratio(st(i, 63, 8), obj(1),
       prop(e, daemones, induced_to_sin_by_the_exhortation_of_the_first_sinning_angel)).
 ratio(st(i, 63, 8), obj(2),
       [ sic_causa_si_induxisset_ut_sibi_subiicerentur - prop(a, induced_to_sin_by_the_exhortation_of_the_first_sinning_angel, willing_to_be_subject_to_the_first_sinning_angel),
-        superbia_excellentiam_quaerit - prop(e, daemones, willing_to_be_subject_to_the_first_sinning_angel) ],
+        non_voluerunt_subesse_alicui_superiorum - prop(e, daemones, willing_to_be_subject_to_the_first_sinning_angel) ],
       prop(e, daemones, induced_to_sin_by_the_exhortation_of_the_first_sinning_angel)).
 ratio(st(i, 63, 8), obj(3),
       [ maius_peccatum_velle_subesse - if(prop(a, daemones, induced_to_sin_by_the_exhortation_of_the_first_sinning_angel), prop(a, daemones, sinning_more_gravely_than_the_first_sinning_angel)),
@@ -564,13 +565,18 @@ ratio(st(i, 63, 8), ad(3),
 %   Ad 1: the angel needs no time to choose, exhort or consent; in the
 %   same instant the others could consent.
 solutio(st(i, 63, 8), 1, distinguo(causa_prior_causato, sensus(prioritate_naturae), sensus(prioritate_temporis))).
-solutio(st(i, 63, 8), 2, nego(superbia_excellentiam_quaerit)).
+%   Ad 2: pride seeks excellence, as the objection says; but the proud,
+%   other things equal, would rather be subject to a superior, yet choose
+%   an inferior if they gain under him an excellence they cannot gain
+%   under the superior.  So the demons did will to be subject to him, and
+%   the minor is denied.
+solutio(st(i, 63, 8), 2, nego(non_voluerunt_subesse_alicui_superiorum)).
 solutio(st(i, 63, 8), 3, nego(maius_peccatum_velle_subesse)).
 
 st_cite(causa_prior_causato, 'causa enim prior est causato', 'for the cause precedes the effect').
 st_cite(omnes_simul_peccaverunt, 'sed omnes simul peccaverunt, ut Damascenus dicit; ergo peccatum unius non fuit aliis causa peccandi', 'but, as Damascene observes (De Fide Orth. ii), they all sinned at one time; therefore the sin of one was not the cause of the others\' sinning').
 st_cite(sic_causa_si_induxisset_ut_sibi_subiicerentur, 'sic autem peccatum unius Angeli fuisset aliis causa peccandi, si eos ad hoc induxisset ut sibi subiicerentur', 'yet the sin of one angel would have been the cause of the others sinning, if he had induced them to be his subjects').
-st_cite(superbia_excellentiam_quaerit, 'sed superbia excellentiam quaerit; magis autem excellentiae repugnat quod aliquis inferiori subdatur, quam superiori, et sic non videtur quod Daemones peccaverint per hoc quod voluerunt subesse alicui superiorum Angelorum, potius quam Deo', 'but pride seeks excellence; now it is more contrary to excellence for anyone to be subject to an inferior than to a superior; and so it does not appear that the angels sinned by desiring to be subject to a higher angel rather than to God').
+st_cite(non_voluerunt_subesse_alicui_superiorum, 'sed superbia excellentiam quaerit; magis autem excellentiae repugnat quod aliquis inferiori subdatur, quam superiori, et sic non videtur quod Daemones peccaverint per hoc quod voluerunt subesse alicui superiorum Angelorum, potius quam Deo', 'but pride seeks excellence; now it is more contrary to excellence for anyone to be subject to an inferior than to a superior; and so it does not appear that the angels sinned by desiring to be subject to a higher angel rather than to God').
 st_cite(maius_peccatum_velle_subesse, 'maius peccatum est velle subesse alteri contra Deum, quam contra Deum alteri velle praeesse, quia minus habet de motivo ad peccandum; si ergo peccatum primi Angeli fuit aliis causa peccandi in hoc, quod eos ut sibi subiicerentur induxit, gravius peccassent inferiores Angeli quam supremus', 'it is a greater sin to wish to be subject to another against God, than to wish to be over another against God; because there is less motive for sinning; if, therefore, the sin of the foremost angel was the cause of the others sinning, in that he induced them to subject themselves to him, then the lower angels would have sinned more deeply than the highest one').
 st_cite(factus_est_in_malitia_maior, 'quod est contra hoc quod super illud Psalmi CIII, draco iste quem formasti, dicit Glossa, qui ceteris in esse erat excellentior, factus est in malitia maior', 'which is contrary to a gloss on Ps. 103:26: This dragon which Thou hast formed; He who was the more excellent than the rest in nature, became the greater in malice').
 st_cite(draco_traxit_tertiam_partem_stellarum, 'dicitur Apoc. XII, quod draco traxit secum tertiam partem stellarum', 'it is said (Apoc. 12:4) that the dragon drew with him the third part of the stars of heaven').
