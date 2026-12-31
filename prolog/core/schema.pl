@@ -28,6 +28,10 @@
       plural_name(Id)              a singular name that names several
                                    together ("pater et filius"), so its
                                    copula is plural: sunt / are.
+      name_gender(Id, G)           the Latin gender (m, f, n) of a name
+                                   (lex proper/1), for the agreement of
+                                   its predicates; neuter if absent
+                                   ("terra est una", not "unum").
 
     The Summa (summa/) adds:
 
@@ -69,6 +73,7 @@
 :- multifile
     singular_name/1,
     plural_name/1,
+    name_gender/2,
     question/3,
     article/4,
     conclusio/2,
@@ -89,6 +94,7 @@
 :- dynamic
     singular_name/1,
     plural_name/1,
+    name_gender/2,
     question/3,
     article/4,
     conclusio/2,
