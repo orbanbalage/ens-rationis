@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_ninety_one_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 291).
+test(all_two_hundred_ninety_six_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 296).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,15 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.60: the angels love with natural and elective love, themselves,
+%   one another as themselves, and God more than themselves.
+test(love_of_the_angels, [nondet]) :-
+    prove_ratio(st(i, 60, 1), respondeo, _),
+    prove_ratio(st(i, 60, 2), respondeo, _),
+    prove_ratio(st(i, 60, 3), respondeo(2), _),
+    prove_ratio(st(i, 60, 4), respondeo, _),
+    conclusio(st(i, 60, 5), prop(a, angel, loving_god_more_than_itself_with_natural_love)).
 
 %   q.59: the angels have will, distinct from their nature and intellect,
 %   and free choice, but no irascible and concupiscible.
