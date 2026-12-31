@@ -99,8 +99,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_three_hundred_forty_five_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 345).
+test(all_three_hundred_forty_eight_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 348).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -228,6 +228,15 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.73: the completion of the works is ascribed to the seventh day;
+%   God rested on it in two ways; it is blessed and sanctified.
+test(the_seventh_day, [nondet]) :-
+    prove_ratio(st(i, 73, 1), respondeo, _),
+    prove_ratio(st(i, 73, 2), respondeo(1), _),
+    prove_ratio(st(i, 73, 2), respondeo(2), _),
+    prove_ratio(st(i, 73, 3), respondeo(1), _),
+    prove_ratio(st(i, 73, 3), respondeo(2), _).
 
 %   q.72: the land animals, adorning the lowest body, are fittingly
 %   produced on the sixth day, and the work is fittingly described.
