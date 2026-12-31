@@ -224,7 +224,7 @@ ratio(st(i, 109, 4), obj(2),
 %   Obj 3: precedence follows the order of nature, and many demons are
 %   above many good angels in that order.
 ratio(st(i, 109, 4), obj(3),
-      [ praelatio_angelorum_sequitur_naturae_ordinem - prop(a, presiding_over_the_demons, superior_to_them_in_the_order_of_nature),
+      [ praelatio_angelorum_super_daemones_sequitur_naturae_ordinem - prop(a, presiding_over_the_demons, superior_to_them_in_the_order_of_nature),
         multi_daemones_multis_bonis_angelis_sunt_superiores_ordine_naturae - prop(e, angelus_bonus_inferior_ordine_naturae, superior_to_them_in_the_order_of_nature) ],
       prop(e, angelus_bonus_inferior_ordine_naturae, presiding_over_the_demons)).
 ratio(st(i, 109, 4), sed_contra,
@@ -257,13 +257,17 @@ ratio(st(i, 109, 4), ad(3),
 %   demons.
 solutio(st(i, 109, 4), 1, distinguo(mali_angeli_cum_sint_tenebrae_non_illuminantur_a_bonis, sensus(ex_parte_daemonum_revelationes_in_deum_non_ordinantium), sensus(ex_parte_angelorum_revelantium))).
 solutio(st(i, 109, 4), 2, nego(ad_negligentiam_praesidentis_pertinere_videntur_ea_quae_per_subditos_male_fiunt)).
-solutio(st(i, 109, 4), 3, nego(praelatio_angelorum_sequitur_naturae_ordinem)).
+%   Ad 3: St Thomas keeps that precedence follows nature among the
+%   angels (q.108 a.4, a.2 here); what he denies is the objection's
+%   application of it to precedence over the demons, where the power of
+%   divine justice prevails over natural power.
+solutio(st(i, 109, 4), 3, nego(praelatio_angelorum_super_daemones_sequitur_naturae_ordinem)).
 
 st_cite(praelatio_angelorum_praecipue_attenditur_secundum_illuminationes, 'praelatio enim Angelorum praecipue attenditur secundum illuminationes', 'for the angels'' precedence is especially connected with enlightenment').
 st_cite(mali_angeli_cum_sint_tenebrae_non_illuminantur_a_bonis, 'sed mali Angeli, cum sint tenebrae, non illuminantur a bonis', 'but the bad angels, being darkness, are not enlightened by the good angels').
 st_cite(ad_negligentiam_praesidentis_pertinere_videntur_ea_quae_per_subditos_male_fiunt, 'ad negligentiam praesidentis pertinere videntur ea quae per subditos male fiunt. Sed Daemones multa mala faciunt', 'superiors are responsible as regards negligence for the evil deeds of their subjects. But the demons do much evil').
 st_cite(negligentia_in_angelis_bonis_est_inconveniens, 'si igitur subsunt praelationi bonorum Angelorum, videtur in Angelis bonis esse aliqua negligentia. Quod est inconveniens', 'therefore if they are subject to the good angels, it seems that negligence is to be charged to the good angels; which cannot be admitted').
-st_cite(praelatio_angelorum_sequitur_naturae_ordinem, 'praelatio Angelorum sequitur naturae ordinem, ut supra dictum est', 'the angels'' precedence follows upon the order of nature, as above explained').
+st_cite(praelatio_angelorum_super_daemones_sequitur_naturae_ordinem, 'praelatio Angelorum sequitur naturae ordinem, ut supra dictum est', 'the angels'' precedence follows upon the order of nature, as above explained').
 st_cite(multi_daemones_multis_bonis_angelis_sunt_superiores_ordine_naturae, 'sed si Daemones de singulis ordinibus ceciderunt, ut communiter dicitur, multi Daemones multis bonis Angelis sunt superiores ordine naturae', 'but if the demons fell from every order, as is commonly said, many of the demons are superior to many good angels in the natural order').
 st_cite(spiritus_vitae_desertor_atque_peccator_regitur_per_spiritum_vitae_rationalem_pium_et_iustum, 'Augustinus dicit, III de Trin., quod spiritus vitae desertor atque peccator regitur per spiritum vitae rationalem, pium et iustum', 'Augustine says (De Trin. iii), that "the treacherous and sinful spirit of life is ruled by the rational, pious, and just spirit of life"').
 st_cite(maxima_perfectio_est_creaturarum_fruentium_deo_qua_daemones_privantur, 'maxima autem perfectio, et per quam maxime Deo appropinquatur, est creaturarum fruentium Deo, sicut sunt sancti Angeli, qua perfectione Daemones privantur', 'now the greatest perfection and that which brings them nearest to God belongs to the creatures who enjoy God, as the holy angels; of which perfection the demons are deprived').
