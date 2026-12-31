@@ -3555,6 +3555,103 @@ st_sense(sensus(quasi_filius_minoris_potentiae_obediat), 'quasi filius, minoris 
 st_sense(sensus(si_eadem_potentia_haberetur_cum_eadem_relatione_dantis), 'si eadem potentia haberetur cum eadem relatione dantis', 'if the same power were had with the same relation, as giving').
 st_sense(sensus(cum_eadem_potentia_habeatur_cum_alia_relatione_accipientis), 'cum eadem potentia habeatur cum alia relatione, ut accipientis', 'since the same power is had with another relation, as receiving').
 
+%   ---------------------------------------------------------------- I q.43
+
+st_name(missio_divinae_personae, 'missio divinae personae', 'the mission of a divine person').
+st_name(missio_invisibilis, 'missio invisibilis divinae personae', 'the invisible mission of a divine person').
+st_name(filius_et_spiritus_sanctus, 'filius et spiritus sanctus', 'the Son and the Holy Ghost').
+st_name(locutio_eo_mittitur_filius_quo_generatur, 'haec locutio: eo mittitur filius quo generatur', 'the saying "the Son is sent as He is begotten"').
+st_name(locutio_spiritus_datus_apostolis_ad_operationem_miraculorum, 'haec locutio: spiritus sanctus datus est apostolis ad operationem miraculorum', 'the saying "the Holy Ghost was given to the apostles for the working of miracles"').
+st_name(operatio_miraculorum, 'operatio miraculorum', 'the working of miracles').
+st_name(missiones_filii_et_spiritus_sancti, 'missiones filii et spiritus sancti', 'the missions of the Son and of the Holy Ghost').
+st_name(patres_veteris_testamenti, 'patres veteris testamenti', 'the Fathers of the Old Testament').
+st_name(christus_et_beati, 'Christus et beati', 'Christ and the blessed').
+st_name(sacramenta_novae_legis, 'sacramenta novae legis', 'the sacraments of the New Law').
+st_name(creaturae_visibiles_illae, 'illae creaturae visibiles in quibus spiritus sanctus apparuit', 'the visible creatures in which the Holy Ghost appeared').
+st_name(missio_ab_eo_a_quo_non_est, 'missio personae divinae ab eo a quo non est', 'the mission of a divine person by one from whom He is not').
+st_adjective(implying_that_the_one_sent_is_less_than_the_sender, la('importans quod missus sit minor mittente', 'importans quod missus sit minor mittente', 'importans quod missus sit minor mittente'), 'such as to imply that the one sent is less than the sender', 'thing implying that the one sent is less than the sender').
+st_adjective(implying_separation_from_the_sender, la('importans separationem a mittente', 'importans separationem a mittente', 'importans separationem a mittente'), 'such as to imply separation from the sender', 'thing implying separation from the sender').
+st_adjective(implying_departure_from_one_place_to_another, la('importans discessum ab aliquo loco et adventum ad alium', 'importans discessum ab aliquo loco et adventum ad alium', 'importans discessum ab aliquo loco et adventum ad alium'), 'such as to imply departure from one place and coming anew into another', 'thing implying departure from one place to another').
+st_adjective(implying_procession_of_origin_and_a_new_mode_of_existing, la('importans processionem originis et novum modum existendi in aliquo', 'importans processionem originis et novum modum existendi in aliquo', 'importans processionem originis et novum modum existendi in aliquo'), 'such as to imply procession of origin and a new mode of existing in something', 'thing implying procession of origin and a new mode of existing in something').
+st_adjective(temporal_only, la('temporalis tantum', 'temporalis tantum', 'temporalis tantum'), 'temporal only', 'thing temporal only').
+st_adjective(implying_a_change_in_the_divine_person, la('importans mutationem personae divinae', 'importans mutationem personae divinae', 'importans mutationem personae divinae'), 'such as to imply a change in the divine person', 'thing implying a change in the divine person').
+st_adjective(implying_procession, la('processionem importans', 'processionem importans', 'processionem importans'), 'such as to imply procession', 'thing implying procession').
+st_adjective(determining_a_temporal_term_of_the_procession, la('terminum processionis temporalem determinans', 'terminum processionis temporalem determinans', 'terminum processionis temporalem determinans'), 'such as to determine a temporal term of the procession', 'thing determining a temporal term of the procession').
+st_adjective(able_to_be_sent_because_eternally_begotten, la('potens mitti ex hoc quod est ab aeterno genitus', 'potens mitti ex hoc quod est ab aeterno genitus', 'potens mitti ex hoc quod est ab aeterno genitus'), 'able to be sent from the very fact that He is eternally begotten', 'one able to be sent because eternally begotten').
+st_adjective(according_to_sanctifying_grace_only, la('secundum solam gratiam gratum facientem', 'secundum solam gratiam gratum facientem', 'secundum solam gratiam gratum facientem'), 'according to sanctifying grace only', 'thing according to sanctifying grace only').
+st_adjective(himself_given_and_sent, la('ipsemet datus et missus', 'ipsemet datus et missus', 'ipsemet datus et missus'), 'Himself given and sent', 'one Himself given and sent').
+st_adjective(having_the_gift_of_grace_as_its_cause, la('donum gratiae ut causam habens', 'donum gratiae ut causam habens', 'donum gratiae ut causam habens'), 'such as to have the gift of grace as its cause', 'thing having the gift of grace as its cause').
+st_adjective(according_to_every_gift_by_which_the_son_is_known, la('secundum quodlibet donum quo filius cognoscitur', 'secundum quodlibet donum quo filius cognoscitur', 'secundum quodlibet donum quo filius cognoscitur'), 'according to every gift by which the Son is known', 'thing according to every gift by which the Son is known').
+st_adjective(a_temporal_procession_to_sanctify_the_creature, la('temporalis processio ad sanctificandam creaturam', 'temporalis processio ad sanctificandam creaturam', 'temporalis processio ad sanctificandam creaturam'), 'a temporal procession for the creature''s sanctification', 'temporal procession for the creature''s sanctification').
+st_adjective(by_which_a_divine_person_exists_in_a_new_mode_in_the_rational_creature, la('qua divina persona novo modo est in rationali creatura', 'qua divina persona novo modo est in rationali creatura', 'qua divina persona novo modo est in rationali creatura'), 'that by which a divine person exists in a new mode in the rational creature', 'thing by which a divine person exists in a new mode in the rational creature').
+st_adjective(had_and_indwelling_in_the_gift_of_sanctifying_grace, la('in dono gratiae gratum facientis habitus et inhabitans', 'in dono gratiae gratum facientis habitus et inhabitans', 'in dono gratiae gratum facientis habitus et inhabitans'), 'possessed and dwelling within man in the gift of sanctifying grace', 'one possessed and indwelling in the gift of sanctifying grace').
+st_adjective(according_to_a_gift_by_which_the_divine_person_himself_is_enjoyed, la('secundum donum quo ipsa divina persona fruimur', 'secundum donum quo ipsa divina persona fruimur', 'secundum donum quo ipsa divina persona fruimur'), 'according to a gift by which the divine person Himself is enjoyed', 'thing according to a gift by which the divine person Himself is enjoyed').
+st_adjective(manifesting_sanctifying_grace, la('gratiae gratum facientis manifestativa', 'gratiae gratum facientis manifestativa', 'gratiae gratum facientis manifestativa'), 'such as to manifest sanctifying grace', 'thing manifesting sanctifying grace').
+st_adjective(such_as_can_be_sent, la('cui convenit mitti', 'cui convenit mitti', 'cui convenit mitti'), 'such as can be sent', 'one who can be sent').
+st_adjective(given_in_god, la('in divinis datus', 'in divinis datus', 'in divinis datus'), 'given, in God', 'one given in God').
+st_adjective(indwelling_by_grace, la('per gratiam inhabitans', 'per gratiam inhabitans', 'per gratiam inhabitans'), 'dwelling in us by grace', 'one dwelling in us by grace').
+st_adjective(signifying_a_notion_or_a_person, la('notionem vel personam significans', 'notionem vel personam significans', 'notionem vel personam significans'), 'such as to signify a notion or a person', 'thing signifying a notion or a person').
+st_adjective(such_as_to_be_sent_invisibly, la('cui convenit invisibiliter mitti', 'cui convenit invisibiliter mitti', 'cui convenit invisibiliter mitti'), 'such as to be sent invisibly', 'one who can be sent invisibly').
+st_adjective(one_to_whom_the_gifts_of_grace_pertain, la('ad quem dona gratiae pertinent', 'ad quem dona gratiae pertinent', 'ad quem dona gratiae pertinent'), 'one to whom the gifts of grace belong', 'one to whom the gifts of grace belong').
+st_adjective(sent_according_to_a_gift_of_the_intellect, la('missus secundum donum intellectus', 'missus secundum donum intellectus', 'missus secundum donum intellectus'), 'one sent according to a gift of the intellect', 'one sent according to a gift of the intellect').
+st_adjective(such_that_one_of_them_is_superfluous, la('tales ut altera earum superflueret', 'tales ut altera earum superflueret', 'tales ut altera earum superflueret'), 'such that one of them would be superfluous', 'things such that one of them would be superfluous').
+st_adjective(indwelling_by_grace_and_from_another, la('per gratiam inhabitans et ab alio existens', 'per gratiam inhabitans et ab alio existens', 'per gratiam inhabitans et ab alio existens'), 'one dwelling in the soul by grace and from another', 'one dwelling by grace and from another').
+st_adjective(distinguished_in_the_effects_of_grace_and_inseparable, la('in effectibus gratiae distinctae et inseparabiles', 'in effectibus gratiae distinctae et inseparabiles', 'in effectibus gratiae distinctae et inseparabiles'), 'distinguished in the effects of grace, and inseparable', 'things distinguished in the effects of grace and inseparable').
+st_adjective(sharing_in_grace, la('gratiae particeps', 'gratiae particeps', 'gratiae particeps'), 'sharing in grace', 'one sharing in grace').
+st_adjective(receiving_the_invisible_mission, la('ad quem fit missio invisibilis', 'ad quem fit missio invisibilis', 'ad quem fit missio invisibilis'), 'one to whom the invisible mission is made', 'one to whom the invisible mission is made').
+st_adjective(progressing_in_virtue, la('in virtute proficiens', 'in virtute proficiens', 'in virtute proficiens'), 'one progressing in virtue', 'one progressing in virtue').
+st_adjective(sanctified, la('sanctificatus', 'sanctificatus', 'sanctificatus'), 'sanctified', 'one sanctified').
+st_adjective(having_the_indwelling_of_grace_and_a_renewal_by_grace, la('inhabitationem gratiae et innovationem per gratiam habens', 'inhabitationem gratiae et innovationem per gratiam habens', 'inhabitationem gratiae et innovationem per gratiam habens'), 'one in whom are the indwelling of grace and a renewal by grace', 'one in whom are the indwelling of grace and a renewal by grace').
+st_adjective(sent_visibly, la('visibiliter missus', 'visibiliter missus', 'visibiliter missus'), 'sent visibly', 'one sent visibly').
+st_adjective(less_than_the_father, la('minor patre', 'minor patre', 'minor patre'), 'less than the Father', 'one less than the Father').
+st_adjective(having_assumed_a_visible_creature, la('creaturam visibilem assumens', 'creaturam visibilem assumens', 'creaturam visibilem assumens'), 'one who assumed a visible creature', 'one who assumed a visible creature').
+st_adjective(showing_one_person_more_than_another, la('unam personam magis quam aliam demonstrantes', 'unam personam magis quam aliam demonstrantes', 'unam personam magis quam aliam demonstrantes'), 'such as to show one person more than another', 'things showing one person more than another').
+st_adjective(sent_in_a_rational_creature, la('secundum creaturam rationalem missus', 'secundum creaturam rationalem missus', 'secundum creaturam rationalem missus'), 'sent in a rational creature', 'one sent in a rational creature').
+st_adjective(formed_by_the_ministry_of_angels, la('ministerio Angelorum formatae', 'ministerio Angelorum formatae', 'ministerio Angelorum formatae'), 'formed by the ministry of the angels', 'things formed by the ministry of the angels').
+st_adjective(receiving_a_visible_mission, la('ad quem fit missio visibilis', 'ad quem fit missio visibilis', 'ad quem fit missio visibilis'), 'one to whom the visible mission is made', 'one to whom the visible mission is made').
+st_adjective(fittingly_manifested_by_visible_creatures_as_the_sign_of_sanctification, la('per creaturas visibiles convenienter manifestatus ut sanctificationis indicium', 'per creaturas visibiles convenienter manifestatus ut sanctificationis indicium', 'per creaturas visibiles convenienter manifestatus ut sanctificationis indicium'), 'one fittingly made manifest by visible creatures as the sign of sanctification', 'one fittingly made manifest by visible creatures as the sign of sanctification').
+st_adjective(able_to_be_shown_as_the_sign_of_sanctification_by_any_creature, la('per quamcumque creaturam ut sanctificationis indicium monstrabilis', 'per quamcumque creaturam ut sanctificationis indicium monstrabilis', 'per quamcumque creaturam ut sanctificationis indicium monstrabilis'), 'one who can be shown as the sign of sanctification by any creature', 'one who can be shown as the sign of sanctification by any creature').
+st_adjective(signifying_the_person_of_the_holy_ghost, la('personam spiritus sancti significantes', 'personam spiritus sancti significantes', 'personam spiritus sancti significantes'), 'such as to signify the person of the Holy Ghost', 'things signifying the person of the Holy Ghost').
+st_adjective(sent_by_the_father_alone_as_principle_of_his_person, la('a solo patre missus, ut a principio suae personae', 'a solo patre missus, ut a principio suae personae', 'a solo patre missus, ut a principio suae personae'), 'sent by the Father alone, as by the principle of His person', 'one sent by the Father alone as principle of His person').
+st_adjective(a_mission_by_one_from_whom_the_person_sent_is, la('missio ab eo a quo est persona missa', 'missio ab eo a quo est persona missa', 'missio ab eo a quo est persona missa'), 'a mission by one from whom the person sent is', 'mission by one from whom the person sent is').
+st_adjective(a_mission_whose_sender_has_authority_over_the_one_sent, la('missio cuius mittens habet auctoritatem respectu missi', 'missio cuius mittens habet auctoritatem respectu missi', 'missio cuius mittens habet auctoritatem respectu missi'), 'a mission whose sender has authority over the one sent', 'mission whose sender has authority over the one sent').
+st_adjective(such_that_the_holy_ghost_could_be_given_by_man, la('talis ut spiritus sanctus daretur ab homine', 'talis ut spiritus sanctus daretur ab homine', 'talis ut spiritus sanctus daretur ab homine'), 'such that the Holy Ghost could be given by a man', 'thing such that the Holy Ghost could be given by a man').
+st_adjective(understood_of_the_sender_as_principle_of_the_effect, la('intellecta de mittente ut principio effectus secundum quem attenditur missio', 'intellecta de mittente ut principio effectus secundum quem attenditur missio', 'intellecta de mittente ut principio effectus secundum quem attenditur missio'), 'understood of the sender as the principle of the effect by which the mission is', 'thing understood of the sender as principle of the effect').
+st_sense(sensus(de_missione_secundum_imperium_aut_consilium), 'de missione secundum imperium aut consilium', 'of mission by command or counsel').
+st_sense(sensus(de_missione_secundum_solam_processionem_originis), 'de missione secundum solam processionem originis, quae est secundum aequalitatem', 'of mission by procession of origin only, which is according to equality').
+st_sense(sensus(de_eo_quod_mittitur_ut_incipiat_esse_ubi_prius_nullo_modo_erat), 'de eo quod sic mittitur ut incipiat esse ubi prius nullo modo erat', 'of what is so sent as to begin to be where it was in no way before').
+st_sense(sensus(de_missione_divinae_personae_quae_habet_solam_distinctionem_originis), 'de missione divinae personae, quae est sine separatione et habet solam distinctionem originis', 'of the mission of a divine person, which is without separation and has only distinction of origin').
+st_sense(sensus(de_missione_quae_fit_secundum_motum_localem), 'de missione quae fit secundum motum localem', 'of mission by local motion').
+st_sense(sensus(de_missione_quae_est_in_divinis), 'de missione quae est in divinis', 'of the mission there is in God').
+st_sense(sensus(de_generatione_temporali_filii_a_matre), 'de generatione temporali filii, non a patre, sed a matre', 'of the temporal generation of the Son, not from the Father but from His mother').
+st_sense(sensus(de_generatione_aeterna_filii_a_patre), 'de generatione aeterna filii a patre', 'of the eternal generation of the Son from the Father').
+st_sense(sensus(de_mutatione_creaturae), 'de mutatione creaturae', 'of a change in the creature').
+st_sense(sensus(de_mutatione_ipsius_personae_divinae), 'de mutatione ipsius personae divinae', 'of a change in the divine person Himself').
+st_sense(sensus(de_eo_quod_importat_solam_habitudinem_ad_principium), 'de eo quod importat solam habitudinem ad principium', 'of what imports only the relation to the principle').
+st_sense(sensus(de_eo_quod_cum_processione_determinat_terminum_temporalem), 'de eo quod cum processione a principio determinat terminum temporalem', 'of what with the procession from the principle determines a temporal term').
+st_sense(sensus(de_causa_disponente_animam_ad_habendam_divinam_personam), 'de causa disponente animam ad habendam divinam personam', 'of a cause disposing the soul to have the divine person').
+st_sense(sensus(de_causa_a_qua_est_ipsum_donum_gratiae), 'de causa a qua est ipsum donum gratiae', 'of the cause from which the gift of grace itself is').
+st_sense(sensus(de_cognitione_secundum_quam_filius_nos_inhabitat_et_habetur), 'de cognitione secundum quam filius nos inhabitat et habetur a nobis', 'of the knowledge by which the Son dwells in us and is had by us').
+st_sense(sensus(de_cognitione_per_quoslibet_effectus), 'de cognitione per quoslibet effectus', 'of knowledge through any effects whatever').
+st_sense(sensus(si_dare_importet_liberalem_communicationem), 'si dare importet liberalem communicationem alicuius', 'if to give imports the liberal communication of something').
+st_sense(sensus(si_dare_importet_auctoritatem_dantis_respectu_eius_quod_datur), 'si dare importet auctoritatem dantis respectu eius quod datur', 'if to give imports the authority of the giver over what is given').
+st_sense(sensus(de_persona_quae_inhabitat_et_est_ab_alio), 'de persona quae inhabitat et est ab alio', 'of a person who dwells in us and is from another').
+st_sense(sensus(de_persona_quae_inhabitat_nec_est_ab_alio), 'de persona quae inhabitat nec est ab alio', 'of a person who dwells in us and is not from another').
+st_sense(sensus(de_notione_in_speciali), 'de notione in speciali', 'of a notion in special').
+st_sense(sensus(de_notione_in_generali_prout_esse_ab_alio_est_commune_duabus_notionibus), 'de notione in generali, prout esse ab alio est commune duabus notionibus', 'of a notion in general, as being from another is common to two notions').
+st_sense(sensus(de_donis_inquantum_dona_sunt), 'de donis inquantum dona sunt', 'of the gifts as gifts').
+st_sense(sensus(de_donis_secundum_proprias_rationes_quae_filio_appropriantur), 'de donis secundum proprias rationes, quae per quandam appropriationem filio attribuuntur', 'of the gifts by their proper ratio, which are attributed to the Son by a kind of appropriation').
+st_sense(sensus(de_quacumque_perfectione_intellectus), 'de quacumque perfectione intellectus', 'of any perfection of the intellect whatever').
+st_sense(sensus(de_instructione_intellectus_qua_prorumpat_in_affectum_amoris), 'de instructione intellectus qua prorumpat in affectum amoris', 'of an instruction of the intellect that breaks forth into the affection of love').
+st_sense(sensus(instrumentaliter_sicut_forma_artificiati_in_instrumentis_artis), 'instrumentaliter, sicut forma artificiati est in instrumentis artis', 'instrumentally, as the form of the thing made is in the instruments of art').
+st_sense(sensus(sicut_in_termino_ad_quem_fit_missio), 'sicut in termino ad quem fit missio', 'as in the term to which the mission is made').
+st_sense(sensus(de_eo_qui_creaturam_visibilem_in_unitatem_personae_assumpsit), 'de eo qui creaturam visibilem in unitatem personae assumpsit', 'of one who assumed the visible creature into the unity of His person').
+st_sense(sensus(de_eo_qui_creaturam_visibilem_in_unitatem_personae_non_assumpsit), 'de eo qui creaturam visibilem in unitatem personae non assumpsit', 'of one who did not assume the visible creature into the unity of His person').
+st_sense(sensus(quantum_ad_operationem_qua_tota_trinitas_eas_operata_est), 'quantum ad operationem, qua tota Trinitas eas operata est', 'as to the working by which the whole Trinity wrought them').
+st_sense(sensus(quantum_ad_id_ad_quod_demonstrandum_specialiter_factae_sunt), 'quantum ad id ad quod demonstrandum specialiter factae sunt', 'as to the person they were made specially to show').
+st_sense(sensus(si_mittens_designetur_ut_principium_personae_quae_mittitur), 'si mittens designetur ut principium personae quae mittitur', 'if the sender is designated as the principle of the person sent').
+st_sense(sensus(si_mittens_intelligatur_principium_effectus_secundum_quem_attenditur_missio), 'si mittens intelligatur principium effectus secundum quem attenditur missio', 'if the sender is understood as the principle of the effect by which the mission is').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -3583,6 +3680,12 @@ plural_name(tres_personae).
 plural_name(veritas_liber_vitae_qui_est).
 plural_name(relationes_personales).
 plural_name(actus_notionales).
+plural_name(filius_et_spiritus_sanctus).
+plural_name(missiones_filii_et_spiritus_sancti).
+plural_name(patres_veteris_testamenti).
+plural_name(christus_et_beati).
+plural_name(sacramenta_novae_legis).
+plural_name(creaturae_visibiles_illae).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).

@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_fifteen_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 215).
+test(all_two_hundred_twenty_three_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 223).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,17 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.43: mission is temporal only, invisibly by sanctifying grace alone;
+%   the Father is not sent; the Holy Ghost is sent visibly; the Son is
+%   sent by the Father alone as principle of His person.
+test(missions_of_persons, [nondet]) :-
+    conclusio(st(i, 43, 2), prop(a, missio_divinae_personae, temporal_only)),
+    conclusio(st(i, 43, 3), prop(a, missio_invisibilis, according_to_sanctifying_grace_only)),
+    conclusio(st(i, 43, 4), prop(e, persona_patris, such_as_can_be_sent)),
+    prove_ratio(st(i, 43, 4), respondeo, _),
+    conclusio(st(i, 43, 7), prop(a, spiritus_sanctus, sent_visibly)),
+    prove_ratio(st(i, 43, 8), respondeo(2), _).
 
 %   q.42: the persons are equal; the Son is coeternal, equal in
 %   greatness and in power, and in the Father; there is an order of
