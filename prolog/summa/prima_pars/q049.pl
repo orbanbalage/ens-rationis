@@ -178,6 +178,20 @@ ratio(st(i, 49, 3), sed_contra,
       [ summum_bonum_causa_omnis_entis - prop(a, summum_bonum, the_cause_of_every_being),
         non_principium_ei_oppositum - if(prop(a, summum_bonum, the_cause_of_every_being), prop(e, summum_malum, existing_as_first_cause_of_every_evil)) ],
       prop(e, summum_malum, existing_as_first_cause_of_every_evil)).
+%   First reason: the first principle of good is good by essence; but
+%   nothing can be evil by essence, since every being as such is good
+%   and evil is only in good as in its subject (q.48 a.3).
+ratio(st(i, 49, 3), respondeo(2),
+      [ supra(st(i, 48, 3)) - prop(a, malum, in_good_as_in_its_subject),
+        nihil_per_essentiam_malum - if(prop(a, malum, in_good_as_in_its_subject), prop(e, summum_malum, existing_as_first_cause_of_every_evil)) ],
+      prop(e, summum_malum, existing_as_first_cause_of_every_evil)).
+%   Third reason: the nature of evil is against that of a first
+%   principle, since every evil is caused by good (a.1), and evil is
+%   a cause only per accidens.
+ratio(st(i, 49, 3), respondeo(3),
+      [ supra(st(i, 49, 1)) - prop(a, malum, caused_by_good),
+        ratio_mali_repugnat_primo_principio - if(prop(a, malum, caused_by_good), prop(e, summum_malum, existing_as_first_cause_of_every_evil)) ],
+      prop(e, summum_malum, existing_as_first_cause_of_every_evil)).
 %   Second reason: there cannot be a supreme evil, since evil never
 %   wholly consumes good (q.48 a.4), so nothing can be wholly evil.
 ratio(st(i, 49, 3), respondeo,
@@ -236,6 +250,8 @@ st_cite(malum_effectus_ad_malum_causae, 'malum effectus reducitur ad malum causa
 st_cite(non_est_procedere_in_infinitum, 'sed hoc non est procedere in infinitum', 'but we cannot proceed to infinity in this matter').
 st_cite(summum_bonum_causa_omnis_entis, 'summum bonum est causa omnis entis, ut supra ostensum est', 'the supreme good is the cause of every being, as was shown above').
 st_cite(non_principium_ei_oppositum, 'ergo non potest esse aliquod principium ei oppositum, quod sit causa malorum', 'therefore there cannot be any principle opposed to it as the cause of evils').
+st_cite(nihil_per_essentiam_malum, 'primo quidem, quia primum principium bonorum est per essentiam bonum, ut supra ostensum est; nihil autem potest esse per suam essentiam malum, ostensum est enim quod omne ens, inquantum est ens, bonum est; et quod malum non est nisi in bono ut in subiecto', 'first, indeed, because the first principle of good is essentially good, as was shown above; but nothing can be essentially bad; for it was shown above that every being, as such, is good; and that evil can exist only in good as in its subject').
+st_cite(ratio_mali_repugnat_primo_principio, 'tertio, quia ratio mali repugnat rationi primi principii; tum quia omne malum causatur ex bono, ut supra ostensum est; tum quia malum non potest esse causa nisi per accidens, et sic non potest esse prima causa', 'thirdly, because the very nature of evil is against the idea of a first principle; both because every evil is caused by good, as was shown above, and because evil can be only an accidental cause, and thus it cannot be the first cause').
 st_cite(semper_remanente_bono, 'summum autem malum esse non potest, quia, sicut ostensum est, etsi malum semper diminuat bonum, nunquam tamen illud potest totaliter consumere; et sic, semper remanente bono, non potest esse aliquid integre et perfecte malum', 'but there cannot be a supreme evil; because, as was shown above, although evil always lessens good, yet it never wholly consumes it; and thus, while good ever remains, nothing can be wholly and perfectly bad').
 st_cite(contraria_conveniunt_in_ratione_essendi, 'contraria conveniunt in genere uno, et etiam conveniunt in ratione essendi; et ideo, licet habeant causas particulares contrarias, tamen oportet devenire ad unam primam causam communem', 'contraries agree in one genus, and they also agree in the nature of being; and therefore, although they have contrary particular cause, nevertheless we must come at last to one first common cause').
 st_cite(non_opponitur_summo_bono, 'unde, cum malum sit privatio boni, ut ex dictis patet, illi bono opponitur cui adiungitur potentia, non autem summo bono, quod est actus purus', 'hence, since evil is privation of good, as appears from what was said above, it is opposed to that good which has some potentiality, but not to the supreme good, who is pure act').
