@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(eighty_eight_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 88).
+test(one_hundred_one_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 101).
 
-test(four_hundred_forty_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 440).
+test(four_hundred_eighty_nine_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 489).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -54,6 +54,9 @@ test(article_pieces, [forall(article(A, _, _, NObj)), nondet]) :-
 %   sed contra nor respondeo: St Thomas answers the seven objections one
 %   by one.
 no_respondeo(st(i, 74, 3)).
+%   I q.91 a.4, on the account of man's body in Genesis, has a one-line
+%   sed contra ("Sed contra est auctoritas Scripturae") and no respondeo.
+no_respondeo(st(i, 91, 4)).
 
 %   One reply may answer two objections: "Et similiter dicendum ad
 %   secundum et tertium" (I q.13 a.10 ad 2).
@@ -68,6 +71,10 @@ answered(st(i, Q, N), K) :-
 answered(st(i, Q, N), 2) :-
     text(st(i, Q, N, ad(1)), la, T),
     sub_string(T, _, _, _, "duo prima obiecta").
+%   ... or "Et per hoc patet responsio ad duo prima" (I q.93 a.5 ad 1).
+answered(st(i, Q, N), 2) :-
+    text(st(i, Q, N, ad(1)), la, T),
+    sub_string(T, _, _, _, "responsio ad duo prima").
 
 
 test(latin_titles_from_the_prologue, [nondet]) :-
@@ -119,8 +126,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_four_hundred_forty_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 440).
+test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 444).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -332,6 +339,11 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+test(production_of_the_first_mans_soul, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo(2), 3-respondeo(1), 4-respondeo(1)]),
+           prove_ratio(st(i, 90, A), P, _)),
+    conclusio(st(i, 90, 3), prop(a, anima_rationalis, produced_immediately_by_god)).
+
 test(knowledge_of_the_separated_soul, [nondet]) :-
     forall(member(A-P, [1-respondeo(1), 2-respondeo(1), 3-respondeo(1), 4-respondeo(1),
                         5-respondeo, 6-respondeo(1), 7-respondeo, 8-respondeo(1)]),
