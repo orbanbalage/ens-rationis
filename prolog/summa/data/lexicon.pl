@@ -7696,6 +7696,41 @@ st_sense(sensus(concordia_ex_communi_nequitia), 'concordia ex communi nequitia, 
 st_sense(sensus(ex_parte_daemonum_revelationes_in_deum_non_ordinantium), 'ex parte Daemonum, qui revelationes in Deum non ordinant', 'on the part of the demons, who do not direct the revelations to God').
 st_sense(sensus(ex_parte_angelorum_revelantium), 'ex parte Angelorum revelantium, qui eas ordinant ad Deum', 'on the part of the revealing angels, who direct them to God').
 
+%   ---------------------------------------------------------------- I q.110
+
+st_name(numerus_ordinum_angelorum, 'numerus ordinum Angelorum', 'the number of the angelic orders').
+st_noun(creatura_corporalis, 'creatura corporalis', f, 'corporeal creature', a).
+st_noun(corpus_inferius, 'corpus inferius', n, 'inferior body', an).
+st_noun(corpus_naturale, 'corpus naturale', n, 'natural body', a).
+st_noun(angelus_ordinis_virtutum, 'Angelus ordinis virtutum', m, 'angel of the order of Virtues', an).
+st_noun(a_principal_agent_using_bodies_as_instruments, 'agens principale quod corporibus sicut instrumentis utitur', n, 'principal agent using bodies as instruments', a).
+st_noun(one_through_whom_magicians_work_miracles, 'is per quem magi miracula faciunt', m, 'one through whom magicians work miracles', a).
+st_noun(one_through_whom_miracles_are_done, 'is per quem miracula fiunt', m, 'one by whom miracles are done', a).
+st_adjective(able_to_act_outside_the_order_of_corporeal_agents, la('potens operari praeter ordinem corporalium agentium', 'potens operari praeter ordinem corporalium agentium', 'potens operari praeter ordinem corporalium agentium'), 'able to work outside the order of corporeal agents', 'thing able to work outside the order of corporeal agents').
+st_adjective(able_to_cause_other_motions_by_changing_matter_formally, la('potens causare alios motus transmutando materiam formaliter', 'potens causare alios motus transmutando materiam formaliter', 'potens causare alios motus transmutando materiam formaliter'), 'able to cause other movements by a formal change of the matter', 'thing able to cause other movements by a formal change of the matter').
+st_adjective(able_to_cause_the_forms_of_natural_bodies, la('potens causare formas corporum naturalium', 'potens causare formas corporum naturalium', 'potens causare formas corporum naturalium'), 'able to cause the forms of natural bodies', 'thing able to cause the forms of natural bodies').
+st_adjective(able_to_give_form_to_matter_immediately, la('potens materiam immediate informare', 'potens materiam immediate informare', 'potens materiam immediate informare'), 'able to give form to matter immediately', 'thing able to give form to matter immediately').
+st_adjective(able_to_move_bodies_locally_by_its_own_power, la('potens sua virtute corpora localiter movere', 'potens sua virtute corpora localiter movere', 'potens sua virtute corpora localiter movere'), 'able by its own power to move bodies locally', 'thing able by its own power to move bodies locally').
+st_adjective(able_to_work_miracles, la('potens miracula facere', 'potens miracula facere', 'potens miracula facere'), 'able to work miracles', 'thing able to work miracles').
+st_adjective(acting_by_its_own_power_only_according_to_the_order_of_created_nature, la('propria virtute agens non nisi secundum ordinem naturae creatae', 'propria virtute agens non nisi secundum ordinem naturae creatae', 'propria virtute agens non nisi secundum ordinem naturae creatae'), 'acting by its own power only according to the order of created nature', 'thing acting by its own power only according to the order of created nature').
+st_adjective(applying_corporeal_seeds_to_produce_effects, la('adhibens semina corporalia ad aliquos effectus producendos', 'adhibens semina corporalia ad aliquos effectus producendos', 'adhibens semina corporalia ad aliquos effectus producendos'), 'using corporeal seed to produce certain effects', 'thing using corporeal seed to produce certain effects').
+st_adjective(apt_to_be_moved_locally_by_a_spiritual_nature, la('natus moveri immediate a natura spirituali secundum locum', 'nata moveri immediate a natura spirituali secundum locum', 'natum moveri immediate a natura spirituali secundum locum'), 'naturally apt to be moved immediately by the spiritual nature as regards place', 'thing naturally apt to be moved immediately by the spiritual nature as regards place').
+st_adjective(equal_to_the_number_of_species_of_things, la('aequalis numero specierum rerum', 'aequalis numero specierum rerum', 'aequalis numero specierum rerum'), 'equal to the number of species of things', 'thing equal to the number of species of things').
+st_adjective(governed_by_higher_bodies, la('gubernatus per corpora superiora', 'gubernata per corpora superiora', 'gubernatum per corpora superiora'), 'ruled by the superior bodies', 'thing ruled by the superior bodies').
+st_adjective(governed_by_the_angels, la('gubernatus per Angelos', 'gubernata per Angelos', 'gubernatum per Angelos'), 'governed by the angels', 'thing governed by the angels').
+st_adjective(having_a_likeness_to_the_composite, la('habens similitudinem cum composito', 'habens similitudinem cum composito', 'habens similitudinem cum composito'), 'having a likeness to the composite', 'thing having a likeness to the composite').
+st_adjective(having_a_power_greater_than_the_soul, la('habens virtutem maiorem quam virtus animae', 'habens virtutem maiorem quam virtus animae', 'habens virtutem maiorem quam virtus animae'), 'having a power that excels the power of the soul', 'thing having a power that excels the power of the soul').
+st_adjective(having_a_power_higher_than_corporeal_power, la('habens virtutem superiorem quam virtus corporalis', 'habens virtutem superiorem quam virtus corporalis', 'habens virtutem superiorem quam virtus corporalis'), 'having a power superior to corporeal power', 'thing having a power superior to corporeal power').
+st_adjective(having_a_power_more_particular_than_that_of_a_spiritual_substance, la('habens virtutem magis particularem quam virtus spiritualis substantiae', 'habens virtutem magis particularem quam virtus spiritualis substantiae', 'habens virtutem magis particularem quam virtus spiritualis substantiae'), 'having a power more particular than the power of a spiritual substance', 'thing having a power more particular than the power of a spiritual substance').
+st_adjective(having_in_itself_a_principle_of_life, la('habens in seipso aliquod principium vitae', 'habens in seipso aliquod principium vitae', 'habens in seipso aliquod principium vitae'), 'having in itself some principle of life', 'thing having in itself some principle of life').
+st_adjective(lacking_a_determinate_mode_of_acting, la('non habens determinatum modum operandi', 'non habens determinatum modum operandi', 'non habens determinatum modum operandi'), 'without a determinate mode of action', 'thing without a determinate mode of action').
+st_adjective(of_a_spiritual_nature_above_the_corporeal, la('naturae spiritualis, quae est supra naturam corporalem', 'naturae spiritualis, quae est supra naturam corporalem', 'naturae spiritualis, quae est supra naturam corporalem'), 'of the spiritual nature, which is above the corporeal', 'thing of the spiritual nature, which is above the corporeal').
+st_adjective(producing_natural_effects_without_the_order_of_their_natural_cause, la('producens effectus naturalium causarum absque ordine naturalis causae', 'producens effectus naturalium causarum absque ordine naturalis causae', 'producens effectus naturalium causarum absque ordine naturalis causae'), 'producing effects of natural causes outside the order of the natural cause', 'thing producing effects of natural causes outside the order of the natural cause').
+st_sense(sensus(ad_cuius_desiderium_vel_ministerio_miracula_fiunt), 'is ad cuius desiderium Deus miracula facit, vel qui ministerium in miraculis exhibet', 'one at whose request God works miracles, or who exercises a ministry in them').
+st_sense(sensus(propria_virtute_miracula_faciens), 'is qui propria virtute miracula facit', 'one who works miracles by his own power').
+st_sense(sensus(miracula_quoad_nos), 'miracula quoad nos', 'miracles as regards ourselves').
+st_sense(sensus(miracula_simpliciter), 'miracula simpliciter loquendo', 'miracles in an absolute sense').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7890,6 +7925,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(numerus_ordinum_angelorum, m).
 name_gender(multitudo_daemonum, f).
 name_gender(nominatio_ordinum_angelorum, f).
 name_gender(assignatio_ordinum_secundum_dionysium, f).
