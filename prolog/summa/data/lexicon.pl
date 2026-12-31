@@ -7286,6 +7286,93 @@ st_sense(sensus(de_loco_qui_congruit_ex_supernaturali_dono), 'de loco qui congru
 st_sense(sensus(de_locis_quae_congruunt_animalibus_secundum_naturam), 'de locis quae congruunt animalibus secundum suam naturam', 'of places that befit animals in their nature').
 st_sense(sensus(de_loco_conservationis_ex_dono_gratiae), 'de loco conservationis ex dono gratiae', 'of a place of preservation by a gift of grace').
 
+%   ---------------------------------------------------------------- I q.103
+
+st_name(finis_gubernationis_mundi, 'finis gubernationis mundi', 'the end of the government of the world').
+st_name(gubernatio_mundi, 'gubernatio mundi', 'the government of the world').
+st_noun(a_good_existing_in_the_things_themselves, 'bonum in ipsis rebus existens', n, 'good existing in the things themselves', a).
+st_noun(a_good_extrinsic_to_the_whole_universe, 'bonum extrinsecum a toto universo', n, 'good outside the whole universe', a).
+st_noun(a_thing_under_the_sun, 'res sub sole', f, 'thing under the sun', a).
+st_noun(bos, 'bos', m, 'ox', an).
+st_noun(creatura_rationalis, 'creatura rationalis', f, 'rational creature', a).
+st_noun(effectus_contingens, 'effectus contingens', m, 'contingent effect', a).
+st_noun(eventus_casualis, 'eventus casualis', m, 'chance event', a).
+st_noun(malum_in_rebus, 'malum in rebus', n, 'evil in things', an).
+st_adjective(a_particular_known_by_the_best_practical_design, la('particulare cognitum per optimam rationem practicam', 'particulare cognitum per optimam rationem practicam', 'particulare cognitum per optimam rationem practicam'), 'a particular known by the best practical design', 'particular known by the best practical design').
+st_adjective(able_to_govern_itself, la('potens seipsum gubernare', 'potens seipsum gubernare', 'potens seipsum gubernare'), 'able to govern itself', 'thing able to govern itself').
+st_adjective(answering_to_the_beginning_of_things, la('respondens principio rerum', 'respondens principio rerum', 'respondens principio rerum'), 'corresponding to the beginning of things', 'thing corresponding to the beginning of things').
+st_adjective(belonging_to_the_providence_that_contains_and_fills_all, la('pertinens ad providentiam quae omnia continet et implet', 'pertinens ad providentiam quae omnia continet et implet', 'pertinens ad providentiam quae omnia continet et implet'), 'belonging to the providence that contains and fills all', 'thing belonging to the providence that contains and fills all').
+st_adjective(brought_into_being_by_the_divine_goodness, la('per divinam bonitatem in esse productus', 'per divinam bonitatem in esse producta', 'per divinam bonitatem in esse productum'), 'brought into existence by the Divine goodness', 'thing brought into existence by the Divine goodness').
+st_adjective(cared_for_by_god, la('cui est Deo cura', 'cui est Deo cura', 'cui est Deo cura'), 'cared for by God', 'thing cared for by God').
+st_adjective(caused_by_god_the_universal_cause_of_all_being, la('a Deo causa universali totius entis causatus', 'a Deo causa universali totius entis causata', 'a Deo causa universali totius entis causatum'), 'caused by God, the cause of the whole universal being', 'thing caused by God, the cause of the whole universal being').
+st_adjective(causing_the_good_of_order_in_the_things_governed, la('causans bonum ordinis in rebus gubernatis', 'causans bonum ordinis in rebus gubernatis', 'causans bonum ordinis in rebus gubernatis'), 'causing the good of order in the things governed', 'thing causing the good of order in the things governed').
+st_adjective(determined_to_one_by_an_inherent_necessity, la('necessitate in se habita ad unum determinatus', 'necessitate in se habita ad unum determinata', 'necessitate in se habita ad unum determinatum'), 'necessarily determined by its own nature to one particular thing', 'thing necessarily determined by its own nature to one particular thing').
+st_adjective(directed_to_unity_or_peace, la('ad unitatem sive pacem ordinatus', 'ad unitatem sive pacem ordinata', 'ad unitatem sive pacem ordinatum'), 'directed to unity, or peace', 'thing directed to unity, or peace').
+st_adjective(disposed_as_is_better, la('dispositus secundum quod melius est', 'disposita secundum quod melius est', 'dispositum secundum quod melius est'), 'disposed as is the better', 'thing disposed as is the better').
+st_adjective(either_an_operation_or_a_work, la('vel operatio vel opus', 'vel operatio vel opus', 'vel operatio vel opus'), 'either an operation or a work', 'thing that is either an operation or a work').
+st_adjective(endowed_by_god_with_every_fitting_detail_of_its_nature, la('a Deo cum suarum partium convenientia conditus', 'a Deo cum suarum partium convenientia condita', 'a Deo cum suarum partium convenientia conditum'), 'endowed by God with every fitting detail of its nature', 'thing endowed by God with every fitting detail of its nature').
+st_adjective(free_of_strife_among_its_parts, la('cuius partes a se invicem non dissentiunt', 'cuius partes a se invicem non dissentiunt', 'cuius partes a se invicem non dissentiunt'), 'whose parts do not act against each other', 'thing whose parts do not act against each other').
+st_adjective(good_by_its_essence, la('per suam essentiam bonus', 'per suam essentiam bona', 'per suam essentiam bonum'), 'good of itself by virtue of its essence', 'thing good of itself by virtue of its essence').
+st_adjective(governable_by_god_himself_without_intermediary_causes, la('a Deo per seipsum absque mediis causis gubernabilis', 'a Deo per seipsum absque mediis causis gubernabilis', 'a Deo per seipsum absque mediis causis gubernabile'), 'able to be governed by God Himself without any intermediary cause', 'thing able to be governed by God Himself without any intermediary cause').
+st_adjective(governed, la('gubernatus', 'gubernata', 'gubernatum'), 'governed', 'thing governed').
+st_adjective(governed_by_him_who_is_one_god_and_one_lord, la('gubernatus ab eo qui est unus Deus et unus dominus', 'gubernata ab eo qui est unus Deus et unus dominus', 'gubernatum ab eo qui est unus Deus et unus dominus'), 'governed by Him Who is one God and one Lord', 'thing governed by Him Who is one God and one Lord').
+st_adjective(governed_by_one, la('ab uno gubernatus', 'ab uno gubernata', 'ab uno gubernatum'), 'governed by one', 'thing governed by one').
+st_adjective(governed_by_one_in_whom_nothing_is_defective, la('gubernatus ab eo in quo nihil est deficiens', 'gubernata ab eo in quo nihil est deficiens', 'gubernatum ab eo in quo nihil est deficiens'), 'governed by One in Whom nothing is defective', 'thing governed by One in Whom nothing is defective').
+st_adjective(governed_immediately_by_god, la('immediate a Deo gubernatus', 'immediate a Deo gubernata', 'immediate a Deo gubernatum'), 'governed by God immediately', 'thing governed by God immediately').
+st_adjective(governed_immediately_by_god_as_to_the_design_of_government, la('immediate a Deo gubernatus quantum ad rationem gubernationis', 'immediate a Deo gubernata quantum ad rationem gubernationis', 'immediate a Deo gubernatum quantum ad rationem gubernationis'), 'governed by God immediately as to the design of government', 'thing governed by God immediately as to the design of government').
+st_adjective(governed_with_the_best_government, la('optima gubernatione gubernatus', 'optima gubernatione gubernata', 'optima gubernatione gubernatum'), 'governed by the best kind of government', 'thing governed by the best kind of government').
+st_adjective(happening_in_things, la('in rebus contingens', 'in rebus contingens', 'in rebus contingens'), 'happening in things', 'thing happening in things').
+st_adjective(having_certain_determinate_effects, la('habens aliquos determinatos effectus', 'habens aliquos determinatos effectus', 'habens aliquos determinatos effectus'), 'having certain definite effects', 'thing having certain definite effects').
+st_adjective(having_effects_as_many_as_the_things_governed, la('habens effectus multiplicatos secundum multitudinem gubernatorum', 'habens effectus multiplicatos secundum multitudinem gubernatorum', 'habens effectus multiplicatos secundum multitudinem gubernatorum'), 'having effects as many as the things governed', 'thing having effects as many as the things governed').
+st_adjective(having_only_one_effect, la('habens unum effectum tantum', 'habens unum effectum tantum', 'habens unum effectum tantum'), 'having but one effect', 'thing having but one effect').
+st_adjective(having_two_general_effects_the_preservation_and_the_moving_of_things_to_good, la('habens duos effectus in generali, conservationem rerum in bono et motionem earum ad bonum', 'habens duos effectus in generali, conservationem rerum in bono et motionem earum ad bonum', 'habens duos effectus in generali, conservationem rerum in bono et motionem earum ad bonum'), 'having in general two effects, the preservation of things in their goodness and the moving of things to good', 'thing having in general two effects, the preservation of things in their goodness and the moving of things to good').
+st_adjective(justly_punished_by_god, la('a Deo iuste punitus', 'a Deo iuste punita', 'a Deo iuste punitum'), 'justly punished by God', 'thing justly punished by God').
+st_adjective(likening_creatures_to_god_as_good_and_as_cause_of_goodness, la('assimilans creaturas Deo et ut bono et ut causae bonitatis', 'assimilans creaturas Deo et ut bono et ut causae bonitatis', 'assimilans creaturas Deo et ut bono et ut causae bonitatis'), 'likening creatures to God both as good and as the cause of goodness', 'thing likening creatures to God both as good and as the cause of goodness').
+st_adjective(moved_and_operating_not_uniformly, la('non uniformiter motus et operans', 'non uniformiter mota et operans', 'non uniformiter motum et operans'), 'moved and operating not uniformly', 'thing moved and operating not uniformly').
+st_adjective(moved_towards_something, la('ad aliquid motus', 'ad aliquid mota', 'ad aliquid motum'), 'moved towards an object', 'thing moved towards an object').
+st_adjective(moving_or_working_for_an_end, la('movens se vel operans propter finem', 'movens se vel operans propter finem', 'movens se vel operans propter finem'), 'moving or working for an end', 'thing moving or working for an end').
+st_adjective(one_in_which_the_better_comes_about_always_or_mostly, la('in quo provenit quod melius est aut semper aut in pluribus', 'in quo provenit quod melius est aut semper aut in pluribus', 'in quo provenit quod melius est aut semper aut in pluribus'), 'one in which things happen always or nearly always for the best', 'one in which things happen always or nearly always for the best').
+st_adjective(one_whose_every_inclination_is_an_impression_from_the_first_mover, la('cuius omnis inclinatio est impressio a primo movente', 'cuius omnis inclinatio est impressio a primo movente', 'cuius omnis inclinatio est impressio a primo movente'), 'one whose every inclination is an impression from the first mover', 'one whose every inclination is an impression from the first mover').
+st_adjective(opposing_another_thing, la('alteri rei contrapugnans', 'alteri rei contrapugnans', 'alteri rei contrapugnans'), 'opposing another thing', 'thing opposing another thing').
+st_adjective(ordered_to_the_divine_goodness_as_its_end, la('in divinam bonitatem sicut in finem ordinatus', 'in divinam bonitatem sicut in finem ordinata', 'in divinam bonitatem sicut in finem ordinatum'), 'ordered to the Divine goodness as its end', 'thing ordered to the Divine goodness as its end').
+st_adjective(outside_the_order_of_some_particular_cause, la('praeter ordinem alicuius particularis causae eveniens', 'praeter ordinem alicuius particularis causae eveniens', 'praeter ordinem alicuius particularis causae eveniens'), 'occurring outside the order of some particular cause', 'thing occurring outside the order of some particular cause').
+st_adjective(outside_the_order_of_the_divine_government, la('praeter ordinem divinae gubernationis eveniens', 'praeter ordinem divinae gubernationis eveniens', 'praeter ordinem divinae gubernationis eveniens'), 'occurring outside the order of the Divine government', 'thing occurring outside the order of the Divine government').
+st_adjective(placed_in_the_power_of_god, la('in ditione Dei positus', 'in ditione Dei posita', 'in ditione Dei positum'), 'in the power of God', 'thing in the power of God').
+st_adjective(proceeding_from_one_governor, la('ab uno gubernante procedens', 'ab uno gubernante procedens', 'ab uno gubernante procedens'), 'proceeding from one governor', 'thing proceeding from one governor').
+st_adjective(reducible_to_the_first_universal_cause, la('in primam causam universalem reducibilis', 'in primam causam universalem reducibilis', 'in primam causam universalem reducibile'), 'reducible to the first universal cause', 'thing reducible to the first universal cause').
+st_adjective(resisting_the_order_of_the_divine_government, la('renitens ordini divinae gubernationis', 'renitens ordini divinae gubernationis', 'renitens ordini divinae gubernationis'), 'resisting the order of the Divine government', 'thing resisting the order of the Divine government').
+st_adjective(ruled_by_chance, la('casualis', 'casualis', 'casuale'), 'ruled by chance', 'thing ruled by chance').
+st_adjective(subject_to_the_divine_government, la('divinae gubernationi subiectus', 'divinae gubernationi subiecta', 'divinae gubernationi subiectum'), 'subject to the Divine government', 'thing subject to the Divine government').
+st_adjective(tending_in_its_operation_only_to_good, la('in sua operatione non tendens nisi ad bonum', 'in sua operatione non tendens nisi ad bonum', 'in sua operatione non tendens nisi ad bonum'), 'tending by its own operation to good only', 'thing tending by its own operation to good only').
+st_adjective(that_for_which_the_lord_made_all_things, la('id propter quod Dominus universa operatus est', 'id propter quod Dominus universa operatus est', 'id propter quod Dominus universa operatus est'), 'that for which the Lord made all things', 'thing for which the Lord made all things').
+st_adjective(that_to_which_the_thing_governed_is_brought, la('id ad quod res gubernata perducitur', 'id ad quod res gubernata perducitur', 'id ad quod res gubernata perducitur'), 'that whereto the thing governed is brought', 'thing whereto the thing governed is brought').
+st_sense(sensus(sicut_agens_seipsum_in_finem), 'sicut agens seipsum in finem, cognoscens finem', 'as moving itself to the end, knowing the end').
+st_sense(sensus(sicut_ab_alio_directum_in_finem), 'sicut ab alio actum vel directum in finem', 'as moved or directed by another to the end').
+st_sense(sensus(de_fine_non_ultimo_scilicet_ordine_universi), 'de fine non ultimo, scilicet ordine ipsius universi', 'of an end that is not the ultimate, namely the order of the universe').
+st_sense(sensus(de_ultimo_fine), 'de ultimo fine', 'of the ultimate end').
+st_sense(sensus(quantum_ad_fines_proximos), 'quantum ad fines proximos', 'as to their proximate ends').
+st_sense(sensus(quantum_ad_finem_ultimum_sub_uno_ordine_universi), 'quantum ad finem ultimum, prout concluduntur sub uno ordine universi', 'as to the ultimate end, as included in the one order of the universe').
+st_sense(sensus(in_particularibus_bonis), 'in particularibus bonis', 'in individual goods').
+st_sense(sensus(in_eo_quod_est_essentialiter_bonum), 'in eo quod est essentialiter bonum', 'in that which is essentially good').
+st_sense(sensus(effectus_gubernationis_in_particulari), 'effectus gubernationis in particulari', 'the effects of government in the individual').
+st_sense(sensus(effectus_gubernationis_in_generali), 'effectus gubernationis in generali', 'the effects of government in general').
+st_sense(sensus(quia_in_quolibet_aliquid_casuale_inveniri_potest), 'quia in quolibet eorum aliquid casuale inveniri potest', 'in that in each of them an element of chance may be found').
+st_sense(sensus(ita_quod_omnia_quae_in_eis_fiunt_sint_casualia), 'ita quod omnia quae in eis fiunt, sint casualia', 'so that everything that occurs in them is casual').
+st_sense(sensus(quantum_ad_modum_qui_proprie_competit_rationali_creaturae), 'quantum ad modum qui proprie competit rationali creaturae', 'as regards the way in which rational creatures are governed').
+st_sense(sensus(totaliter_a_cura_gubernationis_divinae), 'totaliter a cura gubernationis divinae', 'wholly, from the Divine government').
+st_sense(sensus(quantum_ad_rationem_gubernationis), 'quantum ad rationem gubernationis', 'as to the design of government').
+st_sense(sensus(quantum_ad_executionem_gubernationis), 'quantum ad executionem gubernationis', 'as to the execution of government').
+st_sense(sensus(extra_ordinem_alicuius_particularis_boni), 'extra ordinem alicuius particularis boni', 'outside the order of some particular good').
+st_sense(sensus(totaliter_extra_ordinem_gubernationis_divinae), 'totaliter extra ordinem gubernationis divinae', 'wholly outside the order of the Divine government').
+st_sense(sensus(per_ordinem_ad_causas_particulares), 'per ordinem ad causas particulares, extra quarum ordinem fiunt', 'as regards the particular causes from whose order they escape').
+st_sense(sensus(quantum_ad_divinam_providentiam), 'quantum ad divinam providentiam', 'as to the order of Divine providence').
+st_sense(sensus(per_comparationem_ad_proximas_causas), 'per comparationem ad proximas causas, quae in suis effectibus deficere possunt', 'as compared to their proximate causes, which may fail in their effects').
+st_sense(sensus(extra_totum_ordinem_gubernationis_divinae), 'extra totum ordinem gubernationis divinae', 'entirely outside the order of Divine government').
+st_sense(sensus(contranituntur_cuidam_determinato_bono), 'contranituntur cuidam determinato bono, quod est eis conveniens secundum suam naturam aut statum', 'as resisting some particular good which belongs to their nature or state').
+st_sense(sensus(totaliter_renitantur_ordini_divinae_gubernationis), 'totaliter renitantur ordini divinae gubernationis', 'as entirely resisting the order of the Divine government').
+st_sense(sensus(ordini_qui_est_ex_aliqua_causa_particulari), 'ordini qui est ex aliqua causa particulari', 'the order of a particular cause').
+st_sense(sensus(ordini_qui_dependet_a_causa_universali_totius), 'ordini qui dependet a causa universali totius', 'the order which depends on the universal cause of all things').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7480,6 +7567,9 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(finis_gubernationis_mundi, m).
+name_gender(gubernatio_mundi, f).
+name_gender(mundus, m).
 name_gender(paradisus, m).
 name_gender(iustitia_originalis, f).
 name_gender(status_innocentiae, m).
