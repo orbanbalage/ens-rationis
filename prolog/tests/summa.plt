@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_thirty_five_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 235).
+test(all_two_hundred_thirty_eight_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 238).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,16 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.46: the world was not from eternity and need not always be; that
+%   it began is held by faith alone, not demonstrable; it was created
+%   in the beginning of time.
+test(beginning_of_the_world, [nondet]) :-
+    conclusio(st(i, 46, 1), prop(e, mundus, necessarily_always_existing)),
+    prove_ratio(st(i, 46, 1), respondeo, _),
+    conclusio(st(i, 46, 2), prop(e, novitas_mundi, demonstrable)),
+    prove_ratio(st(i, 46, 2), respondeo, _),
+    conclusio(st(i, 46, 3), prop(a, creatio, in_the_beginning_of_time)).
 
 %   q.45: creation is from nothing, possible to God alone, a relation
 %   in the creature; the subsistent is properly created; it is common
