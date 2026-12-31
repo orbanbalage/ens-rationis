@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_one_hundred_ninety_nine_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 199).
+test(all_two_hundred_three_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 203).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,15 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.40: the relations distinguish and constitute the persons; without
+%   the personal property no hypostasis remains; paternity as
+%   constitutive is understood before generation, as relation after.
+test(persons_and_relations, [nondet]) :-
+    conclusio(st(i, 40, 2), prop(a, relationes_personales, distinguishing_and_constituting_the_divine_persons)),
+    conclusio(st(i, 40, 3), prop(e, hypostasis_remota_proprietate_personali, remaining_in_the_intellect)),
+    prove_ratio(st(i, 40, 4), respondeo, _),
+    prove_ratio(st(i, 40, 4), respondeo(2), _).
 
 %   q.39: essence and person are the same in reality; "God begot God"
 %   is true and "essence begets essence" false, by their modes of
