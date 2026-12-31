@@ -4136,6 +4136,31 @@ st_sense(sensus(formando_sonos_in_aere_similes_vocibus_humanis), 'formando sonos
 st_sense(sensus(comestione_figurativa_spiritualis_comestionis), 'comestione figurativa spiritualis comestionis', 'by an eating figurative of spiritual eating').
 st_sense(sensus(vera_comestione), 'vera comestione', 'by true eating').
 
+%   ---------------------------------------------------------------- I q.52
+
+st_name(plures_angeli, 'plures Angeli', 'several angels').
+st_name(angelus_et_corpus, 'Angelus et corpus', 'an angel and a body').
+st_name(anima_et_daemon, 'anima et Daemon', 'the soul and a demon').
+st_name(duae_animae, 'duae animae', 'two souls').
+st_adjective(having_position_in_the_continuous, la('situm habens in continuo', 'situm habens in continuo', 'situm habens in continuo'), 'such as to have position in the continuous', 'thing having position in the continuous').
+st_adjective(measured_and_contained_by_place, la('loco mensuratus et contentus', 'loco mensuratus et contentus', 'loco mensuratus et contentus'), 'measured and contained by place', 'thing measured and contained by place').
+st_adjective(applying_its_power_to_some_place, la('virtutem suam alicui loco applicans', 'virtutem suam alicui loco applicans', 'virtutem suam alicui loco applicans'), 'such as to apply its power to some place', 'thing applying its power to some place').
+st_adjective(able_to_be_in_several_places_at_once, la('in pluribus locis simul esse potens', 'in pluribus locis simul esse potens', 'in pluribus locis simul esse potens'), 'able to be in several places at once', 'thing able to be in several places at once').
+st_adjective(not_less_powerful_than_the_soul, la('non minoris virtutis quam anima', 'non minoris virtutis quam anima', 'non minoris virtutis quam anima'), 'not less endowed with power than the soul', 'thing not less endowed with power than the soul').
+st_adjective(in_every_part_of_its_assumed_body, la('in qualibet parte corporis assumpti existens', 'in qualibet parte corporis assumpti existens', 'in qualibet parte corporis assumpti existens'), 'in every part of the body it assumes', 'thing in every part of the body it assumes').
+st_adjective(sometimes_operating_in_several_places_at_once, la('aliquando simul in pluribus locis operans', 'aliquando simul in pluribus locis operans', 'aliquando simul in pluribus locis operans'), 'such as sometimes to operate in several places at once', 'thing sometimes operating in several places at once').
+st_adjective(in_place_by_applying_a_finite_power, la('in loco per applicationem virtutis finitae existens', 'in loco per applicationem virtutis finitae existens', 'in loco per applicationem virtutis finitae existens'), 'in a place by the application of a finite power', 'thing in a place by the application of a finite power').
+st_adjective(able_to_be_in_the_same_place_at_once, la('simul in eodem loco esse potentes', 'simul in eodem loco esse potentes', 'simul in eodem loco esse potentes'), 'able to be in the same place at once', 'things able to be in the same place at once').
+st_adjective(filling_place, la('locum replentes', 'locum replentes', 'locum replentes'), 'such as to fill a place', 'things filling a place').
+st_adjective(able_to_be_in_the_same_body, la('in eodem corpore esse potentes', 'in eodem corpore esse potentes', 'in eodem corpore esse potentes'), 'able to be in the same body', 'things able to be in the same body').
+st_adjective(several_complete_causes_immediately_of_one_thing, la('plures causae completae immediatae unius et eiusdem rei', 'plures causae completae immediatae unius et eiusdem rei', 'plures causae completae immediatae unius et eiusdem rei'), 'several complete causes immediately of one and the same thing', 'several complete immediate causes of one thing').
+st_adjective(in_place_in_the_same_way, la('eodem modo in loco', 'eodem modo in loco', 'eodem modo in loco'), 'in a place in the same way', 'things in a place in the same way').
+st_adjective(related_to_the_body_by_the_same_relation_of_cause, la('ad corpus secundum eandem habitudinem causae comparati', 'ad corpus secundum eandem habitudinem causae comparati', 'ad corpus secundum eandem habitudinem causae comparati'), 'related to the body by the same relation of cause', 'things related to the body by the same relation of cause').
+st_sense(sensus(de_esse_in_loco_per_contactum_quantitatis_dimensivae), 'de esse in loco per contactum quantitatis dimensivae', 'of being in a place by contact of dimensive quantity').
+st_sense(sensus(de_esse_in_loco_per_applicationem_virtutis), 'de esse in loco per applicationem virtutis', 'of being in a place by the application of power').
+st_sense(sensus(de_partibus_unius_totius_cui_virtus_immediate_applicatur), 'de partibus unius totius cui virtus immediate applicatur, quod reputatur ut unus locus', 'of the parts of the one whole to which the power is immediately applied, which is reputed as one place').
+st_sense(sensus(de_pluribus_locis_distinctis), 'de pluribus locis distinctis', 'of several distinct places').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -4185,6 +4210,10 @@ plural_name(malum_et_peius).
 plural_name(res_malae_apud_nos).
 plural_name(causae_mali).
 plural_name(angeli).
+plural_name(plures_angeli).
+plural_name(angelus_et_corpus).
+plural_name(anima_et_daemon).
+plural_name(duae_animae).
 
 label(Id, la, L) :- st_sense(Id, L, _).
 label(Id, en, L) :- st_sense(Id, _, L).

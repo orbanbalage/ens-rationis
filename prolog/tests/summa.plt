@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_fifty_eight_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 258).
+test(all_two_hundred_sixty_one_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 261).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,14 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.52: an angel is in a place by applying its power, in one place
+%   only, and two angels are not in the same place.
+test(angels_and_place, [nondet]) :-
+    conclusio(st(i, 52, 1), prop(a, angel, in_place)),
+    prove_ratio(st(i, 52, 2), respondeo, _),
+    conclusio(st(i, 52, 3), prop(e, plures_angeli, able_to_be_in_the_same_place_at_once)),
+    prove_ratio(st(i, 52, 3), respondeo, _).
 
 %   q.51: the angels have no bodies naturally united, they sometimes
 %   assume bodies, but exercise no proper vital functions in them.
