@@ -127,7 +127,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 469).
+    aggregate_all(count, encoded_article(_), 473).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -339,6 +339,15 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.96: man in innocence was master over the animals (a.1), over
+%   every creature not made to God's image but not the angels (a.2);
+%   there was inequality among men (a.3); and man could rule free men,
+%   not slaves (a.4).
+test(mastership_of_man_in_innocence, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 2-respondeo(1), 2-respondeo(3), 3-respondeo(1), 3-respondeo(2), 3-respondeo(3), 4-respondeo(1), 4-respondeo(2)]),
+           prove_ratio(st(i, 96, A), P, _)),
+    conclusio(st(i, 96, 2), prop(e, homo_in_statu_innocentiae, master_over_the_angels)).
+
 %   q.95: the first man was created in grace (a.1), had passions only
 %   consequent on reason (a.2), all the virtues in a sense (a.3), and
 %   works more meritorious than ours as to grace (a.4).
