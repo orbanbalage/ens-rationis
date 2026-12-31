@@ -374,7 +374,7 @@ text(st(i, 30, 4, ad(3)), la,
      "Ad tertium dicendum quod, licet sit communitas rationis et non rei tamen non sequitur quod in divinis sit universale et particulare, vel genus vel species. Tum quia neque in rebus humanis communitas personae est communitas generis vel speciei. Tum quia personae divinae habent unum esse, genus autem et species, et quodlibet universale, praedicatur de pluribus secundum esse differentibus.").
 source(st(i, 30, 4, ad(3)), la, aquinas(summa_theologiae, part(1), q(30), a(4), ad(3))).
 text(st(i, 30, 4, ad(3)), en,
-     "Although this community is logical and not real, yet it does not follow that in God there is universal or particular, or genus, or species; both because neither in human affairs is the community of person the same as community of genus or species; and because the divine persons have one being; whereas genus and species and every other universal are predicated of many which differ in being. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "Although this community is logical and not real, yet it does not follow that in God there is universal or particular, or genus, or species; both because neither in human affairs is the community of person the same as community of genus or species; and because the divine persons have one being; whereas genus and species and every other universal are predicated of many which differ in being.").
 source(st(i, 30, 4, ad(3)), en, aquinas(summa_theologiae, part(1), q(30), a(4), ad(3))).
 translator(st(i, 30, 4, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 30, 4, ad(3)), st(i, 30, 4)).

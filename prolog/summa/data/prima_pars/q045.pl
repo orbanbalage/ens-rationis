@@ -656,7 +656,7 @@ text(st(i, 45, 8, ad(4)), la,
      "Ad quartum dicendum quod operatio naturae non est nisi ex praesuppositione principiorum creatorum, et sic ea quae per naturam fiunt, creaturae dicuntur.").
 source(st(i, 45, 8, ad(4)), la, aquinas(summa_theologiae, part(1), q(45), a(8), ad(4))).
 text(st(i, 45, 8, ad(4)), en,
-     "The operation of nature takes place only on the presupposition of created principles; and thus the products of nature are called creatures. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "The operation of nature takes place only on the presupposition of created principles; and thus the products of nature are called creatures.").
 source(st(i, 45, 8, ad(4)), en, aquinas(summa_theologiae, part(1), q(45), a(8), ad(4))).
 translator(st(i, 45, 8, ad(4)), en, published(dominican_fathers_1920)).
 about(st(i, 45, 8, ad(4)), st(i, 45, 8)).

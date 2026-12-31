@@ -542,7 +542,7 @@ text(st(i, 5, 6, ad(3)), la,
      "Ad tertium dicendum quod bonum non dividitur in ista tria sicut univocum aequaliter de his praedicatum, sed sicut analogum, quod praedicatur secundum prius et posterius. Per prius enim praedicatur de honesto; et secundario de delectabili; tertio de utili.").
 source(st(i, 5, 6, ad(3)), la, aquinas(summa_theologiae, part(1), q(5), a(6), ad(3))).
 text(st(i, 5, 6, ad(3)), en,
-     "Goodness is not divided into these three as something univocal to be predicated equally of them all; but as something analogical to be predicated of them according to priority and posteriority. Hence it is predicated chiefly of the virtuous; then of the pleasant; and lastly of the useful. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "Goodness is not divided into these three as something univocal to be predicated equally of them all; but as something analogical to be predicated of them according to priority and posteriority. Hence it is predicated chiefly of the virtuous; then of the pleasant; and lastly of the useful.").
 source(st(i, 5, 6, ad(3)), en, aquinas(summa_theologiae, part(1), q(5), a(6), ad(3))).
 translator(st(i, 5, 6, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 5, 6, ad(3)), st(i, 5, 6)).

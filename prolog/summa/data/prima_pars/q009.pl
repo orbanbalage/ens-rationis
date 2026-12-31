@@ -170,7 +170,7 @@ text(st(i, 9, 2, ad(3)), la,
      "Ad tertium dicendum quod formae dicuntur invariabiles, quia non possunt esse subiectum variationis, subiiciuntur tamen variationi, inquantum subiectum secundum eas variatur. Unde patet quod secundum quod sunt, sic variantur, non enim dicuntur entia quasi sint subiectum essendi, sed quia eis aliquid est.").
 source(st(i, 9, 2, ad(3)), la, aquinas(summa_theologiae, part(1), q(9), a(2), ad(3))).
 text(st(i, 9, 2, ad(3)), en,
-     "Forms are called invariable, forasmuch as they cannot be subjects of variation; but they are subject to variation because by them their subject is variable. Hence it is clear that they vary in so far as they are; for they are not called beings as though they were the subject of being, but because through them something has being. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "Forms are called invariable, forasmuch as they cannot be subjects of variation; but they are subject to variation because by them their subject is variable. Hence it is clear that they vary in so far as they are; for they are not called beings as though they were the subject of being, but because through them something has being.").
 source(st(i, 9, 2, ad(3)), en, aquinas(summa_theologiae, part(1), q(9), a(2), ad(3))).
 translator(st(i, 9, 2, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 9, 2, ad(3)), st(i, 9, 2)).

@@ -395,7 +395,7 @@ text(st(i, 27, 5, ad(3)), la,
      "Ad tertium dicendum quod, sicut supra habitum est, Deus uno simplici actu omnia intelligit, et similiter omnia vult. Unde in eo non potest esse processio verbi ex verbo, neque amoris ex amore, sed est in eo solum unum verbum perfectum, et unus amor perfectus. Et in hoc eius perfecta fecunditas manifestatur.").
 source(st(i, 27, 5, ad(3)), la, aquinas(summa_theologiae, part(1), q(27), a(5), ad(3))).
 text(st(i, 27, 5, ad(3)), en,
-     "As above explained (Question [14], Article [5]; Question [19], Article [5]), God understands all things by one simple act; and by one act also He wills all things. Hence there cannot exist in Him a procession of Word from Word, nor of Love from Love: for there is in Him only one perfect Word, and one perfect Love; thereby being manifested His perfect fecundity. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "As above explained (Question [14], Article [5]; Question [19], Article [5]), God understands all things by one simple act; and by one act also He wills all things. Hence there cannot exist in Him a procession of Word from Word, nor of Love from Love: for there is in Him only one perfect Word, and one perfect Love; thereby being manifested His perfect fecundity.").
 source(st(i, 27, 5, ad(3)), en, aquinas(summa_theologiae, part(1), q(27), a(5), ad(3))).
 translator(st(i, 27, 5, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 27, 5, ad(3)), st(i, 27, 5)).

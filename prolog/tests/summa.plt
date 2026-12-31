@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_thirty_eight_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 238).
+test(all_two_hundred_forty_one_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 241).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,15 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.47: the multitude of things is from the intention of God, their
+%   inequality from His wisdom, and the world is one by unity of order.
+test(distinction_of_things, [nondet]) :-
+    conclusio(st(i, 47, 1), prop(a, distinctio_et_multitudo_rerum, from_the_intention_of_the_first_agent)),
+    prove_ratio(st(i, 47, 1), respondeo, _),
+    conclusio(st(i, 47, 2), prop(e, god, making_all_things_equal)),
+    prove_ratio(st(i, 47, 3), respondeo, _),
+    ratio(st(i, 47, 3), ad(3), _, prop(e, mundus, multipliable_in_number)).
 
 %   q.46: the world was not from eternity and need not always be; that
 %   it began is held by faith alone, not demonstrable; it was created

@@ -524,7 +524,7 @@ text(st(i, 25, 6, ad(4)), la,
      "Ad quartum dicendum quod humanitas Christi ex hoc quod est unita Deo, et beatitudo creata ex hoc quod est fruitio Dei, et beata virgo ex hoc quod est mater Dei, habent quandam dignitatem infinitam, ex bono infinito quod est Deus. Et ex hac parte non potest aliquid fieri melius eis, sicut non potest aliquid melius esse Deo.").
 source(st(i, 25, 6, ad(4)), la, aquinas(summa_theologiae, part(1), q(25), a(6), ad(4))).
 text(st(i, 25, 6, ad(4)), en,
-     "The humanity of Christ, from the fact that it is united to the Godhead; and created happiness from the fact that it is the fruition of God; and the Blessed Virgin from the fact that she is the mother of God; have all a certain infinite dignity from the infinite good, which is God. And on this account there cannot be anything better than these; just as there cannot be anything better than God. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "The humanity of Christ, from the fact that it is united to the Godhead; and created happiness from the fact that it is the fruition of God; and the Blessed Virgin from the fact that she is the mother of God; have all a certain infinite dignity from the infinite good, which is God. And on this account there cannot be anything better than these; just as there cannot be anything better than God.").
 source(st(i, 25, 6, ad(4)), en, aquinas(summa_theologiae, part(1), q(25), a(6), ad(4))).
 translator(st(i, 25, 6, ad(4)), en, published(dominican_fathers_1920)).
 about(st(i, 25, 6, ad(4)), st(i, 25, 6)).

@@ -569,7 +569,7 @@ text(st(i, 10, 6, ad(4)), la,
      "Ad quartum dicendum quod ad hoc quod aliqua mensurentur per aliquod unum, non requiritur quod illud unum sit causa omnium eorum; sed quod sit simplicius.").
 source(st(i, 10, 6, ad(4)), la, aquinas(summa_theologiae, part(1), q(10), a(6), ad(4))).
 text(st(i, 10, 6, ad(4)), en,
-     "For things to be measured by one, it is not necessary that the one should be the cause of all, but that it be more simple than the rest. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "For things to be measured by one, it is not necessary that the one should be the cause of all, but that it be more simple than the rest.").
 source(st(i, 10, 6, ad(4)), en, aquinas(summa_theologiae, part(1), q(10), a(6), ad(4))).
 translator(st(i, 10, 6, ad(4)), en, published(dominican_fathers_1920)).
 about(st(i, 10, 6, ad(4)), st(i, 10, 6)).

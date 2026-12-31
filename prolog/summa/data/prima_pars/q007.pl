@@ -338,7 +338,7 @@ text(st(i, 7, 4, ad(3)), la,
      "Ad tertium dicendum quod, licet, quibusdam positis, alia poni non sit eis oppositum; tamen infinita poni opponitur cuilibet speciei multitudinis. Unde non est possibile esse aliquam multitudinem actu infinitam.").
 source(st(i, 7, 4, ad(3)), la, aquinas(summa_theologiae, part(1), q(7), a(4), ad(3))).
 text(st(i, 7, 4, ad(3)), en,
-     "Although the supposition of some things does not preclude the supposition of others, still the supposition of an infinite number is opposed to any single species of multitude. Hence it is not possible for an actually infinite multitude to exist. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "Although the supposition of some things does not preclude the supposition of others, still the supposition of an infinite number is opposed to any single species of multitude. Hence it is not possible for an actually infinite multitude to exist.").
 source(st(i, 7, 4, ad(3)), en, aquinas(summa_theologiae, part(1), q(7), a(4), ad(3))).
 translator(st(i, 7, 4, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 7, 4, ad(3)), st(i, 7, 4)).

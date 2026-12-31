@@ -461,7 +461,7 @@ text(st(i, 46, 3, ad(3)), la,
      "Ad tertium dicendum quod nihil fit nisi secundum quod est. Nihil autem est temporis nisi nunc. Unde non potest fieri nisi secundum aliquod nunc, non quia in ipso primo nunc sit tempus, sed quia ab eo incipit tempus.").
 source(st(i, 46, 3, ad(3)), la, aquinas(summa_theologiae, part(1), q(46), a(3), ad(3))).
 text(st(i, 46, 3, ad(3)), en,
-     "Nothing is made except as it exists. But nothing exists of time except \"now.\" Hence time cannot be made except according to some \"now\"; not because in the first \"now\" is time, but because from it time begins. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "Nothing is made except as it exists. But nothing exists of time except \"now.\" Hence time cannot be made except according to some \"now\"; not because in the first \"now\" is time, but because from it time begins.").
 source(st(i, 46, 3, ad(3)), en, aquinas(summa_theologiae, part(1), q(46), a(3), ad(3))).
 translator(st(i, 46, 3, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 46, 3, ad(3)), st(i, 46, 3)).

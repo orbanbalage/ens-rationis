@@ -320,7 +320,7 @@ text(st(i, 32, 4, ad(all)), la,
      "Et per hoc patet responsio ad obiecta.").
 source(st(i, 32, 4, ad(all)), la, aquinas(summa_theologiae, part(1), q(32), a(4), ad(all))).
 text(st(i, 32, 4, ad(all)), en,
-     "By what has been said all the objections may be solved. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "By what has been said all the objections may be solved.").
 source(st(i, 32, 4, ad(all)), en, aquinas(summa_theologiae, part(1), q(32), a(4), ad(all))).
 translator(st(i, 32, 4, ad(all)), en, published(dominican_fathers_1920)).
 about(st(i, 32, 4, ad(all)), st(i, 32, 4)).

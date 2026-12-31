@@ -338,7 +338,7 @@ text(st(i, 40, 4, ad(3)), la,
      "Ad tertium dicendum quod nativitas est via ad personam filii, et ideo, secundum intellectum, praecedit filiationem, etiam secundum quod est constitutiva personae filii. Sed generatio activa significatur ut progrediens a persona patris, et ideo praesupponit proprietatem personalem patris.").
 source(st(i, 40, 4, ad(3)), la, aquinas(summa_theologiae, part(1), q(40), a(4), ad(3))).
 text(st(i, 40, 4, ad(3)), en,
-     "Nativity is the way to the person of the Son; and so, in the order of intelligence, it precedes filiation, even as constituting the person of the Son. But active generation signifies a proceeding from the person of the Father; wherefore it presupposes the personal property of the Father. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "Nativity is the way to the person of the Son; and so, in the order of intelligence, it precedes filiation, even as constituting the person of the Son. But active generation signifies a proceeding from the person of the Father; wherefore it presupposes the personal property of the Father.").
 source(st(i, 40, 4, ad(3)), en, aquinas(summa_theologiae, part(1), q(40), a(4), ad(3))).
 translator(st(i, 40, 4, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 40, 4, ad(3)), st(i, 40, 4)).

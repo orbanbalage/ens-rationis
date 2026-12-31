@@ -533,7 +533,7 @@ text(st(i, 48, 6, ad(3)), la,
      "Ad tertium dicendum quod non est comparatio culpae ad poenam sicut finis et ordinis ad finem, quia utrumque potest privari aliquo modo et per culpam, et per poenam. Sed per poenam quidem, secundum quod ipse homo removetur a fine, et ab ordine ad finem, per culpam vero, secundum quod ista privatio pertinet ad actionem, quae non ordinatur ad finem debitum.").
 source(st(i, 48, 6, ad(3)), la, aquinas(summa_theologiae, part(1), q(48), a(6), ad(3))).
 text(st(i, 48, 6, ad(3)), en,
-     "Pain and fault are not to be compared as end and order to the end; because one may be deprived of both of these in some way, both by fault and by pain; by pain, accordingly as a man is removed from the end and from the order to the end; by fault, inasmuch as this privation belongs to the action which is not ordered to its due end. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "Pain and fault are not to be compared as end and order to the end; because one may be deprived of both of these in some way, both by fault and by pain; by pain, accordingly as a man is removed from the end and from the order to the end; by fault, inasmuch as this privation belongs to the action which is not ordered to its due end.").
 source(st(i, 48, 6, ad(3)), en, aquinas(summa_theologiae, part(1), q(48), a(6), ad(3))).
 translator(st(i, 48, 6, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 48, 6, ad(3)), st(i, 48, 6)).

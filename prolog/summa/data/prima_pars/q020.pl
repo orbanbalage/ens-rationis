@@ -374,7 +374,7 @@ text(st(i, 20, 4, ad(5)), la,
      "Ad quintum dicendum quod, cum voluntas Dei sit causa bonitatis in rebus, secundum illud tempus pensanda est bonitas eius qui amatur a Deo, secundum quod dandum est ei ex bonitate divina aliquod bonum. Secundum ergo illud tempus quo praedestinato peccatori dandum est ex divina voluntate maius bonum, melior est; licet secundum aliquod aliud tempus, sit peior; quia et secundum aliquod tempus, non est nec bonus neque malus.").
 source(st(i, 20, 4, ad(5)), la, aquinas(summa_theologiae, part(1), q(20), a(4), ad(5))).
 text(st(i, 20, 4, ad(5)), en,
-     "Since God's will is the cause of goodness in things, the goodness of one who is loved by God is to be reckoned according to the time when some good is to be given to him by divine goodness. According therefore to the time, when there is to be given by the divine will to the predestined sinner a greater good, the sinner is better; although according to some other time he is the worse; because even according to some time he is neither good nor bad. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "Since God's will is the cause of goodness in things, the goodness of one who is loved by God is to be reckoned according to the time when some good is to be given to him by divine goodness. According therefore to the time, when there is to be given by the divine will to the predestined sinner a greater good, the sinner is better; although according to some other time he is the worse; because even according to some time he is neither good nor bad.").
 source(st(i, 20, 4, ad(5)), en, aquinas(summa_theologiae, part(1), q(20), a(4), ad(5))).
 translator(st(i, 20, 4, ad(5)), en, published(dominican_fathers_1920)).
 about(st(i, 20, 4, ad(5)), st(i, 20, 4)).

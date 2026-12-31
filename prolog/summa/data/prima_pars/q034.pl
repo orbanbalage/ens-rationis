@@ -335,7 +335,7 @@ text(st(i, 34, 3, ad(5)), la,
      "Ad quintum dicendum quod eo modo quo scientia Dei est non entium, et verbum Dei est non entium, quia non est aliquid minus in verbo Dei quam in scientia Dei, ut Augustinus dicit. Sed tamen verbum est entium ut expressivum et factivum, non entium autem, ut expressivum et manifestativum.").
 source(st(i, 34, 3, ad(5)), la, aquinas(summa_theologiae, part(1), q(34), a(3), ad(5))).
 text(st(i, 34, 3, ad(5)), en,
-     "God's knowledge of non-beings and God's Word about non-beings are the same; because the Word of God contains no less than does the knowledge of God, as Augustine says (De Trin. xv, 14). Nevertheless the Word is expressive and operative of beings, but is expressive and manifestive of non-beings. This document converted to HTML on Fri Jan 02 19:10:04 1998.").
+     "God's knowledge of non-beings and God's Word about non-beings are the same; because the Word of God contains no less than does the knowledge of God, as Augustine says (De Trin. xv, 14). Nevertheless the Word is expressive and operative of beings, but is expressive and manifestive of non-beings.").
 source(st(i, 34, 3, ad(5)), en, aquinas(summa_theologiae, part(1), q(34), a(3), ad(5))).
 translator(st(i, 34, 3, ad(5)), en, published(dominican_fathers_1920)).
 about(st(i, 34, 3, ad(5)), st(i, 34, 3)).

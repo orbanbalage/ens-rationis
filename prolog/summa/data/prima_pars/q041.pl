@@ -524,7 +524,7 @@ text(st(i, 41, 6, ad(3)), la,
      "Ad tertium dicendum quod immaterialitas et perfectio divina requirit ut non possint esse plures filii in divinis, sicut dictum est. Unde quod non sint plures filii, non est ex impotentia patris ad generandum.").
 source(st(i, 41, 6, ad(3)), la, aquinas(summa_theologiae, part(1), q(41), a(6), ad(3))).
 text(st(i, 41, 6, ad(3)), en,
-     "Divine perfection and the total absence of matter in God require that there cannot be several Sons in God, as we have explained. Wherefore that there are not several Sons is not due to any lack of begetting power in the Father. This document converted to HTML on Fri Jan 02 19:10:07 1998.").
+     "Divine perfection and the total absence of matter in God require that there cannot be several Sons in God, as we have explained. Wherefore that there are not several Sons is not due to any lack of begetting power in the Father.").
 source(st(i, 41, 6, ad(3)), en, aquinas(summa_theologiae, part(1), q(41), a(6), ad(3))).
 translator(st(i, 41, 6, ad(3)), en, published(dominican_fathers_1920)).
 about(st(i, 41, 6, ad(3)), st(i, 41, 6)).
