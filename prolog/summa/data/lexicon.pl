@@ -8141,6 +8141,35 @@ st_sense(sensus(quantum_ad_id_quod_est_naturae), 'quantum ad id quod est naturae
 st_sense(sensus(a_novis_rerum_generibus_et_speciebus_condendis), 'a novis rerum generibus et speciebus condendis', 'from the creation of new genera and species').
 st_sense(sensus(ab_omni_opere), 'ab omni opere', 'from all work').
 
+%   ---------------------------------------------------------------- I q.119
+
+st_name(alimentum, 'alimentum', 'food').
+st_name(semen, 'semen', 'the semen').
+st_name(humidum_radicale, 'humidum radicale', 'the radical humour').
+st_noun(homo_ex_virili_semine_genitus, 'homo ex virili semine genitus', m, 'man begotten of the seed of a man', a).
+st_noun(quod_ex_alimento_generatur, 'id quod ex alimento generatur', n, 'thing formed from the food', a).
+st_adjective(able_to_be_recovered_once_lost, la('deperditus restitui potens', 'deperdita restitui potens', 'deperditum restitui potens'), 'able to be recovered once lost', 'thing able to be recovered once lost').
+st_adjective(able_to_insure_himself_against_death_for_ever_by_taking_food, la('per sumptionem alimenti in perpetuum se contra mortem tueri potens', 'per sumptionem alimenti in perpetuum se contra mortem tueri potens', 'per sumptionem alimenti in perpetuum se contra mortem tueri potens'), 'able by taking food to insure himself against death in perpetuity', 'one able by taking food to insure himself against death in perpetuity').
+st_adjective(belonging_to_true_human_nature, la('de veritate humanae naturae existens', 'de veritate humanae naturae existens', 'de veritate humanae naturae existens'), 'belonging to true human nature', 'thing belonging to true human nature').
+st_adjective(cast_out_into_the_privy, la('per secessum emissus', 'per secessum emissa', 'per secessum emissum'), 'cast out into the privy', 'thing cast out into the privy').
+st_adjective(changed_into_flesh_belonging_to_the_species, la('in carnem secundum speciem conversus', 'in carnem secundum speciem conversa', 'in carnem secundum speciem conversum'), 'changed into flesh belonging to the species', 'thing changed into flesh belonging to the species').
+st_adjective(changed_into_the_texture_of_the_members, la('in membrorum fabricam conversus', 'in membrorum fabricam conversa', 'in membrorum fabricam conversum'), 'changed into the texture of the members', 'thing changed into the texture of the members').
+st_adjective(changed_into_true_human_nature, la('in veritatem humanae naturae conversus', 'in veritatem humanae naturae conversa', 'in veritatem humanae naturae conversum'), 'changed into true human nature', 'thing changed into true human nature').
+st_adjective(from_the_substance_of_the_begetter, la('de substantia generantis', 'de substantia generantis', 'de substantia generantis'), 'from the substance of the begetter', 'thing from the substance of the begetter').
+st_adjective(in_adam_by_seminal_virtue_and_in_the_substance_of_the_body, la('in Adam secundum seminalem rationem et secundum corpulentam substantiam existens', 'in Adam secundum seminalem rationem et secundum corpulentam substantiam existens', 'in Adam secundum seminalem rationem et secundum corpulentam substantiam existens'), 'in Adam both by seminal virtue and in the very substance of the body', 'one in Adam both by seminal virtue and in the very substance of the body').
+st_adjective(more_akin_to_the_cow_than_to_his_father, la('bovi magis affinis quam patri', 'bovi magis affinis quam patri', 'bovi magis affine quam patri'), 'more akin to the cow than to his father', 'one more akin to the cow than to his father').
+st_adjective(more_like_to_his_grandfather_than_to_other_men, la('avo magis similis quam aliis hominibus', 'avo magis similis quam aliis hominibus', 'avo magis simile quam aliis hominibus'), 'more like to his grandfather than to other men', 'one more like to his grandfather than to other men').
+st_adjective(multiplied_only_by_the_change_of_food_into_it, la('non nisi per conversionem alimenti multiplicatus', 'non nisi per conversionem alimenti multiplicata', 'non nisi per conversionem alimenti multiplicatum'), 'multiplied only by the change of food into it', 'thing multiplied only by the change of food into it').
+st_adjective(numerically_the_same_throughout_his_life, la('idem numero per totam vitam suam', 'idem numero per totam vitam suam', 'idem numero per totam vitam suam'), 'numerically the same man throughout his life', 'one numerically the same man throughout his life').
+st_adjective(potentially_the_whole, la('in potentia totum', 'in potentia totum', 'in potentia totum'), 'potentially the whole', 'thing potentially the whole').
+st_adjective(produced_from_the_surplus_food, la('de superfluo alimenti', 'de superfluo alimenti', 'de superfluo alimenti'), 'produced from the surplus food', 'thing produced from the surplus food').
+st_adjective(taking_the_place_of_what_is_lost, la('in locum deperditi succedens', 'in locum deperditi succedens', 'in locum deperditi succedens'), 'taking the place of what is lost', 'thing taking the place of what is lost').
+st_adjective(that_from_which_the_begotten_is_produced, la('id ex quo generatur quod generatur', 'id ex quo generatur quod generatur', 'ex quo generatur quod generatur'), 'that from which the begotten is produced', 'thing from which the begotten is produced').
+st_sense(sensus(de_aliquo_impuro_cuiuslibet_cibi), 'de aliquo impuro quod de quolibet cibo per secessum emittitur', 'of something impure from every kind of food, which is cast out').
+st_sense(sensus(de_toto_quod_in_os_intrat), 'de toto quod in os intrat', 'of the whole of what enters into the mouth').
+st_sense(sensus(inquantum_semen_habet_virtutem_ex_forma_generantis), 'inquantum semen habet virtutem ex forma generantis, et est in potentia ad substantiam ipsius', 'inasmuch as the semen owes its virtue to the form of the begetter, and is in potentiality to its substance').
+st_sense(sensus(quasi_decisum_a_substantia_generantis), 'quasi semen sit decisum ab eo quod erat actu totum', 'as if the semen were separated from what was the actual whole').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
