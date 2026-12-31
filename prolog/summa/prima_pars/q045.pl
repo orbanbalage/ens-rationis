@@ -217,7 +217,7 @@ st_cite(relatio_creaturae_realis, 'relatio in Deo ad creaturam non est realis, s
 %   a.4  Utrum creari sit proprium compositorum et subsistentium.
 
 conclusio(st(i, 45, 4), prop(a, properly_created, subsisting)).
-conclusio(st(i, 45, 4), prop(a, res_compositae_subsistentes, properly_created)).
+conclusio(st(i, 45, 4), prop(a, caelum_et_terra, properly_created)).
 
 ratio(st(i, 45, 4), obj(1),
       [ prima_rerum_creatarum_esse - prop(a, esse_rei_creatae, properly_created),
@@ -225,15 +225,15 @@ ratio(st(i, 45, 4), obj(1),
       prop(o, properly_created, subsisting)).
 ratio(st(i, 45, 4), obj(2),
       [ quod_creatur_ex_nihilo - prop(a, properly_created, from_nothing),
-        composita_ex_componentibus - prop(e, res_compositae_subsistentes, from_nothing) ],
-      prop(e, res_compositae_subsistentes, properly_created)).
+        composita_ex_componentibus - prop(e, caelum_et_terra, from_nothing) ],
+      prop(e, caelum_et_terra, properly_created)).
 ratio(st(i, 45, 4), obj(3),
-      [ quod_supponitur_proprie_producitur - if(prop(a, materia_prima, presupposed_in_natural_generation), prop(e, res_compositae_subsistentes, properly_created)),
+      [ quod_supponitur_proprie_producitur - if(prop(a, materia_prima, presupposed_in_natural_generation), prop(e, caelum_et_terra, properly_created)),
         materia_supponitur - prop(a, materia_prima, presupposed_in_natural_generation) ],
-      prop(e, res_compositae_subsistentes, properly_created)).
+      prop(e, caelum_et_terra, properly_created)).
 ratio(st(i, 45, 4), sed_contra,
-      [ caelum_et_terra_compositae - prop(a, res_compositae_subsistentes, properly_created) ],
-      prop(a, res_compositae_subsistentes, properly_created)).
+      [ caelum_et_terra_compositae - prop(a, caelum_et_terra, properly_created) ],
+      prop(a, caelum_et_terra, properly_created)).
 %   To be created is a becoming, and becoming is ordered to being;
 %   being belongs properly to what has being, the subsistent in its
 %   being, simple or composite; forms and accidents are coexistent
@@ -243,9 +243,9 @@ ratio(st(i, 45, 4), respondeo,
         habet_esse_subsistens - prop(a, having_being_properly, subsisting) ],
       prop(a, properly_created, subsisting)).
 ratio(st(i, 45, 4), respondeo(2),
-      [ composita_subsistentia - prop(a, res_compositae_subsistentes, having_being_properly),
-        quibus_convenit_esse - prop(a, having_being_properly, properly_created) ],
-      prop(a, res_compositae_subsistentes, properly_created)).
+      [ composita_subsistentia - prop(a, caelum_et_terra, a_creature_to_which_being_properly_belongs),
+        quibus_convenit_esse - prop(a, a_creature_to_which_being_properly_belongs, properly_created) ],
+      prop(a, caelum_et_terra, properly_created)).
 %   Ad 3: the argument proves not that matter alone is created, but
 %   that matter is only by creation.
 ratio(st(i, 45, 4), ad(3),
@@ -368,6 +368,10 @@ ratio(st(i, 45, 6), respondeo,
 ratio(st(i, 45, 6), respondeo(2),
       [ creare_non_proprium - prop(e, actio_creandi, proper_to_a_person) ],
       prop(e, actio_creandi, proper_to_a_person)).
+ratio(st(i, 45, 6), ad(1),
+      [ processiones_causa_sicut_dictum - prop(a, actio_creandi, caused_by_the_processions_of_the_divine_persons),
+        creare_commune_non_proprium - prop(e, actio_creandi, proper_to_a_person) ],
+      prop(o, caused_by_the_processions_of_the_divine_persons, proper_to_a_person)).
 %   Ad 3: each effect is reduced to the attribute with which it agrees
 %   by its proper ratio; creation, the production of the very
 %   substance of a thing, to power.
@@ -376,8 +380,9 @@ ratio(st(i, 45, 6), ad(3),
       prop(a, actio_creandi, reduced_to_one_essential_attribute_more_than_another)).
 
 %   Ad 1: the processions are the cause of creation as was said, as
-%   they include the essential attributes, knowledge and will.
-solutio(st(i, 45, 6), 1, distinguo(ergo_proprium_personae, sensus(si_processiones_causarent_praeter_attributa_essentialia), sensus(inquantum_processiones_includunt_essentialia_attributa_scientiam_et_voluntatem))).
+%   they include the essential attributes, knowledge and will; so what
+%   they cause need not be proper to a person.
+solutio(st(i, 45, 6), 1, nego(ergo_proprium_personae)).
 %   Ad 2: the power of creating, though common, belongs to the persons
 %   in a certain order, as the nature does: the Son has it from the
 %   Father, the Holy Ghost from both; or by appropriation of power,
@@ -395,6 +400,8 @@ st_cite(communia_omnia_causalia, 'dicit Dionysius, II cap. de Div. Nom., quod co
 st_cite(creare_secundum_esse, 'creare est proprie causare sive producere esse rerum; cum autem omne agens agat sibi simile, principium actionis considerari potest ex actionis effectu; ... et ideo creare convenit Deo secundum suum esse', 'to create is, properly speaking, to cause or produce the being of things; and as every agent produces its like, the principle of action can be considered from the effect of the action; ... therefore to create belongs to God according to His being').
 st_cite(essentia_communis_tribus, 'quod est eius essentia, quae est communis tribus personis', 'that is, His essence, which is common to the three persons').
 st_cite(creare_non_proprium, 'unde creare non est proprium alicui personae, sed commune toti Trinitati', 'hence to create is not proper to any one person, but is common to the whole Trinity').
+st_cite(processiones_causa_sicut_dictum, 'processiones divinarum personarum sunt causa creationis sicut dictum est', 'the processions of the divine persons are the cause of creation, as above explained').
+st_cite(creare_commune_non_proprium, '(implicitum:) creare non est proprium alicui personae, ut in corpore', '(implicit:) to create is not proper to any one person, as in the body of the article').
 st_cite(creatio_reducitur_ad_potentiam, 'licet quilibet effectus Dei procedat ex quolibet attributorum, tamen reducitur unusquisque effectus ad illud attributum, cum quo habet convenientiam secundum propriam rationem; ... creatio vero, quae est productio ipsius substantiae rei, reducitur ad potentiam', 'although every effect of God proceeds from each attribute, each effect is reduced to that attribute with which it is naturally connected; ... creation, which is the production of the very substance of a thing, is reduced to power').
 
 %   ================================================================

@@ -3706,7 +3706,7 @@ st_name(factio_ex_nihilo, 'factio alicuius ex nihilo', 'the making of something 
 st_name(creatio_passive_accepta, 'creatio passive accepta', 'creation taken passively').
 st_name(creatio_active_accepta, 'creatio active accepta', 'creation taken actively').
 st_name(res_creata, 'res creata', 'the thing created').
-st_name(res_compositae_subsistentes, 'res compositae subsistentes, ut caelum et terra', 'subsisting composite things, as heaven and earth').
+st_name(caelum_et_terra, 'caelum et terra', 'heaven and earth').
 st_name(esse_rei_creatae, 'esse rei creatae', 'the being of a created thing').
 st_name(substantiae_immateriales, 'substantiae immateriales creatae', 'created immaterial substances').
 st_name(creaturae_facientes_ex_contrario, 'creaturae quae aliquid ex contrario faciunt', 'the creatures that make something from its contrary').
@@ -3739,6 +3739,7 @@ st_adjective(properly_created, la('proprie creatum', 'proprie creatum', 'proprie
 st_adjective(subsisting, la('subsistens', 'subsistens', 'subsistens'), 'subsisting', 'thing subsisting').
 st_adjective(from_nothing, la('ex nihilo', 'ex nihilo', 'ex nihilo'), 'from nothing', 'thing from nothing').
 st_adjective(presupposed_in_natural_generation, la('in generatione naturali suppositum', 'in generatione naturali suppositum', 'in generatione naturali suppositum'), 'presupposed in natural generation', 'thing presupposed in natural generation').
+st_adjective(a_creature_to_which_being_properly_belongs, la('creatura cui proprie convenit esse', 'creatura cui proprie convenit esse', 'creatura cui proprie convenit esse'), 'creatures to which being properly belongs, as subsisting composites', 'creature to which being properly belongs').
 st_adjective(having_being_properly, la('cui proprie convenit esse', 'cui proprie convenit esse', 'cui proprie convenit esse'), 'that to which being properly belongs', 'thing to which being properly belongs').
 st_adjective(only_from_creation, la('non nisi ex creatione existens', 'non nisi ex creatione existens', 'non nisi ex creatione existens'), 'existing only by creation', 'thing existing only by creation').
 st_adjective(able_to_create, la('potens creare', 'potens creare', 'potens creare'), 'able to create', 'thing able to create').
@@ -3776,8 +3777,6 @@ st_sense(sensus(ut_importat_propriam_rationem_obiecti_creationis), 'ut ly esse i
 st_sense(sensus(ut_importat_subiectum_creatum), 'ut ly esse importat subiectum creatum', 'as "being" there imports the created subject').
 st_sense(sensus(quasi_ex_principiis_praeexistentibus), 'quasi ex principiis praeexistentibus', 'as if from pre-existing principles').
 st_sense(sensus(ut_compositum_simul_cum_omnibus_suis_principiis_in_esse_producitur), 'ut compositum simul cum omnibus suis principiis in esse producitur', 'as the composite is brought into being together with all its principles').
-st_sense(sensus(si_processiones_causarent_praeter_attributa_essentialia), 'si processiones causarent praeter attributa essentialia', 'if the processions caused apart from the essential attributes').
-st_sense(sensus(inquantum_processiones_includunt_essentialia_attributa_scientiam_et_voluntatem), 'inquantum processiones includunt essentialia attributa, quae sunt scientia et voluntas', 'as the processions include the essential attributes, knowledge and will').
 st_sense(sensus(quantum_ad_ordinem_quo_virtus_creandi_communis_personis_convenit), 'quantum ad ordinem quo virtus creandi, communis tribus personis, eis convenit', 'as to the order in which the power of creating, common to the three persons, belongs to them').
 st_sense(sensus(quasi_virtus_creandi_non_sit_communis_tribus_personis), 'quasi virtus creandi non sit communis tribus personis', 'as if the power of creating were not common to the three persons').
 st_sense(sensus(per_rationem_naturalem_ut_trinitas_demonstretur), 'per rationem naturalem, ut Trinitas demonstretur', 'by natural reason, so that the Trinity is demonstrated').
@@ -3825,7 +3824,7 @@ plural_name(entia_intellecta_sine_habitudine_ad_causam).
 plural_name(necessaria_in_rebus).
 plural_name(mathematica).
 plural_name(exemplaria_prima_rerum).
-plural_name(res_compositae_subsistentes).
+plural_name(caelum_et_terra).
 plural_name(substantiae_immateriales).
 plural_name(creaturae_facientes_ex_contrario).
 plural_name(proprietates_creaturae).
