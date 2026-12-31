@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 509).
+    aggregate_all(count, encoded_article(_), 513).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,14 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.106: a higher angel enlightens a lower one (a.1); no angel can change
+%   another's will (a.2); the lower never enlighten the higher (a.3); the
+%   higher impart to the lower all they receive from God (a.4).
+test(illumination_of_the_angels, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo(1), 2-respondeo(2), 3-respondeo(2), 4-respondeo(1)]),
+           prove_ratio(st(i, 106, A), P, _)),
+    conclusio(st(i, 106, 2), prop(e, angel, able_to_change_the_will_of_another_angel)).
+
 %   q.105: God can move matter to form (a.1) and any body (a.2)
 %   immediately; He moves the created intellect (a.3) and will (a.4); He
 %   works in every agent, which keeps its own operation (a.5); He can act
