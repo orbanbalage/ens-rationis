@@ -7484,6 +7484,48 @@ st_sense(sensus(arduum_quia_excedit_facultatem_naturae_insolitum_quia_praeter_na
 st_sense(sensus(secundum_se), 'secundum se', 'in itself').
 st_sense(sensus(in_effectibus_suis), 'in effectibus suis', 'in its effects').
 
+%   ---------------------------------------------------------------- I q.106
+
+st_name(ordo_spiritualium_substantiarum, 'ordo qui convenit spiritualibus substantiis', 'the order which belongs to spiritual substances').
+st_noun(angelus_superior, 'Angelus superior', m, 'superior angel', a).
+st_noun(angelus_inferior, 'Angelus inferior', m, 'inferior angel', an).
+st_noun(inferior_in_ecclesiastica_hierarchia, 'inferior in ecclesiastica hierarchia', m, 'inferior in the ecclesiastical hierarchy', an).
+st_adjective(able_to_change_the_will_of_another_angel, la('potens immutare voluntatem alterius Angeli', 'potens immutare voluntatem alterius Angeli', 'potens immutare voluntatem alterius Angeli'), 'able to change the will of another angel', 'thing able to change the will of another angel').
+st_adjective(able_to_enlighten_the_lowest_passing_over_the_middle, la('potens infimum illuminare immediate, mediis praetermissis', 'potens infimum illuminare immediate, mediis praetermissis', 'potens infimum illuminare immediate, mediis praetermissis'), 'able to enlighten the lowest immediately, passing over the others', 'thing able to enlighten the lowest immediately, passing over the others').
+st_adjective(able_to_justify, la('potens iustificare', 'potens iustificare', 'potens iustificare'), 'able to bestow righteousness', 'thing able to bestow righteousness').
+st_adjective(acting_sometimes_outside_the_order_of_corporeal_substances, la('quandoque operans praeter ordinem substantiarum corporalium', 'quandoque operans praeter ordinem substantiarum corporalium', 'quandoque operans praeter ordinem substantiarum corporalium'), 'sometimes acting outside the order of corporeal substances', 'thing sometimes acting outside the order of corporeal substances').
+st_adjective(an_order_whose_passing_over_would_not_serve_to_order_men_to_god, la('ordo cuius praetermissio in nullo pertinet ad ordinationem hominum in Deum', 'ordo cuius praetermissio in nullo pertinet ad ordinationem hominum in Deum', 'ordo cuius praetermissio in nullo pertinet ad ordinationem hominum in Deum'), 'an order whose passing over in no way belongs to the ordering of men to God', 'order whose passing over in no way belongs to the ordering of men to God').
+st_adjective(cleansing_and_perfecting_another_angel, la('purgans et perficiens alium Angelum', 'purgans et perficiens alium Angelum', 'purgans et perficiens alium Angelum'), 'cleansing and perfecting another angel', 'thing cleansing and perfecting another angel').
+st_adjective(forming_the_mind_of_another, la('formans mentem alterius', 'formans mentem alterius', 'formans mentem alterius'), 'forming the mind of another', 'thing forming the mind of another').
+st_adjective(giver_to_the_creature_of_the_power_of_willing, la('qui virtutem volendi creaturae contulit', 'qui virtutem volendi creaturae contulit', 'qui virtutem volendi creaturae contulit'), 'one who bestowed on the creature the power to will', 'one who bestowed on the creature the power to will').
+st_adjective(giving_it_the_light_of_nature_grace_or_glory, la('tradens ei lumen naturae vel gratiae vel gloriae', 'tradens ei lumen naturae vel gratiae vel gloriae', 'tradens ei lumen naturae vel gratiae vel gloriae'), 'giving the light of nature, grace, or glory', 'thing giving the light of nature, grace, or glory').
+st_adjective(having_a_higher_appetite_than_the_lower_angel, la('habens appetitum superiorem quam Angelus inferior', 'habens appetitum superiorem quam Angelus inferior', 'habens appetitum superiorem quam Angelus inferior'), 'having a higher appetite than the inferior angel', 'thing having a higher appetite than the inferior angel').
+st_adjective(having_a_more_universal_knowledge, la('habens scientiam magis universalem', 'habens scientiam magis universalem', 'habens scientiam magis universalem'), 'having a more universal knowledge', 'thing having a more universal knowledge').
+st_adjective(having_always_a_more_perfect_knowledge_than_the_lower, la('semper perfectiorem scientiam habens quam inferior', 'semper perfectiorem scientiam habens quam inferior', 'semper perfectiorem scientiam habens quam inferior'), 'ever having a more perfect knowledge than the inferior', 'thing ever having a more perfect knowledge than the inferior').
+st_adjective(having_nothing_left_to_enlighten_the_lower_about, la('non habens unde inferiores ulterius illuminet', 'non habens unde inferiores ulterius illuminet', 'non habens unde inferiores ulterius illuminet'), 'having nothing more to communicate to the inferior', 'thing having nothing more to communicate to the inferior').
+st_adjective(illuminating_a_higher_angel, la('illuminans Angelum superiorem', 'illuminans Angelum superiorem', 'illuminans Angelum superiorem'), 'enlightening a superior angel', 'thing enlightening a superior angel').
+st_adjective(illuminating_another_angel, la('illuminans alium Angelum', 'illuminans alium Angelum', 'illuminans alium Angelum'), 'enlightening another angel', 'thing enlightening another angel').
+st_adjective(imparting_to_the_lower_all_it_receives_from_god, la('impartiens subiectis quidquid a Deo percipit', 'impartiens subiectis quidquid a Deo percipit', 'impartiens subiectis quidquid a Deo percipit'), 'imparting to those below it whatever it receives from God', 'thing imparting to those below it whatever it receives from God').
+st_adjective(in_the_fullest_participation_of_the_divine_goodness, la('in plenissima participatione divinae bonitatis existens', 'in plenissima participatione divinae bonitatis existens', 'in plenissima participatione divinae bonitatis existens'), 'enjoying the plenitude of participation of the Divine goodness', 'thing enjoying the plenitude of participation of the Divine goodness').
+st_adjective(kindling_others_by_love, la('alios per amorem incendens', 'alios per amorem incendens', 'alios per amorem incendens'), 'kindling others by love', 'thing kindling others by love').
+st_adjective(knowing_the_mystery_of_the_incarnation_before_it_was_fulfilled, la('cognoscens mysterium incarnationis antequam completum est', 'cognoscens mysterium incarnationis antequam completum est', 'cognoscens mysterium incarnationis antequam completum est'), 'knowing the Mystery of the Incarnation before it was accomplished', 'thing knowing the Mystery of the Incarnation before it was accomplished').
+st_adjective(manifesting_to_another_the_truth_it_knows, la('manifestans alteri veritatem quam ipse cognoscit', 'manifestans alteri veritatem quam ipse cognoscit', 'manifestans alteri veritatem quam ipse cognoscit'), 'manifesting to another the truth which it knows', 'thing manifesting to another the truth which it knows').
+st_adjective(never_passed_over_by_god, la('nunquam a Deo praetermissus', 'nunquam a Deo praetermissa', 'nunquam a Deo praetermissum'), 'never passed over by God', 'thing never passed over by God').
+st_adjective(possessing_now_the_beatitude_we_hope_for, la('possidens nunc beatitudinem quam nos in futuro expectamus', 'possidens nunc beatitudinem quam nos in futuro expectamus', 'possidens nunc beatitudinem quam nos in futuro expectamus'), 'possessing now the beatitude which we hope to obtain', 'thing possessing now the beatitude which we hope to obtain').
+st_adjective(teaching_his_superiors, la('docens superiores', 'docens superiores', 'docens superiores'), 'teaching his superiors', 'thing teaching his superiors').
+st_sense(sensus(quantum_ad_visionem_divinae_essentiae), 'quantum ad visionem divinae essentiae', 'as to the vision of the Essence of God').
+st_sense(sensus(quantum_ad_rationes_divinorum_operum), 'quantum ad rationes divinorum operum', 'as to the types of the Divine works').
+st_sense(sensus(ultima_forma_completiva_vel_sicut_imago_ab_exemplari), 'sicut imago ab exemplari, vel sicut subiectum ab ultima forma completiva', 'as the image from the exemplar, or as the subject by the ultimate perfecting form').
+st_sense(sensus(per_dispositiones_ad_ultimam_formam), 'per illuminationes quae sunt quasi dispositiones ad ultimam formam', 'by enlightenments which are as dispositions to the ultimate form').
+st_sense(sensus(sicut_deus_purgat_et_perficit_immutando_intellectum_et_voluntatem), 'sicut Deus purgat et perficit, immutando intellectum et voluntatem', 'as God cleanses and perfects, by changing the intellect and will').
+st_sense(sensus(sicut_angelus_purgat_a_nescientia_et_perficit_in_veritatem_cognitam), 'sicut Angelus purgat a nescientia, et perficit in veritatem cognitam', 'as an angel cleanses from nescience and perfects unto the knowledge of truth').
+st_sense(sensus(inducendo_ad_amorem_dei_per_modum_persuadentis), 'inducendo alium ad amorem Dei per modum persuadentis', 'by inducing another to love God by persuasion').
+st_sense(sensus(immutando_ipsam_voluntatem), 'immutando ipsam voluntatem', 'by changing the will itself').
+st_sense(sensus(quantum_ad_eminentiorem_modum_intelligendi), 'quantum ad eminentiorem modum intelligendi', 'as regards the more eminent mode of knowledge').
+st_sense(sensus(quantum_ad_plura_scita), 'quantum ad plura scita', 'as regards more things known').
+st_sense(sensus(non_ita_plene_sicut_superioribus), 'non ita plene cognitum sicut superioribus', 'not known as fully as by the superior angels').
+st_sense(sensus(penitus_ignotum), 'penitus ignotum', 'entirely unknown').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7678,6 +7720,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(ordo_spiritualium_substantiarum, m).
 name_gender(ordo_iustitiae, m).
 name_gender(scientia_apostolorum, f).
 name_gender(finis_gubernationis_mundi, m).
