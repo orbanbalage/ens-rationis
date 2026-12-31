@@ -133,7 +133,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 530).
+    aggregate_all(count, encoded_article(_), 534).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -345,6 +345,14 @@ test(the_will, [nondet]) :-
 
 %   q.83: man has free choice (a.1); it is a power, not a habit (a.2),
 %   an appetitive power (a.3), and not a power other than the will (a.4).
+%   q.110: the corporeal creature is governed by the angels (a.1); they
+%   cannot give form to matter immediately (a.2); they can move bodies
+%   locally (a.3); they cannot work miracles (a.4).
+test(angels_and_bodies, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo, 3-respondeo(1), 3-respondeo(2), 4-respondeo(1)]),
+           prove_ratio(st(i, 110, A), P, _)),
+    conclusio(st(i, 110, 4), prop(e, angel, able_to_work_miracles)).
+
 %   q.109: the demons are still in the orders as to nature (a.1); there
 %   is precedence among them (a.2); one does not enlighten another (a.3);
 %   the good angels preside over the bad (a.4).
