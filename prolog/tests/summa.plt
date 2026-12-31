@@ -28,11 +28,11 @@ encoded(A) :- encoded_article(A).
 test(bilingual, Problems == []) :-
     check_bilingual(Problems).
 
-test(forty_eight_questions, [nondet]) :-
-    aggregate_all(count, question(st(i, _), part(i), _), 48).
+test(sixty_three_questions, [nondet]) :-
+    aggregate_all(count, question(st(i, _), part(i), _), 63).
 
-test(two_hundred_fifty_articles, [nondet]) :-
-    aggregate_all(count, article(st(i, _, _), _, _, _), 250).
+test(three_hundred_twenty_two_articles, [nondet]) :-
+    aggregate_all(count, article(st(i, _, _), _, _, _), 322).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -91,8 +91,8 @@ test(respondeo_not_split, [nondet]) :-
 test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
-test(all_two_hundred_fifty_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 250).
+test(all_two_hundred_fifty_five_articles_encoded, [nondet]) :-
+    aggregate_all(count, encoded_article(_), 255).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -220,6 +220,17 @@ test(love_proper_to_holy_ghost, [nondet]) :-
     conclusio(st(i, 37, 1), prop(a, nomen_amoris, the_proper_name_of_the_holy_ghost)),
     conclusio(st(i, 37, 2), prop(a, locutio_pater_et_filius_diligunt_se_spiritu_sancto, a_true_locution)),
     ratio(st(i, 37, 2), ad(3), _, prop(a, persona_patris, loving_himself_by_the_holy_ghost)).
+
+%   q.50: the angel is incorporeal, a form without matter, the angels
+%   exceed all material multitude, no two are of one species, and they
+%   are incorruptible (from a.2).
+test(substance_of_the_angels, [nondet]) :-
+    conclusio(st(i, 50, 1), prop(a, angel, incorporeal)),
+    prove_ratio(st(i, 50, 2), respondeo, _),
+    conclusio(st(i, 50, 4), prop(e, angel, of_one_species_with_another_angel)),
+    ratio(st(i, 50, 5), respondeo, Ps, _),
+    memberchk(supra(st(i, 50, 2))-_, Ps),
+    prove_ratio(st(i, 50, 5), respondeo, _).
 
 %   q.49: good is the cause of evil, per accidens only; God causes the
 %   evil of pain, not of fault; there is no supreme evil (from q.48 a.4).
