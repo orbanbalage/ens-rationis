@@ -6997,6 +6997,66 @@ st_sense(sensus(quantum_ad_intellectum_qui_per_rationem_veritatem_diiudicat), 'q
 st_sense(sensus(quantum_ad_id_quod_accidit_in_somno_quod_non_imputatur_homini), 'quantum ad id quod accidit in somno, quod non imputatur homini', 'as regards what occurs in sleep, which is not imputed to man').
 st_sense(sensus(quantum_ad_hominem_utentem_ratione), 'quantum ad hominem utentem ratione', 'as regards man using his reason').
 
+%   ---------------------------------------------------------------- I q.95
+
+st_name(homo_post_peccatum, 'homo post peccatum', 'man after sin').
+st_name(opera_primi_hominis, 'opera primi hominis', 'the works of the first man').
+st_adjective(able_to_advance_by_merit, la('potens proficere per meritum', 'potens proficere per meritum', 'potens proficere per meritum'), 'able to advance by merit', 'thing able to advance by merit').
+st_adjective(able_to_hate_the_malice_of_the_demons, la('potens habere odio malitiam Daemonum', 'potens habere odio malitiam Daemonum', 'potens habere odio malitiam Daemonum'), 'able to hate the demons\' malice', 'thing able to hate the demons\' malice').
+st_adjective(better_off_than_in_the_state_of_innocence, la('melioris conditionis quam in statu innocentiae', 'melioris conditionis quam in statu innocentiae', 'melioris conditionis quam in statu innocentiae'), 'better off than in the state of innocence', 'thing better off than in the state of innocence').
+st_adjective(consenting_to_grace_in_the_first_instant_of_his_creation, la('gratiae consentiens in primo instanti suae creationis', 'gratiae consentiens in primo instanti suae creationis', 'gratiae consentiens in primo instanti suae creationis'), 'one consenting to grace in the first moment of his existence', 'one consenting to grace in the first moment of his existence').
+st_adjective(created_in_grace, la('creatus in gratia', 'creata in gratia', 'creatum in gratia'), 'created in grace', 'thing created in grace').
+st_adjective(having_faith, la('habens fidem', 'habens fidem', 'habens fidem'), 'one having faith', 'one having faith').
+st_adjective(having_grace_before_glory, la('habens gratiam ante gloriam', 'habens gratiam ante gloriam', 'habens gratiam ante gloriam'), 'one having grace before glory', 'one having grace before glory').
+st_adjective(having_immoderate_passions, la('habens immoderantiam passionum', 'habens immoderantiam passionum', 'habens immoderantiam passionum'), 'one having immoderation in the passions', 'one having immoderation in the passions').
+st_adjective(having_love_and_joy_of_present_good, la('habens amorem et gaudium boni praesentis', 'habens amorem et gaudium boni praesentis', 'habens amorem et gaudium boni praesentis'), 'one having love and joy of present good', 'one having love and joy of present good').
+st_adjective(having_passions_of_the_soul, la('habens passiones animae', 'habens passiones animae', 'habens passiones animae'), 'one having passions of the soul', 'one having passions of the soul').
+st_adjective(having_passions_only_consequent_on_the_judgment_of_reason, la('habens passiones non nisi ex rationis iudicio consequentes', 'habens passiones non nisi ex rationis iudicio consequentes', 'habens passiones non nisi ex rationis iudicio consequentes'), 'one having passions only as consequent upon the judgment of reason', 'one having passions only as consequent upon the judgment of reason').
+st_adjective(having_passions_with_evil_as_their_object, la('habens passiones quae respiciunt malum', 'habens passiones quae respiciunt malum', 'habens passiones quae respiciunt malum'), 'one having passions with evil as their object', 'one having passions with evil as their object').
+st_adjective(having_penance_and_mercy_in_habit_but_not_in_act, la('habens poenitentiam et misericordiam secundum habitum, sed non secundum actum', 'habens poenitentiam et misericordiam secundum habitum, sed non secundum actum', 'habens poenitentiam et misericordiam secundum habitum, sed non secundum actum'), 'one having penance and mercy as habits, but not as to their acts', 'one having penance and mercy as habits, but not as to their acts').
+st_adjective(having_perfect_moral_virtue, la('habens virtutem moralem perfectam', 'habens virtutem moralem perfectam', 'habens virtutem moralem perfectam'), 'one having perfect moral virtue', 'one having perfect moral virtue').
+st_adjective(having_perseverance, la('habens perseverantiam', 'habens perseverantiam', 'habens perseverantiam'), 'one having perseverance', 'one having perseverance').
+st_adjective(having_the_lower_appetite_wholly_subject_to_reason, la('habens inferiorem appetitum rationi totaliter subiectum', 'habens inferiorem appetitum rationi totaliter subiectum', 'habens inferiorem appetitum rationi totaliter subiectum'), 'one having the inferior appetite wholly subject to reason', 'one having the inferior appetite wholly subject to reason').
+st_adjective(having_virtues_competent_per_se_to_moderate_the_passions, la('habens virtutes quibus per se convenit passiones moderari', 'habens virtutes quibus per se convenit passiones moderari', 'habens virtutes quibus per se convenit passiones moderari'), 'one having virtues "per se" competent to moderate the passions', 'one having virtues "per se" competent to moderate the passions').
+st_adjective(impassible, la('impassibilis', 'impassibilis', 'impassibile'), 'impassible', 'thing impassible').
+st_adjective(less_meritorious_than_ours_as_to_the_proportionate_degree_of_the_work, la('minus efficax ad merendum quam opera nostra secundum quantitatem operis proportionalem', 'minus efficacia ad merendum quam opera nostra secundum quantitatem operis proportionalem', 'minus efficax ad merendum quam opera nostra secundum quantitatem operis proportionalem'), 'less meritorious than ours as to the proportionate degree of the work', 'thing less meritorious than ours as to the proportionate degree of the work').
+st_adjective(made_in_the_rectitude_of_the_first_state, la('factus in rectitudine primi status', 'facta in rectitudine primi status', 'factum in rectitudine primi status'), 'made in the rectitude of the primitive state', 'thing made in the rectitude of the primitive state').
+st_adjective(made_into_a_quickening_spirit, la('factus in spiritum vivificantem', 'facta in spiritum vivificantem', 'factum in spiritum vivificantem'), 'made into a quickening spirit', 'thing made into a quickening spirit').
+st_adjective(meriting_grace_by_an_act_of_nature, la('merens gratiam per actum naturae', 'merens gratiam per actum naturae', 'merens gratiam per actum naturae'), 'one meriting grace by an act of nature', 'one meriting grace by an act of nature').
+st_adjective(more_meritorious_than_ours_as_to_grace, la('efficacius ad merendum quam opera nostra ex parte gratiae', 'efficaciora ad merendum quam opera nostra ex parte gratiae', 'efficacius ad merendum quam opera nostra ex parte gratiae'), 'more meritorious than ours on the part of grace', 'thing more meritorious than ours on the part of grace').
+st_adjective(more_meritorious_than_ours_as_to_the_absolute_degree_of_the_work, la('efficacius ad merendum quam opera nostra secundum absolutam quantitatem operis', 'efficaciora ad merendum quam opera nostra secundum absolutam quantitatem operis', 'efficacius ad merendum quam opera nostra secundum absolutam quantitatem operis'), 'more meritorious than ours as to the absolute degree of the work', 'thing more meritorious than ours as to the absolute degree of the work').
+st_adjective(one_in_whom_god_first_showed_what_free_will_could_do, la('in quo Deus prius ostendit quid posset liberum arbitrium', 'in quo Deus prius ostendit quid posset liberum arbitrium', 'in quo Deus prius ostendit quid posset liberum arbitrium'), 'one in whom God first showed what free-will could do', 'one in whom God first showed what free-will could do').
+st_adjective(one_in_whom_reason_was_subject_to_god_and_the_lower_powers_to_reason, la('in quo ratio erat Deo subiecta, inferiores autem vires rationi', 'in quo ratio erat Deo subiecta, inferiores autem vires rationi', 'in quo ratio erat Deo subiecta, inferiores autem vires rationi'), 'one in whom reason was subject to God, and the lower powers to reason', 'one in whom reason was subject to God, and the lower powers to reason').
+st_adjective(one_in_whom_there_is_sin_or_unhappiness, la('in quo est peccatum vel miseria', 'in quo est peccatum vel miseria', 'in quo est peccatum vel miseria'), 'one in whom there is sin or unhappiness', 'one in whom there is sin or unhappiness').
+st_adjective(one_to_whom_some_evil_is_present_or_imminent, la('cui aliquod malum adest vel imminet', 'cui aliquod malum adest vel imminet', 'cui aliquod malum adest vel imminet'), 'one to whom some evil is present or imminent', 'one to whom some evil is present or imminent').
+st_adjective(one_whose_flesh_lusts_against_the_spirit, la('cuius caro concupiscit adversus spiritum', 'cuius caro concupiscit adversus spiritum', 'cuius caro concupiscit adversus spiritum'), 'one whose flesh lusts against the spirit', 'one whose flesh lusts against the spirit').
+st_adjective(possessing_all_the_virtues_in_a_certain_sense, la('habens aliqualiter omnes virtutes', 'habens aliqualiter omnes virtutes', 'habens aliqualiter omnes virtutes'), 'one possessing in a certain sense all the virtues', 'one possessing in a certain sense all the virtues').
+st_adjective(possessing_the_holy_ghost, la('habens spiritum sanctum', 'habens spiritum sanctum', 'habens spiritum sanctum'), 'one possessing the Holy Ghost', 'one possessing the Holy Ghost').
+st_adjective(so_disposed_as_to_grieve_for_sin_or_unhappiness_if_there_were_any, la('sic dispositus ut, si peccatum praecessisset, doleret, et si miseriam in alio videret, eam pro posse repelleret', 'sic disposita ut, si peccatum praecessisset, doleret, et si miseriam in alio videret, eam pro posse repelleret', 'sic dispositum ut, si peccatum praecessisset, doleret, et si miseriam in alio videret, eam pro posse repelleret'), 'one so disposed that he would repent, if there had been a sin to repent for, and would remedy unhappiness seen in another', 'one so disposed that he would repent, if there had been a sin to repent for, and would remedy unhappiness seen in another').
+st_adjective(works_done_with_less_strife_and_difficulty_than_ours, la('opus cum minori pugna et difficultate factum quam nostra', 'opera cum minori pugna et difficultate facta quam nostra', 'opus cum minori pugna et difficultate factum quam nostra'), 'works done with less strife and difficulty than ours', 'work done with less strife and difficulty than ours').
+st_adjective(works_in_which_resisting_temptation_would_not_have_been_meritorious, la('opus in quo resistere tentationi non fuisset meritorium', 'opera in quibus resistere tentationi non fuisset meritorium', 'opus in quo resistere tentationi non fuisset meritorium'), 'works in which resisting temptation would not have been meritorious', 'work in which resisting temptation would not have been meritorious').
+st_adjective(works_of_a_man_of_greater_virtue, la('opus hominis maioris virtutis', 'opera hominis maioris virtutis', 'opus hominis maioris virtutis'), 'works of a man of greater virtue', 'work of a man of greater virtue').
+st_adjective(works_of_one_less_in_need_of_grace_than_we, la('opus eius qui minus indiget gratia quam nos', 'opera eius qui minus indiget gratia quam nos', 'opus eius qui minus indiget gratia quam nos'), 'works of one less in need of grace than we', 'work of one less in need of grace than we').
+st_adjective(works_of_one_who_works_without_difficulty, la('opus eius qui sine difficultate operatur', 'opera eius qui sine difficultate operatur', 'opus eius qui sine difficultate operatur'), 'works of one who works without difficulty', 'work of one who works without difficulty').
+st_adjective(works_proceeding_from_a_grace_that_met_no_obstacle_in_human_nature, la('opus ex gratia procedens nullo obstaculo in natura humana invento', 'opera ex gratia procedentia nullo obstaculo in natura humana invento', 'opus ex gratia procedens nullo obstaculo in natura humana invento'), 'works proceeding from a grace that met with no obstacle in human nature', 'work proceeding from a grace that met with no obstacle in human nature').
+st_sense(sensus(secundum_animam), 'secundum animam', 'as regards the soul').
+st_sense(sensus(sicut_nunc_est_in_fidelibus_qui_statim_post_mortem_admittuntur), 'non sic sicut nunc est in fidelibus, qui admittuntur ad perceptionem haereditatis aeternae statim post mortem', 'not as the faithful possess Him now, who are admitted to eternal happiness directly after death').
+st_sense(sensus(aliquo_modo_sicut_in_aliis_iustis), 'aliquo modo, sicut in aliis iustis', 'in some degree, as in other just souls').
+st_sense(sensus(ex_creatione_naturae), 'ex creatione naturae', 'by virtue of the nature wherein he was created').
+st_sense(sensus(ex_superadditione_gratiae), 'ex superadditione gratiae', 'by virtue of the grace which was added').
+st_sense(sensus(de_passionibus_rationi_repugnantibus), 'de passionibus rationi repugnantibus', 'of the passions rebelling against reason').
+st_sense(sensus(de_passionibus_ex_iudicio_rationis_consequentibus), 'de passionibus ex iudicio rationis consequentibus', 'of the passions consequent upon the judgment of reason').
+st_sense(sensus(quantum_ad_passiones_quae_removent_dispositionem_naturalem), 'quantum ad passiones quae removent dispositionem naturalem', 'as regards the passions which alter the disposition of nature').
+st_sense(sensus(quantum_ad_omnem_passionem), 'quantum ad omnem passionem', 'as regards every passion').
+st_sense(sensus(prout_perseverantia_est_circumstantia_virtutis), 'prout perseverantia est circumstantia virtutis, quae significat continuationem virtutis absque interruptione', 'of perseverance as a circumstance of virtue, an uninterrupted continuation of virtue').
+st_sense(sensus(prout_perseverantia_est_quaedam_virtus), 'prout perseverantia est quaedam virtus, quae significat habitum quo quis eligit perseverare in bono', 'of perseverance as a particular virtue, a habit whereby a man makes a choice of persevering in good').
+st_sense(sensus(quantum_ad_plura_ad_quae_indigemus_gratia), 'quantum ad plura ad quae homo post peccatum indiget gratia', 'as to the more things for which man after sin requires grace').
+st_sense(sensus(quantum_ad_principalem_necessitatem_gratiae_ad_vitam_aeternam), 'quantum ad principalem necessitatem gratiae, ad vitam aeternam consequendam', 'as to the chief need of grace, to obtain eternal life').
+st_sense(sensus(quantum_ad_quantitatem_operis_proportionalem), 'quantum ad quantitatem operis proportionalem', 'as to the proportionate degree of the work').
+st_sense(sensus(quantum_ad_radicem_caritatis_et_gratiae), 'quantum ad radicem caritatis et gratiae', 'as to the root of merit, which is grace and charity').
+st_sense(sensus(secundum_opinionem_ponentium_quod_gratiam_non_haberet), 'secundum opinionem ponentium quod gratiam non haberet', 'according to the opinion of those who say that he did not possess grace').
+st_sense(sensus(si_gratiam_habuit), 'si gratiam habuit', 'if he possessed grace').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -7090,6 +7150,7 @@ plural_name(species_intelligibiles_nostri_intellectus).
 plural_name(species_sensibiles).
 plural_name(res_materiales).
 plural_name(acta_dormientis_contra_mores).
+plural_name(opera_primi_hominis).
 plural_name(deus_et_mens_humana).
 plural_name(animae_mortuorum).
 plural_name(animae_sanctorum_deum_videntes).
@@ -7190,6 +7251,8 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(homo_post_peccatum, m).
+name_gender(opera_primi_hominis, f).
 name_gender(primus_homo, m).
 name_gender(anima_primi_hominis, f).
 name_gender(homo_in_statu_innocentiae, m).
