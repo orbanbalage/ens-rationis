@@ -105,7 +105,7 @@ ratio(st(i_ii, 1, 2), obj(2),
 %   is in the reason.
 ratio(st(i_ii, 1, 2), obj(3),
       [ implicitum_quod_agit_propter_finem_voluntatem_habet - prop(a, acting_for_an_end, having_a_will),
-        voluntas_in_ratione_est_ergo_agere_propter_finem_est_rationalis_naturae - prop(a, having_a_will, having_reason),
+        voluntas_in_ratione_est_ut_dicitur_in_iii_de_anima - prop(a, having_a_will, having_reason),
         implicitum_quod_ratione_caret_rationem_non_habet - prop(e, quod_ratione_caret, having_reason) ],
       prop(e, quod_ratione_caret, acting_for_an_end)).
 %   Sed contra: the Philosopher proves that not only mind but also
@@ -144,7 +144,7 @@ st_cite(agere_propter_finem_est_ordinare_suam_actionem_ad_finem, 'agere propter 
 st_cite(ordinare_ad_finem_est_rationis_opus, 'Sed hoc est rationis opus', 'But this is the work of reason').
 st_cite(implicitum_quod_ratione_caret_rationem_non_habet, '(implicitum:) quod ratione caret, rationem non habet', '(implicit:) what lacks reason has not reason').
 st_cite(implicitum_quod_agit_propter_finem_voluntatem_habet, '(implicitum:) quod agit propter finem, voluntatem habet, quia bonum et finis est obiectum voluntatis', '(implicit:) what acts for an end has a will, because the good and the end is the object of the will').
-st_cite(voluntas_in_ratione_est_ergo_agere_propter_finem_est_rationalis_naturae, 'Sed voluntas in ratione est, ut dicitur in III de anima', 'But "the will is in the reason"').
+st_cite(voluntas_in_ratione_est_ut_dicitur_in_iii_de_anima, 'Sed voluntas in ratione est, ut dicitur in III de anima', 'But "the will is in the reason"').
 st_cite(non_solum_intellectus_sed_etiam_natura_agit_propter_finem, 'philosophus probat in II Physic., quod non solum intellectus, sed etiam natura agit propter finem', 'The Philosopher proves ... that "not only mind but also nature acts for an end."').
 st_cite(omnia_agentia_necesse_est_agere_propter_finem, 'omnia agentia necesse est agere propter finem ... Agens autem non movet nisi ex intentione finis', 'Every agent, of necessity, acts for an end ... But an agent does not move except out of intention for an end').
 st_cite(quae_ratione_carent_tendunt_in_finem_per_naturalem_inclinationem, 'Illa vero quae ratione carent, tendunt in finem per naturalem inclinationem, quasi ab alio mota, non autem a seipsis', 'But those things that lack reason tend to an end, by natural inclination, as being moved by another and not by themselves').

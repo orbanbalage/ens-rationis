@@ -468,7 +468,8 @@ FS_AD_ALL = []
 FS_SC_AS_OBJ = {}
 # I-II q.5 a.8: the reply to the first objection ("Et per hoc patet
 # responsio ad primum") closes the English respondeo without a label.
-FS_EN_FIXES = {5: [(" Wherefore the reply to the first Objection is clear.<br>",
+FS_EN_FIXES = {1: [("I answer that Each thing", "I answer that, Each thing")],
+               5: [(" Wherefore the reply to the first Objection is clear.<br>",
                     "<br>\n  <p><b><i>Reply to Objection 1:</i></b> Wherefore the reply to the first Objection is clear.<br>")]}
 # I-II q.3 a.2 ad 5, "Et per hoc patet solutio ad quintum, et ad sextum":
 # the Benziger English leaves the line out.
