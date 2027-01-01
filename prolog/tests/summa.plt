@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 606).
+    aggregate_all(count, encoded_article(_), 614).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,18 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.5: man can attain happiness (a.1), one more than another as to
+%   its enjoyment (a.2), but not in this life (a.3); perfect happiness
+%   cannot be lost (a.4), nor be attained by nature (a.5) or through a
+%   creature (a.6); works are required (a.7), and every man desires it
+%   (a.8).
+test(attainment_of_happiness, [nondet]) :-
+    forall(member(A-P, [1-ad(1), 2-respondeo(2), 2-ad(3), 3-respondeo(3), 3-ad(3), 4-respondeo(3), 5-ad(1), 5-ad(2), 7-ad(2), 8-respondeo]),
+           prove_ratio(st(i_ii, 5, A), P, _)),
+    conclusio(st(i_ii, 5, 3), prop(e, homo_in_hac_vita, capax_beatitudinis)),
+    conclusio(st(i_ii, 5, 6), prop(a, beatitudo_perfecta, factum_immediate_a_deo)),
+    conclusio(st(i_ii, 5, 8), prop(a, man, appetens_beatitudinem)).
+
 %   I-II q.4: delight is required for happiness (a.1), vision ranks
 %   before it (a.2); the soul of a saint can be happy without the body
 %   (a.5); external goods are not required for perfect happiness (a.7),
