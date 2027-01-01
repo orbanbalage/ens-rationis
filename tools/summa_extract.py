@@ -31,7 +31,7 @@ PART = {"ct": "I", "isi": "FP", "id": "i", "ref": "part(1)", "dir": "prima_pars"
         "name": "I"}
 FS_PART = {"ct": "I-II", "isi": "FS", "id": "i_ii", "ref": "part(i_ii)",
            "dir": "prima_secundae", "name": "I-II"}
-FS_CT_FILES = ["sth2001.html"]
+FS_CT_FILES = ["sth2001.html", "sth2006.html"]
 CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html",
             "sth1044.html", "sth1050.html", "sth1065.html",
             "sth1075.html", "sth1077.html", "sth1084.html", "sth1090.html",
@@ -308,6 +308,14 @@ def english_prologue(head):
 
 # ---------------------------------------------------------------- Latin titles
 
+def split_fixed(q, prologue):
+    for old, new in PROLOGUE_SPLIT_FIXES.get(q, []):
+        if old not in prologue:
+            raise SystemExit("q%d: prologue fix no longer applies" % q)
+        prologue = prologue.replace(old, new)
+    return prologue
+
+
 def latin_titles(prologue, n):
     """The articles as the prologue lists them: 'Primo, utrum ...'."""
     pat = r"\b(" + "|".join(o.capitalize() for o in ORDINALS) + r")(?:,| )\s*(.*?)(?=(?:\b(?:" + \
@@ -339,6 +347,10 @@ def pl_atom(s):
 # accidente" seventh, while a.6 is on the accidental dispositions and a.7
 # on the body in between.
 PROLOGUE_SWAPS = {76: [(6, 7)]}
+# Misprints in a Corpus Thomisticum prologue that hide where an article's
+# title begins (I-II q.12: "vel voluntatis secundo, utrum"); used only to
+# split the titles, the prologue text is kept as printed.
+PROLOGUE_SPLIT_FIXES = {}
 
 LATIN_QTITLES = {
     2: "De Deo, an Deus sit",
@@ -464,19 +476,25 @@ LATIN_QTITLES = {
 
 # The Prima Secundae: its own tables, keyed by question as above.
 FS_SINGLE = set()
-FS_AD_ALL = []
+# I-II q.6 a.8: "Et per hoc patet responsio ad obiecta", one reply to all.
+FS_AD_ALL = [(6, 8)]
 FS_SC_AS_OBJ = {}
 # I-II q.5 a.8: the reply to the first objection ("Et per hoc patet
 # responsio ad primum") closes the English respondeo without a label.
 FS_EN_FIXES = {1: [("I answer that Each thing", "I answer that, Each thing")],
                5: [(" Wherefore the reply to the first Objection is clear.<br>",
-                    "<br>\n  <p><b><i>Reply to Objection 1:</i></b> Wherefore the reply to the first Objection is clear.<br>")]}
+                    "<br>\n  <p><b><i>Reply to Objection 1:</i></b> Wherefore the reply to the first Objection is clear.<br>")],
+               # I-II q.17 a.6 ad 3 stands without its label.
+               17: [("The reply to the third object is evident from what has been said.",
+                     "Reply to Objection 3: The reply to the third object is evident from what has been said.")]}
 # I-II q.3 a.2 ad 5, "Et per hoc patet solutio ad quintum, et ad sextum":
 # the Benziger English leaves the line out.
 FS_OWN_EN = {(3, 2, "ad(5)"): "And by this the reply to the fifth and the sixth "
              "objections is clear."}
 FS_MOVE_EN = {}
 FS_PROLOGUE_SWAPS = {}
+FS_PROLOGUE_SPLIT_FIXES = {12: [("vel voluntatis secundo, utrum", "vel voluntatis. Secundo, utrum")],
+                           20: [("vel in actu exteriori secundo, utrum", "vel in actu exteriori. Secundo, utrum")]}
 
 FS_LATIN_QTITLES = {
     1: "De ultimo fine hominis",
@@ -484,6 +502,22 @@ FS_LATIN_QTITLES = {
     3: "Quid sit beatitudo",
     4: "De his quae ad beatitudinem exiguntur",
     5: "De adeptione beatitudinis",
+    6: "De voluntario et involuntario",
+    7: "De circumstantiis humanorum actuum",
+    8: "De voluntate, quorum sit ut volitorum",
+    9: "De motivo voluntatis",
+    10: "De modo quo voluntas movetur",
+    11: "De fruitione, quae est actus voluntatis",
+    12: "De intentione",
+    13: "De electione, quae est actus voluntatis respectu eorum quae sunt ad finem",
+    14: "De consilio, quod electionem praecedit",
+    15: "De consensu, qui est actus voluntatis in comparatione ad ea quae sunt ad finem",
+    16: "De usu, qui est actus voluntatis in comparatione ad ea quae sunt ad finem",
+    17: "De actibus imperatis a voluntate",
+    18: "De bonitate et malitia humanorum actuum in generali",
+    19: "De bonitate et malitia actus interioris voluntatis",
+    20: "De bonitate et malitia exteriorum actuum humanorum",
+    21: "De his quae consequuntur actus humanos ratione bonitatis et malitiae",
 }
 
 
@@ -507,7 +541,7 @@ def write_question(q, la, en, outdir):
     if arts != en_arts:
         raise SystemExit("q%d: articles differ: %s vs %s" % (q, arts, en_arts))
     titles = ([LATIN_QTITLES[q]] if q in SINGLE
-              else latin_titles(la[(q, 0, "prologue")], len(arts)))
+              else latin_titles(split_fixed(q, la[(q, 0, "prologue")]), len(arts)))
     for a, b in PROLOGUE_SWAPS.get(q, []):
         titles[a - 1], titles[b - 1] = titles[b - 1], titles[a - 1]
     L = []
@@ -571,7 +605,7 @@ def write_question(q, la, en, outdir):
 
 def main():
     global PART, CT_FILES, SINGLE, AD_ALL, SC_AS_OBJ, EN_FIXES, OWN_EN, MOVE_EN, \
-        PROLOGUE_SWAPS, LATIN_QTITLES
+        PROLOGUE_SWAPS, PROLOGUE_SPLIT_FIXES, LATIN_QTITLES
     args = sys.argv[1:]
     if args[:2] == ["--part", "FS"]:
         args = args[2:]
@@ -579,6 +613,7 @@ def main():
         SINGLE, AD_ALL, SC_AS_OBJ, EN_FIXES, OWN_EN, MOVE_EN, PROLOGUE_SWAPS = \
             FS_SINGLE, FS_AD_ALL, FS_SC_AS_OBJ, FS_EN_FIXES, FS_OWN_EN, FS_MOVE_EN, FS_PROLOGUE_SWAPS
         LATIN_QTITLES = FS_LATIN_QTITLES
+        PROLOGUE_SPLIT_FIXES = FS_PROLOGUE_SPLIT_FIXES
     first, last, outdir = int(args[0]), int(args[1]), args[2]
     la = latin_pieces()
     Path(outdir).mkdir(parents=True, exist_ok=True)
