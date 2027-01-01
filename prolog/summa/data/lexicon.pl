@@ -8704,6 +8704,107 @@ st_sense(sensus(sub_ratione_finalis_boni_et_perfecti), 'sub ratione finalis boni
 st_sense(sensus(de_his_quae_homo_vult_secundum_apprehensionem_rationis), 'de his quae homo vult secundum apprehensionem rationis', 'of those things that man desires according to the apprehension of the reason').
 st_sense(sensus(de_omnibus_quae_vult_homo_naturali_appetitu), 'de omnibus quae vult homo naturali appetitu', 'of all that man desires by his natural appetite').
 
+%   ---------------------------------------------------------------- I-II q.6
+
+st_name(non_velle_et_non_agere, 'hoc quod est non velle et non agere', 'not willing and not acting').
+st_name(ignorantia, 'ignorantia', 'ignorance').
+st_name(ignorantia_antecedens, 'ignorantia antecedens', 'antecedent ignorance').
+st_name(ignorantia_concomitans, 'ignorantia concomitans', 'concomitant ignorance').
+st_name(ignorantia_consequens, 'ignorantia consequens', 'consequent ignorance').
+st_noun(a_principio_intrinseco_cum_cognitione_finis, 'id quod est a principio intrinseco cum aliqua cognitione finis', n, 'thing from an intrinsic principle with some knowledge of the end', a).
+st_noun(a_voluntate_existens, 'id quod est a voluntate', n, 'thing that is from the will', a).
+st_noun(absque_conditione_involuntarium, 'id quod absque conditione est involuntarium', n, 'thing involuntary without condition', a).
+st_noun(absque_conditione_voluntarium, 'id quod absque conditione est voluntarium', n, 'thing voluntary without condition', a).
+st_noun(actum_per_concupiscentiam, 'id quod per concupiscentiam agitur', n, 'thing done through concupiscence', a).
+st_noun(actum_per_metum, 'id quod per metum agitur', n, 'thing done through fear', a).
+st_noun(actus_a_voluntate_imperatus, 'actus a voluntate imperatus', m, 'act commanded by the will', an).
+st_noun(actus_animalis_bruti, 'actus animalis bruti', m, 'act of an irrational animal', an).
+st_noun(actus_cuius_agens_est_dominus, 'actus cuius agens est dominus', m, 'act of which the agent is master', an).
+st_noun(actus_quem_agens_per_se_agere_potest, 'actus quem agens per se agere potest', m, 'act that the agent can do of himself', an).
+st_noun(causa_actus_cum_tristitia, 'causa actus qui cum tristitia est', f, 'cause of an act that is with sadness', a).
+st_noun(causa_eius_quod_veniam_meretur, 'causa eius quod veniam meretur', f, 'cause of what deserves pardon', a).
+st_noun(causa_involuntarii, 'causa involuntarii', f, 'cause of involuntariness', a).
+st_noun(causa_involuntarii_simpliciter, 'causa involuntarii simpliciter', f, 'cause of involuntariness simply', a).
+st_noun(causa_volendi_quod_alias_homo_non_vellet, 'causa volendi quod alias homo non vellet', f, 'cause of man\'s willing what he would not will otherwise', a).
+st_noun(causans_involuntarium, 'id quod involuntarium causat', n, 'thing that causes involuntariness', a).
+st_noun(coactum, 'id quod cogi potest', n, 'thing that can be compelled', a).
+st_noun(comes_omnis_peccati, 'id quod est cum omni peccato', n, 'thing that goes with every sin', a).
+st_noun(communicans_voluntario, 'id quod communicat voluntario', n, 'thing that participates in the voluntary', a).
+st_noun(consonum_voluntati, 'id quod est voluntati consonum', n, 'thing that harmonizes with the will', a).
+st_noun(contra_voluntatem, 'id quod est contra voluntatem', n, 'thing against the will', a).
+st_noun(cui_aliquid_est_potentius, 'id quo aliquid est potentius', n, 'thing than which something is more powerful', a).
+st_noun(cuius_domini_sumus, 'id cuius domini sumus', n, 'thing of which we are masters', a).
+st_noun(cuius_principium_est_intra, 'id cuius principium est intra', n, 'thing whose principle is within', a).
+st_noun(cum_actu_cognitionis, 'id quod est cum aliquo actu cognitionis', n, 'thing that is with some act of knowledge', a).
+st_noun(cum_cognitione_actum, 'id quod cum cognitione agitur', n, 'thing done with knowledge', a).
+st_noun(cum_tristitia_actum, 'id quod cum tristitia agitur', n, 'thing done with grief', a).
+st_noun(dignum_laude_vel_vituperio, 'id quod laude vel vituperio dignum est', n, 'thing deserving praise or blame', a).
+st_noun(ex_necessitate_agens, 'id quod ex necessitate agit', n, 'thing that acts of necessity', a).
+st_noun(exercitus_mediante_alia_potentia, 'actus mediante alia potentia exercitus', m, 'act executed by means of some other power', an).
+st_noun(habens_motum_contra_naturam, 'id cuius motus est contra naturam', n, 'thing whose movement is contrary to nature', a).
+st_noun(ignorantia_eius_quod_etiam_si_sciretur_ageretur, 'ignorantia eius quod, etiam si sciretur, nihilominus ageretur', f, 'ignorance of what would be done even if it were known', an).
+st_noun(ignorantia_voluntaria, 'ignorantia voluntaria', f, 'voluntary ignorance', a).
+st_noun(illatum_voluntati, 'id quod voluntati infertur', n, 'thing done to the will', a).
+st_noun(impedibile_per_violentiam, 'id quod per violentiam impediri potest', n, 'thing that violence can hinder', a).
+st_noun(imputatum_voluntati_quasi_ab_ipsa_existens, 'id quod voluntati imputatur quasi ab ipsa existens', n, 'thing imputed to the will as though proceeding from it', a).
+st_noun(in_quod_voluntas_fertur, 'id in quod voluntas fertur', n, 'thing to which the will is moved', a).
+st_noun(involuntarium, 'id quod est involuntarium', n, 'involuntary thing', an).
+st_noun(involuntarium_simpliciter, 'id quod est simpliciter involuntarium', n, 'thing involuntary simply', a).
+st_noun(magis_voluntarium_quam_involuntarium, 'id quod est magis voluntarium quam involuntarium', n, 'thing voluntary rather than involuntary', a).
+st_noun(misericordia_dignum_et_cum_tristitia_actum, 'id quod misericordia dignum est et cum tristitia agitur', n, 'thing that deserves mercy and is done with regret', a).
+st_noun(motus_novus_animalis, 'motus novus animalis', m, 'new movement of an animal', a).
+st_noun(operatio_rationalis, 'operatio rationalis', f, 'rational operation', a).
+st_noun(per_quod_est_quoddam_involuntarium, 'id per quod quoddam involuntarium est', n, 'thing through which something is involuntary', a).
+st_noun(potentia_cuius_actus_est_inclinatio_ab_interiori_principio, 'potentia cuius actus est inclinatio ab interiori principio cognoscente', f, 'power whose act is an inclination from an interior principle of knowledge', a).
+st_noun(potentia_passiva, 'vis passiva', f, 'passive force', a).
+st_noun(privans_cognitionem_quae_praeexigitur_ad_voluntarium, 'id quod privat cognitionem quae praeexigitur ad voluntarium', n, 'thing that deprives one of the knowledge that voluntariness presupposes', a).
+st_noun(procedens_a_voluntate, 'id quod a voluntate procedit', n, 'thing that proceeds from the will', a).
+st_noun(procedens_ex_perfecta_cognitione_finis, 'id quod ex perfecta cognitione finis procedit', n, 'thing that proceeds from perfect knowledge of the end', a).
+st_noun(quod_agens_nunc_vult, 'id quod agens nunc vult', n, 'thing that the agent now wills', a).
+st_noun(quod_philosophus_et_damascenus_involuntarium_dicunt, 'id quod philosophus et Damascenus involuntarium dicunt', n, 'thing that the Philosopher and Damascene call involuntary', a).
+st_noun(quodammodo_involuntarium, 'id quod quodammodo est involuntarium', n, 'thing involuntary to a certain extent', a).
+st_noun(repugnans_voluntati_secundum_considerationem_tantum, 'id quod voluntati repugnat secundum considerationem tantum', n, 'thing repugnant to the will in consideration only', a).
+st_noun(respiciens_bonum, 'id quod bonum respicit', n, 'thing that regards good', a).
+st_noun(secundum_se_involuntarium, 'id quod secundum se est involuntarium', n, 'thing involuntary in itself', a).
+st_noun(violentum, 'id quod per violentiam fit', n, 'thing done by violence', a).
+st_noun(volitum_propter_aliud, 'id quod propter aliud volumus', n, 'thing that we will for the sake of something else', a).
+st_noun(voluntarium, 'id quod est voluntarium', n, 'voluntary thing', a).
+st_noun(voluntarium_prout_est_in_actu_hic_et_nunc, 'id quod est voluntarium prout est in actu hic et nunc', n, 'thing voluntary as it is in act here and now', a).
+st_noun(voluntarium_secundum_rationem_perfectam, 'id quod est voluntarium secundum rationem perfectam', n, 'thing voluntary in the perfect sense', a).
+st_noun(voluntarium_simpliciter, 'id quod est simpliciter voluntarium', n, 'thing voluntary simply', a).
+st_sense(sensus(a_principio_intrinseco), 'a principio intrinseco', 'from an intrinsic principle').
+st_sense(sensus(absque_deo_sicut_primo_movente), 'absque Deo sicut primo movente', 'without God as First Mover').
+st_sense(sensus(de_his_quae_absolute_dicuntur), 'de his quae absolute dicuntur, sicut calidum et album', 'of things said absolutely, as hot and white').
+st_sense(sensus(de_his_quae_relative_dicuntur_sicut_voluntarium), 'de his quae relative dicuntur, sicut voluntarium quod dicitur etiam propter aliud', 'of things said relatively, as the voluntary, which is said also for the sake of something else').
+st_sense(sensus(de_ignorantia_antecedente_quae_non_est_voluntaria), 'de ignorantia antecedente, quae non est voluntaria', 'of antecedent ignorance, which is not voluntary').
+st_sense(sensus(de_ignorantia_electionis_quae_quodammodo_est_voluntaria), 'de ignorantia electionis, quae quodammodo est voluntaria', 'of ignorance of choice, which is voluntary to a certain extent').
+st_sense(sensus(de_ignorantia_eorum_quae_quis_tenetur_scire), 'de ignorantia eorum quae quis tenetur scire', 'of ignorance of what a man is bound to know').
+st_sense(sensus(de_ignorantia_quae_concomitanter_se_habet_ad_voluntatem), 'de ignorantia quae concomitanter se habet ad voluntatem', 'of the ignorance which is concomitant with the act of the will').
+st_sense(sensus(de_violento_secundum_quid_quantum_ad_membrum_particulare), 'de violento secundum quid, scilicet quantum ad membrum particulare', 'of what is violent in a certain respect, as to the particular limb').
+st_sense(sensus(de_violento_simpliciter), 'de violento simpliciter', 'of what is violent simply').
+st_sense(sensus(de_voluntario_secundum_rationem_imperfectam), 'de voluntario secundum rationem imperfectam', 'of the imperfect voluntary').
+st_sense(sensus(de_voluntario_secundum_rationem_perfectam), 'de voluntario secundum rationem perfectam', 'of the perfect voluntary').
+st_sense(sensus(directe_sicut_ab_agente), 'quod procedit a voluntate directe, sicut ab agente', 'of what proceeds from the will directly, as from its action').
+st_sense(sensus(indirecte_sicut_a_non_agente), 'quod est a voluntate indirecte, sicut a non agente', 'of what is from the will indirectly, as from its inaction').
+st_sense(sensus(manente_in_patiente_voluntate_patiendi), 'manente in eo qui patitur voluntate patiendi, quod non est violentum simpliciter', 'while the will to suffer remains in the patient, which is not violence simply').
+st_sense(sensus(non_velle_in_vi_orationis), 'non velle sumptum in vi orationis, quo non affirmatur actus voluntatis', '"not to will" taken as a sentence, affirming no act of the will').
+st_sense(sensus(non_velle_in_vi_unius_dictionis_ut_nolo), 'non velle sumptum in vi unius dictionis, ut nolo', '"not to will" taken as one word, as "I do not wish"').
+st_sense(sensus(quando_fit_contra_interiorem_inclinationem_passivi), 'quando hoc fit contra interiorem inclinationem passivi', 'when this is done against the interior inclination of the passive subject').
+st_sense(sensus(quando_passivum_movetur_secundum_propriam_inclinationem), 'quando passivum movetur secundum propriam inclinationem', 'when the passive subject is moved according to its own inclination').
+st_sense(sensus(quantum_ad_actum_a_voluntate_imperatum), 'quantum ad actum a voluntate imperatum', 'as to the act commanded by the will').
+st_sense(sensus(quantum_ad_actum_qui_est_immediate_ipsius_voluntatis), 'quantum ad actum qui est immediate ipsius voluntatis', 'as to the act which proceeds immediately from the will').
+st_sense(sensus(quantum_ad_considerationem_actualem_in_particulari_agibili), 'quantum ad considerationem actualem in particulari agibili', 'as to the actual consideration in some particular act').
+st_sense(sensus(quantum_ad_id_quod_potentius_potest_ipsum_movere), 'quantum ad hoc quod potentius potest ipsum movere', 'in that the more powerful can move it').
+st_sense(sensus(quantum_ad_ipsum_motum_appetitivum), 'quantum ad ipsum motum appetitivum, cuius principium intrinsecum est primum in suo genere', 'as to the appetitive movement itself, whose intrinsic principle is first in its genus').
+st_sense(sensus(quantum_ad_motiones_alterius_generis), 'quantum ad motiones ab exteriori principio quae sunt alterius generis', 'as to movements from an extrinsic principle, which are of another genus').
+st_sense(sensus(quantum_ad_potestatem_cognoscendi), 'quantum ad potestatem cognoscendi', 'as to the power of knowing').
+st_sense(sensus(quantum_ad_principium_primum_in_genere_appetitivi_motus), 'quantum ad principium primum in genere appetitivi motus', 'as to the first principle in the genus of appetitive movement').
+st_sense(sensus(quantum_ad_principium_primum_simpliciter), 'quantum ad principium primum simpliciter', 'as to the first principle simply').
+st_sense(sensus(quasi_voluntas_per_violentiam_moveretur), 'quasi voluntas per violentiam moveretur, quod iam non esset cum actu voluntatis', 'as if the will were moved by compulsion, which would no longer be by an act of the will').
+st_sense(sensus(secundum_quod_apprehenditur_ut_bonum_et_conveniens_naturae), 'secundum quod apprehenditur ut bonum et conveniens naturae', 'as it is apprehended as something good and suitable to nature').
+st_sense(sensus(ut_actu_consideret), 'ut actu consideret', 'that one actually consider').
+st_sense(sensus(ut_sit_in_potestate_alicuius_considerare), 'ut sit in potestate alicuius considerare', 'that it be in one\'s power to consider').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -8903,6 +9004,10 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(ignorantia, f).
+name_gender(ignorantia_antecedens, f).
+name_gender(ignorantia_concomitans, f).
+name_gender(ignorantia_consequens, f).
 name_gender(homo_in_hac_vita, m).
 name_gender(beatitudo_perfecta, f).
 name_gender(beatitudo_imperfecta, f).

@@ -34,10 +34,10 @@ test(one_hundred_eighteen_questions, [nondet]) :-
 test(five_hundred_seventy_four_articles, [nondet]) :-
     aggregate_all(count, article(st(i, _, _), _, _, _), 574).
 
-%   The Prima Secundae so far: the treatise on beatitude, I-II qq.1-5.
+%   The Prima Secundae so far: beatitude (I-II qq.1-5) and human acts (qq.6-21).
 test(prima_secundae_questions, [nondet]) :-
-    aggregate_all(count, question(st(i_ii, _), part(i_ii), _), 5),
-    aggregate_all(count, article(st(i_ii, _, _), _, _, _), 40).
+    aggregate_all(count, question(st(i_ii, _), part(i_ii), _), 21),
+    aggregate_all(count, article(st(i_ii, _, _), _, _, _), 134).
 
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 614).
+    aggregate_all(count, encoded_article(_), 622).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,17 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.6: human acts are voluntary (a.1), brutes' acts imperfectly
+%   (a.2); not willing can be voluntary (a.3); the will's own act cannot
+%   be compelled (a.4); violence causes the involuntary (a.5), fear does
+%   not simply (a.6), nor concupiscence (a.7); ignorance does (a.8).
+test(the_voluntary_and_the_involuntary, [nondet]) :-
+    forall(member(A-P, [2-respondeo(2), 4-respondeo(2), 6-respondeo(2), 6-ad(1), 6-ad(3), 7-ad(2), 8-respondeo(4)]),
+           prove_ratio(st(i_ii, 6, A), P, _)),
+    conclusio(st(i_ii, 6, 3), prop(a, non_velle_et_non_agere, voluntarium)),
+    conclusio(st(i_ii, 6, 4), prop(e, voluntas_humana, coactum)),
+    conclusio(st(i_ii, 6, 8), prop(a, ignorantia_antecedens, causa_involuntarii_simpliciter)).
+
 %   I-II q.5: man can attain happiness (a.1), one more than another as to
 %   its enjoyment (a.2), but not in this life (a.3); perfect happiness
 %   cannot be lost (a.4), nor be attained by nature (a.5) or through a
