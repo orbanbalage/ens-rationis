@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 582).
+    aggregate_all(count, encoded_article(_), 590).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -355,6 +355,14 @@ test(the_will, [nondet]) :-
 %   an appetitive power (a.3), and not a power other than the will (a.4).
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
+%   I-II q.2: happiness consists in no external good (a.4, the four
+%   general reasons), nor in any created good, but in God alone (a.8).
+test(things_in_which_happiness_consists, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 4-respondeo(3), 6-respondeo(1), 7-respondeo(2), 8-respondeo(2)]),
+           prove_ratio(st(i_ii, 2, A), P, _)),
+    conclusio(st(i_ii, 2, 4), prop(e, bona_exteriora, in_quo_consistit_beatitudo)),
+    conclusio(st(i_ii, 2, 8), prop(a, god, in_quo_consistit_beatitudo)).
+
 %   I-II q.1: every human action is for an end (a.1); every agent acts
 %   for an end (a.2); one man's will cannot have several last ends
 %   (a.5); irrational creatures concur in man's last end as to the
