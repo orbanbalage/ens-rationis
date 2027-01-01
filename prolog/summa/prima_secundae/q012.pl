@@ -105,7 +105,7 @@ ratio(st(i_ii, 12, 2), obj(2),
 %   Obj 3: as intention regards the end, so does enjoyment; and
 %   enjoyment is always of the last end.
 ratio(st(i_ii, 12, 2), obj(3),
-      [ sicut_intentio_respicit_finem_ita_et_fruitio - if(prop(a, fruitio, semper_respiciens_ultimum_finem), prop(a, intentio, semper_respiciens_ultimum_finem)),
+      [ sicut_intentio_respicit_finem_ita_et_fruitio_ergo_et_intentio_est_ultimi_finis - if(prop(a, fruitio, semper_respiciens_ultimum_finem), prop(a, intentio, semper_respiciens_ultimum_finem)),
         fruitio_semper_est_ultimi_finis - prop(a, fruitio, semper_respiciens_ultimum_finem) ],
       prop(a, intentio, semper_respiciens_ultimum_finem)).
 %   Sed contra: the last end of human wills is one, happiness; if
@@ -133,14 +133,16 @@ solutio(st(i_ii, 12, 2), 1, distinguo(clamor_ad_deum_est_intentio_cordis, sensus
 %   Ad 2: a term is last, not always in respect of the whole, but
 %   sometimes in respect of a part.
 solutio(st(i_ii, 12, 2), 2, distinguo(terminus_habet_rationem_ultimi, sensus(ultimi_respectu_alicuius_partis), sensus(ultimi_respectu_totius))).
-%   Ad 3: the comparison fails.
-solutio(st(i_ii, 12, 2), 3, nego(sicut_intentio_respicit_finem_ita_et_fruitio)).
+%   Ad 3: the comparison fails: enjoyment implies rest in the end, which
+%   belongs to the last end alone, intention movement towards it.  The
+%   step from enjoyment to intention is denied.
+solutio(st(i_ii, 12, 2), 3, nego(sicut_intentio_respicit_finem_ita_et_fruitio_ergo_et_intentio_est_ultimi_finis)).
 
 st_cite(clamor_ad_deum_est_intentio_cordis, 'Dicitur enim in libro sententiarum prosperi, clamor ad Deum est intentio cordis', 'For it is said in the book of Prosper''s Sentences (Sent. 100): "The intention of the heart is a cry to God."').
 st_cite(deus_est_ultimus_finis_humani_cordis, 'Sed Deus est ultimus finis humani cordis', 'But God is the last end of the human heart').
 st_cite(intentio_respicit_finem_secundum_quod_est_terminus, 'Praeterea, intentio respicit finem secundum quod est terminus, ut dictum est', 'Further, intention regards the end as the terminus').
 st_cite(terminus_habet_rationem_ultimi, 'Sed terminus habet rationem ultimi', 'But a terminus is something last').
-st_cite(sicut_intentio_respicit_finem_ita_et_fruitio, 'Praeterea, sicut intentio respicit finem, ita et fruitio', 'Further, just as intention regards the end, so does enjoyment').
+st_cite(sicut_intentio_respicit_finem_ita_et_fruitio_ergo_et_intentio_est_ultimi_finis, 'Praeterea, sicut intentio respicit finem, ita et fruitio ... Ergo et intentio', 'Further, just as intention regards the end, so does enjoyment ... Therefore intention is too').
 st_cite(fruitio_semper_est_ultimi_finis, 'Sed fruitio semper est ultimi finis', 'But enjoyment is always of the last end').
 st_cite(si_intentio_esset_tantum_ultimi_finis_non_essent_diversae_hominum_intentiones, 'Sed contra, ultimus finis humanarum voluntatum est unus, scilicet beatitudo, ut supra dictum est. Si igitur intentio esset tantum ultimi finis, non essent diversae hominum intentiones', 'There is but one last end of human wills, viz. Happiness ... If, therefore, intentions were only of the last end, men would not have different intentions').
 st_cite(quod_patet_esse_falsum_diversae_sunt_hominum_intentiones, 'Quod patet esse falsum', 'which is evidently false').
@@ -295,7 +297,7 @@ ratio(st(i_ii, 12, 5), obj(1),
 %   Obj 2: as intention is of the end, so is enjoyment; and enjoyment
 %   belongs to brutes.
 ratio(st(i_ii, 12, 5), obj(2),
-      [ sicut_intentio_est_finis_ita_et_fruitio - if(prop(a, animal_brutum, capax_fruitionis), prop(a, animal_brutum, intendens_finem_proprie)),
+      [ sicut_intentio_est_finis_ita_et_fruitio_ergo_et_intentio_convenit_brutis - if(prop(a, animal_brutum, capax_fruitionis), prop(a, animal_brutum, intendens_finem_proprie)),
         fruitio_convenit_brutis_animalibus - prop(a, animal_brutum, capax_fruitionis) ],
       prop(a, animal_brutum, intendens_finem_proprie)).
 %   Obj 3: to intend the end belongs to what acts for an end; and brutes
@@ -335,8 +337,11 @@ ratio(st(i_ii, 12, 5), ad(2),
 %   Ad 1: the argument holds of intending as being moved to the end, not
 %   of intending properly.
 solutio(st(i_ii, 12, 5), 1, nego(natura_in_his_quae_cognitione_carent_magis_distat_a_rationali_natura)).
-%   Ad 2: the comparison fails.
-solutio(st(i_ii, 12, 5), 2, nego(sicut_intentio_est_finis_ita_et_fruitio)).
+%   Ad 2: the comparison fails: enjoyment implies no ordering of one
+%   thing to another, as intention does, but rest in the end.  The words
+%   "as intention is of the end, so is enjoyment" are granted; the step
+%   from enjoyment to intention is denied.
+solutio(st(i_ii, 12, 5), 2, nego(sicut_intentio_est_finis_ita_et_fruitio_ergo_et_intentio_convenit_brutis)).
 %   Ad 3: brutes act for an end as moved by another, desiring the end by
 %   natural instinct, not as considering that they can gain it by their
 %   movement.
@@ -344,7 +349,7 @@ solutio(st(i_ii, 12, 5), 3, distinguo(bruta_animalia_agunt_propter_finem, sensus
 
 st_cite(natura_in_his_quae_cognitione_carent_magis_distat_a_rationali_natura, 'Natura enim in his quae cognitione carent, magis distat a rationali natura, quam natura sensitiva, quae est in animalibus brutis', 'For in things void of reason nature stands further apart from the rational nature, than does the sensitive nature in irrational animals').
 st_cite(natura_intendit_finem_etiam_in_his_quae_cognitione_carent, 'Sed natura intendit finem etiam in his quae cognitione carent, ut probatur in II Physic.', 'But nature intends the end even in things void of reason, as is proved in Phys. ii, 8').
-st_cite(sicut_intentio_est_finis_ita_et_fruitio, 'Praeterea, sicut intentio est finis, ita et fruitio', 'Further, just as intention is of the end, so is enjoyment').
+st_cite(sicut_intentio_est_finis_ita_et_fruitio_ergo_et_intentio_convenit_brutis, 'Praeterea, sicut intentio est finis, ita et fruitio ... Ergo et intentio', 'Further, just as intention is of the end, so is enjoyment ... Therefore intention is too').
 st_cite(fruitio_convenit_brutis_animalibus, 'Sed fruitio convenit brutis animalibus, ut dictum est', 'But enjoyment is in irrational animals').
 st_cite(eius_est_intendere_finem_cuius_est_agere_propter_finem, 'Praeterea, eius est intendere finem, cuius est agere propter finem, cum intendere nihil sit nisi in aliud tendere', 'Further, to intend an end belongs to one who acts for an end; since to intend is nothing else than to tend to something').
 st_cite(bruta_animalia_agunt_propter_finem, 'Sed bruta animalia agunt propter finem, movetur enim animal vel ad cibum quaerendum, vel ad aliquid huiusmodi', 'But irrational animals act for an end; for an animal is moved either to seek food, or to do something of the kind').
