@@ -9213,6 +9213,78 @@ st_sense(sensus(de_iudicio_de_agendis_circa_contingentia), 'de iudicio de rebus 
 st_sense(sensus(si_res_sub_una_tantum_consideratione_proponantur), 'si res sub una tantum consideratione proponantur', 'if things are proposed under one consideration only').
 st_sense(sensus(cum_circa_alterum_consideretur_aliqua_conditio_per_quam_emineat), 'cum circa alterum consideretur aliqua conditio per quam emineat', 'when in one of them some condition is considered by which it stands out').
 
+%   ---------------------------------------------------------------- I-II q.14
+
+st_name(consilium, 'consilium', 'counsel').
+st_noun(inquisitio, 'inquisitio', f, 'inquiry', an).
+st_noun(inquisitio_rationis_ante_iudicium_de_eligendis, 'inquisitio rationis ante iudicium de eligendis', f, 'inquiry of reason before judgment on what is to be chosen', an).
+st_noun(id_quod_est_in_rebus_dubiis_ante_iudicium, 'id quod in rebus dubiis et incertis requiritur ante iudicium rationis', n, 'thing required before the judgment of reason in doubtful and uncertain matters', a).
+st_noun(actus_appetitus, 'actus appetitus', m, 'act of the appetite', an).
+st_noun(quod_deo_convenit, 'id quod Deo convenit', n, 'thing that belongs to God', a).
+st_noun(de_rebus_dubiis, 'id quod est de rebus dubiis', n, 'thing that is about doubtful matters', a).
+st_noun(cadens_sub_consilio, 'id de quo est consilium', n, 'thing about which there is counsel', a).
+st_noun(principium_in_operabilibus, 'principium in operabilibus', n, 'principle in practical matters', a).
+st_noun(dubium, 'id de quo est dubitatio', n, 'thing about which there is doubt', a).
+st_noun(operatio_humana, 'operatio humana', f, 'human operation', a).
+st_noun(operatio_humana_quae_est_finis, 'operatio humana quae est finis', f, 'human operation that is an end', a).
+st_noun(pertinens_ad_ea_quae_a_nobis_aguntur, 'id quod aut a nobis agitur, aut ad ea quae a nobis aguntur ordinatur', n, 'thing that is done by us or is ordered to what we do', a).
+st_noun(singulare_contingens_utile_ad_operationem, 'singulare contingens, cuius cognitio appetitur ut utilis ad operationem', n, 'contingent singular, the knowledge of which is desired as useful for action', a).
+st_noun(collatum_inter_plures, 'id de quo fit collatio inter multos', n, 'thing about which many confer', a).
+st_noun(natura_rerum, 'natura rerum immobilium, quae non fiunt a nobis', f, 'nature of unchangeable things, not made by us', a).
+st_noun(lege_statutum, 'id quod est lege statutum', n, 'thing laid down by law', a).
+st_noun(futurus_eventus, 'futurus eventus', m, 'future event', a).
+st_noun(per_alium_agendum, 'id quod est per alium agendum', n, 'thing to be done by another', a).
+st_noun(id_quod_agimus, 'id quod per nos agitur', n, 'thing that we do', a).
+st_noun(parvum_vel_determinatum_qualiter_fieri_debet, 'id quod est parvum, vel determinatum qualiter fieri debet', n, 'thing that is small, or determined as to how it should be done', a).
+st_noun(quod_fit_secundum_disciplinam_vel_artem, 'opus quod est secundum disciplinam vel artem', n, 'work done according to science or art', a).
+st_noun(quod_agitur_ex_inquisitione_rationis, 'id quod agitur ex inquisitione rationis', n, 'thing done from the inquiry of reason', a).
+st_noun(quod_fit_per_unum_vel_per_multa, 'id quod fit per unum vel per multa', n, 'thing done by one means or by many', a).
+st_noun(procedens_modo_resolutorio, 'id quod procedit modo resolutorio', n, 'thing that proceeds by analysis', a).
+st_noun(inquisitio_cuius_principium_est_prius_in_cognitione_posterius_in_esse, 'inquisitio cuius principium est prius in cognitione, posterius in esse', f, 'inquiry whose principle is first in knowledge and later in being', an).
+st_noun(inquisitio_de_operationibus, 'inquisitio de operationibus', f, 'inquiry about operations', an).
+st_noun(inquisitio_rationis, 'inquisitio rationis', f, 'inquiry of reason', an).
+st_noun(inquisitio_de_possibilibus, 'inquisitio de his quae sunt nobis possibilia', f, 'inquiry about what is possible to us', an).
+st_noun(finitum_in_actu, 'id quod est finitum in actu', n, 'thing actually finite', a).
+st_noun(inquisitio_cuius_principium_supponitur_et_terminus_est_in_potestate, 'inquisitio cuius principium supponitur, et cuius terminus est id quod statim est in potestate nostra', f, 'inquiry whose principle is taken for granted and whose term is what is at once in our power', an).
+st_noun(inquisitio_de_particularibus, 'inquisitio de particularibus', f, 'inquiry about particulars', an).
+st_noun(inquisitio_de_impedimentis_tollendis, 'inquisitio de impedimentis tollendis', f, 'inquiry about removing obstacles', an).
+st_noun(inquisitio_de_singularibus_contingentibus, 'inquisitio de singularibus contingentibus', f, 'inquiry about contingent singulars', an).
+st_noun(quod_nullus_consiliari_inciperet, 'inquisitio quam nullus inciperet', f, 'inquiry that no one would begin', an).
+st_sense(sensus(quantum_ad_aliquid_voluntatis_in_consilio), 'quantum ad aliquid voluntatis quod apparet in consilio, sicut materia et sicut motivum', 'as to something of the will that appears in counsel, as matter and as motive').
+st_sense(sensus(quantum_ad_substantiam_actus_consilii), 'quantum ad substantiam actus consilii, qui est actus rationis', 'as to the substance of the act of counsel, which is an act of reason').
+st_sense(sensus(quantum_ad_certitudinem_sententiae_vel_iudicii), 'quantum ad certitudinem sententiae vel iudicii', 'as to the certainty of sentence or judgment').
+st_sense(sensus(quantum_ad_inquisitionem_consilii), 'quantum ad inquisitionem consilii', 'as to the inquiry of counsel').
+st_sense(sensus(secundum_sententiam_sapientum_et_spiritualium), 'secundum sententiam sapientum et spiritualium virorum', 'in the opinion of wise and spiritual men').
+st_sense(sensus(secundum_sententiam_plurium_vel_carnalium), 'secundum sententiam plurium, vel carnalium hominum', 'in the opinion of many, or of carnal-minded men').
+st_sense(sensus(inquantum_ordinantur_ad_aliquem_finem), 'inquantum ordinantur ad aliquem finem', 'as they are ordered to some end').
+st_sense(sensus(inquantum_operatio_est_finis), 'inquantum operatio est finis', 'as the operation is an end').
+st_sense(sensus(de_collatione_de_rebus_agendis), 'de collatione de rebus agendis', 'of conference about what is to be done').
+st_sense(sensus(de_qualibet_collatione), 'de qualibet collatione', 'of any conference whatever').
+st_sense(sensus(quantum_ad_ipsam_legis_positionem), 'quantum ad ipsam legis positionem', 'as to the making of the law itself').
+st_sense(sensus(quantum_ad_directionem_operationis), 'quantum ad hoc quod lex est directiva operationis', 'as to the law directing action').
+st_sense(sensus(de_his_quae_a_nobis_aguntur), 'de his quae a nobis aguntur', 'of what is done by us').
+st_sense(sensus(de_his_quae_ordinantur_ad_operationes), 'de his quae ordinantur ad operationes nostras', 'of what is ordered to our actions').
+st_sense(sensus(secundum_quod_sunt_aliorum), 'secundum quod sunt aliorum tantum', 'as they belong to others only').
+st_sense(sensus(inquantum_sunt_quodammodo_unum_nobiscum), 'inquantum sunt quodammodo unum nobiscum, per unionem affectus vel per modum instrumenti', 'as they are in some way one with us, by union of affection or as an instrument').
+st_sense(sensus(quando_iudicium_non_est_manifestum_absque_inquisitione), 'quando iudicium vel sententia non est manifesta absque inquisitione', 'when the judgment or decision is not evident without inquiry').
+st_sense(sensus(quando_iudicium_est_manifestum_absque_inquisitione), 'quando iudicium vel sententia manifesta est absque inquisitione', 'when the judgment or decision is evident without inquiry').
+st_sense(sensus(in_rebus_non_manifestis), 'in rebus non manifestis', 'in matters not evident').
+st_sense(sensus(in_rebus_manifestis), 'in rebus manifestis, in quibus ratio non inquirit sed statim iudicat', 'in evident matters, where reason does not inquire but judges at once').
+st_sense(sensus(quando_modus_non_est_determinatus), 'quando modus faciendi non est determinatus', 'when the way of doing it is not fixed').
+st_sense(sensus(quando_determinatur_non_solum_res_sed_modus), 'quando determinatur non solum res, sed modus', 'when not only the thing but the way is fixed').
+st_sense(sensus(quantum_ad_ordinem_operandi), 'quantum ad ordinem operandi', 'as to the order of acting').
+st_sense(sensus(quantum_ad_ordinem_ratiocinandi_de_operationibus), 'quantum ad ordinem ratiocinandi de operationibus', 'as to the order of reasoning about actions').
+st_sense(sensus(si_incipiat_ab_eo_quod_est_prius_tempore), 'si incipiat ab eo quod est prius tempore', 'if it begins with what is first in time').
+st_sense(sensus(cum_incipit_ab_eo_quod_est_prius_secundum_rationem), 'cum incipit ab eo quod est prius secundum rationem', 'when it begins with what is first according to reason').
+st_sense(sensus(si_prius_quaeratur_an_sit_possibile), 'si prius quaeratur an sit possibile', 'if one first asks whether it is possible').
+st_sense(sensus(cum_prius_quaeratur_an_conveniat_ad_ducendum_in_finem), 'cum prius quaeratur an conveniat ad ducendum in finem', 'when one first asks whether it is conducive to the end').
+st_sense(sensus(infinita_in_potentia), 'in potentia tantum', 'only potentially').
+st_sense(sensus(infinita_in_actu), 'in actu', 'actually').
+st_sense(sensus(si_impedimentum_semper_esset_paratum), 'si impedimentum semper esset paratum', 'if an obstacle were always at hand').
+st_sense(sensus(cum_impedimentum_non_semper_sit_paratum), 'cum impedimentum non semper sit paratum', 'since an obstacle is not always at hand').
+st_sense(sensus(certitudo_simpliciter), 'de certitudine simpliciter', 'of certainty simply').
+st_sense(sensus(certitudo_ut_nunc), 'de certitudine ut nunc, prout assumitur in operatione', 'of certainty for the time being, as taken for the work').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).

@@ -210,7 +210,7 @@ an angel), so that "Deus non est compositum" is a singular proposition.
 
 ## The Summa Theologiae
 
-The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-64 proved; and the work of the six days (qq.65-74), whose texts are in, all proved; and man (from q.75), whose texts run to q.102, the end of the treatise on the first man, all proved; and the government of things (qq.103-119), whose texts are in, to the end of the Prima Pars, all proved.  Then the Prima Secundae (I-II), whose texts run to q.21 (beatitude, qq.1-5, and human acts, qq.6-21), with q.1, man's last end, q.2, the things in which happiness consists, q.3, what happiness is, q.4, what it requires, q.5, how it is attained, q.6, the voluntary and the involuntary, q.7, the circumstances of human acts, q.8, the will and what it wills, q.9, what moves the will, q.10, how it is moved, q.11, enjoyment, q.12, intention, and q.13, choice, proved.
+The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, how He is, or rather how He is not ("quomodo sit, vel potius quomodo non sit", q.3 prologue), how He is known and named, and His operations (knowledge, will, power and beatitude); and the treatise on the Trinity (qq.27-43), all proved; and creation (from q.44), whose texts run to q.49, qq.44-49 proved; and the angels (qq.50-64), whose texts are in, qq.50-64 proved; and the work of the six days (qq.65-74), whose texts are in, all proved; and man (from q.75), whose texts run to q.102, the end of the treatise on the first man, all proved; and the government of things (qq.103-119), whose texts are in, to the end of the Prima Pars, all proved.  Then the Prima Secundae (I-II), whose texts run to q.21 (beatitude, qq.1-5, and human acts, qq.6-21), with q.1, man's last end, q.2, the things in which happiness consists, q.3, what happiness is, q.4, what it requires, q.5, how it is attained, q.6, the voluntary and the involuntary, q.7, the circumstances of human acts, q.8, the will and what it wills, q.9, what moves the will, q.10, how it is moved, q.11, enjoyment, q.12, intention, q.13, choice, and q.14, counsel, proved.
 
 - **Texts, I qq.2-119** (574 articles) **and I-II qq.1-21** (134 articles): every piece of every article (prologue,
   objections, sed contra, respondeo, replies) in Latin and English, as
@@ -225,7 +225,7 @@ The Prima Pars from q.2: the treatise *De Deo uno* (qq.2-26), whether God is, ho
   objections, so the article has no separate reply to the third.
   In q.76 the prologue names articles 6 and 7 in the other order, so
   their Latin titles are swapped back (`PROLOGUE_SWAPS`).
-- **Arguments, I qq.2-119 and I-II qq.1-13** (654 articles: all of *De Deo uno* and of the Trinity, and creation: the existence of God, His
+- **Arguments, I qq.2-119 and I-II qq.1-14** (660 articles: all of *De Deo uno* and of the Trinity, and creation: the existence of God, His
   simplicity, perfection, goodness, infinity, presence in things,
   immutability, eternity and unity, with goodness and unity in general,
   q.5 and q.11 aa.1-2, how God is known by us, q.12, the names of
@@ -535,5 +535,5 @@ and the causes (Hugon's Ontologia tr. II and IV); the five ways are
 encoded as series that end in the first cause, not as St Thomas's full
 arguments; the will's freedom is encoded by its object only.
 
-From the Summa: everything after I-II q.21 (the texts) and I-II q.13
+From the Summa: everything after I-II q.21 (the texts) and I-II q.14
 (the arguments).

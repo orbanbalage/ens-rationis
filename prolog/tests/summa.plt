@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 654).
+    aggregate_all(count, encoded_article(_), 660).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,14 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.14: counsel is an inquiry (a.1), not of the end as such
+%   (a.2), of what is done by us (a.3), not of all we do (a.4), by
+%   analysis (a.5), and actually finite (a.6).
+test(counsel, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo, 2-ad(1), 2-ad(2), 3-respondeo, 4-respondeo, 4-sed_contra, 5-respondeo, 6-respondeo, 6-sed_contra]),
+           prove_ratio(st(i_ii, 14, A), P, _)),
+    check_article(st(i_ii, 14, 4), []).
+
 %   I-II q.13: choice is substantially an act of the will (a.1), not in
 %   brutes (a.2), not of the end as such (a.3), always of human acts
 %   (a.4), only of what is apprehended as possible (a.5), and not of
