@@ -9144,6 +9144,75 @@ st_sense(sensus(quantum_ad_unitatem_subiecti), 'quantum ad unitatem subiecti', '
 st_sense(sensus(quasi_ab_alio_mota_instinctu_naturali), 'quasi ab alio mota, concupiscentia finem naturali instinctu', 'as moved by another, desiring the end by natural instinct').
 st_sense(sensus(quasi_considerantia_quod_per_motum_consequi_possunt_finem), 'quasi considerantia quod per motum suum possunt consequi finem', 'as considering that by their movement they can attain the end').
 
+%   ---------------------------------------------------------------- I-II q.13
+
+st_name(electio, 'electio', 'choice').
+st_noun(collatio_qua_unum_alteri_praefertur, 'collatio qua unum alteri praefertur', f, 'comparison by which one thing is preferred to another', a).
+st_noun(conclusio_in_operabilibus, 'conclusio in operabilibus', f, 'conclusion in practical matters', a).
+st_noun(cuius_est_ignorantia, 'id cuius est ignorantia', n, 'thing of which there is ignorance', a).
+st_noun(desiderium_eorum_quae_sunt_in_nobis, 'desiderium eorum quae sunt in nobis', n, 'desire of things in our power', a).
+st_noun(motus_quo_voluntas_tendit_in_bonum_propositum, 'motus quo voluntas tendit in aliquid quod proponitur ut bonum', m, 'movement by which the will tends to something proposed as good', a).
+st_noun(habens_electionem, 'id cui convenit electio', n, 'thing to which choice belongs', a).
+st_noun(habens_appetitum_indeterminatum_respectu_particularium, 'id cuius appetitus indeterminate se habet respectu particularium bonorum', n, 'thing whose appetite is undetermined in respect of particular goods', a).
+st_noun(appetens_aliquid_propter_finem, 'id quod appetit aliquid propter finem', n, 'thing that desires something for an end', a).
+st_noun(accipiens_aliquid_prae_aliis, 'id quod accipit aliquid prae aliis', n, 'thing that takes one thing in preference to others', a).
+st_noun(prudens_in_genere, 'id quod est prudens', n, 'thing that is prudent', a).
+st_noun(finis_inquantum_est_finis, 'finis inquantum est huiusmodi', m, 'end as such', an).
+st_noun(cadens_sub_electione, 'id quod cadit sub electione', n, 'thing that falls under choice', a).
+st_noun(id_cuius_gratia_fit_aliquid, 'id cuius gratia fit aliquid', n, 'thing for the sake of which something is done', a).
+st_noun(praeaccipibile_alteri, 'id quod potest alteri praeaccipi', n, 'thing that can be preferred to another', a).
+st_noun(se_habens_ut_conclusio_in_syllogismo_operabilium, 'id quod se habet ut conclusio in syllogismo operabilium', n, 'thing that stands as the conclusion in a practical syllogism', a).
+st_noun(id_quod_est_ad_finem, 'id quod est ad finem', n, 'means to an end', a).
+st_noun(actus_humanus_vel_res_per_actum_humanum, 'id quod est actio humana, vel res aliqua interveniente actione humana', n, 'thing that is a human action, or a thing through the intervening of a human action', a).
+st_noun(organum, 'organum', n, 'instrument', an).
+st_noun(opinio_praeelecta, 'opinio quae alteri praeeligitur', f, 'opinion preferred to another', an).
+st_noun(homo_electus_ad_officium, 'homo qui eligitur ad aliquod officium', m, 'man chosen for some office', a).
+st_noun(existimatum_fieri_per_eligentem, 'id quod eligens existimat fieri per ipsum', n, 'thing that the chooser thinks can be done by himself', a).
+st_noun(apprehensum_ut_possibile, 'id quod apprehenditur ut possibile eligenti', n, 'thing apprehended as possible to the chooser', a).
+st_noun(id_ad_quod_aliquis_movetur, 'id ad quod aliquis movetur', n, 'thing towards which one is moved', a).
+st_noun(volitum, 'id quod cadit sub voluntate', n, 'thing that falls under the will', a).
+st_noun(impossibile_nobis, 'id quod est impossibile nobis', n, 'thing impossible to us', a).
+st_noun(tentatum, 'id quod homo tentat agere', n, 'thing that a man attempts to do', a).
+st_noun(impossibile_a_praelato_praeceptum, 'id impossibile quod praelatus praecipit', n, 'impossible thing that a superior commands', a).
+st_noun(eligens_ex_necessitate, 'id quod ex necessitate eligit', n, 'thing that chooses of necessity', a).
+st_noun(cuius_electio_est_particularium_bonorum, 'id cuius electio est particularium bonorum, non perfecti boni', n, 'thing whose choice is of particular goods, not of the perfect good', a).
+st_noun(motus_ad_eligendum_ex_fine_sicut_conclusio_ex_principiis, 'id quod ex fine movetur ad eligendum, sicut conclusiones ex principiis deducuntur', n, 'thing moved by the end to choose, as conclusions are drawn from principles', a).
+st_noun(cuius_electio_sequitur_iudicium_rationis, 'id cuius electio consequitur iudicium rationis de agendis', n, 'thing whose choice follows the judgment of reason about what is to be done', a).
+st_noun(eligens_id_quod_eminentius_apparet, 'id quod eligit id quod eminentius apparet', n, 'thing that chooses what appears more eminent', a).
+st_noun(eligens_per_potentiam_se_habentem_ad_opposita, 'id quod eligit per potentiam rationalem, quae se habet ad opposita', n, 'thing that chooses by a rational power, which is referred to opposites', a).
+st_sense(sensus(ut_collationem_praecedentem_importans), 'ut importans collationem quandam praecedentem', 'as implying a preceding comparison').
+st_sense(sensus(quasi_essentialiter_sit_ipsa_collatio), 'quasi essentialiter sit ipsa collatio', 'as though it were essentially the comparison itself').
+st_sense(sensus(tanquam_consequens_conclusionem), 'tanquam consequens conclusionem, quae est sententia vel iudicium rationis', 'as consequent on the conclusion, which is the sentence or judgment of reason').
+st_sense(sensus(quasi_sit_ipsa_conclusio), 'quasi sit ipsa conclusio syllogismi', 'as though it were the conclusion of the syllogism itself').
+st_sense(sensus(quia_ignoratur_quid_sit_eligendum), 'quia ignoratur quid sit eligendum', 'because one is ignorant of what to choose').
+st_sense(sensus(quasi_ipsa_electio_sit_scientia), 'quasi ipsa electio sit scientia', 'as though choice itself were knowledge').
+st_sense(sensus(cum_discretione_unius_ab_altero), 'de appetitu cum quadam discretione unius ab altero', 'of desire with a certain discrimination of one thing from another').
+st_sense(sensus(de_omni_appetitu_propter_finem), 'de omni appetitu alicuius propter finem', 'of every desire of something for an end').
+st_sense(sensus(quia_appetitus_eius_est_naturaliter_determinatus_ad_ipsum), 'quia appetitus eius est naturaliter determinatus ad ipsum', 'because its appetite is naturally determined to it').
+st_sense(sensus(ex_discretione_eligentis), 'ex discretione eligentis', 'by the discrimination of one who chooses').
+st_sense(sensus(propter_inclinationem_naturalem_a_summa_arte_ordinatam), 'propter inclinationem naturalem ad quosdam ordinatissimos processus, a summa arte ordinatos', 'by a natural inclination to most orderly processes, ordered by the supreme art').
+st_sense(sensus(quasi_in_eis_sit_aliqua_ratio_vel_electio), 'quasi in eis sit aliqua ratio vel electio', 'as though there were in them some reason or choice').
+st_sense(sensus(inquantum_ordinatur_ad_beatitudinem_sicut_ad_ultimum_finem), 'inquantum ordinatur ad beatitudinem sicut ad ultimum finem', 'as ordered to happiness as to the last end').
+st_sense(sensus(inquantum_est_finis), 'inquantum est finis', 'as it is an end').
+st_sense(sensus(secundum_quod_ordinantur_ad_ulteriorem_finem), 'secundum quod ordinantur ad ulteriorem finem', 'as they are ordered to a further end').
+st_sense(sensus(inquantum_sunt_fines), 'inquantum sunt fines', 'as they are ends').
+st_sense(sensus(organum_secundum_se_consideratum), 'organum secundum se consideratum', 'the instrument considered in itself').
+st_sense(sensus(inquantum_homo_utitur_eo_propter_finem), 'inquantum homo utitur eo propter finem', 'as man uses it for the end').
+st_sense(sensus(de_actione_exteriori), 'de actione exteriori, quae contra contemplationem dividitur', 'of exterior action, which is divided against contemplation').
+st_sense(sensus(de_actu_intellectus_assentientis), 'de actu intellectus assentientis huic opinioni vel illi', 'of the act of the intellect assenting to this opinion or that').
+st_sense(sensus(quantum_ad_ipsum_hominem_electum), 'quantum ad ipsum hominem electum, erga quem nihil agitur', 'as to the man chosen himself, on whom nothing is done').
+st_sense(sensus(quantum_ad_actionem_nominandi_ipsum), 'quantum ad actionem eligentis, qui eligit nominare ipsum in talem dignitatem', 'as to the action of the chooser, who chooses to name him to that dignity').
+st_sense(sensus(de_impossibili_ut_apprehenditur), 'de eo quod apprehenditur ut impossibile', 'of what is apprehended as impossible').
+st_sense(sensus(de_impossibili_quod_apprehenditur_ut_possibile), 'de eo quod apprehenditur ut possibile eligenti, quod tamen non est ei possibile', 'of what is apprehended as possible to the chooser, though it is not possible to him').
+st_sense(sensus(iudicio_proprio_subditi), 'iudicio proprio subditi', 'by the subjects own judgment').
+st_sense(sensus(iudicio_superioris), 'iudicio superioris, in quo subditus stare debet', 'by the judgment of the superior, by which the subject should abide').
+st_sense(sensus(quando_principia_non_possunt_esse_vera_si_conclusio_non_sit_vera), 'tunc solum quando principia non possunt esse vera si conclusio non sit vera', 'only when the principles cannot be true if the conclusion is not true').
+st_sense(sensus(de_omni_conclusione_ex_principiis), 'de omni conclusione ex principiis', 'of every conclusion from principles').
+st_sense(sensus(de_iudicio_circa_necessaria), 'de iudicio rationis circa necessaria', 'of the judgment of reason about necessary things').
+st_sense(sensus(de_iudicio_de_agendis_circa_contingentia), 'de iudicio de rebus agendis, quod est circa contingentia', 'of the judgment about what is to be done, which is about contingent things').
+st_sense(sensus(si_res_sub_una_tantum_consideratione_proponantur), 'si res sub una tantum consideratione proponantur', 'if things are proposed under one consideration only').
+st_sense(sensus(cum_circa_alterum_consideretur_aliqua_conditio_per_quam_emineat), 'cum circa alterum consideretur aliqua conditio per quam emineat', 'when in one of them some condition is considered by which it stands out').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -9343,6 +9412,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(electio, f).
 name_gender(intentio, f).
 name_gender(motus_intentionis_et_voluntatis_medii, m).
 name_gender(fruitio, f).
