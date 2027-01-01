@@ -8306,7 +8306,7 @@ st_noun(bonum_participatum, 'bonum participatum et particulatum', n, 'participat
 st_noun(bonum_exterius_vel_corporis, 'bonum exterius vel corporis', n, 'external or bodily good', an).
 st_noun(obiectum_extrinsecum, 'obiectum quod est extrinsecum animae', n, 'object extrinsic to the soul', an).
 st_noun(bonum_animae_late, 'bonum animae secundum quod comprehendit omnia bona homini appetibilia', n, 'good of the soul as it includes all goods desirable to man', a).
-st_noun(bonum_ipsius_hominis, 'aliquod bonum ipsius hominis', n, 'good of man himself', a).
+st_noun(bonum_ipsius_hominis, 'bonum ipsius hominis', n, 'good of man himself', a).
 st_noun(aliquid_hominis, 'aliquid hominis', n, 'something of man', none).
 st_noun(aliquid_animae, 'aliquid animae', n, 'something of the soul', none).
 st_noun(diligendum_propter_se, 'id quod propter se diligendum est', n, 'thing to be loved for its own sake', a).
@@ -8358,6 +8358,119 @@ st_sense(sensus(si_totum_sit_ultimus_finis), 'si totum ipsum sit ultimus finis',
 st_sense(sensus(si_totum_ordinetur_ad_finem_ulteriorem), 'si totum non sit ultimus finis, sed ordinetur ad finem ulteriorem', 'if the whole be not the last end, but ordained to a further end').
 st_sense(sensus(ut_rei_intrinsecae_et_inhaerentis), 'ut rei intrinsecae et inhaerentis', 'as of something intrinsic and inherent to him').
 st_sense(sensus(ut_obiecti_quod_est_infinitum), 'ut obiecti, quod est infinitum', 'as of an object, which is infinite').
+
+%   ---------------------------------------------------------------- I-II q.3
+
+st_name(beatitudo_quantum_ad_obiectum, 'beatitudo hominis considerata quantum ad causam vel obiectum', 'man\'s happiness considered in its cause or object').
+st_name(operatio_sensus, 'operatio sensus', 'the operation of the senses').
+st_name(pax, 'pax', 'peace').
+st_name(vita_aeterna, 'vita aeterna', 'eternal life').
+st_name(cognitio_dei, 'cognitio Dei', 'the knowledge of God').
+st_name(dilectio_dei, 'dilectio Dei', 'the love of God').
+st_name(contemplatio_divinorum, 'contemplatio divinorum', 'the contemplation of divine things').
+st_name(consideratio_scientiarum_speculativarum, 'consideratio scientiarum speculativarum', 'the consideration of the speculative sciences').
+st_name(contemplatio_angelorum, 'contemplatio Angelorum', 'the contemplation of the angels').
+st_name(visio_divinae_essentiae, 'visio divinae essentiae', 'the vision of the divine essence').
+st_noun(aliquid_increatum, 'aliquid increatum', n, 'something uncreated', none).
+st_noun(aliquid_creatum, 'creatum', n, 'thing created', a).
+st_noun(aliquid_factum, 'factum', n, 'thing made', a).
+st_noun(idem_quod_deus, 'id quod est idem quod Deus', n, 'thing that is the same as God', a).
+st_noun(adeptio_finis_ultimi, 'adeptio vel fruitio finis ultimi', f, 'attainment or enjoyment of the last end', the).
+st_noun(ultimus_finis_voluntatis, 'ultimus finis in quem naturaliter humana voluntas tendit', m, 'last end to which man\'s will naturally tends', the).
+st_noun(ultimus_finis_ut_res_cupita, 'ultimus finis ut ipsa res quam cupimus adipisci', m, 'last end as the very thing we desire to attain', the).
+st_noun(operatio, 'operatio', f, 'operation', an).
+st_noun(vita, 'vita', f, 'life', none).
+st_noun(status, 'status', m, 'state', a).
+st_noun(existens_in_subiecto, 'aliquid in subiecto existens', n, 'something existing in its subject', none).
+st_noun(permanens, 'id quod permanet', n, 'thing that remains', a).
+st_noun(unicum_in_uno_homine, 'id quod est unum in uno homine', n, 'thing that is one in one man', a).
+st_noun(inhaerens_sine_interruptione, 'id quod inest absque interruptione', n, 'thing that is present without interruption', a).
+st_noun(operatio_secundum_virtutem_perfectam, 'operatio secundum virtutem perfectam', f, 'operation according to perfect virtue', an).
+st_noun(ultima_perfectio_hominis, 'ultima hominis perfectio', f, 'final perfection of man', the).
+st_noun(ultimus_actus_hominis, 'ultimus actus hominis', m, 'last act of man', the).
+st_noun(in_quo_essentialiter_consistit_beatitudo, 'id in quo beatitudo hominis essentialiter consistit', n, 'thing in which man\'s happiness essentially consists', a).
+st_noun(pertinens_ad_beatitudinem_antecedenter_vel_consequenter, 'id quod ad beatitudinem antecedenter vel consequenter pertinet', n, 'thing that belongs to happiness antecedently or consequently', a).
+st_noun(a_quo_dependet_operatio_intellectiva, 'id a quo operatio intellectiva in nobis dependet', n, 'thing on which the intellective operation depends in us', a).
+st_noun(per_quod_aliqua_bona_attinguntur, 'id per quod aliqua bona attinguntur', n, 'thing by which some goods are attained', a).
+st_noun(perficiens_aliquam_partem_hominis, 'id per quod aliqua pars hominis perficitur', n, 'thing by which some part of man is perfected', a).
+st_noun(communis_nobis_et_brutis, 'id in quo communicant nobiscum bruta animalia', n, 'thing that irrational animals have in common with us', a).
+st_noun(coniungens_hominem_bono_increato, 'id per quod homo coniungitur bono increato', n, 'thing by which man is united to the uncreated good', a).
+st_noun(attingens_sola_bona_corporalia, 'id per quod sola bona corporalia attinguntur', n, 'thing by which only bodily goods are attained', a).
+st_noun(praeexactum_ab_operatione_intellectus, 'id quod operatio intellectus praeexigit', n, 'thing that the operation of the intellect demands beforehand', a).
+st_noun(obiectum_voluntatis, 'obiectum voluntatis', n, 'object of the will', an).
+st_noun(finis_voluntatis, 'finis voluntatis tanquam primi moventis', m, 'end of the will as first mover', the).
+st_noun(nobilissima_operatio_hominis, 'nobilissima operatio hominis', f, 'most excellent operation of man', the).
+st_noun(habere_quae_vult_et_nihil_male_velle, 'id quod est habere omnia quae vult et nihil male velle', n, 'thing that is having all one wills and willing nothing amiss', a).
+st_noun(consecutio_finis_ultimi, 'consecutio finis ultimi', f, 'attainment of the last end', the).
+st_noun(operatio_magis_speculativi_quam_practici, 'operatio intellectus speculativi magis quam practici', f, 'operation of the speculative rather than of the practical intellect', an).
+st_noun(operatio_magis_practici_quam_speculativi, 'operatio intellectus practici magis quam speculativi', f, 'operation of the practical rather than of the speculative intellect', an).
+st_noun(contemplatio, 'contemplatio', f, 'contemplation', none).
+st_noun(optima_operatio_hominis, 'optima operatio hominis', f, 'highest operation of man', the).
+st_noun(in_quo_consistit_ultima_beatitudo, 'id in quo ultima hominis beatitudo consistit', n, 'thing in which man\'s final happiness consists', a).
+st_noun(operatio_secundum_virtutes_speculativas, 'operatio secundum perfectam virtutem speculativam', f, 'operation according to perfect speculative virtue', an).
+st_noun(naturaliter_desideratum_propter_se, 'id quod naturaliter desideratur ab omnibus propter seipsum', n, 'thing that all naturally desire for its own sake', a).
+st_noun(reducens_intellectum_in_actum, 'id per quod intellectus humanus reducitur in actum', n, 'thing by which the human intellect is reduced to act', a).
+st_noun(in_quo_non_est_gloriandum, 'id in quo non est gloriandum', n, 'thing in which one is not to glory', a).
+st_noun(non_extensum_ultra_cognitionem_sensibilium, 'id quod non extenditur ultra quam sensibilium cognitio ducere potest', n, 'thing that extends no farther than knowledge of sensibles can lead', a).
+st_noun(interesse_festis_angelorum, 'id per quod festis Angelorum interesse possumus', n, 'thing by which we take part in the feasts of the angels', a).
+st_noun(contemplatio_principii_cognitionis_humanae, 'contemplatio principii cognitionis humanae', f, 'contemplation of the principle of human knowledge', the).
+st_noun(contemplatio_naturae_superioris, 'contemplatio naturae superioris intellectu humano', f, 'contemplation of a nature higher than the human intellect', a).
+st_noun(contemplatio_rei_habentis_veritatem_participatam, 'contemplatio rei habentis veritatem participatam', f, 'contemplation of a thing having participated truth', a).
+st_noun(perficiens_intellectum_ultima_perfectione, 'id quod facit intellectum perfectum ultima perfectione', n, 'thing that perfects the intellect with its final perfection', a).
+st_noun(coniunctio_deo_sicut_omnino_ignoto, 'coniunctio ad Deum sicut ad omnino ignotum', f, 'union with God as with something altogether unknown', a).
+st_noun(perfectio_propria_divini_intellectus, 'perfectio propria divini intellectus', f, 'perfection proper to the divine intellect', the).
+st_noun(promissum_cum_deus_apparuerit, 'id quod nobis promittitur cum Deus apparuerit', n, 'thing promised us when God shall appear', a).
+st_noun(quo_nihil_restat_desiderandum, 'id quo habito nihil restat desiderandum et quaerendum', n, 'thing which, once had, leaves nothing to desire and seek', a).
+st_sense(sensus(de_beatitudine_quantum_ad_obiectum_quod_est_deus), 'quantum ad causam vel obiectum, quia Deus est beatitudo per essentiam suam', 'as to its cause or object, since God is happiness by His essence').
+st_sense(sensus(de_participatione_beatitudinis_qua_homo_dicitur_beatus), 'quantum ad ipsam participationem beatitudinis secundum quam homo dicitur beatus, quae aliquid creatum est', 'as to the participation of happiness by which man is said to be happy, which is something created').
+st_sense(sensus(quia_est_adeptio_vel_fruitio_summi_boni), 'quia est adeptio vel fruitio summi boni', 'because it is the attainment or enjoyment of the supreme good').
+st_sense(sensus(quasi_sit_ipsum_summum_bonum), 'quasi sit ipsum summum bonum', 'as if it were the supreme good itself').
+st_sense(sensus(per_modum_quo_adeptio_finis_dicitur_finis), 'per modum quo adeptio finis dicitur finis', 'in the way the attainment of the end is called the end').
+st_sense(sensus(sicut_ipsa_res_quae_est_finis), 'sicut ipsa res quam cupimus adipisci', 'as the very thing that we desire to attain').
+st_sense(sensus(de_vita_ut_ipsum_esse_viventis), 'de vita ut ipsum esse viventis', 'of life as the very being of the living').
+st_sense(sensus(de_vita_ut_ipsa_operatio_viventis), 'de vita ut ipsa operatio viventis, qua principium vitae in actum reducitur', 'of life as the operation of the living, by which the principle of life is made actual').
+st_sense(sensus(quantum_ad_communem_rationem_beatitudinis), 'quantum ad communem rationem beatitudinis, quod beatus est in statu boni perfecti', 'as to the common notion of happiness, that the happy man is in the state of the perfect good').
+st_sense(sensus(quantum_ad_ipsam_essentiam_beatitudinis), 'quantum ad ipsam essentiam beatitudinis', 'as to the very essence of happiness').
+st_sense(sensus(de_actione_quae_procedit_in_exteriorem_materiam), 'de actione quae procedit ab operante in exteriorem materiam', 'of the action that proceeds from the agent into outward matter').
+st_sense(sensus(de_actione_manente_in_ipso_agente), 'de actione manente in ipso agente, ut sentire, intelligere et velle', 'of the action that remains in the agent, as to feel, to understand and to will').
+st_sense(sensus(de_operatione_praesentis_vitae), 'de operatione qua homo coniungitur Deo in statu praesentis vitae, quae nec continua nec unica est', 'of the operation by which man is united to God in this life, which is neither continual nor one only').
+st_sense(sensus(de_operatione_beatitudinis_perfectae), 'de operatione beatitudinis perfectae, qua mens hominis Deo coniungetur una et continua et sempiterna', 'of the operation of perfect happiness, one, continual and everlasting, by which man\'s mind will be united to God').
+st_sense(sensus(antecedenter_ad_beatitudinem_imperfectam), 'quantum ad id quod antecedenter requiritur ad beatitudinem imperfectam huius vitae', 'as to what is required antecedently for the imperfect happiness of this life').
+st_sense(sensus(quantum_ad_id_in_quo_beatitudo_essentialiter_consistit), 'quantum ad id in quo beatitudo essentialiter consistit', 'as to that in which happiness essentially consists').
+st_sense(sensus(de_beatitudine_imperfecta_quae_requirit_bona_sufficientia), 'de beatitudine imperfecta, quae requirit congregationem bonorum sufficientium ad perfectissimam operationem huius vitae', 'of imperfect happiness, which needs the goods that suffice for the most perfect operation of this life').
+st_sense(sensus(de_beatitudine_perfecta_quae_habet_omnia_bona_in_fonte_totius_boni), 'de beatitudine perfecta, quae habet congregationem omnium bonorum per coniunctionem ad universalem fontem totius boni', 'of perfect happiness, which has all goods by union with the universal source of all good').
+st_sense(sensus(per_redundantiam_a_superiori_parte), 'per redundantiam a superiori parte in inferiorem', 'by an overflow from the higher part into the lower').
+st_sense(sensus(quasi_beatitudo_essentialiter_sit_in_perfectione_inferioris_partis), 'quasi beatitudo essentialiter consistat in perfectione inferioris partis', 'as if happiness consisted essentially in the perfection of the lower part').
+st_sense(sensus(antecedenter_et_consequenter_se_habens_ad_beatitudinem), 'quia antecedenter et consequenter se habet ad beatitudinem', 'because it is antecedent and consequent to happiness').
+st_sense(sensus(quasi_essentialiter_sit_ipsa_beatitudo), 'quasi essentialiter sit ipsa beatitudo', 'as though it were the very essence of happiness').
+st_sense(sensus(quantum_ad_delectationem_quae_consequitur_consecutionem_finis), 'quantum ad delectationem vel fruitionem, quae ultimo consequitur consecutionem finis', 'as to the delight or enjoyment that last of all follows the attainment of the end').
+st_sense(sensus(quantum_ad_ipsam_consecutionem_finis), 'quantum ad ipsam consecutionem finis', 'as to the attainment of the end itself').
+st_sense(sensus(praeeminentia_in_movendo), 'in movendo', 'in moving').
+st_sense(sensus(praeeminentia_in_attingendo), 'in attingendo', 'in attaining').
+st_sense(sensus(quantum_ad_bonam_voluntatem_quae_est_debita_dispositio), 'quantum ad nihil male velle, quod est debita dispositio ad beatitudinem, et bonam voluntatem ut inclinationem', 'as to desiring nothing amiss, a due disposition to happiness, and a good will as an inclination').
+st_sense(sensus(quantum_ad_habere_quae_vult_quod_est_per_aliud_quam_actum_voluntatis), 'quantum ad habere quae vult, quod est per aliud quam per actum voluntatis', 'as to having what one desires, which is by something other than the act of the will').
+st_sense(sensus(assimilatio_secundum_proportionalitatem), 'secundum proportionalitatem', 'by proportion').
+st_sense(sensus(assimilatio_secundum_unionem_vel_informationem), 'secundum unionem vel informationem', 'by union and information').
+st_sense(sensus(ad_bonum_quod_est_extra_ipsum), 'ad bonum quod est extra ipsum', 'to a good that is outside it').
+st_sense(sensus(quasi_habeat_bonum_perfectum_in_seipso), 'quasi habeat bonum perfectum in seipso', 'as if it had the perfect good within it').
+st_sense(sensus(de_bono_hominis_in_ordinatione_actuum_et_passionum_eius), 'de bono hominis quod est in consideratione et ordinatione actuum et passionum eius', 'of man\'s good that lies in the consideration and direction of his actions and passions').
+st_sense(sensus(de_bono_hominis_quod_est_bonum_extrinsecum_scilicet_deus), 'de bono hominis quod est ultimus finis eius, bonum extrinsecum, scilicet Deus', 'of man\'s good that is his last end, something outside him, God').
+st_sense(sensus(de_felicitate_imperfecta_huius_vitae), 'de felicitate imperfecta, qualiter in hac vita haberi potest', 'of imperfect happiness, such as can be had in this life').
+st_sense(sensus(de_beatitudine_perfecta_et_ultima), 'de beatitudine perfecta et ultima', 'of perfect and final happiness').
+st_sense(sensus(de_eo_quod_desideratur_ut_ipsa_perfecta_beatitudo), 'de eo quod desideratur ut ipsa perfecta beatitudo', 'of what is desired as perfect happiness itself').
+st_sense(sensus(de_eo_quod_desideratur_ut_similitudo_vel_participatio_beatitudinis), 'de eo quod desideratur ut qualiscumque similitudo vel participatio beatitudinis', 'of what is desired as some likeness or participation of happiness').
+st_sense(sensus(aliquo_modo_in_actum), 'aliquo modo in actum', 'to act in a fashion').
+st_sense(sensus(in_actum_ultimum_et_completum), 'in actum ultimum et completum', 'to its final and perfect act').
+st_sense(sensus(si_simul_cum_angelis_deum_contemplemur), 'si non solum Angelos, sed simul cum ipsis Deum contemplemur', 'if we contemplate not only the angels but, together with them, God').
+st_sense(sensus(de_sola_contemplatione_angelorum), 'de sola contemplatione Angelorum', 'of the contemplation of the angels alone').
+st_sense(sensus(tanquam_a_ministris_illuminantibus), 'tanquam a ministris illuminantibus', 'as from ministers who enlighten').
+st_sense(sensus(tanquam_a_primo_principio_creationis_et_illuminationis_animae), 'tanquam a primo principio et creationis animae et illuminationis eius', 'as from the first principle both of the creation of the soul and of its enlightenment').
+st_sense(sensus(secundum_gradum_potentiae_participantis), 'secundum gradum potentiae participantis', 'according to a degree of the participating power').
+st_sense(sensus(sicut_obiectum_attingitur_a_potentia), 'sicut obiectum attingitur a potentia', 'as the object is attained by the power').
+st_sense(sensus(de_cognitione_eorum_qui_sunt_in_via), 'de cognitione eorum qui sunt in via, tendentes ad beatitudinem', 'of the knowledge of wayfarers journeying towards happiness').
+st_sense(sensus(de_cognitione_beatorum_in_patria), 'de cognitione beatorum in patria', 'of the knowledge of the blessed in heaven').
+st_sense(sensus(quantum_ad_comprehensionem_divinae_essentiae), 'quantum ad comprehensionem divinae essentiae', 'as to the comprehension of the divine essence').
+st_sense(sensus(quantum_ad_rem_ipsam_visam_quae_est_idem_finis_omnium), 'quantum ad rem ipsam quae videtur, quae est idem finis superioris et inferioris naturae', 'as to the thing itself that is seen, which is the same end of the higher and the lower nature').
 
 %   ---------------------------------------------------------------- derived
 
@@ -8557,6 +8670,16 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(beatitudo_quantum_ad_obiectum, f).
+name_gender(operatio_sensus, f).
+name_gender(pax, f).
+name_gender(vita_aeterna, f).
+name_gender(cognitio_dei, f).
+name_gender(dilectio_dei, f).
+name_gender(contemplatio_divinorum, f).
+name_gender(consideratio_scientiarum_speculativarum, f).
+name_gender(contemplatio_angelorum, f).
+name_gender(visio_divinae_essentiae, f).
 name_gender(divitiae, f).
 name_gender(honor, m).
 name_gender(gloria_humana, f).
