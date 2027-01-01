@@ -18,9 +18,9 @@ article(st(i_ii, 8, 3), st(i_ii, 8), 3, 3).
 
 label(st(i_ii, 8), la, 'De voluntate, quorum sit ut volitorum').
 label(st(i_ii, 8), en, 'Of the will, in regard to what it wills').
-label(st(i_ii, 8, 1), la, 'Ergo considerabimus de voluntate; secundo, de fruitione; tertio, de intentione. Circa primum consideranda sunt tria, primo quidem, quorum voluntas sit; secundo, a quo moveatur; tertio, quomodo moveatur. Circa primum quaeruntur tria').
+label(st(i_ii, 8, 1), la, 'Utrum voluntas sit tantum boni').
 label(st(i_ii, 8, 1), en, 'Whether the will is of good only?').
-label(st(i_ii, 8, 2), la, 'Utrum voluntas sit tantum boni. Secundum, utrum sit tantum finis, an etiam eorum quae sunt ad finem').
+label(st(i_ii, 8, 2), la, 'Utrum sit tantum finis, an etiam eorum quae sunt ad finem').
 label(st(i_ii, 8, 2), en, 'Whether volition is of the end only, or also of the means?').
 label(st(i_ii, 8, 3), la, 'Si est aliquo modo eorum quae sunt ad finem, utrum uno motu moveatur in finem et in ea quae sunt ad finem').
 label(st(i_ii, 8, 3), en, 'Whether the will is moved by the same act to the end and to the means?').

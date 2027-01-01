@@ -348,7 +348,7 @@ def pl_atom(s):
 # on the body in between.
 PROLOGUE_SWAPS = {76: [(6, 7)]}
 # Misprints in a Corpus Thomisticum prologue that hide where an article's
-# title begins (I-II q.12: "vel voluntatis secundo, utrum"); used only to
+# title begins (I-II q.8: "Secundum, utrum"; q.12: "vel voluntatis secundo, utrum"); used only to
 # split the titles, the prologue text is kept as printed.
 PROLOGUE_SPLIT_FIXES = {}
 
@@ -493,7 +493,8 @@ FS_OWN_EN = {(3, 2, "ad(5)"): "And by this the reply to the fifth and the sixth 
              "objections is clear."}
 FS_MOVE_EN = {}
 FS_PROLOGUE_SWAPS = {}
-FS_PROLOGUE_SPLIT_FIXES = {12: [("vel voluntatis secundo, utrum", "vel voluntatis. Secundo, utrum")],
+FS_PROLOGUE_SPLIT_FIXES = {8: [("Secundum, utrum", "Secundo, utrum")],
+                           12: [("vel voluntatis secundo, utrum", "vel voluntatis. Secundo, utrum")],
                            20: [("vel in actu exteriori secundo, utrum", "vel in actu exteriori. Secundo, utrum")]}
 
 FS_LATIN_QTITLES = {
