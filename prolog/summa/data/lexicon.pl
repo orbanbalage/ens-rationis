@@ -8909,6 +8909,74 @@ st_sense(sensus(quando_videtur_lumen), 'quod quandocumque videtur lumen, eodem a
 st_sense(sensus(in_executione_operis), 'in executione operis, ubi ea quae sunt ad finem se habent ut media', 'in the execution of the work, where the means are as the middle').
 st_sense(sensus(in_volendo_ubi_est_e_converso), 'in volendo, ubi est e converso', 'in willing, where it is the reverse').
 
+%   ---------------------------------------------------------------- I-II q.9
+
+st_noun(motum_ab_intellectu, 'id quod movetur ab intellectu', n, 'thing moved by the intellect', a).
+st_noun(non_semper_sequens_intellectum, 'id quod non semper sequitur intellectum praevolantem', n, 'thing that does not always follow the intellect going before', a).
+st_noun(imaginatio_demonstrans_appetibile, 'imaginatio demonstrans appetibile', f, 'imagination showing the appetible', an).
+st_noun(movens_appetitum_sensitivum, 'id quod movet appetitum sensitivum', n, 'thing that moves the sensitive appetite', a).
+st_noun(movens_intellectum, 'id quod movet intellectum', n, 'thing that moves the intellect', a).
+st_noun(potentia_rationalis_mota_ab_obiecto_ut_a_principio_formali, 'potentia rationalis quae movetur ab obiecto determinante actum ad modum principii formalis', f, 'rational power moved by the object determining its act as a formal principle', a).
+st_noun(motum_ab_appetitu_sensitivo, 'id quod movetur ab appetitu sensitivo', n, 'thing moved by the sensitive appetite', a).
+st_noun(praestantior_voluntate, 'id quod est praestantius voluntate', n, 'thing more excellent than the will', a).
+st_noun(virtus_particularis, 'virtus particularis', f, 'particular power', a).
+st_noun(causa_effectus_universalis, 'id quod facit effectum universalem', n, 'thing that produces a universal effect', a).
+st_noun(disponens_hominem_circa_singularia, 'id quod disponit hominem ut ei aliquid videatur sic vel aliter circa singularia', n, 'thing that disposes man so that something seems so or otherwise to him in singulars', a).
+st_noun(motum_a_voluntate, 'id quod movetur a voluntate', n, 'thing moved by the will', a).
+st_noun(abstractum_a_concupiscentia, 'id quod a concupiscentia abstrahitur et illicitur', n, 'thing drawn away and allured by concupiscence', a).
+st_noun(motum_ab_eo_quod_videtur_conveniens_secundum_dispositionem_hominis, 'id quod movetur ab eo quod videtur conveniens secundum dispositionem hominis', n, 'thing moved by what seems fitting according to the disposition of the man', a).
+st_noun(movens_seipsam, 'id quod movet seipsum', n, 'thing that moves itself', a).
+st_noun(in_actu_et_in_potentia_respectu_eiusdem, 'id quod est in actu et in potentia respectu eiusdem', n, 'thing in act and in potency in respect of the same', a).
+st_noun(semper_motum, 'id quod semper movetur', n, 'thing always moved', a).
+st_noun(motum_a_duobus_motoribus_immediate, 'id quod simul movetur a duobus motoribus immediate', n, 'thing moved at once by two movers immediately', a).
+st_noun(potentia_domina_sui_actus, 'potentia quae est domina sui actus', f, 'power that is master of its own act', a).
+st_noun(reducens_se_in_actum_per_id_quod_actu_habet, 'id quod per id quod actu habet reducit seipsum de potentia in actum', n, 'thing that reduces itself from potency to act by what it has in act', a).
+st_noun(mobile_ab_aliquo_exteriori, 'id quod ab aliquo exteriori moveri potest', n, 'thing that can be moved by something exterior', a).
+st_noun(cuius_motus_est_voluntarius, 'id cuius motus est voluntarius', n, 'thing whose movement is voluntary', a).
+st_noun(passibile_violentiae, 'id quod violentiam pati potest', n, 'thing that can suffer violence', a).
+st_noun(sufficienter_motum_ab_uno_motore, 'id quod sufficienter movetur ab uno motore', n, 'thing sufficiently moved by one mover', a).
+st_noun(motum_ab_obiecto_suo, 'id quod movetur ab obiecto suo', n, 'thing moved by its object', a).
+st_noun(quandoque_agens_in_actu_quandoque_in_potentia, 'id quod quandoque est agens in actu et quandoque in potentia', n, 'thing that is sometimes actually acting and sometimes in potency', a).
+st_noun(indigens_moveri_ab_aliquo_movente, 'id quod indiget moveri ab aliquo movente', n, 'thing that needs to be moved by some mover', a).
+st_noun(directe_motum_a_corpore_caelesti, 'id quod directe movetur a corpore caelesti', n, 'thing directly moved by a heavenly body', a).
+st_noun(cuius_motus_sunt_varii_et_multiformes, 'id cuius motus sunt varii et multiformes', n, 'thing whose movements are varied and multiform', a).
+st_noun(motus_humani_corporis, 'motus humani corporis qui causatur a voluntate', m, 'movement of the human body caused by the will', a).
+st_noun(reductum_in_motum_caeli_sicut_in_causam, 'id quod reducitur in motum caeli sicut in causam', n, 'thing reduced to the movement of the heaven as to its cause', a).
+st_noun(cuius_actus_vere_praenuntiantur_ab_astrologis, 'id de cuius actibus astrologi quaedam vera praenuntiant', n, 'thing about whose acts astrologers foretell some true things', a).
+st_noun(corpus_caeleste, 'corpus caeleste', n, 'heavenly body', a).
+st_noun(causa_nostrorum_actuum, 'causa nostrorum actuum', f, 'cause of our acts', a).
+st_noun(potentia_omnino_immaterialis, 'potentia omnino immaterialis et incorporea', f, 'power altogether immaterial and incorporeal', a).
+st_noun(motum_a_solo_deo_sicut_ab_exteriori_principio, 'id quod a solo Deo movetur sicut ab exteriori principio', n, 'thing moved by God alone as by an exterior principle', a).
+st_noun(habens_aliquid_superius_post_deum, 'id quod habet aliquid superius post Deum', n, 'thing that has something above it after God', a).
+st_noun(motum_ab_angelo, 'id quod movetur ab angelo', n, 'thing moved by an angel', a).
+st_noun(nunquam_motum_ad_malum, 'id quod nunquam movetur ad malum', n, 'thing never moved to evil', a).
+st_noun(motum_a_deo_ut_universali_motore_ad_bonum, 'id quod a Deo movetur sicut ab universali motore ad universale obiectum, quod est bonum', n, 'thing moved by God as by the universal mover to the universal object, which is good', a).
+st_noun(causatum_a_solo_deo, 'id quod a solo Deo causatur', n, 'thing caused by God alone', a).
+st_noun(ordinatum_ad_universale_bonum, 'id quod habet ordinem ad universale bonum', n, 'thing ordered to the universal good', a).
+st_sense(sensus(de_movente_ex_necessitate), 'de movente quod movet ex necessitate', 'of a mover that moves of necessity').
+st_sense(sensus(de_movente_non_ex_necessitate), 'de movente quod non movet ex necessitate', 'of a mover that does not move of necessity').
+st_sense(sensus(de_imaginatione_formae_sine_aestimatione_convenientis), 'de imaginatione formae sine aestimatione convenientis vel nocivi', 'of the imagination of a form without the estimation of fitness or harmfulness').
+st_sense(sensus(de_imaginatione_cum_aestimatione_convenientis), 'de imaginatione cum aestimatione convenientis vel nocivi', 'of the imagination with the estimation of fitness or harmfulness').
+st_sense(sensus(secundum_exercitium_et_determinationem_actus), 'secundum diversa, scilicet quantum ad exercitium actus et quantum ad determinationem actus', 'in different respects, as to the exercise of the act and as to its determination').
+st_sense(sensus(simpliciter_et_secundum_se), 'simpliciter et secundum se', 'simply and in itself').
+st_sense(sensus(quoad_istum_in_quo_passio_dominatur), 'quoad istum in quo passio dominatur, inquantum subiacet passioni', 'as regards the man in whom a passion is predominant, inasmuch as he is subject to it').
+st_sense(sensus(de_principatu_regali_seu_politico), 'de principatu regali seu politico, quo reguntur liberi homines qui possunt contra movere', 'of royal or politic rule, by which free men are ruled who can act to the contrary').
+st_sense(sensus(quantum_ad_finem_et_ea_quae_sunt_ad_finem_secundum_idem), 'secundum idem, ita ut idem sit movens et motum', 'in the same respect, so that the same is mover and moved').
+st_sense(sensus(inquantum_actu_vult_finem_et_reducit_se_respectu_eorum_quae_sunt_ad_finem), 'inquantum actu vult finem et reducit se de potentia in actum respectu eorum quae sunt ad finem', 'inasmuch as it actually wills the end and reduces itself from potency to act as to the means').
+st_sense(sensus(eodem_modo_motionis), 'eodem modo motionis', 'by the same kind of motion').
+st_sense(sensus(diversis_modis_secundum_rationem_obiecti_et_quantum_ad_exercitium), 'diversis modis, ab intellectu secundum rationem obiecti, a seipsa quantum ad exercitium actus', 'in different ways, by the intellect as to the object, by itself as to the exercise of the act').
+st_sense(sensus(quantum_ad_principium_proximum), 'quantum ad principium proximum', 'as to the proximate principle').
+st_sense(sensus(quantum_ad_principium_primum_non_motum_ab_alio), 'quantum ad principium primum non motum ab alio', 'as to a first principle unmoved by another').
+st_sense(sensus(quando_patiens_nil_confert_vim), 'quando patiens nil confert vim', 'when the patient contributes nothing').
+st_sense(sensus(quando_ipsa_voluntas_vult_ab_alio_mota), 'quando ipsa voluntas vult, ab alio tamen mota', 'when the will itself wills, though moved by another').
+st_sense(sensus(quantum_ad_aliquid_sicut_agens_proximum), 'quantum ad aliquid et in suo ordine, scilicet sicut agens proximum', 'in some respect and in its own order, as the proximate agent').
+st_sense(sensus(quantum_ad_motionem_ex_parte_obiecti), 'quantum ad motionem ex parte obiecti', 'as to movement on the part of the object').
+st_sense(sensus(quantum_ad_exercitium_actus_ab_exteriori_principio), 'quantum ad exercitium actus ab exteriori principio', 'as to the exercise of the act by an exterior principle').
+st_sense(sensus(de_superiori_quod_est_causa_naturae_inferioris), 'de superiori quod est causa naturae inferioris, sicut corpora caelestia formarum naturalium', 'of a superior that is the cause of the lower nature, as the heavenly bodies of natural forms').
+st_sense(sensus(de_superiori_quod_non_est_causa_voluntatis), 'de superiori quod non est causa voluntatis, sicut angelus', 'of a superior that is not the cause of the will, as the angel').
+st_sense(sensus(si_deus_determinaret_voluntatem_ad_hoc_vel_illud), 'si Deus determinaret voluntatem ad volendum hoc vel illud', 'if God determined the will to will this or that').
+st_sense(sensus(si_deus_movet_voluntatem_sicut_universalis_motor_ad_bonum), 'si Deus movet voluntatem sicut universalis motor ad universale bonum, homine per rationem se determinante', 'if God moves the will as universal mover to the universal good, man determining himself by reason').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
