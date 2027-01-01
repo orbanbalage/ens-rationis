@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 629).
+    aggregate_all(count, encoded_article(_), 635).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,16 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.9: the will is moved by the intellect (a.1) and the sensitive
+%   appetite (a.2), moves itself (a.3), is moved from without (a.4), not
+%   directly by a heavenly body (a.5), and by God alone as exterior
+%   principle (a.6).
+test(what_moves_the_will, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo, 3-respondeo, 4-respondeo(2), 5-respondeo, 5-ad(1), 5-ad(3), 6-respondeo(1), 6-respondeo(2)]),
+           prove_ratio(st(i_ii, 9, A), P, _)),
+    conclusio(st(i_ii, 9, 5), prop(e, voluntas, directe_motum_a_corpore_caelesti)),
+    conclusio(st(i_ii, 9, 6), prop(a, voluntas, motum_a_solo_deo_sicut_ab_exteriori_principio)).
+
 %   I-II q.8: the will is of the good alone (a.1); as a power it extends
 %   to the means, its simple act is of the end alone (a.2); it wills the
 %   end without the means, not the means without the end (a.3).
