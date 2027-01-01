@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 598).
+    aggregate_all(count, encoded_article(_), 606).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,16 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.4: delight is required for happiness (a.1), vision ranks
+%   before it (a.2); the soul of a saint can be happy without the body
+%   (a.5); external goods are not required for perfect happiness (a.7),
+%   nor the fellowship of friends, which this life needs (a.8).
+test(things_required_for_happiness, [nondet]) :-
+    forall(member(A-P, [1-ad(1), 2-respondeo(2), 5-respondeo(3), 5-ad(2), 7-ad(3), 8-respondeo(2)]),
+           prove_ratio(st(i_ii, 4, A), P, _)),
+    conclusio(st(i_ii, 4, 5), prop(a, anima_sancti_separata, capax_beatitudinis)),
+    conclusio(st(i_ii, 4, 8), prop(e, societas_amicorum, requisitum_ad_beatitudinem_perfectam)).
+
 %   I-II q.3: man's happiness, as to its essence, is something created
 %   (a.1) and an operation (a.2); not essentially of sense (a.3), nor an
 %   act of the will but of the intellect (a.4), of the speculative rather
