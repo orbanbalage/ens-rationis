@@ -484,6 +484,9 @@ FS_SC_AS_OBJ = {}
 FS_EN_FIXES = {1: [("I answer that Each thing", "I answer that, Each thing")],
                5: [(" Wherefore the reply to the first Objection is clear.<br>",
                     "<br>\n  <p><b><i>Reply to Objection 1:</i></b> Wherefore the reply to the first Objection is clear.<br>")],
+               # I-II q.10 a.3 s.c. drops the "not" of "Non ergo ... movetur".
+               10: [("Therefore man's will is moved of necessity by the lower appetite",
+                     "Therefore man's will is not moved of necessity by the lower appetite")],
                # I-II q.17 a.6 ad 3 stands without its label.
                17: [("The reply to the third object is evident from what has been said.",
                      "Reply to Objection 3: The reply to the third object is evident from what has been said.")]}

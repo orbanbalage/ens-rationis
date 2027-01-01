@@ -212,7 +212,7 @@ text(st(i_ii, 10, 3, sed_contra), la,
      "Sed contra est quod dicitur Gen. IV, subter te erit appetitus tuus, et tu dominaberis illius. Non ergo voluntas hominis ex necessitate movetur ab appetitu inferiori.").
 source(st(i_ii, 10, 3, sed_contra), la, aquinas(summa_theologiae, part(i_ii), q(10), a(3), sed_contra)).
 text(st(i_ii, 10, 3, sed_contra), en,
-     "It is written (Gn. 4:7): \"Thy lust [Vulg. 'The lust thereof'] shall be under thee, and thou shalt have dominion over it.\" Therefore man's will is moved of necessity by the lower appetite.").
+     "It is written (Gn. 4:7): \"Thy lust [Vulg. 'The lust thereof'] shall be under thee, and thou shalt have dominion over it.\" Therefore man's will is not moved of necessity by the lower appetite.").
 source(st(i_ii, 10, 3, sed_contra), en, aquinas(summa_theologiae, part(i_ii), q(10), a(3), sed_contra)).
 translator(st(i_ii, 10, 3, sed_contra), en, published(dominican_fathers_1920)).
 about(st(i_ii, 10, 3, sed_contra), st(i_ii, 10, 3)).

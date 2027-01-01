@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 635).
+    aggregate_all(count, encoded_article(_), 639).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,18 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.10: the will wills something naturally (a.1); happiness moves
+%   it of necessity, particular goods do not, and no object as to the
+%   exercise (a.2); neither passion (a.3) nor God (a.4) moves it of
+%   necessity.
+test(how_the_will_is_moved, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo(1), 2-respondeo(2), 2-respondeo(3), 2-ad(3), 3-respondeo, 4-respondeo(1), 4-respondeo(2)]),
+           prove_ratio(st(i_ii, 10, A), P, _)),
+    conclusio(st(i_ii, 10, 2), prop(a, beatitudo_hominis, movens_voluntatem_ex_necessitate)),
+    conclusio(st(i_ii, 10, 4), prop(e, voluntas, determinatum_a_deo_ex_necessitate_ad_unum)),
+    text(st(i_ii, 10, 3, sed_contra), en, T),
+    sub_atom(T, _, _, _, 'is not moved of necessity').
+
 %   I-II q.9: the will is moved by the intellect (a.1) and the sensitive
 %   appetite (a.2), moves itself (a.3), is moved from without (a.4), not
 %   directly by a heavenly body (a.5), and by God alone as exterior
