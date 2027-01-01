@@ -9026,6 +9026,63 @@ st_sense(sensus(quando_homo_est_aliqualis_uniformiter_secundum_totam_animam), 'q
 st_sense(sensus(quando_remanet_aliquid_rationis_liberum), 'quando, etsi ratio obnubiletur a passione, remanet tamen aliquid rationis liberum', 'when, though reason is clouded by passion, something of it remains free').
 st_sense(sensus(ex_suppositione_divinae_motionis), 'ex suppositione quod Deus movet voluntatem ad aliquid, cui incompossibile est quod voluntas ad illud non moveatur', 'on the supposition that God moves the will to it, with which its not being moved is incompatible').
 
+%   ---------------------------------------------------------------- I-II q.11
+
+st_name(fruitio, 'fruitio', 'enjoyment').
+st_name(philemon, 'Philemon', 'Philemon').
+st_name(appetitus_naturalis, 'appetitus naturalis', 'the natural appetite').
+st_noun(actus_potentiae_appetitivae, 'actus potentiae appetitivae', m, 'act of the appetitive power', an).
+st_noun(captio_fructus_humanae_vitae, 'captio fructus humanae vitae, qui est beatitudo', f, 'taking of the fruit of human life, which is happiness', a).
+st_noun(potentia_apprehensiva, 'potentia apprehensiva', f, 'apprehensive power', an).
+st_noun(potentia_habens_proprium_fructum, 'potentia quae habet proprium finem, qui est eius fructus', f, 'power that has its own end, which is its fruit', a).
+st_noun(potentia_fruens, 'potentia fruens', f, 'power that enjoys', a).
+st_noun(delectatio_quaelibet, 'delectatio', f, 'delight', a).
+st_noun(inhaesio_amoris_rei_propter_seipsam, 'inhaesio amoris alicui rei propter seipsam', f, 'cleaving with love to a thing for its own sake', a).
+st_noun(amor_vel_delectatio_de_ultimo_expectato, 'amor vel delectatio quam aliquis habet de ultimo expectato, quod est finis', m, 'love or delight that one has in the last thing looked for, which is the end', a).
+st_noun(potentia_cuius_obiectum_est_finis_et_bonum, 'potentia cuius obiectum est finis et bonum', f, 'power whose object is the end and the good', a).
+st_noun(capax_fruitionis, 'id quod est capax fruitionis', n, 'thing capable of enjoyment', a).
+st_noun(capax_fruitionis_perfectae, 'id quod est capax fruitionis perfectae', n, 'thing capable of perfect enjoyment', a).
+st_noun(res_cognitione_carens, 'res cognitione carens', f, 'thing lacking knowledge', a).
+st_noun(habens_potentiam_imperantem_executionem, 'id quod habet potentiam ad quam pertinet finis per modum imperantis', n, 'thing that has a power to which the end belongs by way of command', a).
+st_noun(natura_rationalis, 'natura rationalis', f, 'rational nature', a).
+st_noun(cognoscens_universalem_rationem_finis, 'id quod cognoscit universalem rationem finis et boni', n, 'thing that knows the universal aspect of end and good', a).
+st_noun(cognoscens_finem_particulariter, 'id quod cognoscit particulariter finem et bonum', n, 'thing that knows the end and the good in the particular', a).
+st_noun(habens_virtutem_appetitivam_libere_imperantem, 'id cuius virtutes appetitivae sunt imperantes libere', n, 'thing whose appetitive powers command freely', a).
+st_noun(homo_in_genere, 'homo', m, 'man', a).
+st_noun(potens_pertingere_ad_ultimum_finem, 'id quod potest pertingere ad ultimum finem', n, 'thing that can attain the last end', a).
+st_noun(consequens_aliquam_cognitionem, 'id quod consequitur aliquam cognitionem', n, 'thing that follows upon some knowledge', a).
+st_noun(id_quo_aliquis_proprie_fruitur, 'id quo aliquis proprie fruitur', n, 'thing that one enjoys properly', a).
+st_noun(id_quo_aliquis_fruitur, 'id quo aliquis fruitur', n, 'thing that one enjoys', a).
+st_noun(ultimus_finis, 'ultimus finis', m, 'last end', the).
+st_noun(fructus_spiritus, 'fructus spiritus', m, 'fruit of the Spirit', a).
+st_noun(fructus_in_genere, 'fructus', m, 'fruit', a).
+st_noun(in_quo_voluntas_simpliciter_quiescit, 'id in quo voluntas delectata simpliciter quiescit', n, 'thing in which the will, delighted, rests simply', a).
+st_noun(delectabile_in_se_ad_quod_alia_referuntur, 'id quod in se habet quandam delectationem, ad quam quaedam praecedentia referuntur', n, 'thing delightful in itself, to which some preceding things are referred', a).
+st_noun(finis_realiter_habitus, 'finis iam habitus realiter', m, 'end already possessed in reality', an).
+st_noun(id_quo_aliquis_perfecte_fruitur, 'id quo aliquis perfecte fruitur', n, 'thing that one enjoys perfectly', a).
+st_noun(finis_perfecte_habitus, 'finis perfecte habitus', m, 'end possessed perfectly', an).
+st_noun(finis_in_intentione_tantum_habitus, 'finis habitus in intentione tantum', m, 'end possessed in intention only', an).
+st_noun(de_quo_est_gaudium_rei, 'id de quo est gaudium non spei, sed rei', n, 'thing of which there is joy not of hope but of the reality', a).
+st_noun(quietans_appetitum, 'id quod quietat appetitum', n, 'thing that sets the appetite at rest', a).
+st_noun(fructus_captus, 'fructus captus', m, 'fruit taken', a).
+st_noun(res_non_habita_amore_inhaesa, 'res non habita cui aliquis amore inhaeret propter seipsam', f, 'thing not possessed to which one cleaves with love for its own sake', a).
+st_sense(sensus(inquantum_est_visio), 'inquantum est visio, quae est actus intellectus', 'as vision, which is an act of the intellect').
+st_sense(sensus(inquantum_est_bonum_et_finis), 'inquantum est bonum et finis, quod est voluntatis obiectum', 'as good and end, which is the object of the will').
+st_sense(sensus(quantum_ad_perceptionem_convenientis), 'quantum ad perceptionem convenientis, quae pertinet ad apprehensivam potentiam', 'as to the perception of what is suitable, which belongs to the apprehensive power').
+st_sense(sensus(quantum_ad_complacentiam_convenientis), 'quantum ad complacentiam eius quod offertur ut conveniens, in qua ratio delectationis completur', 'as to the complacency in what is offered as suitable, in which the notion of delight is completed').
+st_sense(sensus(de_fruitione_perfecta), 'de fruitione perfecta', 'of perfect enjoyment').
+st_sense(sensus(de_fruitione_imperfecta), 'de fruitione imperfecta', 'of imperfect enjoyment').
+st_sense(sensus(de_eo_quod_habetur_pro_ultimo_fine), 'de eo quod habetur ab unoquoque pro ultimo fine', 'of what each one holds as his last end').
+st_sense(sensus(de_ultimo_fine_simpliciter), 'de ultimo fine simpliciter', 'of the last end simply').
+st_sense(sensus(ut_effectus_spiritus_sancti_in_nobis), 'ut effectus quidam spiritus sancti in nobis, sicut fructus ad arborem producentem', 'as certain effects of the Holy Ghost in us, as fruit to the tree that bears it').
+st_sense(sensus(ut_ultimum_expectatum_et_delectans), 'ut ultimum expectatum et delectans, sicut fructus ad hominem fruentem', 'as the last thing looked for and delighting, as fruit to the man who enjoys it').
+st_sense(sensus(sicut_res_quae_ultimo_quaeritur), 'sicut res quae ultimo quaeritur, quod est Deus', 'as the thing ultimately sought, which is God').
+st_sense(sensus(sicut_adeptio_ultimi_finis), 'sicut adeptio huius ultimi finis', 'as the attainment of this last end').
+st_sense(sensus(de_quiete_perfecta_in_fine_habito), 'de quiete perfecta, quae est in fine iam habito', 'of perfect rest, which is in the end already possessed').
+st_sense(sensus(de_quiete_imperfecta_propter_modum_habendi), 'de quiete imperfecta, propter imperfectum modum habendi ultimum finem', 'of imperfect rest, owing to the imperfect mode of possessing the last end').
+st_sense(sensus(fructus_capitur_secundum_rem), 'de fructu capto secundum rem', 'of fruit taken in reality').
+st_sense(sensus(fructus_capitur_secundum_intentionem), 'de fructu capto secundum intentionem', 'of fruit taken in intention').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -9225,6 +9282,9 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(fruitio, f).
+name_gender(philemon, m).
+name_gender(appetitus_naturalis, m).
 name_gender(distinctio_finis_et_eius_quod_est_ad_finem, f).
 name_gender(numeratio_circumstantiarum, f).
 name_gender(circumstantia_cuius_gratia, f).

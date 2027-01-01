@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 639).
+    aggregate_all(count, encoded_article(_), 643).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,17 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.11: enjoyment is an act of the appetitive power (a.1); it
+%   belongs to brutes imperfectly and to rational nature perfectly (a.2);
+%   properly it is of the last end only (a.3), and imperfectly also of
+%   the end possessed in intention only (a.4).
+test(enjoyment, [nondet]) :-
+    forall(member(A-P, [1-respondeo(1), 1-respondeo(2), 2-respondeo(1), 2-respondeo(2), 2-respondeo(3), 2-respondeo(4), 3-respondeo(1), 3-respondeo(2), 4-respondeo(1), 4-respondeo(2)]),
+           prove_ratio(st(i_ii, 11, A), P, _)),
+    conclusio(st(i_ii, 11, 3), prop(a, id_quo_aliquis_proprie_fruitur, ultimus_finis)),
+    text(st(i_ii, 11, 2, ad(1)), en, T),
+    \+ sub_atom(T, _, _, _, 'Ad secundum').
+
 %   I-II q.10: the will wills something naturally (a.1); happiness moves
 %   it of necessity, particular goods do not, and no object as to the
 %   exercise (a.2); neither passion (a.3) nor God (a.4) moves it of
