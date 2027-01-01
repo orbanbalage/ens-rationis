@@ -34,20 +34,25 @@ test(one_hundred_eighteen_questions, [nondet]) :-
 test(five_hundred_seventy_four_articles, [nondet]) :-
     aggregate_all(count, article(st(i, _, _), _, _, _), 574).
 
+%   The Prima Secundae so far: the treatise on beatitude, I-II qq.1-5.
+test(prima_secundae_questions, [nondet]) :-
+    aggregate_all(count, question(st(i_ii, _), part(i_ii), _), 5),
+    aggregate_all(count, article(st(i_ii, _, _), _, _, _), 40).
+
 %   Every article has its objections, a respondeo and a reply to each
 %   objection (or one reply to all), in both languages.
 test(article_pieces, [forall(article(A, _, _, NObj)), nondet]) :-
-    A = st(i, Q, N),
+    A = st(P, Q, N),
     forall(between(1, NObj, K),
-           ( text(st(i, Q, N, obj(K)), la, _), text(st(i, Q, N, obj(K)), en, _) )),
+           ( text(st(P, Q, N, obj(K)), la, _), text(st(P, Q, N, obj(K)), en, _) )),
     (   no_respondeo(A)
     ->  true
-    ;   text(st(i, Q, N, respondeo), la, _),
-        text(st(i, Q, N, respondeo), en, _)
+    ;   text(st(P, Q, N, respondeo), la, _),
+        text(st(P, Q, N, respondeo), en, _)
     ),
-    (   text(st(i, Q, N, ad(all)), la, _)
+    (   text(st(P, Q, N, ad(all)), la, _)
     ->  true
-    ;   forall(between(1, NObj, K), answered(st(i, Q, N), K))
+    ;   forall(between(1, NObj, K), answered(st(P, Q, N), K))
     ).
 
 %   I q.74 a.3, on the words of Scripture for the six days, has neither
@@ -60,26 +65,26 @@ no_respondeo(st(i, 91, 4)).
 
 %   One reply may answer two objections: "Et similiter dicendum ad
 %   secundum et tertium" (I q.13 a.10 ad 2).
-answered(st(i, Q, N), K) :-
-    text(st(i, Q, N, ad(K)), la, _), !.
-answered(st(i, Q, N), K) :-
+answered(st(P, Q, N), K) :-
+    text(st(P, Q, N, ad(K)), la, _), !.
+answered(st(P, Q, N), K) :-
     K > 1, J is K - 1,
-    text(st(i, Q, N, ad(J)), la, T),
+    text(st(P, Q, N, ad(J)), la, T),
     sub_string(T, _, _, _, " et ").
 %   ... or the first two: "Et per hoc solvuntur duo prima obiecta"
 %   (I q.78 a.1 ad 1).
-answered(st(i, Q, N), 2) :-
-    text(st(i, Q, N, ad(1)), la, T),
+answered(st(P, Q, N), 2) :-
+    text(st(P, Q, N, ad(1)), la, T),
     sub_string(T, _, _, _, "duo prima obiecta").
 %   ... or "Et per hoc patet responsio ad duo prima" (I q.93 a.5 ad 1).
-answered(st(i, Q, N), 2) :-
-    text(st(i, Q, N, ad(1)), la, T),
+answered(st(P, Q, N), 2) :-
+    text(st(P, Q, N, ad(1)), la, T),
     sub_string(T, _, _, _, "responsio ad duo prima").
 %   ... or "Ad alia duo patet responsio" (I q.103 a.4 ad 2) answers the
 %   objection after it too.
-answered(st(i, Q, N), K) :-
+answered(st(P, Q, N), K) :-
     K > 2, J is K - 1,
-    text(st(i, Q, N, ad(J)), la, T),
+    text(st(P, Q, N, ad(J)), la, T),
     sub_string(T, _, _, _, "Ad alia duo").
 
 
@@ -107,6 +112,8 @@ not_dominican(st(i, 76, 3, obj(3)), claude).
 not_dominican(st(i, 80, 2, ad(3)), supplied(isidore_co)).
 not_dominican(st(i, 89, 3, sed_contra), supplied(isidore_co)).
 not_dominican(st(i, 117, 2, sed_contra), claude).
+not_dominican(st(i_ii, 3, 2, ad(5)), claude).
+not_dominican(st(i_ii, 4, 4, ad(1)), supplied(isidore_co)).
 
 test(latin_is_leonine_text, [nondet]) :-
     text(st(i, 2, 3, respondeo), la, T),
@@ -134,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 574).
+    aggregate_all(count, encoded_article(_), 582).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -348,6 +355,16 @@ test(the_will, [nondet]) :-
 %   an appetitive power (a.3), and not a power other than the will (a.4).
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
+%   I-II q.1: every human action is for an end (a.1); every agent acts
+%   for an end (a.2); one man's will cannot have several last ends
+%   (a.5); irrational creatures concur in man's last end as to the
+%   thing, not as to its attainment (a.8).
+test(last_end_of_man, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo(1), 5-respondeo(3), 8-respondeo(2)]),
+           prove_ratio(st(i_ii, 1, A), P, _)),
+    conclusio(st(i_ii, 1, 5), prop(e, voluntas_unius_hominis, tending_at_once_to_several_last_ends)),
+    conclusio(st(i_ii, 1, 8), prop(a, irrational_creature, concurring_in_mans_last_end)).
+
 test(propagation_of_man_as_to_the_body, [nondet]) :-
     forall(member(A-P, [1-respondeo(1), 2-respondeo(1)]),
            prove_ratio(st(i, 119, A), P, _)),

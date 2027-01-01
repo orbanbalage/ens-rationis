@@ -221,6 +221,15 @@ term_in(not(P), T) :- term_in(P, T).
 
 earlier(st(P, Q1, A1), st(P, Q2, A2)) :-
     ( Q1 < Q2 ; Q1 =:= Q2, A1 < A2 ), !.
+earlier(st(P1, _, _), st(P2, _, _)) :-
+    part_order(P1, N1), part_order(P2, N2), N1 < N2.
+
+%   The parts of the Summa in order.
+part_name(i, 'I').  part_name(i_ii, 'I-II').  part_name(ii_ii, 'II-II').  part_name(iii, 'III').
+part_order(i, 1).
+part_order(i_ii, 2).
+part_order(ii_ii, 3).
+part_order(iii, 4).
 
 %!  piece_text(+Art, +Piece, -TextId)
 %   respondeo(K) is part of the one respondeo.
@@ -261,8 +270,9 @@ foundations_([A|As], Seen, Fs) :-
 %!  show_article(+Art, +Lang, -Lines) is det.
 show_article(A, Lang, Lines) :-
     say(A, Lang, Title),
-    A = st(_, Q, N),
-    format(string(Head), "I q.~w a.~w. ~w", [Q, N, Title]),
+    A = st(P, Q, N),
+    part_name(P, PN),
+    format(string(Head), "~w q.~w a.~w. ~w", [PN, Q, N, Title]),
     findall(Ls, ( piece_order(A, Piece), piece_lines(A, Piece, Lang, Ls) ), Lss),
     append([[Head]|Lss], Lines).
 
