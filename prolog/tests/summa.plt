@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 643).
+    aggregate_all(count, encoded_article(_), 648).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,16 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.12: intention is an act of the will (a.1), not always of the
+%   last end (a.2); one can intend several things at once (a.3); the
+%   intention of the end and the willing of the means are one movement
+%   (a.4); brutes do not intend the end properly (a.5).
+test(intention, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 1-ad(4), 2-respondeo, 3-respondeo(1), 3-respondeo(2), 4-respondeo, 5-respondeo(1), 5-respondeo(2)]),
+           prove_ratio(st(i_ii, 12, A), P, _)),
+    conclusio(st(i_ii, 12, 1), prop(a, intentio, actus_voluntatis_in_genere)),
+    conclusio(st(i_ii, 12, 5), prop(e, animal_brutum, intendens_finem_proprie)).
+
 %   I-II q.11: enjoyment is an act of the appetitive power (a.1); it
 %   belongs to brutes imperfectly and to rational nature perfectly (a.2);
 %   properly it is of the last end only (a.3), and imperfectly also of

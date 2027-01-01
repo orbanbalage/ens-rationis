@@ -320,6 +320,7 @@
 :- ensure_loaded(kb(summa/prima_secundae/q009)).
 :- ensure_loaded(kb(summa/prima_secundae/q010)).
 :- ensure_loaded(kb(summa/prima_secundae/q011)).
+:- ensure_loaded(kb(summa/prima_secundae/q012)).
 
 % The Summa: reasoning.
 :- use_module(kb(summa/argue)).

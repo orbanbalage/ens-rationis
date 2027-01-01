@@ -9083,6 +9083,67 @@ st_sense(sensus(de_quiete_imperfecta_propter_modum_habendi), 'de quiete imperfec
 st_sense(sensus(fructus_capitur_secundum_rem), 'de fructu capto secundum rem', 'of fruit taken in reality').
 st_sense(sensus(fructus_capitur_secundum_intentionem), 'de fructu capto secundum intentionem', 'of fruit taken in intention').
 
+%   ---------------------------------------------------------------- I-II q.12
+
+st_name(intentio, 'intentio', 'intention').
+st_name(motus_intentionis_et_voluntatis_medii, 'motus voluntatis qui est intentio finis et voluntas eius quod est ad finem', 'the movement of the will that is the intention of the end and the willing of the means').
+st_noun(actus_voluntatis_in_genere, 'actus voluntatis', m, 'act of the will', an).
+st_noun(significatum_per_oculum, 'id quod per oculum significatur', n, 'thing signified by the eye', a).
+st_noun(lumen_dictum, 'id quod lumen vocatur', n, 'thing called light', a).
+st_noun(ordinatio_in_finem, 'ordinatio quaedam in finem', f, 'ordering to an end', an).
+st_noun(voluntas_vel_fruitio_vel_electio, 'actus qui est vel voluntas, vel fruitio, vel electio', m, 'act that is either willing, or enjoyment, or choice', an).
+st_noun(actus_moventis_omnes_vires_ad_finem, 'actus eius quod movet omnes vires animae ad finem', m, 'act of that which moves all the powers of the soul to the end', an).
+st_noun(semper_respiciens_ultimum_finem, 'id quod semper respicit ultimum finem', n, 'thing that always regards the last end', a).
+st_noun(respiciens_etiam_terminum_non_ultimum, 'id quod respicere potest etiam terminum non ultimum', n, 'thing that can regard also a term that is not the last', a).
+st_noun(clamor_ad_deum, 'clamor ad Deum', m, 'cry to God', a).
+st_noun(respiciens_finem_ut_terminum, 'id quod respicit finem secundum quod est terminus', n, 'thing that regards the end as a term', a).
+st_noun(importans_motum_in_finem_non_quietem, 'id quod importat motum in finem, non autem quietem', n, 'thing that implies movement towards the end, not rest', a).
+st_noun(non_diversum_in_hominibus, 'id quod non est diversum in diversis hominibus', n, 'thing not diverse in different men', a).
+st_noun(potens_simul_plura_intendere, 'id quod potest simul plura intendere', n, 'thing that can intend several things at once', a).
+st_noun(intendens_simul_finem_proximum_et_ultimum, 'id quod simul intendit finem proximum et ultimum', n, 'thing that intends at once the proximate end and the last', a).
+st_noun(praeeligens_aliquid_quia_ad_plura_valet, 'id quod praeeligit aliquid alteri ex hoc quod ad plura valet', n, 'thing that prefers one thing to another because it avails for more', a).
+st_noun(non_potens_simul_intendere_deum_et_commodum, 'id quod non potest simul intendere Deum et commodum corporale', n, 'thing that cannot intend at once God and bodily advantage', a).
+st_noun(non_potens_habere_plures_fines_ultimos, 'id cuius non possunt esse plures fines ultimi', n, 'thing that cannot have several last ends', a).
+st_noun(motus_voluntatis_ad_terminum, 'motus voluntatis ad terminum', m, 'movement of the will to a term', a).
+st_noun(non_habens_plures_terminos, 'id cuius non possunt esse plures termini ex una parte', n, 'thing that cannot have several terms on one side', a).
+st_noun(non_potens_simul_plura_intelligere, 'id quod non potest simul plura intelligere', n, 'thing that cannot understand several things at once', a).
+st_noun(intendens_ex_uno_instrumento_duas_utilitates, 'id quod ex uno instrumento intendit duas utilitates', n, 'thing that intends two uses from one instrument', a).
+st_noun(unus_motus_subiecto, 'unus et idem motus subiecto', m, 'one and the same movement in subject', none).
+st_noun(actus_cadens_super_obiectum_et_rationem_obiecti, 'actus qui cadit super obiectum et super rationem obiecti', m, 'act that bears on the object and on the reason of the object', an).
+st_noun(similis_voluntati_videndi_fenestram_et_transeuntes, 'id quod se habet sicut voluntas videndi fenestram et voluntas per fenestram videndi transeuntes', n, 'thing that is as the will to see a window and the will to see the passers-by through it', a).
+st_noun(actus_circa_diversa_obiecta, 'actus circa diversa obiecta', m, 'act about diverse objects', an).
+st_noun(comprehendens_electionem_et_intentionem, 'id quod comprehendit electionem et intentionem', n, 'thing that comprises choice and intention', a).
+st_noun(motus_per_medium_ad_terminum, 'motus qui per medium transit ad terminum', m, 'movement that passes through the middle to the term', a).
+st_noun(intendens_finem_proprie, 'id quod proprie et principaliter intendit finem', n, 'thing that intends the end properly and principally', a).
+st_noun(intendens_finem_ut_motum_ab_alio, 'id quod intendit finem ut motum ad finem ab alio', n, 'thing that intends the end as moved to it by another', a).
+st_noun(motum_instinctu_naturali, 'id quod movetur instinctu naturali ad aliquid', n, 'thing moved to something by natural instinct', a).
+st_noun(habens_rationem, 'id quod habet rationem', n, 'thing that has reason', a).
+st_noun(intendens_finem, 'id quod intendit finem', n, 'thing that intends an end', a).
+st_noun(agens_propter_finem, 'id quod agit propter finem', n, 'thing that acts for an end', a).
+st_noun(importans_ordinationem_alicuius_in_aliquid, 'id quod importat ordinationem alicuius in aliquid', n, 'thing that implies the ordering of something to something', a).
+st_sense(sensus(de_oculo_proprie_dicto), 'de oculo proprie dicto, qui est instrumentum visus', 'of the eye properly so called, the instrument of sight').
+st_sense(sensus(de_oculo_metaphorice_dicto), 'de oculo metaphorice dicto, quia cognitionem praesupponit', 'of the eye said metaphorically, because it presupposes knowledge').
+st_sense(sensus(de_lumine_quod_pertinet_ad_cognitionem), 'de lumine quod ad cognitionem pertinet', 'of light that belongs to knowledge').
+st_sense(sensus(de_lumine_dicto_quia_manifestum_intendenti), 'de eo quod lumen dicitur quia manifestum est intendenti', 'of what is called light because it is manifest to the one intending').
+st_sense(sensus(de_ipso_ordinare_quod_est_rationis), 'de ipso ordinare, quod est rationis', 'of ordering itself, which belongs to reason').
+st_sense(sensus(de_tendere_secundum_ordinem_rationis), 'de tendere in aliquid secundum ordinem rationis, quod est voluntatis', 'of tending to something according to the order of reason, which belongs to the will').
+st_sense(sensus(quia_deus_est_intentionis_cognitor), 'quia Deus est intentionis cognitor, vel quia cum oramus intentionem ad Deum dirigimus', 'because God is the knower of the intention, or because in prayer we direct our intention to God').
+st_sense(sensus(quasi_deus_sit_semper_obiectum_intentionis), 'quasi Deus sit obiectum intentionis semper', 'as though God were always the object of intention').
+st_sense(sensus(ultimi_respectu_alicuius_partis), 'ut ultimum respectu alicuius partis', 'as last with respect to some part').
+st_sense(sensus(ultimi_respectu_totius), 'ut ultimum respectu totius', 'as last with respect to the whole').
+st_sense(sensus(de_pluribus_ut_plura), 'de pluribus ut plura sunt', 'of several things as several').
+st_sense(sensus(de_pluribus_inquantum_sunt_aliquo_modo_unum), 'de pluribus inquantum sunt aliquo modo unum', 'of several things in so far as they are in some way one').
+st_sense(sensus(de_terminis_non_ordinatis_neque_unis_secundum_rationem), 'de terminis ad invicem non ordinatis, qui neque sunt unum secundum rationem', 'of terms not ordered to one another, nor one in reason').
+st_sense(sensus(de_terminis_ordinatis_vel_unis_secundum_rationem), 'de terminis quorum unus ad alium ordinatur, vel qui sunt unum secundum rationem', 'of terms one ordered to the other, or one in reason').
+st_sense(sensus(secundum_quod_voluntas_in_utrumque_absolute_fertur), 'secundum quod voluntas in utrumque absolute fertur', 'as the will is borne to each absolutely').
+st_sense(sensus(secundum_quod_voluntas_fertur_in_medium_propter_finem), 'secundum quod voluntas fertur in id quod est ad finem, propter finem', 'as the will is borne to the means for the sake of the end').
+st_sense(sensus(finis_inquantum_est_res_quaedam), 'de fine inquantum est res quaedam', 'of the end as a certain thing').
+st_sense(sensus(finis_inquantum_est_ratio_volendi_medium), 'de fine inquantum est ratio volendi id quod est ad finem', 'of the end as the reason for willing the means').
+st_sense(sensus(quantum_ad_differentiam_rationis), 'quantum ad differentiam rationis, secundum principium et finem', 'as to a difference of reason, by beginning and end').
+st_sense(sensus(quantum_ad_unitatem_subiecti), 'quantum ad unitatem subiecti', 'as to unity of subject').
+st_sense(sensus(quasi_ab_alio_mota_instinctu_naturali), 'quasi ab alio mota, concupiscentia finem naturali instinctu', 'as moved by another, desiring the end by natural instinct').
+st_sense(sensus(quasi_considerantia_quod_per_motum_consequi_possunt_finem), 'quasi considerantia quod per motum suum possunt consequi finem', 'as considering that by their movement they can attain the end').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -9282,6 +9343,8 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(intentio, f).
+name_gender(motus_intentionis_et_voluntatis_medii, m).
 name_gender(fruitio, f).
 name_gender(philemon, m).
 name_gender(appetitus_naturalis, m).
