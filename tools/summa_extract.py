@@ -487,6 +487,9 @@ FS_EN_FIXES = {1: [("I answer that Each thing", "I answer that, Each thing")],
                # I-II q.10 a.3 s.c. drops the "not" of "Non ergo ... movetur".
                10: [("Therefore man's will is moved of necessity by the lower appetite",
                      "Therefore man's will is not moved of necessity by the lower appetite")],
+               # I-II q.11 a.2 ad 1: the Latin of ad 2 is pasted after the English.
+               11: [("speaking there of perfect enjoyment. Ad secundum dicendum quod non oportet quod fruitio sit ultimi finis simpliciter, sed eius quod habetur ab unoquoque pro ultimo fine.",
+                     "speaking there of perfect enjoyment.")],
                # I-II q.17 a.6 ad 3 stands without its label.
                17: [("The reply to the third object is evident from what has been said.",
                      "Reply to Objection 3: The reply to the third object is evident from what has been said.")]}

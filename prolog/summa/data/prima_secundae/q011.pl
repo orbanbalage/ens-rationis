@@ -158,7 +158,7 @@ text(st(i_ii, 11, 2, ad(1)), la,
      "Ad primum ergo dicendum quod Augustinus loquitur de fruitione perfecta.").
 source(st(i_ii, 11, 2, ad(1)), la, aquinas(summa_theologiae, part(i_ii), q(11), a(2), ad(1))).
 text(st(i_ii, 11, 2, ad(1)), en,
-     "Augustine is speaking there of perfect enjoyment. Ad secundum dicendum quod non oportet quod fruitio sit ultimi finis simpliciter, sed eius quod habetur ab unoquoque pro ultimo fine.").
+     "Augustine is speaking there of perfect enjoyment.").
 source(st(i_ii, 11, 2, ad(1)), en, aquinas(summa_theologiae, part(i_ii), q(11), a(2), ad(1))).
 translator(st(i_ii, 11, 2, ad(1)), en, published(dominican_fathers_1920)).
 about(st(i_ii, 11, 2, ad(1)), st(i_ii, 11, 2)).
