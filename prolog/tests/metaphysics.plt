@@ -35,7 +35,8 @@ test(every_thesis_has_a_passage_of_st_thomas, [forall(between(1, 24, N))]) :-
 
 %   Published, or supplied by isidore.co where the Dominican translation
 %   leaves a piece out; two pieces no English edition here has right
-%   (I q.76 a.3 arg. 3; I q.117 a.2 s.c., misprinted in Benziger) are
+%   (I q.76 a.3 arg. 3; I q.117 a.2 s.c., misprinted in Benziger; I-II
+%   q.3 a.2 ad 5, left out there) are
 %   translated by Claude.
 test(st_thomas_in_english_is_published) :-
     forall(( text(P, en, _), source(P, en, Ref), functor(Ref, aquinas, _) ),
@@ -43,7 +44,8 @@ test(st_thomas_in_english_is_published) :-
            ->  true
            ;   translator(P, en, supplied(_))
            ->  true
-           ;   memberchk(P, [st(i, 76, 3, obj(3)), st(i, 117, 2, sed_contra)]),
+           ;   memberchk(P, [st(i, 76, 3, obj(3)), st(i, 117, 2, sed_contra),
+                              st(i_ii, 3, 2, ad(5))]),
                translator(P, en, claude)
            )).
 

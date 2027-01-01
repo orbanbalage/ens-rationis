@@ -14,9 +14,10 @@ which is what logic studies. A Prolog knowledge base is exactly that.
 3. **Encode metaphysics,** with the 24 Thomistic Theses as the spine.
    Done for all 24 theses: [`prolog/`](prolog/README.md#the-metaphysics-the-24-theses).
 4. **Then the Summa,** built on that foundation.
-   Begun: I qq.2-119 (574 articles, the whole Prima Pars from q.2)
-   as texts, and I qq.2-119 (574 articles, the whole Prima Pars from q.2: *De Deo uno*, the Trinity,
-   creation, evil, the angels, the six days, the essence of the soul, its union with the body, its powers, the appetite in general, sensuality, the will, free choice, the knowledge of bodies, the mode and order of understanding, what the intellect knows in material things, how the soul knows itself, how it knows what is above it, the knowledge of the separated soul, the production of the first man's soul and body, and of the woman, the state of innocence and paradise, the government of things in general, the preservation of things, the change of creatures by God, the illumination of the angels, the speech of the angels, their hierarchies and orders, the orders of the bad angels, the angels and bodies, the angels and men, the mission of the angels, the guardian angels, the assaults of the demons, the action of bodies, fate, the action of man, the origin of the soul, the propagation of the body)
+   Begun: I qq.2-119 (574 articles, the whole Prima Pars from q.2) and
+   I-II qq.1-5 (40 articles, beatitude) as texts, and I qq.2-119 (574 articles, the whole Prima Pars from q.2: *De Deo uno*, the Trinity,
+   creation, evil, the angels, the six days, the essence of the soul, its union with the body, its powers, the appetite in general, sensuality, the will, free choice, the knowledge of bodies, the mode and order of understanding, what the intellect knows in material things, how the soul knows itself, how it knows what is above it, the knowledge of the separated soul, the production of the first man's soul and body, and of the woman, the state of innocence and paradise, the government of things in general, the preservation of things, the change of creatures by God, the illumination of the angels, the speech of the angels, their hierarchies and orders, the orders of the bad angels, the angels and bodies, the angels and men, the mission of the angels, the guardian angels, the assaults of the demons, the action of bodies, fate, the action of man, the origin of the soul, the propagation of the body),
+   and I-II q.1 (8 articles, man's last end), 582 in all,
    as proved arguments:
    [`prolog/`](prolog/README.md#the-summa-theologiae).
 

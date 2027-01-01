@@ -170,6 +170,11 @@
 :- ensure_loaded(kb(summa/data/prima_pars/q117)).
 :- ensure_loaded(kb(summa/data/prima_pars/q118)).
 :- ensure_loaded(kb(summa/data/prima_pars/q119)).
+:- ensure_loaded(kb(summa/data/prima_secundae/q001)).
+:- ensure_loaded(kb(summa/data/prima_secundae/q002)).
+:- ensure_loaded(kb(summa/data/prima_secundae/q003)).
+:- ensure_loaded(kb(summa/data/prima_secundae/q004)).
+:- ensure_loaded(kb(summa/data/prima_secundae/q005)).
 :- ensure_loaded(kb(summa/prima_pars/q002)).
 :- ensure_loaded(kb(summa/prima_pars/q003)).
 :- ensure_loaded(kb(summa/prima_pars/q004)).
@@ -288,6 +293,7 @@
 :- ensure_loaded(kb(summa/prima_pars/q117)).
 :- ensure_loaded(kb(summa/prima_pars/q118)).
 :- ensure_loaded(kb(summa/prima_pars/q119)).
+:- ensure_loaded(kb(summa/prima_secundae/q001)).
 
 % The Summa: reasoning.
 :- use_module(kb(summa/argue)).

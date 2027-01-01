@@ -8170,6 +8170,87 @@ st_sense(sensus(de_toto_quod_in_os_intrat), 'de toto quod in os intrat', 'of the
 st_sense(sensus(inquantum_semen_habet_virtutem_ex_forma_generantis), 'inquantum semen habet virtutem ex forma generantis, et est in potentia ad substantiam ipsius', 'inasmuch as the semen owes its virtue to the form of the begetter, and is in potentiality to its substance').
 st_sense(sensus(quasi_decisum_a_substantia_generantis), 'quasi semen sit decisum ab eo quod erat actu totum', 'as if the semen were separated from what was the actual whole').
 
+%   ---------------------------------------------------------------- I-II q.1
+
+st_name(ordo_finium, 'ordo finium', 'the order of ends').
+st_name(processus_boni, 'processus boni', 'the diffusion of good').
+st_name(reflexio_voluntatis, 'reflexio voluntatis supra seipsam', 'the will\'s reaction on itself').
+st_name(voluntas_unius_hominis, 'voluntas unius hominis', 'one man\'s will').
+st_noun(finis, 'finis', m, 'end', an).
+st_noun(causa, 'causa', f, 'cause', a).
+st_noun(actio_quae_est_ultimus_finis, 'actio quae est ultimus finis', f, 'action that is the last end', an).
+st_noun(actio_absque_deliberatione, 'actio quam homo agit absque deliberatione', f, 'action that man does without deliberation', an).
+st_noun(agens, 'agens', n, 'agent', an).
+st_noun(quod_ratione_caret, 'id quod ratione caret', n, 'thing that lacks reason', a).
+st_noun(quod_dat_speciem, 'id quod dat speciem', n, 'thing that gives the species', a).
+st_noun(actus_ad_diversos_fines_ordinatus, 'actus idem numero ad diversos fines ordinatus', m, 'act numerically one ordained to diverse ends', an).
+st_noun(non_oppositum_ultimo_fini, 'id quod ultimo fini non opponitur', n, 'thing not opposed to the last end', a).
+st_noun(quod_homo_appetit, 'id quod homo appetit', n, 'thing that man desires', a).
+st_noun(iocosum, 'id quod homo iocose agit', n, 'thing that man does in jest', a).
+st_noun(scientia_speculativa, 'scientia speculativa', f, 'speculative science', a).
+st_noun(appetitum_sine_cogitatione_ultimi_finis, 'id quod homo appetit non cogitans de ultimo fine', n, 'thing that man desires without thinking of the last end', a).
+st_noun(homo_peccans, 'homo peccans', m, 'man who sins', a).
+st_adjective(done_for_an_end, la('propter finem factus', 'propter finem facta', 'propter finem factum'), 'done for an end', 'thing done for an end').
+st_adjective(primum, la('primus', 'prima', 'primum'), 'first', 'thing first').
+st_adjective(done_with_deliberation, la('ex deliberatione factus', 'ex deliberatione facta', 'ex deliberatione factum'), 'done with deliberation', 'thing done with deliberation').
+st_adjective(knowing_the_end, la('finem cognoscens', 'finem cognoscens', 'finem cognoscens'), 'knowing the end', 'thing knowing the end').
+st_adjective(ordering_its_action_to_an_end, la('suam actionem in finem ordinans', 'suam actionem in finem ordinans', 'suam actionem in finem ordinans'), 'ordering its action to an end', 'thing ordering its action to an end').
+st_adjective(having_a_will, la('voluntatem habens', 'voluntatem habens', 'voluntatem habens'), 'having a will', 'thing having a will').
+st_adjective(specified_by_the_end, la('a fine speciem sortiens', 'a fine speciem sortiens', 'a fine speciem sortiens'), 'specified by the end', 'thing specified by the end').
+st_adjective(intrinsecum, la('intrinsecus', 'intrinseca', 'intrinsecum'), 'intrinsic', 'thing intrinsic').
+st_adjective(prius, la('prior', 'prior', 'prius'), 'prior', 'thing prior').
+st_adjective(in_more_than_one_species, la('in pluribus speciebus existens', 'in pluribus speciebus existens', 'in pluribus speciebus existens'), 'in more than one species', 'thing in more than one species').
+st_adjective(having_a_first_term, la('aliquid primum habens', 'aliquid primum habens', 'aliquid primum habens'), 'having something first', 'thing having something first').
+st_adjective(per_se_ordinatum, la('per se ordinatus', 'per se ordinata', 'per se ordinatum'), 'essentially ordered', 'thing essentially ordered').
+st_adjective(pertaining_to_reason, la('ad rationem pertinens', 'ad rationem pertinens', 'ad rationem pertinens'), 'pertaining to the reason', 'thing pertaining to the reason').
+st_adjective(accidental_to_the_order_of_ends, la('per accidens se habens ad ordinem finium', 'per accidens se habens ad ordinem finium', 'per accidens se habens ad ordinem finium'), 'accidental to the order of ends', 'thing accidental to the order of ends').
+st_adjective(tending_at_once_to_several_last_ends, la('simul in plura sicut in ultimos fines tendens', 'simul in plura sicut in ultimos fines tendens', 'simul in plura sicut in ultimos fines tendens'), 'tending at the same time to several things as last ends', 'thing tending at the same time to several things as last ends').
+st_adjective(tending_to_its_last_end_as_its_perfect_good, la('in ultimum finem sicut in bonum perfectum sui ipsius tendens', 'in ultimum finem sicut in bonum perfectum sui ipsius tendens', 'in ultimum finem sicut in bonum perfectum sui ipsius tendens'), 'tending to its last end as to its perfect and crowning good', 'thing tending to its last end as to its perfect and crowning good').
+st_adjective(tending_to_one_thing_naturally_desired, la('in unum quod naturaliter desideratur tendens', 'in unum quod naturaliter desideratur tendens', 'in unum quod naturaliter desideratur tendens'), 'tending to one thing naturally desired', 'thing tending to one thing naturally desired').
+st_adjective(desiring_all_its_objects_as_of_one_genus, la('omnia appetibilia sicut unius generis appetens', 'omnia appetibilia sicut unius generis appetens', 'omnia appetibilia sicut unius generis appetens'), 'desiring all its objects as of one genus', 'thing desiring all its objects as of one genus').
+st_adjective(ruled_by_its_last_end, la('ab eo in quo sicut in ultimo fine quiescit regulatus', 'ab eo in quo sicut in ultimo fine quiescit regulata', 'ab eo in quo sicut in ultimo fine quiescit regulatum'), 'ruled by that in which it rests as in its last end', 'thing ruled by that in which it rests as in its last end').
+st_adjective(placing_the_last_end_in_four_things, la('ultimum finem in quatuor ponens', 'ultimum finem in quatuor ponens', 'ultimum finem in quatuor ponens'), 'placing the last end in four things', 'thing placing the last end in four things').
+st_adjective(not_excluded_by_the_last_end, la('per ultimum finem non exclusus', 'per ultimum finem non exclusa', 'per ultimum finem non exclusum'), 'not excluded by the last end', 'thing not excluded by the last end').
+st_adjective(able_to_place_its_last_end_in_something_else, la('ultimum finem in alio constituere potens', 'ultimum finem in alio constituere potens', 'ultimum finem in alio constituere potens'), 'able to place its last end in something else', 'thing able to place its last end in something else').
+st_adjective(desired_for_the_last_end, la('propter ultimum finem appetitus', 'propter ultimum finem appetita', 'propter ultimum finem appetitum'), 'desired for the last end', 'thing desired for the last end').
+st_adjective(desired_as_the_perfect_good_or_as_tending_to_it, la('ut bonum perfectum vel ut tendens in bonum perfectum appetitus', 'ut bonum perfectum vel ut tendens in bonum perfectum appetita', 'ut bonum perfectum vel ut tendens in bonum perfectum appetitum'), 'desired as the perfect good or as tending to it', 'thing desired as the perfect good or as tending to it').
+st_adjective(moving_the_appetite, la('appetitum movens', 'appetitum movens', 'appetitum movens'), 'moving the appetite', 'thing moving the appetite').
+st_adjective(serious, la('seriosus', 'seriosa', 'seriosum'), 'serious', 'thing serious').
+st_adjective(sought_for_its_own_sake, la('propter seipsum quaesitus', 'propter seipsum quaesita', 'propter seipsum quaesitum'), 'sought for its own sake', 'thing sought for its own sake').
+st_adjective(desired_with_thought_of_the_last_end, la('cum cogitatione ultimi finis appetitus', 'cum cogitatione ultimi finis appetita', 'cum cogitatione ultimi finis appetitum'), 'desired with thought of the last end', 'thing desired with thought of the last end').
+st_adjective(desiring_the_last_end, la('ultimum finem appetens', 'ultimum finem appetens', 'ultimum finem appetens'), 'desiring the last end', 'one desiring the last end').
+st_adjective(tending_to_the_unchangeable_good, la('in incommutabile bonum tendens', 'in incommutabile bonum tendens', 'in incommutabile bonum tendens'), 'tending to the unchangeable good', 'one tending to the unchangeable good').
+st_adjective(having_various_pursuits_in_life, la('diversa studia vivendi habens', 'diversa studia vivendi habens', 'diversa studia vivendi habens'), 'having various pursuits in life', 'one having various pursuits in life').
+st_adjective(differing_from_others_in_what_belongs_to_the_individual, la('ab aliis secundum ea quae ad individua pertinent differens', 'ab aliis secundum ea quae ad individua pertinent differens', 'ab aliis secundum ea quae ad individua pertinent differens'), 'differing from others in what belongs to the individual', 'one differing from others in what belongs to the individual').
+st_adjective(concurring_in_mans_last_end, la('in ultimo fine hominis conveniens', 'in ultimo fine hominis conveniens', 'in ultimo fine hominis conveniens'), 'concurring in man\'s last end', 'thing concurring in man\'s last end').
+st_adjective(concurring_in_the_attainment_of_mans_last_end, la('in ultimo fine hominis quantum ad consecutionem finis conveniens', 'in ultimo fine hominis quantum ad consecutionem finis conveniens', 'in ultimo fine hominis quantum ad consecutionem finis conveniens'), 'concurring with man in the attainment of his last end', 'thing concurring with man in the attainment of his last end').
+st_adjective(having_god_as_last_end, la('Deum ut ultimum finem habens', 'Deum ut ultimum finem habens', 'Deum ut ultimum finem habens'), 'having God as its last end', 'thing having God as its last end').
+st_adjective(having_god_as_beginning, la('Deum ut principium habens', 'Deum ut principium habens', 'Deum ut principium habens'), 'having God as its beginning', 'thing having God as its beginning').
+st_adjective(ordered_to_the_universal_good, la('ad bonum universale ordinatus', 'ad bonum universale ordinata', 'ad bonum universale ordinatum'), 'ordained to the universal good', 'thing ordained to the universal good').
+st_adjective(knowing_and_loving_god, la('Deum cognoscens et amans', 'Deum cognoscens et amans', 'Deum cognoscens et amans'), 'knowing and loving God', 'thing knowing and loving God').
+st_adjective(capable_of_happiness, la('beatitudinis capax', 'beatitudinis capax', 'beatitudinis capax'), 'capable of happiness', 'thing capable of happiness').
+st_adjective(proceeding_from_a_deliberate_will, la('ex voluntate deliberata procedens', 'ex voluntate deliberata procedens', 'ex voluntate deliberata procedens'), 'proceeding from a deliberate will', 'thing proceeding from a deliberate will').
+st_sense(sensus(in_executione), 'secundum quod finis est postremus in executione', 'as the end is last in the order of execution').
+st_sense(sensus(in_intentione_agentis), 'secundum quod finis est primus in intentione agentis', 'as the end is first in the order of the agent\'s intention').
+st_sense(sensus(de_actione_imperata_secundum_se), 'de ipsa actione imperata quae est ultimus finis', 'of the commanded action itself which is the last end').
+st_sense(sensus(de_agere_hominis_cum_ipso_velle), 'de eo quod homo agit, in quo ad minus ipsum velle est propter finem', 'of what man does, wherein at least the act of willing is for the end').
+st_sense(sensus(de_agente_per_seipsum), 'quando homo per seipsum agit propter finem', 'when a man of himself acts for an end').
+st_sense(sensus(de_eo_quod_ab_alio_agitur), 'quando ab alio agitur vel ducitur', 'when one is directed or led by another').
+st_sense(sensus(de_eo_quod_seipsum_agit_in_finem), 'de eo quod seipsum agit in finem, cuius est ordinare in finem', 'of that which directs itself to an end, to which it belongs to ordain towards an end').
+st_sense(sensus(de_eo_quod_ab_alio_in_finem_agitur), 'de eo quod ab alio in finem agitur, cuius est ordinari in finem', 'of that which is directed by another to an end, to which it belongs to be ordained to an end').
+st_sense(sensus(finis_ut_res_extra_actum), 'finis ut res quaedam extra actum', 'the end as a thing outside the act').
+st_sense(sensus(finis_omnino_extrinsecus_ab_actu), 'finis ut omnino extrinsecus ab actu, non ut principium vel terminus eius', 'the end as altogether extrinsic to the act, not as its principle or terminus').
+st_sense(sensus(finis_in_esse), 'finis secundum quod est posterior in esse', 'the end as it comes into existence afterwards').
+st_sense(sensus(finis_in_intentione), 'finis secundum quod est prior in intentione', 'the end as it pre-exists in the intention').
+st_sense(sensus(in_his_quae_per_accidens_connectuntur), 'in his quae per accidens connectuntur', 'in things accidentally connected').
+st_sense(sensus(in_his_quae_sunt_per_se), 'in his quae sunt per se', 'in things which are of themselves').
+st_sense(sensus(quoad_res_secundum_se_plures), 'quantum ad res quae secundum se plures sunt', 'as to the things, which in themselves are several').
+st_sense(sensus(quoad_rationem_unius_boni_perfecti), 'prout accipiebantur in ratione unius boni perfecti ex his constituti', 'as they were taken as one perfect good resulting from them').
+st_sense(sensus(iocosa_quantum_ad_finem_extrinsecum), 'quantum ad finem extrinsecum, ad quem actiones ludicrae non ordinantur', 'as regards an external end, to which jests are not directed').
+st_sense(sensus(iocosa_quantum_ad_bonum_ludentis), 'quasi iocosa non ordinentur ad bonum ipsius ludentis', 'as if jests were not directed to the good of the jester').
+st_sense(sensus(secundum_id_in_quo_vere_invenitur_ratio_ultimi_finis), 'secundum id in quo vere invenitur ratio ultimi finis', 'as to that in which the aspect of last end is really found').
+st_sense(sensus(secundum_ipsam_ultimi_finis_intentionem), 'secundum ipsam ultimi finis intentionem', 'as to the very intention of the last end').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -8364,6 +8445,10 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(ordo_finium, m).
+name_gender(processus_boni, m).
+name_gender(reflexio_voluntatis, f).
+name_gender(voluntas_unius_hominis, f).
 name_gender(anima_sensitiva, f).
 name_gender(anima_intellectiva, f).
 name_gender(anima_sensitiva_hominis, f).

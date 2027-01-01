@@ -9,8 +9,10 @@ isidore.co (sources/aquinas/summa/FP/FPNNN.html), whose rows carry the
 labels "Objection N:", "On the contrary,", "I answer that,", "Reply to
 Objection N:".
 
-Usage:  python3 -I tools/summa_extract.py FIRST LAST OUTDIR
-writes OUTDIR/qNNN.pl for the questions FIRST..LAST of the Prima Pars.
+Usage:  python3 -I tools/summa_extract.py [--part FS] FIRST LAST OUTDIR
+writes OUTDIR/qNNN.pl for the questions FIRST..LAST of the Prima Pars
+(FP, the default) or of the Prima Secundae (FS: Corpus Thomisticum
+sth2NNN.html, isidore.co FS/FSNNN.html, ids st(i_ii, Q, A)).
 The pieces are matched by label, not by position, and the script stops
 if a piece is missing in either language.
 """
@@ -23,6 +25,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CT = ROOT / "sources/aquinas/corpusthomisticum"
 ISI = ROOT / "sources/aquinas/summa/FP"
+# The part being extracted; main() switches it, and the tables keyed by
+# question below, to the Prima Secundae with --part FS.
+PART = {"ct": "I", "isi": "FP", "id": "i", "ref": "part(1)", "dir": "prima_pars",
+        "name": "I"}
+FS_PART = {"ct": "I-II", "isi": "FS", "id": "i_ii", "ref": "part(i_ii)",
+           "dir": "prima_secundae", "name": "I-II"}
+FS_CT_FILES = ["sth2001.html"]
 CT_FILES = ["sth1002.html", "sth1003.html", "sth1015.html", "sth1028.html",
             "sth1044.html", "sth1050.html", "sth1065.html",
             "sth1075.html", "sth1077.html", "sth1084.html", "sth1090.html",
@@ -94,7 +103,7 @@ def latin_pieces():
     for f in CT_FILES:
         s = (CT / f).read_text(encoding="utf-8", errors="replace")
         for title, body in re.findall(
-                r'<P TITLE="I q\. ([^"]+)">(.*?)</P>', s, flags=re.S):
+                r'<P TITLE="%s q\. ([^"]+)">(.*?)</P>' % re.escape(PART["ct"]), s, flags=re.S):
             body = re.sub(r'<SPAN CLASS="ref">.*?</SPAN>', "", body, flags=re.S)
             m = re.fullmatch(r"(\d+) (?:pr\.|a\. (\d+) (arg\. \d+|s\. c\.|co\.|ad \d+|ad arg\.)(?: (\d+))?)",
                              title.strip())
@@ -177,12 +186,12 @@ def english_question(q, la):
     English labels are not always there: "This suffices for the Reply to
     the Second Objection"); otherwise it continues the piece before.
     """
-    s = (ISI / ("FP%03d.html" % q)).read_text(encoding="utf-8")
+    s = (ROOT / "sources/aquinas/summa" / PART["isi"] / ("%s%03d.html" % (PART["isi"], q))).read_text(encoding="utf-8")
     for bad, good in EN_FIXES.get(q, []):
         if bad not in s:
             raise SystemExit("q%d: English fix no longer applies: %s" % (q, bad))
         s = s.replace(bad, good)
-    parts = re.split(r'<a name="FPQ%dA(\d+)THEP1"' % q, s)
+    parts = re.split(r'<a name="%sQ%dA(\d+)THEP1"' % (PART["isi"], q), s)
     head, arts = parts[0], parts[1:]
     if q in SINGLE:
         # One table: its first row is the prologue, the rest the article,
@@ -208,8 +217,15 @@ def english_question(q, la):
         # honestum" is ...]") belongs to the page, not to the title.
         out[(a, "title")] = re.sub(r"\*", "", re.sub(r"\s*\[\*.*\]", "", title))
         current = None
-        for row in re.split(r"<tr[^>]*>", body)[1:]:
-            cells = re.split(r"<td[^>]*>", row)[1:]
+        if "<tr" in body:
+            rows = [re.split(r"<td[^>]*>", row)[1:] for row in re.split(r"<tr[^>]*>", body)[1:]]
+        else:
+            # English only, in paragraphs (I-II q.5): every piece is
+            # found by its label, and an unlabelled paragraph continues
+            # the piece before it.
+            after = re.split(r"</h3>", body, maxsplit=1)[1]
+            rows = [[x] for x in re.split(r"<p[^>]*>", after)[1:] if clean(x)]
+        for cells in rows:
             text = clean(cells[-1])
             piece = starts.get(norm(clean(cells[0]))) if len(cells) == 2 else None
             for pat, f in LABELS:
@@ -272,7 +288,14 @@ def fix_english(q, en):
 
 
 def english_prologue(head):
-    table = re.search(r"<table.*?</table>", head, flags=re.S).group(0)
+    table = re.search(r"<table.*?</table>", head, flags=re.S)
+    if table is None:
+        # English only, in paragraphs (I-II q.5): the sentence before the
+        # numbered list of articles.
+        after = re.split(r"</h3>", head, maxsplit=1)[1]
+        paras = [clean(x) for x in re.split(r"<p[^>]*>", after)]
+        return " ".join(t for t in paras if t and not re.match(r"\(\d+\)", t))
+    table = table.group(0)
     texts = []
     for row in re.split(r"<tr[^>]*>", table)[1:]:
         cells = re.split(r"<td[^>]*>", row)[1:]
@@ -439,6 +462,30 @@ LATIN_QTITLES = {
 }
 
 
+# The Prima Secundae: its own tables, keyed by question as above.
+FS_SINGLE = set()
+FS_AD_ALL = []
+FS_SC_AS_OBJ = {}
+# I-II q.5 a.8: the reply to the first objection ("Et per hoc patet
+# responsio ad primum") closes the English respondeo without a label.
+FS_EN_FIXES = {5: [(" Wherefore the reply to the first Objection is clear.<br>",
+                    "<br>\n  <p><b><i>Reply to Objection 1:</i></b> Wherefore the reply to the first Objection is clear.<br>")]}
+# I-II q.3 a.2 ad 5, "Et per hoc patet solutio ad quintum, et ad sextum":
+# the Benziger English leaves the line out.
+FS_OWN_EN = {(3, 2, "ad(5)"): "And by this the reply to the fifth and the sixth "
+             "objections is clear."}
+FS_MOVE_EN = {}
+FS_PROLOGUE_SWAPS = {}
+
+FS_LATIN_QTITLES = {
+    1: "De ultimo fine hominis",
+    2: "De his in quibus hominis beatitudo consistit",
+    3: "Quid sit beatitudo",
+    4: "De his quae ad beatitudinem exiguntur",
+    5: "De adeptione beatitudinis",
+}
+
+
 def en_qtitle(t):
     t = t.capitalize().replace("\u2014", ", as ")
     for name in ("God", "Father", "Son", "Holy Ghost"):
@@ -447,7 +494,7 @@ def en_qtitle(t):
 
 
 def ref(q, a, piece):
-    base = "aquinas(summa_theologiae, part(1), q(%d)" % q
+    base = "aquinas(summa_theologiae, %s, q(%d)" % (PART["ref"], q)
     if a == 0:
         return base + ", prologue)"
     return base + ", a(%d), %s)" % (a, piece)
@@ -464,30 +511,31 @@ def write_question(q, la, en, outdir):
         titles[a - 1], titles[b - 1] = titles[b - 1], titles[a - 1]
     L = []
     w = L.append
-    w("/*  summa/data/prima_pars/q%03d.pl -- Summa Theologiae I q.%d, %s." % (q, q, en_qtitle(en["qtitle"])))
+    P = PART["id"]
+    w("/*  summa/data/%s/q%03d.pl -- Summa Theologiae %s q.%d, %s." % (PART["dir"], q, PART["name"], q, en_qtitle(en["qtitle"])))
     w("")
     w("    Generated by tools/summa_extract.py; do not edit by hand.")
     w("    Latin: Leonine text (1888) as transcribed by Corpus Thomisticum")
     w("    (sources/aquinas/corpusthomisticum/).  English: Fathers of the")
-    w("    English Dominican Province (sources/aquinas/summa/FP/FP%03d.html)." % q)
-    w("    The arguments built on these texts are in summa/prima_pars/.")
+    w("    English Dominican Province (sources/aquinas/summa/%s/%s%03d.html)." % (PART["isi"], PART["isi"], q))
+    w("    The arguments built on these texts are in summa/%s/." % PART["dir"])
     w("*/")
     w("")
     w(":- encoding(utf8).")
     w("")
     w(":- discontiguous text/3, source/3, translator/3, about/2, label/3.")
     w("")
-    w("question(st(i, %d), part(i), %d)." % (q, q))
+    w("question(st(%s, %d), part(%s), %d)." % (P, q, P, q))
     for n, a in enumerate(arts):
         npieces = sorted(k[2] for k in la if k[0] == q and k[1] == a)
         nobj = sum(1 for p in npieces if p.startswith("obj("))
-        w("article(st(i, %d, %d), st(i, %d), %d, %d)." % (q, a, q, a, nobj))
+        w("article(st(%s, %d, %d), st(%s, %d), %d, %d)." % (P, q, a, P, q, a, nobj))
     w("")
-    w("label(st(i, %d), la, %s)." % (q, pl_atom(LATIN_QTITLES[q])))
-    w("label(st(i, %d), en, %s)." % (q, pl_atom(en_qtitle(en["qtitle"]))))
+    w("label(st(%s, %d), la, %s)." % (P, q, pl_atom(LATIN_QTITLES[q])))
+    w("label(st(%s, %d), en, %s)." % (P, q, pl_atom(en_qtitle(en["qtitle"]))))
     for n, a in enumerate(arts):
-        w("label(st(i, %d, %d), la, %s)." % (q, a, pl_atom(titles[n])))
-        w("label(st(i, %d, %d), en, %s)." % (q, a, pl_atom(en_qtitle(en["qtitle"]) if q in SINGLE
+        w("label(st(%s, %d, %d), la, %s)." % (P, q, a, pl_atom(titles[n])))
+        w("label(st(%s, %d, %d), en, %s)." % (P, q, a, pl_atom(en_qtitle(en["qtitle"]) if q in SINGLE
                                                          else en[(a, "title")])))
     w("")
     who = fix_english(q, en)
@@ -502,7 +550,7 @@ def write_question(q, la, en, outdir):
             raise SystemExit("q%d a%d %s: no Latin" % (q, a, p))
         if (a, p) not in en:
             raise SystemExit("q%d a%d %s: no English" % (q, a, p))
-        pid = "st(i, %d, %s)" % (q, "prologue" if a == 0 else "%d, %s" % (a, p))
+        pid = "st(%s, %d, %s)" % (P, q, "prologue" if a == 0 else "%d, %s" % (a, p))
         w("text(%s, la," % pid)
         w("     %s)." % pl_string(la[(q, a, p)]))
         w("source(%s, la, %s)." % (pid, ref(q, a, p)))
@@ -511,7 +559,7 @@ def write_question(q, la, en, outdir):
         w("source(%s, en, %s)." % (pid, ref(q, a, p)))
         for t in who.get((a, p), ["published(dominican_fathers_1920)"]):
             w("translator(%s, en, %s)." % (pid, t))
-        w("about(%s, %s)." % (pid, "st(i, %d)" % q if a == 0 else "st(i, %d, %d)" % (q, a)))
+        w("about(%s, %s)." % (pid, "st(%s, %d)" % (P, q) if a == 0 else "st(%s, %d, %d)" % (P, q, a)))
         w("")
     extra = set(k for k in en if isinstance(k, tuple)) - set(pieces) - {(a, "title") for a in arts}
     if extra:
@@ -521,7 +569,16 @@ def write_question(q, la, en, outdir):
 
 
 def main():
-    first, last, outdir = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
+    global PART, CT_FILES, SINGLE, AD_ALL, SC_AS_OBJ, EN_FIXES, OWN_EN, MOVE_EN, \
+        PROLOGUE_SWAPS, LATIN_QTITLES
+    args = sys.argv[1:]
+    if args[:2] == ["--part", "FS"]:
+        args = args[2:]
+        PART, CT_FILES = FS_PART, FS_CT_FILES
+        SINGLE, AD_ALL, SC_AS_OBJ, EN_FIXES, OWN_EN, MOVE_EN, PROLOGUE_SWAPS = \
+            FS_SINGLE, FS_AD_ALL, FS_SC_AS_OBJ, FS_EN_FIXES, FS_OWN_EN, FS_MOVE_EN, FS_PROLOGUE_SWAPS
+        LATIN_QTITLES = FS_LATIN_QTITLES
+    first, last, outdir = int(args[0]), int(args[1]), args[2]
     la = latin_pieces()
     Path(outdir).mkdir(parents=True, exist_ok=True)
     for q in range(first, last + 1):
