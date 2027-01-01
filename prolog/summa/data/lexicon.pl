@@ -8805,6 +8805,61 @@ st_sense(sensus(secundum_quod_apprehenditur_ut_bonum_et_conveniens_naturae), 'se
 st_sense(sensus(ut_actu_consideret), 'ut actu consideret', 'that one actually consider').
 st_sense(sensus(ut_sit_in_potestate_alicuius_considerare), 'ut sit in potestate alicuius considerare', 'that it be in one\'s power to consider').
 
+%   ---------------------------------------------------------------- I-II q.7
+
+st_name(numeratio_circumstantiarum, 'numeratio circumstantiarum quae est in III Ethic.', 'the enumeration of the circumstances in Ethic. iii').
+st_name(circumstantia_cuius_gratia, 'circumstantia cuius gratia agitur', 'the circumstance "why"').
+st_name(circumstantia_quid_agitur, 'circumstantia in qua est operatio, idest quid agitur', 'the circumstance "in which the act is", that is, "what is done"').
+st_noun(circumstantia, 'circumstantia', f, 'circumstance', a).
+st_noun(accidens_actus_humani, 'accidens actus humani', n, 'accident of a human act', an).
+st_noun(per_quod_oratio_argumentationi_firmamentum_adiungit, 'id per quod oratio argumentationi firmamentum adiungit', n, 'thing by which the orator adds strength to his argument', a).
+st_noun(de_substantia_rei, 'id quod est de substantia rei', n, 'thing pertaining to the essence of a thing', a).
+st_noun(inexistens_ei_cuius_est_accidens, 'id quod inest ei cuius est accidens', n, 'thing that is in that of which it is the accident', a).
+st_noun(habens_accidens, 'id quod habet accidens', n, 'thing that has an accident', a).
+st_noun(particularis_conditio_actus, 'particularis conditio singularis actus', f, 'particular condition of a singular act', a).
+st_noun(extra_substantiam_actus_ad_actum_pertinens, 'id quod est extra substantiam actus et tamen aliquo modo attingit actum', n, 'thing outside the substance of the act that yet touches the act in some way', a).
+st_noun(considerandum_a_theologo, 'id quod a theologo considerandum est', n, 'thing to be considered by the theologian', a).
+st_noun(faciens_actum_aliqualem, 'id quod facit actum aliqualem, idest bonum vel malum', n, 'thing that makes an act good or evil', a).
+st_noun(considerandum_ab_arte, 'id quod sub arte vel scientia cadit', n, 'thing that comes under an art or science', a).
+st_noun(considerandum_a_rhetore, 'id quod ad considerationem rhetoris pertinet', n, 'thing that belongs to the orator\'s consideration', a).
+st_noun(cuius_ignorantia_causat_involuntarium, 'id cuius ignorantia causat involuntarium', n, 'thing whose ignorance causes the involuntary', a).
+st_noun(per_quod_actus_proportionatur_fini, 'id per quod actus proportionatur fini', n, 'thing by which an act is made proportionate to the end', a).
+st_noun(secundum_quod_diversificatur_bonum_et_malum_actus, 'id secundum quod diversificatur bonum et malum in actibus', n, 'thing according to which good and evil in acts vary', a).
+st_noun(secundum_cuius_cognitionem_actus_iudicatur_voluntarius, 'id secundum cuius cognitionem vel ignorantiam actus iudicatur voluntarius vel involuntarius', n, 'thing by whose knowledge or ignorance an act is judged voluntary or involuntary', a).
+st_noun(exterius_se_habens_ad_actum, 'id quod exterius se habet ad actum', n, 'thing outside the act', a).
+st_noun(tempus_vel_locus, 'tempus vel locus', n, 'time or place', none).
+st_noun(ex_quo_accipitur_quid_bene_vel_male_fiat, 'id ex quo accipitur quid bene vel male fiat', n, 'thing from which we judge whether a thing is well or ill done', a).
+st_noun(pertinens_ad_modum_agendi, 'id quod pertinet ad modum agendi', n, 'thing that belongs to the mode of acting', a).
+st_noun(pertinens_ad_substantiam_actus, 'id quod pertinet ad substantiam actus', n, 'thing that belongs to the substance of the act', a).
+st_noun(causa_actus, 'causa ipsius actus', f, 'cause of the act', a).
+st_noun(acceptum_secundum_omnes_modos_attingendi_actum, 'id quod accipitur secundum omnes modos quibus circumstantia attingit actum', n, 'thing taken according to all the ways in which a circumstance touches the act', a).
+st_noun(principalissima_circumstantia, 'principalissima circumstantia', f, 'circumstance of the greatest importance', a).
+st_noun(principalis_circumstantia, 'principalis circumstantia', f, 'principal circumstance', a).
+st_noun(attingens_actum_ex_parte_finis, 'circumstantia quae attingit actum ex parte finis', f, 'circumstance that touches the act on the part of the end', a).
+st_noun(attingens_substantiam_actus, 'circumstantia quae attingit ipsam substantiam actus', f, 'circumstance that touches the very substance of the act', a).
+st_noun(adiunctum_ipsi_actui, 'id quod adiungitur ipsi actui', n, 'thing affixed to the act itself', a).
+st_noun(extrinsecum_actui, 'id quod est extrinsecum actui', n, 'thing extrinsic to the act', a).
+st_noun(modus_agendi, 'modus agendi', m, 'mode of acting', a).
+st_noun(forma_actus, 'forma actus', f, 'form of an act', a).
+st_adjective(fittingly_enumerated, la('convenienter numeratus', 'convenienter numerata', 'convenienter numeratum'), 'fittingly set forth', 'thing fittingly set forth').
+st_sense(sensus(quantum_ad_id_ex_quo_oratio_primo_firmamentum_dat), 'quantum ad id ex quo oratio primo dat firmamentum, scilicet substantiam actus', 'as to that from which the orator gives strength in the first place, the substance of the act').
+st_sense(sensus(quantum_ad_id_ex_quo_oratio_secundario_firmamentum_dat), 'quantum ad id ex quo oratio secundario dat firmamentum, scilicet ea quae circumstant actum', 'as to that from which the orator gives strength secondarily, the circumstances of the act').
+st_sense(sensus(de_accidente_quod_inest_ei_cuius_est_accidens), 'de accidente quod dicitur quia inest ei, sicut album Socratis', 'of an accident so called from being in that thing, as whiteness of Socrates').
+st_sense(sensus(de_accidente_quod_est_simul_cum_eo_in_eodem_subiecto), 'de accidente quod dicitur quia est simul cum eo in eodem subiecto, sicut album musici', 'of an accident so called from being together with it in the same subject, as whiteness of the art of music').
+st_sense(sensus(propter_convenientiam_in_subiecto), 'propter convenientiam in subiecto, cum ordine vel absque ordine', 'by their meeting in the same subject, with or without order').
+st_sense(sensus(de_accidentibus_quae_omnino_per_accidens_se_habent), 'de accidentibus quae omnino per accidens se habent', 'of accidents that are altogether accidental').
+st_sense(sensus(de_accidentibus_per_se), 'de accidentibus per se, quae actum contingunt ordinata ad ipsum', 'of proper accidents, which touch the act, being related to it').
+st_sense(sensus(quantum_ad_rhetoricam_ipsam_quae_non_est_pars_theologiae), 'quantum ad ipsam rhetoricam, quae non est pars theologiae', 'as to rhetoric itself, which is not a part of theology').
+st_sense(sensus(quantum_ad_ea_quae_theologus_considerat_cum_rhetore_et_politico), 'quantum ad ea quae theologus considerat cum rhetore et politico, cui omnes aliae artes deserviunt', 'as to what the theologian, whom all other arts serve, considers with the orator and the politician').
+st_sense(sensus(quantum_ad_ea_quae_circumstant_actum_per_modum_mensurae), 'quantum ad ea quae circumstant actum per modum mensurae', 'as to what surrounds the act by way of measure').
+st_sense(sensus(quantum_ad_ea_quae_attingunt_actum_quocumque_alio_modo), 'quantum ad ea quae attingunt actum quocumque alio modo, extra substantiam eius existentia', 'as to what touches the act in any other way, while extrinsic to its substance').
+st_sense(sensus(de_modo_qui_est_bene_vel_male), 'de modo qui est bene vel male, qui est consequens ad omnes circumstantias', 'of the mode "well" or "ill", which results from all the circumstances').
+st_sense(sensus(de_modo_qui_pertinet_ad_qualitatem_actus), 'de modo qui pertinet ad qualitatem actus, qui est specialis circumstantia', 'of the mode which refers to a quality of the act, which is a special circumstance').
+st_sense(sensus(de_conditione_causae_ex_qua_substantia_actus_dependet), 'de conditione causae ex qua substantia actus dependet', 'of the condition of the cause on which the substance of the act depends').
+st_sense(sensus(de_aliqua_conditione_causae_adiuncta), 'de aliqua conditione causae adiuncta', 'of some additional condition of the cause').
+st_sense(sensus(de_forma_quasi_qualitate_accidentali), 'de forma quae est quasi quaedam qualitas accidentalis actus', 'of a form that is a kind of accidental quality of the act').
+st_sense(sensus(de_forma_substantiali_actus), 'de forma substantiali actus, quae attenditur secundum obiectum et terminum vel finem', 'of the substantial form of the act, which depends on the object and term or end').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -9004,6 +9059,9 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(numeratio_circumstantiarum, f).
+name_gender(circumstantia_cuius_gratia, f).
+name_gender(circumstantia_quid_agitur, f).
 name_gender(ignorantia, f).
 name_gender(ignorantia_antecedens, f).
 name_gender(ignorantia_concomitans, f).

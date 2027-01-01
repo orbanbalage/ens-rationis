@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 622).
+    aggregate_all(count, encoded_article(_), 626).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,15 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.7: circumstances are accidents of human acts (a.1), for the
+%   theologian to consider (a.2), fittingly enumerated (a.3); "why" is
+%   the most important (a.4).
+test(the_circumstances_of_human_acts, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo(2), 2-ad(1), 3-respondeo, 4-respondeo(3), 4-ad(1), 4-ad(2)]),
+           prove_ratio(st(i_ii, 7, A), P, _)),
+    conclusio(st(i_ii, 7, 1), prop(a, circumstantia, accidens_actus_humani)),
+    conclusio(st(i_ii, 7, 4), prop(a, circumstantia_cuius_gratia, principalissima_circumstantia)).
+
 %   I-II q.6: human acts are voluntary (a.1), brutes' acts imperfectly
 %   (a.2); not willing can be voluntary (a.3); the will's own act cannot
 %   be compelled (a.4); violence causes the involuntary (a.5), fear does
