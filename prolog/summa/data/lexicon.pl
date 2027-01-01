@@ -8860,6 +8860,55 @@ st_sense(sensus(de_aliqua_conditione_causae_adiuncta), 'de aliqua conditione cau
 st_sense(sensus(de_forma_quasi_qualitate_accidentali), 'de forma quae est quasi quaedam qualitas accidentalis actus', 'of a form that is a kind of accidental quality of the act').
 st_sense(sensus(de_forma_substantiali_actus), 'de forma substantiali actus, quae attenditur secundum obiectum et terminum vel finem', 'of the substantial form of the act, which depends on the object and term or end').
 
+%   ---------------------------------------------------------------- I-II q.8
+
+st_name(distinctio_finis_et_eius_quod_est_ad_finem, 'distinctio finis et eius quod est ad finem', 'the distinction of the end and what is for the end').
+st_noun(appetitus_tantum_boni, 'appetitus qui non est nisi boni', m, 'appetite that is of the good alone', an).
+st_noun(potentia_boni, 'potentia quae est boni', f, 'power that is of the good', a).
+st_noun(potentia_mali, 'potentia quae est mali', f, 'power that is of evil', a).
+st_noun(potentia_ad_opposita_prosequenda, 'potentia quae se habet ad quaelibet opposita prosequenda', f, 'power that tends to pursue any opposites whatever', a).
+st_noun(potentia_rationalis, 'potentia rationalis', f, 'rational power', a).
+st_noun(appetitus_non_entium, 'id quod est etiam non entium', n, 'thing that is also of non-beings', a).
+st_noun(appetitus_in_genere, 'appetitus', m, 'appetite', an).
+st_noun(se_extendens_ad_ea_quae_sunt_ad_finem, 'id quod se extendit ad ea quae sunt ad finem', n, 'thing that extends to the means to the end', a).
+st_noun(ipsius_finis_tantum, 'id quod est ipsius finis tantum', n, 'thing that is of the end alone', a).
+st_noun(actus_simplex_voluntatis, 'actus simplex voluntatis', m, 'simple act of the will', a).
+st_noun(potentia_animae, 'potentia animae', f, 'power of the soul', a).
+st_noun(potentia_diversorum_generum, 'potentia ordinata ad ea quae sunt diversa genere', f, 'power directed to things diverse in genus', a).
+st_noun(quod_diversificat_habitum, 'id quod diversificat habitum', n, 'thing that diversifies a habit', a).
+st_noun(quod_diversificat_potentiam, 'id quod diversificat potentiam', n, 'thing that diversifies a power', a).
+st_noun(determinatio_potentiae_ad_specialem_actum, 'determinatio potentiae ad aliquem specialem actum', f, 'determination of a power to some special act', a).
+st_noun(potentia_pertingens_ad_terminum, 'potentia per quam aliquid pertingit ad terminum', f, 'power by which something reaches the term', a).
+st_noun(pertransiens_media, 'id quod pertransit media', n, 'thing that passes through the means', a).
+st_noun(se_extendens_ad_omne_in_quo_invenitur_ratio_sui_obiecti, 'potentia quae se extendit ad omnia in quibus invenitur quocumque modo ratio sui obiecti', f, 'power that extends to all in which the aspect of its object is found in any way', a).
+st_noun(actus_in_id_quod_est_secundum_se_obiectum, 'actus qui est in id quod est secundum se obiectum potentiae', m, 'act that is of what is in itself the object of the power', an).
+st_noun(actus_quo_vult_finem, 'actus quo voluntas fertur in finem', m, 'act by which the will tends to the end', an).
+st_noun(actus_quo_vult_media, 'actus quo voluntas fertur in ea quae sunt ad finem', m, 'act by which the will tends to the means', an).
+st_noun(actus_quo_fertur_in_finem_absolute, 'actus quo voluntas fertur in finem absolute secundum se', m, 'act by which the will tends to the end absolutely, in itself', an).
+st_noun(actus_quo_fertur_in_finem_ut_rationem_volendi, 'actus quo voluntas fertur in finem ut in rationem volendi ea quae sunt ad finem', m, 'act by which the will tends to the end as the reason for willing the means', an).
+st_noun(volens_propter_finem, 'actus qui non vult aliquid nisi propter finem', m, 'act that wills a thing only for the sake of the end', an).
+st_noun(visio_luminis, 'visio luminis', f, 'seeing of light', a).
+st_noun(visio_coloris, 'visio coloris', f, 'seeing of color', a).
+st_noun(motus_naturalis_per_media_ad_ultimum, 'motus naturalis qui per media tendit ad ultimum', m, 'natural movement that tends through the means to the last', a).
+st_noun(motus_unus_numero, 'motus unus numero', m, 'movement one in number', a).
+st_noun(actus_cuius_obiectum_est_alterius_speciei_boni, 'actus cuius obiectum est alterius speciei boni quam utile', m, 'act whose object is of another species of good than the useful', an).
+st_sense(sensus(quantum_ad_fugam_mali), 'quantum ad hoc quod voluntas se habet ad malum fugiendo illud, quae magis dicitur noluntas', 'in that the will stands to evil by shunning it, which is rather called "nolition"').
+st_sense(sensus(quantum_ad_appetitum_mali), 'quantum ad hoc quod voluntas appetat malum', 'in that the will desires evil').
+st_sense(sensus(de_oppositis_quae_sub_obiecto_convenienti_continentur), 'de oppositis quae sub obiecto convenienti continentur, sicut moveri et quiescere', 'of opposites contained under its suitable object, as to move and to rest').
+st_sense(sensus(de_quibuslibet_oppositis), 'de quibuslibet oppositis', 'of any opposites whatever').
+st_sense(sensus(de_non_ente_in_rerum_natura_ut_non_ente), 'de non ente in rerum natura prout non apprehenditur ut ens', 'of what is not a being in nature, as not apprehended as a being').
+st_sense(sensus(de_non_ente_accepto_ut_ens_in_ratione), 'de non ente accepto ut ens in ratione, quod apprehenditur sub ratione boni', 'of what is not, taken as a being of reason and apprehended under the aspect of good').
+st_sense(sensus(secundum_quod_voluntas_nominat_simplicem_actum), 'secundum quod voluntas proprie nominat simplicem actum voluntatis', 'as "will" properly names the simple act of the will').
+st_sense(sensus(secundum_quod_voluntas_nominat_potentiam), 'secundum quod voluntas nominat potentiam', 'as "will" names the power').
+st_sense(sensus(de_diversis_generibus_ex_aequo_se_habentibus), 'de his quae sunt diversa genere ex aequo se habentia, sicut sonus et color', 'of things diverse in genus on an equal footing, as sound and color').
+st_sense(sensus(de_his_quae_se_habent_sicut_secundum_se_et_secundum_alterum), 'de his quae se habent sicut quod est secundum se et secundum alterum, sicut honestum et utile', 'of things related as what is in itself and what is for another, as the honest and the useful').
+st_sense(sensus(quantum_ad_finem_ut_est_ratio_volendi_media), 'secundum quod voluntas fertur in finem ut est ratio volendi ea quae sunt ad finem', 'as the will tends to the end as the reason for willing the means').
+st_sense(sensus(quantum_ad_finem_absolute), 'secundum quod voluntas fertur in finem absolute', 'as the will tends to the end absolutely').
+st_sense(sensus(quando_videtur_color), 'quod quandocumque videtur color, eodem actu videtur lumen', 'that whenever color is seen, light is seen by the same act').
+st_sense(sensus(quando_videtur_lumen), 'quod quandocumque videtur lumen, eodem actu videtur color', 'that whenever light is seen, color is seen by the same act').
+st_sense(sensus(in_executione_operis), 'in executione operis, ubi ea quae sunt ad finem se habent ut media', 'in the execution of the work, where the means are as the middle').
+st_sense(sensus(in_volendo_ubi_est_e_converso), 'in volendo, ubi est e converso', 'in willing, where it is the reverse').
+
 %   ---------------------------------------------------------------- derived
 
 label(Id, la, L) :- st_noun(Id, L, _, _, _).
@@ -9059,6 +9108,7 @@ name_gender(habentia_cognitionem, f).
 name_gender(appetitus_sensitivus_et_intellectivus, m).
 name_gender(vis_motiva_consequens_intellectum_et_sensum, f).
 name_gender(appetitus_superior, m).
+name_gender(distinctio_finis_et_eius_quod_est_ad_finem, f).
 name_gender(numeratio_circumstantiarum, f).
 name_gender(circumstantia_cuius_gratia, f).
 name_gender(circumstantia_quid_agitur, f).

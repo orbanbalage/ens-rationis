@@ -141,7 +141,7 @@ test(article_in_order, [forall(encoded(A)), Problems == []]) :-
     check_article(A, Problems).
 
 test(all_four_hundred_forty_four_articles_encoded, [nondet]) :-
-    aggregate_all(count, encoded_article(_), 626).
+    aggregate_all(count, encoded_article(_), 629).
 
 %   q.22: providence imposes necessity on some things provided, not on
 %   all, as the will of God does on things willed (q.19 a.8).
@@ -356,6 +356,16 @@ test(the_will, [nondet]) :-
 %   q.119: food is changed into true human nature (a.1); the semen is
 %   from the surplus food (a.2).  This ends the Prima Pars.
 %   I-II q.2: happiness consists in no external good (a.4, the four
+%   I-II q.8: the will is of the good alone (a.1); as a power it extends
+%   to the means, its simple act is of the end alone (a.2); it wills the
+%   end without the means, not the means without the end (a.3).
+test(the_will_and_what_it_wills, [nondet]) :-
+    forall(member(A-P, [1-respondeo, 2-respondeo(1), 2-respondeo(2), 2-ad(3), 3-sed_contra, 3-respondeo(1), 3-respondeo(2)]),
+           prove_ratio(st(i_ii, 8, A), P, _)),
+    conclusio(st(i_ii, 8, 1), prop(a, voluntas, appetitus_tantum_boni)),
+    conclusio(st(i_ii, 8, 3), prop(o, actus_quo_vult_finem, actus_quo_vult_media)),
+    label(st(i_ii, 8, 1), la, 'Utrum voluntas sit tantum boni').
+
 %   I-II q.7: circumstances are accidents of human acts (a.1), for the
 %   theologian to consider (a.2), fittingly enumerated (a.3); "why" is
 %   the most important (a.4).
